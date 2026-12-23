@@ -1,0 +1,28 @@
+name: macos
+
+# One task on a fork on GitHub's hosted macOS runner, started by hand or by a Claude session. The steps are those of
+# macos.yml in rule-codes/.github, which says what each task does; this file only makes the run rule-forks' own, so that
+# it takes a runner of this organization. Results: results/<run number>/ on the branch `macos` of this repository.
+
+on:
+  workflow_dispatch:
+    inputs:
+      task:
+        description: The task.
+        type: choice
+        options: [probe, pkg, rule-source, fork-surface]
+        default: pkg
+      only:
+        description: "pkg and rule-source: owner/repo[@ref]; pkg may add arguments for swift test; fork-surface: owner/repo[@ref] ..."
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  macos:
+    uses: rule-codes/.github/.github/workflows/macos.yml@main
+    with:
+      task: ${{ inputs.task }}
+      only: ${{ inputs.only }}
