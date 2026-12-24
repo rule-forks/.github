@@ -1,0 +1,399 @@
+205 |         } else {
+206 |             XCTFail("Expected array, got \(decoded)")
+    |                                            |- warning: string interpolation produces a debug description for an optional value; did you mean to make this explicit?
+    |                                            |- note: use a default value parameter to avoid this warning
+    |                                            |- note: provide a default value to avoid this warning
+    |                                            `- note: use 'String(describing:)' to silence this warning
+207 |         }
+208 |     }
+
+/Users/runner/work/_temp/w/src/valpackett-SwiftCBOR/Tests/CodableCBOREncoderTests.swift:244:42: warning: string interpolation produces a debug description for an optional value; did you mean to make this explicit?
+242 |             XCTAssertEqual(dict[CBOR.utf8String("customSuper")], CBOR.utf8String("hello"))
+243 |         } else {
+244 |             XCTFail("Expected map, got \(decoded)")
+    |                                          |- warning: string interpolation produces a debug description for an optional value; did you mean to make this explicit?
+    |                                          |- note: use a default value parameter to avoid this warning
+    |                                          |- note: provide a default value to avoid this warning
+    |                                          `- note: use 'String(describing:)' to silence this warning
+245 |         }
+246 |     }
+[1963 / 1973] SwiftCBORTests-product
+[1967 / 1973] SwiftCBORTests-product
+[1969 / 1973] SwiftCBORTests-product
+Build complete! (66.03 sec)
+Test Suite 'All tests' started at 2026-12-24 12:16:38.984.
+Test Suite 'SwiftCBORTests.xctest' started at 2026-12-24 12:16:38.985.
+Test Suite 'BulkDataDecodingTests' started at 2026-12-24 12:16:38.985.
+Test Case '-[SwiftCBORTests.BulkDataDecodingTests testBulkByteStringThroughEachContainer]' started.
+Test Case '-[SwiftCBORTests.BulkDataDecodingTests testBulkByteStringThroughEachContainer]' passed (0.003 seconds).
+Test Case '-[SwiftCBORTests.BulkDataDecodingTests testDecodesByteStringWithEightByteLength]' started.
+Test Case '-[SwiftCBORTests.BulkDataDecodingTests testDecodesByteStringWithEightByteLength]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.BulkDataDecodingTests testPreservesDepthLimitForNestedData]' started.
+Test Case '-[SwiftCBORTests.BulkDataDecodingTests testPreservesDepthLimitForNestedData]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.BulkDataDecodingTests testPreservesNestedDataFromIntegerArray]' started.
+Test Case '-[SwiftCBORTests.BulkDataDecodingTests testPreservesNestedDataFromIntegerArray]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.BulkDataDecodingTests testTruncatedByteStringThrows]' started.
+Test Case '-[SwiftCBORTests.BulkDataDecodingTests testTruncatedByteStringThrows]' passed (0.000 seconds).
+Test Suite 'BulkDataDecodingTests' passed at 2026-12-24 12:16:38.990.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.004 (0.005) seconds
+Test Suite 'CBORCodableRoundtripTests' started at 2026-12-24 12:16:38.990.
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testAnyRecursive]' started.
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testAnyRecursive]' passed (0.001 seconds).
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testArrays]' started.
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testArrays]' passed (0.001 seconds).
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testBools]' started.
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testBools]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testFoundationHeavyType]' started.
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testFoundationHeavyType]' passed (0.014 seconds).
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testInts]' started.
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testInts]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testMacOSOnlyTypes]' started.
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testMacOSOnlyTypes]' passed (0.001 seconds).
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testMaps]' started.
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testMaps]' passed (0.001 seconds).
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testMultiTypeStruct]' started.
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testMultiTypeStruct]' passed (0.001 seconds).
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testNegativeInts]' started.
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testNegativeInts]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testNil]' started.
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testNil]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testOptionalArray]' started.
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testOptionalArray]' passed (0.001 seconds).
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testShortestFloatEncodingDefaultsAndOptOut]' started.
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testShortestFloatEncodingDefaultsAndOptOut]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testSimpleStruct]' started.
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testSimpleStruct]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testSimpleStructsAsKeysInMap]' started.
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testSimpleStructsAsKeysInMap]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testSimpleStructsAsValuesInMap]' started.
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testSimpleStructsAsValuesInMap]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testSimpleStructsInArray]' started.
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testSimpleStructsInArray]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testStrings]' started.
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testStrings]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testStructContainingEnum]' started.
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testStructContainingEnum]' passed (0.001 seconds).
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testStructWithArray]' started.
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testStructWithArray]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testStructWithFloat]' started.
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testStructWithFloat]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testWrappedStruct]' started.
+Test Case '-[SwiftCBORTests.CBORCodableRoundtripTests testWrappedStruct]' passed (0.002 seconds).
+Test Suite 'CBORCodableRoundtripTests' passed at 2026-12-24 12:16:39.019.
+	 Executed 21 tests, with 0 failures (0 unexpected) in 0.025 (0.028) seconds
+Test Suite 'CBORDecoderTests' started at 2026-12-24 12:16:39.019.
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeAcceptsBreakAsIndefiniteLengthTerminator]' started.
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeAcceptsBreakAsIndefiniteLengthTerminator]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeArrays]' started.
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeArrays]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeByteStrings]' started.
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeByteStrings]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeData]' started.
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeData]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeDates]' started.
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeDates]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeFailsForExtremelyDeepStructures]' started.
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeFailsForExtremelyDeepStructures]' passed (0.004 seconds).
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeFailsForSillyMaximumDepths]' started.
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeFailsForSillyMaximumDepths]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeFailsForUnreasonablyLongArray]' started.
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeFailsForUnreasonablyLongArray]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeFloats]' started.
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeFloats]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeFromIssue78]' started.
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeFromIssue78]' passed (0.001 seconds).
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeHalfFloats]' started.
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeHalfFloats]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeMapFromIssue29]' started.
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeMapFromIssue29]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeMaps]' started.
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeMaps]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeNumbers]' started.
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeNumbers]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeOfStructContainingNestedIndefiniteMapsAndArrays]' started.
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeOfStructContainingNestedIndefiniteMapsAndArrays]' passed (0.001 seconds).
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodePerformance]' started.
+/Users/runner/work/_temp/w/src/valpackett-SwiftCBOR/Tests/CBORDecoderTests.swift:224: Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodePerformance]' measured [Time, seconds] average: 0.003, relative standard deviation: 4.212%, values: [0.002998, 0.002643, 0.002635, 0.002638, 0.002678, 0.002603, 0.002724, 0.002624, 0.002600, 0.002753], performanceMetricID:com.apple.XCTPerformanceMetric_WallClockTime, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.100, maxStandardDeviation: 0.100
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodePerformance]' passed (1.148 seconds).
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeRejectsBreakWhereDataItemIsExpected]' started.
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeRejectsBreakWhereDataItemIsExpected]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeRejectsInvalidUtf8Strings]' started.
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeRejectsInvalidUtf8Strings]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeRejectsMalformedSimpleValues]' started.
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeRejectsMalformedSimpleValues]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeRejectsNestedIndefiniteLengthStrings]' started.
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeRejectsNestedIndefiniteLengthStrings]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeSimple]' started.
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeSimple]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeSucceedsForAllowedDeepStructures]' started.
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeSucceedsForAllowedDeepStructures]' passed (0.001 seconds).
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeTagged]' started.
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeTagged]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeUtf8Strings]' started.
+Test Case '-[SwiftCBORTests.CBORDecoderTests testDecodeUtf8Strings]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORDecoderTests testRandomInputDoesNotHitStackLimits]' started.
+Test Case '-[SwiftCBORTests.CBORDecoderTests testRandomInputDoesNotHitStackLimits]' passed (0.034 seconds).
+Test Suite 'CBORDecoderTests' passed at 2026-12-24 12:16:40.216.
+	 Executed 25 tests, with 0 failures (0 unexpected) in 1.194 (1.197) seconds
+Test Suite 'CBOREncodableTests' started at 2026-12-24 12:16:40.216.
+Test Case '-[SwiftCBORTests.CBOREncodableTests testToCBOR]' started.
+Test Case '-[SwiftCBORTests.CBOREncodableTests testToCBOR]' passed (0.000 seconds).
+Test Suite 'CBOREncodableTests' passed at 2026-12-24 12:16:40.217.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'CBOREncodableWriterTests' started at 2026-12-24 12:16:40.217.
+Test Case '-[SwiftCBORTests.CBOREncodableWriterTests testDirectConformerAppendsToTheSharedBuffer]' started.
+Test Case '-[SwiftCBORTests.CBOREncodableWriterTests testDirectConformerAppendsToTheSharedBuffer]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBOREncodableWriterTests testGenericEncodeUsesTheDirectConformer]' started.
+Test Case '-[SwiftCBORTests.CBOREncodableWriterTests testGenericEncodeUsesTheDirectConformer]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBOREncodableWriterTests testLegacyConformerKeepsItsCustomEncoding]' started.
+Test Case '-[SwiftCBORTests.CBOREncodableWriterTests testLegacyConformerKeepsItsCustomEncoding]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBOREncodableWriterTests testToCBORConformerUsesTheCBORWriterPath]' started.
+Test Case '-[SwiftCBORTests.CBOREncodableWriterTests testToCBORConformerUsesTheCBORWriterPath]' passed (0.000 seconds).
+Test Suite 'CBOREncodableWriterTests' passed at 2026-12-24 12:16:40.218.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'CBOREncoderTests' started at 2026-12-24 12:16:40.218.
+Test Case '-[SwiftCBORTests.CBOREncoderTests testCBORMapEncodingMatchesGenericMapEncoding]' started.
+Test Case '-[SwiftCBORTests.CBOREncoderTests testCBORMapEncodingMatchesGenericMapEncoding]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeAny]' started.
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeAny]' passed (0.001 seconds).
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeArrays]' started.
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeArrays]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeByteStrings]' started.
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeByteStrings]' passed (0.001 seconds).
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeData]' started.
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeData]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeDates]' started.
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeDates]' passed (0.002 seconds).
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeHalfFloats]' started.
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeHalfFloats]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeIndefiniteArrays]' started.
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeIndefiniteArrays]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeIndefiniteByteStrings]' started.
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeIndefiniteByteStrings]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeIndefiniteMaps]' started.
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeIndefiniteMaps]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeIndefiniteStrings]' started.
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeIndefiniteStrings]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeInts]' started.
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeInts]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeMaps]' started.
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeMaps]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeSimple]' started.
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeSimple]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeSortedMaps]' started.
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeSortedMaps]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeTagged]' started.
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeTagged]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeUtf8Strings]' started.
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeUtf8Strings]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeVariant]' started.
+Test Case '-[SwiftCBORTests.CBOREncoderTests testEncodeVariant]' passed (0.001 seconds).
+Test Case '-[SwiftCBORTests.CBOREncoderTests testExplicitFixedWidthUnsignedEncodersRemainAvailable]' started.
+Test Case '-[SwiftCBORTests.CBOREncoderTests testExplicitFixedWidthUnsignedEncodersRemainAvailable]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBOREncoderTests testFixedWidthFloatEncodingOption]' started.
+Test Case '-[SwiftCBORTests.CBOREncoderTests testFixedWidthFloatEncodingOption]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBOREncoderTests testFixedWidthIntegerEncodingOption]' started.
+Test Case '-[SwiftCBORTests.CBOREncoderTests testFixedWidthIntegerEncodingOption]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBOREncoderTests testHalfFloatRoundTrip]' started.
+Test Case '-[SwiftCBORTests.CBOREncoderTests testHalfFloatRoundTrip]' passed (0.381 seconds).
+Test Case '-[SwiftCBORTests.CBOREncoderTests testPreferredFloatSerializationByDefault]' started.
+Test Case '-[SwiftCBORTests.CBOREncoderTests testPreferredFloatSerializationByDefault]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBOREncoderTests testReadmeExamples]' started.
+Test Case '-[SwiftCBORTests.CBOREncoderTests testReadmeExamples]' passed (0.000 seconds).
+Test Suite 'CBOREncoderTests' passed at 2026-12-24 12:16:40.611.
+	 Executed 24 tests, with 0 failures (0 unexpected) in 0.390 (0.393) seconds
+Test Suite 'CBORIntegerArrayEncodingTests' started at 2026-12-24 12:16:40.611.
+Test Case '-[SwiftCBORTests.CBORIntegerArrayEncodingTests testFixedWidthIntegerEncodingOptionAppliesToPublicPaths]' started.
+Test Case '-[SwiftCBORTests.CBORIntegerArrayEncodingTests testFixedWidthIntegerEncodingOptionAppliesToPublicPaths]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORIntegerArrayEncodingTests testPublicEncodingUsesSpecializedPathWithPreferredIntegerWidths]' started.
+Test Case '-[SwiftCBORTests.CBORIntegerArrayEncodingTests testPublicEncodingUsesSpecializedPathWithPreferredIntegerWidths]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORIntegerArrayEncodingTests testPublicSignedIntegerArrayEncodingMatchesGenericEncoding]' started.
+Test Case '-[SwiftCBORTests.CBORIntegerArrayEncodingTests testPublicSignedIntegerArrayEncodingMatchesGenericEncoding]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORIntegerArrayEncodingTests testSpecializedIntegerArrayEncodingMatchesGenericEncoding]' started.
+Test Case '-[SwiftCBORTests.CBORIntegerArrayEncodingTests testSpecializedIntegerArrayEncodingMatchesGenericEncoding]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORIntegerArrayEncodingTests testSpecializedIntegerArrayWriterMatchesGenericEncoding]' started.
+Test Case '-[SwiftCBORTests.CBORIntegerArrayEncodingTests testSpecializedIntegerArrayWriterMatchesGenericEncoding]' passed (0.000 seconds).
+Test Suite 'CBORIntegerArrayEncodingTests' passed at 2026-12-24 12:16:40.613.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+Test Suite 'CBORTests' started at 2026-12-24 12:16:40.613.
+Test Case '-[SwiftCBORTests.CBORTests testByteStringHashMatchesDJB2]' started.
+Test Case '-[SwiftCBORTests.CBORTests testByteStringHashMatchesDJB2]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORTests testNestedSubscriptSetter]' started.
+Test Case '-[SwiftCBORTests.CBORTests testNestedSubscriptSetter]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORTests testNestedSubscriptSetterWithNewMap]' started.
+Test Case '-[SwiftCBORTests.CBORTests testNestedSubscriptSetterWithNewMap]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORTests testSubscriptSetter]' started.
+Test Case '-[SwiftCBORTests.CBORTests testSubscriptSetter]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORTests testSubscriptSetterWithNilOnArray]' started.
+Test Case '-[SwiftCBORTests.CBORTests testSubscriptSetterWithNilOnArray]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORTests testSubscriptSetterWithNilOnMap]' started.
+Test Case '-[SwiftCBORTests.CBORTests testSubscriptSetterWithNilOnMap]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CBORTests testSubscriptSetterWithValidValue]' started.
+Test Case '-[SwiftCBORTests.CBORTests testSubscriptSetterWithValidValue]' passed (0.000 seconds).
+Test Suite 'CBORTests' passed at 2026-12-24 12:16:40.616.
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+Test Suite 'CodableCBORDecoderTests' started at 2026-12-24 12:16:40.616.
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testDecodeArrays]' started.
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testDecodeArrays]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testDecodeBools]' started.
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testDecodeBools]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testDecodeByteStrings]' started.
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testDecodeByteStrings]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testDecodeDates]' started.
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testDecodeDates]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testDecodeInts]' started.
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testDecodeInts]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testDecodeMaps]' started.
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testDecodeMaps]' passed (0.001 seconds).
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testDecodeNegativeInts]' started.
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testDecodeNegativeInts]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testDecodeNull]' started.
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testDecodeNull]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testDecodeStrings]' started.
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testDecodeStrings]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testDeepNestedArrayRespectDepthLimit]' started.
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testDeepNestedArrayRespectDepthLimit]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testDepthTrackingInArrayElements]' started.
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testDepthTrackingInArrayElements]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testIndefiniteCollectionBoundaries]' started.
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testIndefiniteCollectionBoundaries]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testMalformedDataThrowsRatherThanTrapping]' started.
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testMalformedDataThrowsRatherThanTrapping]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testMalformedIndefiniteMapsThrow]' started.
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testMalformedIndefiniteMapsThrow]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testMaximumDepthEnforcedAcrossMixedStructures]' started.
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testMaximumDepthEnforcedAcrossMixedStructures]' passed (0.001 seconds).
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testMaximumDepthEnforcedAcrossNestedArrays]' started.
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testMaximumDepthEnforcedAcrossNestedArrays]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testMaximumDepthEnforcedAcrossNestedMaps]' started.
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testMaximumDepthEnforcedAcrossNestedMaps]' passed (0.001 seconds).
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testMaximumDepthOptionAccessible]' started.
+Test Case '-[SwiftCBORTests.CodableCBORDecoderTests testMaximumDepthOptionAccessible]' passed (0.000 seconds).
+Test Suite 'CodableCBORDecoderTests' passed at 2026-12-24 12:16:40.624.
+	 Executed 18 tests, with 0 failures (0 unexpected) in 0.006 (0.008) seconds
+Test Suite 'CodableCBOREncoderTests' started at 2026-12-24 12:16:40.624.
+Test Case '-[SwiftCBORTests.CodableCBOREncoderTests testEncodeArrays]' started.
+Test Case '-[SwiftCBORTests.CodableCBOREncoderTests testEncodeArrays]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CodableCBOREncoderTests testEncodeBools]' started.
+Test Case '-[SwiftCBORTests.CodableCBOREncoderTests testEncodeBools]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CodableCBOREncoderTests testEncodeByteStrings]' started.
+Test Case '-[SwiftCBORTests.CodableCBOREncoderTests testEncodeByteStrings]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CodableCBOREncoderTests testEncodeInts]' started.
+Test Case '-[SwiftCBORTests.CodableCBOREncoderTests testEncodeInts]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CodableCBOREncoderTests testEncodeMaps]' started.
+Test Case '-[SwiftCBORTests.CodableCBOREncoderTests testEncodeMaps]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CodableCBOREncoderTests testEncodeNegativeInts]' started.
+Test Case '-[SwiftCBORTests.CodableCBOREncoderTests testEncodeNegativeInts]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CodableCBOREncoderTests testEncodeNull]' started.
+Test Case '-[SwiftCBORTests.CodableCBOREncoderTests testEncodeNull]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CodableCBOREncoderTests testEncodeSimpleStructs]' started.
+Test Case '-[SwiftCBORTests.CodableCBOREncoderTests testEncodeSimpleStructs]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CodableCBOREncoderTests testEncodeStrings]' started.
+Test Case '-[SwiftCBORTests.CodableCBOREncoderTests testEncodeStrings]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CodableCBOREncoderTests testSuperEncoderForKey]' started.
+Test Case '-[SwiftCBORTests.CodableCBOREncoderTests testSuperEncoderForKey]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CodableCBOREncoderTests testSuperEncoderInKeyedContainer]' started.
+Test Case '-[SwiftCBORTests.CodableCBOREncoderTests testSuperEncoderInKeyedContainer]' passed (0.002 seconds).
+Test Case '-[SwiftCBORTests.CodableCBOREncoderTests testSuperEncoderInUnkeyedContainer]' started.
+Test Case '-[SwiftCBORTests.CodableCBOREncoderTests testSuperEncoderInUnkeyedContainer]' passed (0.000 seconds).
+Test Suite 'CodableCBOREncoderTests' passed at 2026-12-24 12:16:40.630.
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.004 (0.006) seconds
+Test Suite 'CodableCollectionSizeTests' started at 2026-12-24 12:16:40.630.
+Test Case '-[SwiftCBORTests.CodableCollectionSizeTests testArrayCountEncodingBoundaries]' started.
+Test Case '-[SwiftCBORTests.CodableCollectionSizeTests testArrayCountEncodingBoundaries]' passed (0.517 seconds).
+Test Case '-[SwiftCBORTests.CodableCollectionSizeTests testMapCountEncodingBoundaries]' started.
+Test Case '-[SwiftCBORTests.CodableCollectionSizeTests testMapCountEncodingBoundaries]' passed (2.584 seconds).
+Test Suite 'CodableCollectionSizeTests' passed at 2026-12-24 12:16:43.731.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 3.101 (3.101) seconds
+Test Suite 'CodableMapKeySortingTests' started at 2026-12-24 12:16:43.731.
+Test Case '-[SwiftCBORTests.CodableMapKeySortingTests testIntegerKeysUseEncodedByteOrder]' started.
+Test Case '-[SwiftCBORTests.CodableMapKeySortingTests testIntegerKeysUseEncodedByteOrder]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CodableMapKeySortingTests testMapKeySortingOptionIsPropagated]' started.
+Test Case '-[SwiftCBORTests.CodableMapKeySortingTests testMapKeySortingOptionIsPropagated]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CodableMapKeySortingTests testMixedKeysUseEncodedByteOrder]' started.
+Test Case '-[SwiftCBORTests.CodableMapKeySortingTests testMixedKeysUseEncodedByteOrder]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CodableMapKeySortingTests testNestedMapKeysAreSorted]' started.
+Test Case '-[SwiftCBORTests.CodableMapKeySortingTests testNestedMapKeysAreSorted]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CodableMapKeySortingTests testStringKeysUseEncodedByteOrder]' started.
+Test Case '-[SwiftCBORTests.CodableMapKeySortingTests testStringKeysUseEncodedByteOrder]' passed (0.000 seconds).
+Test Suite 'CodableMapKeySortingTests' passed at 2026-12-24 12:16:43.733.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+Test Suite 'CodingKeyRepresentableTests' started at 2026-12-24 12:16:43.733.
+Test Case '-[SwiftCBORTests.CodingKeyRepresentableTests testDecodesCodingKeyRepresentableKeys]' started.
+Test Case '-[SwiftCBORTests.CodingKeyRepresentableTests testDecodesCodingKeyRepresentableKeys]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.CodingKeyRepresentableTests testEncodesCodingKeyRepresentableKeys]' started.
+Test Case '-[SwiftCBORTests.CodingKeyRepresentableTests testEncodesCodingKeyRepresentableKeys]' passed (0.000 seconds).
+Test Suite 'CodingKeyRepresentableTests' passed at 2026-12-24 12:16:43.734.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'DuplicateMapKeyTests' started at 2026-12-24 12:16:43.734.
+Test Case '-[SwiftCBORTests.DuplicateMapKeyTests testDistinctKeysAreNotRejected]' started.
+Test Case '-[SwiftCBORTests.DuplicateMapKeyTests testDistinctKeysAreNotRejected]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.DuplicateMapKeyTests testDuplicateKeysAreKeptByDefault]' started.
+Test Case '-[SwiftCBORTests.DuplicateMapKeyTests testDuplicateKeysAreKeptByDefault]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.DuplicateMapKeyTests testDuplicateKeysCanBeRejected]' started.
+Test Case '-[SwiftCBORTests.DuplicateMapKeyTests testDuplicateKeysCanBeRejected]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.DuplicateMapKeyTests testDuplicateKeysCanBeRejectedInAnIndefiniteLengthMap]' started.
+Test Case '-[SwiftCBORTests.DuplicateMapKeyTests testDuplicateKeysCanBeRejectedInAnIndefiniteLengthMap]' passed (0.000 seconds).
+Test Suite 'DuplicateMapKeyTests' passed at 2026-12-24 12:16:43.735.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'NegativeIntegerTests' started at 2026-12-24 12:16:43.735.
+Test Case '-[SwiftCBORTests.NegativeIntegerTests testEncodesNegativeIntegers]' started.
+Test Case '-[SwiftCBORTests.NegativeIntegerTests testEncodesNegativeIntegers]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.NegativeIntegerTests testEncodesTheMostNegativeInteger]' started.
+Test Case '-[SwiftCBORTests.NegativeIntegerTests testEncodesTheMostNegativeInteger]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.NegativeIntegerTests testRoundTripsNegativeIntegers]' started.
+Test Case '-[SwiftCBORTests.NegativeIntegerTests testRoundTripsNegativeIntegers]' passed (0.000 seconds).
+Test Suite 'NegativeIntegerTests' passed at 2026-12-24 12:16:43.736.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'ShortestIntegerEncodingCodableTests' started at 2026-12-24 12:16:43.736.
+Test Case '-[SwiftCBORTests.ShortestIntegerEncodingCodableTests testCodableCanPreserveFixedWidthUnsignedIntegers]' started.
+Test Case '-[SwiftCBORTests.ShortestIntegerEncodingCodableTests testCodableCanPreserveFixedWidthUnsignedIntegers]' passed (0.000 seconds).
+Test Case '-[SwiftCBORTests.ShortestIntegerEncodingCodableTests testCodableUsesShortestIntegerEncodingByDefault]' started.
+Test Case '-[SwiftCBORTests.ShortestIntegerEncodingCodableTests testCodableUsesShortestIntegerEncodingByDefault]' passed (0.000 seconds).
+Test Suite 'ShortestIntegerEncodingCodableTests' passed at 2026-12-24 12:16:43.736.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'SwiftCBORTests.xctest' passed at 2026-12-24 12:16:43.736.
+	 Executed 140 tests, with 0 failures (0 unexpected) in 4.733 (4.751) seconds
+Test Suite 'All tests' passed at 2026-12-24 12:16:43.737.
+	 Executed 140 tests, with 0 failures (0 unexpected) in 4.733 (4.753) seconds
+Test Suite 'All tests' started at 2026-12-24 12:16:43.849.
+Test Suite 'All tests' passed at 2026-12-24 12:16:43.850.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Test truncatedCBORInputIsHandledSafely() started.
+◇ Test arbitraryInputEitherDecodesOrThrowsATypedError() started.
+◇ Test generatedCBOREncoderPathsAgree() started.
+◇ Test generatedFixedWidthCBORRoundTrips() started.
+◇ Test generatedCodableRecordsRoundTrip() started.
+◇ Test generatedPreferredCBORRereencodesIdentically() started.
+✔ Test arbitraryInputEitherDecodesOrThrowsATypedError() passed after 0.111 seconds.
+✔ Test truncatedCBORInputIsHandledSafely() passed after 0.111 seconds.
+✔ Test generatedCBOREncoderPathsAgree() passed after 0.111 seconds.
+✔ Test generatedFixedWidthCBORRoundTrips() passed after 0.110 seconds.
+✔ Test generatedPreferredCBORRereencodesIdentically() passed after 0.143 seconds.
+✔ Test generatedCodableRecordsRoundTrip() passed after 0.252 seconds.
+✔ Test run with 6 tests in 0 suites passed after 0.252 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Heads Tests" started.
+◇ Test "a first byte that starts no item gives nil" started.
+◇ Test "a break outside an item and a badly written simple value are refused" started.
+◇ Test "an integer that does not fit the type asked for is refused" started.
+◇ Test "every head is as wide as its type" started.
+◇ Test "an array as a byte string is in network order" started.
+◇ Test "items are read from a source of the caller's own" started.
+◇ Test "the bits of a NaN are kept, and a half float's NaN is quiet" started.
+◇ Test "a length that no memory holds is refused" started.
+✔ Test "a first byte that starts no item gives nil" passed after 0.003 seconds.
+✔ Test "every head is as wide as its type" passed after 0.003 seconds.
+✔ Test "an array as a byte string is in network order" passed after 0.003 seconds.
+✔ Test "a break outside an item and a badly written simple value are refused" passed after 0.003 seconds.
+✔ Test "the bits of a NaN are kept, and a half float's NaN is quiet" passed after 0.003 seconds.
+✔ Test "items are read from a source of the caller's own" passed after 0.003 seconds.
+✔ Test "a length that no memory holds is refused" passed after 0.003 seconds.
+✔ Test "an integer that does not fit the type asked for is refused" passed after 0.004 seconds.
+✔ Suite "Heads Tests" passed after 0.004 seconds.
+✔ Test run with 8 tests in 1 suite passed after 0.004 seconds.

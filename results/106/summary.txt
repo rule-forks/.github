@@ -1,0 +1,22 @@
+===== SUMMARY (pkg rule-forks/valpackett-SwiftCBOR@5aa5dfd01199c9095169ecf615b31415d7276e77, exit 0) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.004 (0.006) seconds
+	 Executed 140 tests, with 0 failures (0 unexpected) in 4.733 (4.751) seconds
+	 Executed 140 tests, with 0 failures (0 unexpected) in 4.733 (4.753) seconds
+	 Executed 18 tests, with 0 failures (0 unexpected) in 0.006 (0.008) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 3.101 (3.101) seconds
+	 Executed 21 tests, with 0 failures (0 unexpected) in 0.025 (0.028) seconds
+	 Executed 24 tests, with 0 failures (0 unexpected) in 0.390 (0.393) seconds
+	 Executed 25 tests, with 0 failures (0 unexpected) in 1.194 (1.197) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.004 (0.005) seconds
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+rule-forks/valpackett-SwiftCBOR 5aa5dfd
+✔ Test run with 6 tests in 0 suites passed after 0.252 seconds.
+✔ Test run with 8 tests in 1 suite passed after 0.004 seconds.
+----- failed expectations -----
+----- error lines -----
