@@ -1,0 +1,33 @@
+===== SUMMARY (pkg rule-forks/apple-swift-protobuf@63509e4f4ced2f19b6445ba06104076130b851cd, exit 0) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.004 (0.005) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.005 (0.006) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.005 (0.007) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.008 (0.010) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.009 (0.011) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.009 (0.012) seconds
+	 Executed 1014 tests, with 0 failures (0 unexpected) in 15.963 (16.143) seconds
+	 Executed 1014 tests, with 0 failures (0 unexpected) in 15.963 (16.144) seconds
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.009 (0.012) seconds
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.007 (0.010) seconds
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.010 (0.013) seconds
+	 Executed 13 tests, with 0 failures (0 unexpected) in 0.009 (0.012) seconds
+	 Executed 13 tests, with 0 failures (0 unexpected) in 0.114 (0.116) seconds
+	 Executed 14 tests, with 0 failures (0 unexpected) in 0.004 (0.006) seconds
+	 Executed 14 tests, with 0 failures (0 unexpected) in 0.013 (0.016) seconds
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.011 (0.015) seconds
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.580 (0.583) seconds
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.815 (0.817) seconds
+	 Executed 17 tests, with 0 failures (0 unexpected) in 0.005 (0.008) seconds
+	 Executed 18 tests, with 0 failures (0 unexpected) in 0.004 (0.007) seconds
+	 Executed 18 tests, with 0 failures (0 unexpected) in 0.011 (0.014) seconds
+	 Executed 18 tests, with 0 failures (0 unexpected) in 0.046 (0.050) seconds
+	 Executed 18 tests, with 0 failures (0 unexpected) in 0.378 (0.381) seconds
+	 Executed 19 tests, with 0 failures (0 unexpected) in 0.004 (0.006) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.004 (0.005) seconds
+----- failed expectations -----
+----- error lines -----

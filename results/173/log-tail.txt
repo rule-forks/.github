@@ -1,0 +1,399 @@
+Test Case '-[SwiftProtobufTests.Test_TextFormat_proto3 testInvalidCapitalization]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufTests.Test_TextFormat_proto3 testInvalidFieldName]' started.
+Test Case '-[SwiftProtobufTests.Test_TextFormat_proto3 testInvalidFieldName]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufTests.Test_TextFormat_proto3 testInvalidToken]' started.
+Test Case '-[SwiftProtobufTests.Test_TextFormat_proto3 testInvalidToken]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufTests.Test_TextFormat_proto3 testLeadingUnderscoreFieldNames]' started.
+Test Case '-[SwiftProtobufTests.Test_TextFormat_proto3 testLeadingUnderscoreFieldNames]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufTests.Test_TextFormat_proto3 testLeadingUnderscoreIdentifiers]' started.
+Test Case '-[SwiftProtobufTests.Test_TextFormat_proto3 testLeadingUnderscoreIdentifiers]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufTests.Test_TextFormat_proto3 testMultipleFields]' started.
+Test Case '-[SwiftProtobufTests.Test_TextFormat_proto3 testMultipleFields]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufTests.Test_TextFormat_proto3 testMultipleFields_numbers]' started.
+Test Case '-[SwiftProtobufTests.Test_TextFormat_proto3 testMultipleFields_numbers]' passed (0.001 seconds).
+Test Suite 'Test_TextFormat_proto3' passed at 2026-12-24 13:31:47.729.
+	 Executed 56 tests, with 0 failures (0 unexpected) in 0.033 (0.043) seconds
+Test Suite 'Test_Timestamp' started at 2026-12-24 13:31:47.729.
+Test Case '-[SwiftProtobufTests.Test_Timestamp testArithmeticNanosOverflow]' started.
+Test Case '-[SwiftProtobufTests.Test_Timestamp testArithmeticNanosOverflow]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufTests.Test_Timestamp testArithmeticNormalizes]' started.
+Test Case '-[SwiftProtobufTests.Test_Timestamp testArithmeticNormalizes]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufTests.Test_Timestamp testBasicArithmetic]' started.
+Test Case '-[SwiftProtobufTests.Test_Timestamp testBasicArithmetic]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufTests.Test_Timestamp testInitializationByDates]' started.
+Test Case '-[SwiftProtobufTests.Test_Timestamp testInitializationByDates]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufTests.Test_Timestamp testInitializationByReferenceTimestamp]' started.
+Test Case '-[SwiftProtobufTests.Test_Timestamp testInitializationByReferenceTimestamp]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufTests.Test_Timestamp testInitializationRoundingTimestamps]' started.
+Test Case '-[SwiftProtobufTests.Test_Timestamp testInitializationRoundingTimestamps]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufTests.Test_Timestamp testJSON_conformance]' started.
+Test Case '-[SwiftProtobufTests.Test_Timestamp testJSON_conformance]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufTests.Test_Timestamp testJSON_daysInMonth]' started.
+Test Case '-[SwiftProtobufTests.Test_Timestamp testJSON_daysInMonth]' passed (0.003 seconds).
+Test Case '-[SwiftProtobufTests.Test_Timestamp testJSON_range]' started.
+Test Case '-[SwiftProtobufTests.Test_Timestamp testJSON_range]' passed (0.805 seconds).
+Test Case '-[SwiftProtobufTests.Test_Timestamp testJSON_subsecondDigits]' started.
+Test Case '-[SwiftProtobufTests.Test_Timestamp testJSON_subsecondDigits]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufTests.Test_Timestamp testJSON_timestampField]' started.
+Test Case '-[SwiftProtobufTests.Test_Timestamp testJSON_timestampField]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufTests.Test_Timestamp testJSON_timezones]' started.
+Test Case '-[SwiftProtobufTests.Test_Timestamp testJSON_timezones]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufTests.Test_Timestamp testJSON]' started.
+Test Case '-[SwiftProtobufTests.Test_Timestamp testJSON]' passed (0.002 seconds).
+Test Case '-[SwiftProtobufTests.Test_Timestamp testSerializationFailure]' started.
+Test Case '-[SwiftProtobufTests.Test_Timestamp testSerializationFailure]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufTests.Test_Timestamp testTimeIntervalSinceReferenceDateUnderflow]' started.
+Test Case '-[SwiftProtobufTests.Test_Timestamp testTimeIntervalSinceReferenceDateUnderflow]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufTests.Test_Timestamp testTimestampGetters]' started.
+Test Case '-[SwiftProtobufTests.Test_Timestamp testTimestampGetters]' passed (0.000 seconds).
+Test Suite 'Test_Timestamp' passed at 2026-12-24 13:31:48.546.
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.815 (0.817) seconds
+Test Suite 'Test_Type' started at 2026-12-24 13:31:48.546.
+Test Case '-[SwiftProtobufTests.Test_Type testExists]' started.
+Test Case '-[SwiftProtobufTests.Test_Type testExists]' passed (0.000 seconds).
+Test Suite 'Test_Type' passed at 2026-12-24 13:31:48.546.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'Test_Unknown_proto2' started at 2026-12-24 13:31:48.546.
+Test Case '-[SwiftProtobufTests.Test_Unknown_proto2 test_MessageNoStorageClass]' started.
+Test Case '-[SwiftProtobufTests.Test_Unknown_proto2 test_MessageNoStorageClass]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufTests.Test_Unknown_proto2 test_MessageUsingStorageClass]' started.
+Test Case '-[SwiftProtobufTests.Test_Unknown_proto2 test_MessageUsingStorageClass]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufTests.Test_Unknown_proto2 testBinaryPB]' started.
+Test Case '-[SwiftProtobufTests.Test_Unknown_proto2 testBinaryPB]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufTests.Test_Unknown_proto2 testJSON]' started.
+Test Case '-[SwiftProtobufTests.Test_Unknown_proto2 testJSON]' passed (0.002 seconds).
+Test Suite 'Test_Unknown_proto2' passed at 2026-12-24 13:31:48.549.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+Test Suite 'Test_Unknown_proto3' started at 2026-12-24 13:31:48.550.
+Test Case '-[SwiftProtobufTests.Test_Unknown_proto3 test_MessageNoStorageClass]' started.
+Test Case '-[SwiftProtobufTests.Test_Unknown_proto3 test_MessageNoStorageClass]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufTests.Test_Unknown_proto3 test_MessageUsingStorageClass]' started.
+Test Case '-[SwiftProtobufTests.Test_Unknown_proto3 test_MessageUsingStorageClass]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufTests.Test_Unknown_proto3 testBinaryPB]' started.
+Test Case '-[SwiftProtobufTests.Test_Unknown_proto3 testBinaryPB]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufTests.Test_Unknown_proto3 testJSON]' started.
+Test Case '-[SwiftProtobufTests.Test_Unknown_proto3 testJSON]' passed (0.001 seconds).
+Test Suite 'Test_Unknown_proto3' passed at 2026-12-24 13:31:48.553.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
+Test Suite 'Test_ValidIdentifiers' started at 2026-12-24 13:31:48.553.
+Test Case '-[SwiftProtobufTests.Test_ValidIdentifiers testEnumCaseNames]' started.
+Test Case '-[SwiftProtobufTests.Test_ValidIdentifiers testEnumCaseNames]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufTests.Test_ValidIdentifiers testFieldNames]' started.
+Test Case '-[SwiftProtobufTests.Test_ValidIdentifiers testFieldNames]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufTests.Test_ValidIdentifiers testOneofNames]' started.
+Test Case '-[SwiftProtobufTests.Test_ValidIdentifiers testOneofNames]' passed (0.000 seconds).
+Test Suite 'Test_ValidIdentifiers' passed at 2026-12-24 13:31:48.554.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'Test_Value' started at 2026-12-24 13:31:48.554.
+Test Case '-[SwiftProtobufTests.Test_Value testValue_empty]' started.
+Test Case '-[SwiftProtobufTests.Test_Value testValue_empty]' passed (0.000 seconds).
+Test Suite 'Test_Value' passed at 2026-12-24 13:31:48.554.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Test_Wrappers' started at 2026-12-24 13:31:48.554.
+Test Case '-[SwiftProtobufTests.Test_Wrappers testBoolValue]' started.
+Test Case '-[SwiftProtobufTests.Test_Wrappers testBoolValue]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufTests.Test_Wrappers testBytesValue]' started.
+Test Case '-[SwiftProtobufTests.Test_Wrappers testBytesValue]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufTests.Test_Wrappers testDoubleValue]' started.
+Test Case '-[SwiftProtobufTests.Test_Wrappers testDoubleValue]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufTests.Test_Wrappers testFloatValue]' started.
+Test Case '-[SwiftProtobufTests.Test_Wrappers testFloatValue]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufTests.Test_Wrappers testInt32Value]' started.
+Test Case '-[SwiftProtobufTests.Test_Wrappers testInt32Value]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufTests.Test_Wrappers testInt64Value]' started.
+Test Case '-[SwiftProtobufTests.Test_Wrappers testInt64Value]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufTests.Test_Wrappers testStringValue]' started.
+Test Case '-[SwiftProtobufTests.Test_Wrappers testStringValue]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufTests.Test_Wrappers testUInt32Value]' started.
+Test Case '-[SwiftProtobufTests.Test_Wrappers testUInt32Value]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufTests.Test_Wrappers testUInt64Value]' started.
+Test Case '-[SwiftProtobufTests.Test_Wrappers testUInt64Value]' passed (0.000 seconds).
+Test Suite 'Test_Wrappers' passed at 2026-12-24 13:31:48.558.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+Test Suite 'SwiftProtobufTests.xctest' passed at 2026-12-24 13:31:48.558.
+	 Executed 1014 tests, with 0 failures (0 unexpected) in 15.963 (16.143) seconds
+Test Suite 'All tests' passed at 2026-12-24 13:31:48.558.
+	 Executed 1014 tests, with 0 failures (0 unexpected) in 15.963 (16.144) seconds
+Failed to make string (at /Users/runner/work/_temp/w/src/apple-swift-protobuf/Tests/SwiftProtobufTests/Test_FuzzTests.swift:198): nothing to try and decode.
+The fuzzer does not fail in this case and neither should we, skipping test.
+Test Suite 'All tests' started at 2026-12-24 13:31:48.859.
+Test Suite 'SwiftProtobufPluginLibraryTests.xctest' started at 2026-12-24 13:31:48.861.
+Test Suite 'Test_Descriptor' started at 2026-12-24 13:31:48.861.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testDelimited]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testDelimited]' passed (0.029 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testDeprecatedProtoMatchesExtractProto]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testDeprecatedProtoMatchesExtractProto]' passed (0.012 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testExtensionAndReservedContainment]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testExtensionAndReservedContainment]' passed (0.005 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testExtensions]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testExtensions]' passed (0.005 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testExtractProto_Options]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testExtractProto_Options]' passed (0.009 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testFields]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testFields]' passed (0.007 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testIsGroupLike_GroupLikeDelimited]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testIsGroupLike_GroupLikeDelimited]' passed (0.008 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testIsGroupLike_GroupLikeMismatchedFile]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testIsGroupLike_GroupLikeMismatchedFile]' passed (0.006 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testIsGroupLike_GroupLikeMismatchedName]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testIsGroupLike_GroupLikeMismatchedName]' passed (0.013 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testIsGroupLike_GroupLikeMismatchedScope]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testIsGroupLike_GroupLikeMismatchedScope]' passed (0.007 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testIsGroupLike_GroupLikeNotDelimited]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testIsGroupLike_GroupLikeNotDelimited]' passed (0.005 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testLookup]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testLookup]' passed (0.017 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testParents]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testParents]' passed (0.010 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testParsing]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testParsing]' passed (0.011 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testPublicImportClosure_Chain]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testPublicImportClosure_Chain]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testPublicImportClosure_DeclarationOrder]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testPublicImportClosure_DeclarationOrder]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testPublicImportClosure_Diamond]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testPublicImportClosure_Diamond]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testPublicImportClosure_NoPublicImports]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testPublicImportClosure_NoPublicImports]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testPublicImportClosure_OnlyFollowsPublicImports]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testPublicImportClosure_OnlyFollowsPublicImports]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testSymbolVisibility]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor testSymbolVisibility]' passed (0.001 seconds).
+Test Suite 'Test_Descriptor' passed at 2026-12-24 13:31:49.018.
+	 Executed 20 tests, with 0 failures (0 unexpected) in 0.149 (0.156) seconds
+Test Suite 'Test_Descriptor_FeatureResolution' started at 2026-12-24 13:31:49.018.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testCodeGeneratorFeatureExtensions]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testCodeGeneratorFeatureExtensions]' passed (0.003 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testEnumLevel_Defaults]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testEnumLevel_Defaults]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testEnumLevel_Override]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testEnumLevel_Override]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testEnumValueLevel_Defaults]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testEnumValueLevel_Defaults]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testEnumValueLevel_Override]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testEnumValueLevel_Override]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testExtensionLevel_Defaults]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testExtensionLevel_Defaults]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testExtensionLevel_Override]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testExtensionLevel_Override]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testExtensionRangeLevel_Defaults]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testExtensionRangeLevel_Defaults]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testExtensionRangeLevel_Override]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testExtensionRangeLevel_Override]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testFileLevel_Defaults]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testFileLevel_Defaults]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testFileLevel_Override]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testFileLevel_Override]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testMessageFieldLevel_Defaults]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testMessageFieldLevel_Defaults]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testMessageFieldLevel_Override]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testMessageFieldLevel_Override]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testMessageLevel_Defaults]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testMessageLevel_Defaults]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testMessageLevel_Override]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testMessageLevel_Override]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testMessageOneofFieldLevel_Defaults]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testMessageOneofFieldLevel_Defaults]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testMessageOneofFieldLevel_Override]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testMessageOneofFieldLevel_Override]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testMethodLevel_Defaults]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testMethodLevel_Defaults]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testMethodLevel_Overrides]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testMethodLevel_Overrides]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testServiceLevel_Defaults]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testServiceLevel_Defaults]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testServiceLevel_Overrides]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_Descriptor_FeatureResolution testServiceLevel_Overrides]' passed (0.000 seconds).
+Test Suite 'Test_Descriptor_FeatureResolution' passed at 2026-12-24 13:31:49.034.
+	 Executed 21 tests, with 0 failures (0 unexpected) in 0.013 (0.017) seconds
+Test Suite 'Test_FeatureResolver' started at 2026-12-24 13:31:49.034.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_FeatureResolver testInit_BadExtension]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_FeatureResolver testInit_BadExtension]' passed (0.003 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_FeatureResolver testInit_EditionAboveMax]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_FeatureResolver testInit_EditionAboveMax]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_FeatureResolver testInit_EditionBelowMin]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_FeatureResolver testInit_EditionBelowMin]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_FeatureResolver testInit_EditionDefaultNotFound]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_FeatureResolver testInit_EditionDefaultNotFound]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_FeatureResolver testInit_EditionExactMatches]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_FeatureResolver testInit_EditionExactMatches]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_FeatureResolver testInit_EditionMatchesLower]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_FeatureResolver testInit_EditionMatchesLower]' passed (0.002 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_FeatureResolver testInit_EditionUnstable]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_FeatureResolver testInit_EditionUnstable]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_FeatureResolver testInit_mergingFixedOverridable]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_FeatureResolver testInit_mergingFixedOverridable]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_FeatureResolver testResolve_Basics]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_FeatureResolver testResolve_Basics]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_FeatureResolver testResolve_CustomFeature]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_FeatureResolver testResolve_CustomFeature]' passed (0.000 seconds).
+Test Suite 'Test_FeatureResolver' passed at 2026-12-24 13:31:49.045.
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.009 (0.011) seconds
+Test Suite 'Test_NamingUtils' started at 2026-12-24 13:31:49.045.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_NamingUtils testPrefixStripper_strip]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_NamingUtils testPrefixStripper_strip]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_NamingUtils testSanitize_enumCaseName]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_NamingUtils testSanitize_enumCaseName]' passed (0.002 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_NamingUtils testSanitize_enumName]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_NamingUtils testSanitize_enumName]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_NamingUtils testSanitize_fieldName]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_NamingUtils testSanitize_fieldName]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_NamingUtils testSanitize_messageName]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_NamingUtils testSanitize_messageName]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_NamingUtils testSanitize_messageScopedExtensionName]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_NamingUtils testSanitize_messageScopedExtensionName]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_NamingUtils testSanitize_oneofName]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_NamingUtils testSanitize_oneofName]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_NamingUtils testSplitPath]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_NamingUtils testSplitPath]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_NamingUtils testStripProto]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_NamingUtils testStripProto]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_NamingUtils testToCamelCase]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_NamingUtils testToCamelCase]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_NamingUtils testTypePrefix]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_NamingUtils testTypePrefix]' passed (0.001 seconds).
+Test Suite 'Test_NamingUtils' passed at 2026-12-24 13:31:49.058.
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.009 (0.012) seconds
+Test Suite 'Test_ProtoFileToModuleMappings' started at 2026-12-24 13:31:49.058.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_ProtoFileToModuleMappings test_Initialization]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_ProtoFileToModuleMappings test_Initialization]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_ProtoFileToModuleMappings test_Initialization_InvalidConfigs]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_ProtoFileToModuleMappings test_Initialization_InvalidConfigs]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_ProtoFileToModuleMappings test_moduleName_forFile]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_ProtoFileToModuleMappings test_moduleName_forFile]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_ProtoFileToModuleMappings test_neededModules_forFile]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_ProtoFileToModuleMappings test_neededModules_forFile]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_ProtoFileToModuleMappings test_neededModules_forFile_PublicImports]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_ProtoFileToModuleMappings test_neededModules_forFile_PublicImports]' passed (0.000 seconds).
+Test Suite 'Test_ProtoFileToModuleMappings' passed at 2026-12-24 13:31:49.061.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
+Test Suite 'Test_SwiftLanguage' started at 2026-12-24 13:31:49.061.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_SwiftLanguage testIsNotValidSwiftIdentifier]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_SwiftLanguage testIsNotValidSwiftIdentifier]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_SwiftLanguage testIsValidSwiftIdentifier]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_SwiftLanguage testIsValidSwiftIdentifier]' passed (0.000 seconds).
+Test Suite 'Test_SwiftLanguage' passed at 2026-12-24 13:31:49.062.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'Test_SwiftProtobufNamer' started at 2026-12-24 13:31:49.062.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_SwiftProtobufNamer testEnumValueHandling_AliasNameMatches]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_SwiftProtobufNamer testEnumValueHandling_AliasNameMatches]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_SwiftProtobufNamer testEnumValueHandling_Int32MinCollision]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_SwiftProtobufNamer testEnumValueHandling_Int32MinCollision]' passed (0.003 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_SwiftProtobufNamer testEnumValueHandling_NameCollisions]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_SwiftProtobufNamer testEnumValueHandling_NameCollisions]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_SwiftProtobufNamer testEnumValueHandling_NameCollisionsAndAliasMatches]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_SwiftProtobufNamer testEnumValueHandling_NameCollisionsAndAliasMatches]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_SwiftProtobufNamer testEnumValueHandling_PostSanitizeAndPostSuffixCollisions]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_SwiftProtobufNamer testEnumValueHandling_PostSanitizeAndPostSuffixCollisions]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_SwiftProtobufNamer testEnumValueHandling_UniqueAliasNameCollisions]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_SwiftProtobufNamer testEnumValueHandling_UniqueAliasNameCollisions]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_SwiftProtobufNamer testExtensionHasAndClearNamesStripBackticks]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_SwiftProtobufNamer testExtensionHasAndClearNamesStripBackticks]' passed (0.001 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_SwiftProtobufNamer testMessageScopedExtensionMetatypeNames]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_SwiftProtobufNamer testMessageScopedExtensionMetatypeNames]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_SwiftProtobufNamer testPrecedencegroupKeyword]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_SwiftProtobufNamer testPrecedencegroupKeyword]' passed (0.000 seconds).
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_SwiftProtobufNamer testTopLevelContextualKeywordTypeNames]' started.
+Test Case '-[SwiftProtobufPluginLibraryTests.Test_SwiftProtobufNamer testTopLevelContextualKeywordTypeNames]' passed (0.001 seconds).
+Test Suite 'Test_SwiftProtobufNamer' passed at 2026-12-24 13:31:49.074.
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.009 (0.012) seconds
+Test Suite 'SwiftProtobufPluginLibraryTests.xctest' passed at 2026-12-24 13:31:49.074.
+	 Executed 79 tests, with 0 failures (0 unexpected) in 0.192 (0.213) seconds
+Test Suite 'All tests' passed at 2026-12-24 13:31:49.074.
+	 Executed 79 tests, with 0 failures (0 unexpected) in 0.192 (0.215) seconds
+Test Suite 'All tests' started at 2026-12-24 13:31:49.264.
+Test Suite 'All tests' passed at 2026-12-24 13:31:49.266.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "SwiftProtobuf Tests" started.
+◇ Test "a tag with field number zero or an unknown wire type is refused" started.
+◇ Test "signed varints keep their size at every width" started.
+◇ Test "text that is no base64 throws Apple's error" started.
+◇ Test "bytes of every length are written as padded base64 and read again" started.
+◇ Test "bytes are read from both alphabets, with spaces and an escaped slash" started.
+◇ Test "a timestamp is read from RFC 3339 text" started.
+◇ Test "text that is no timestamp throws Apple's error" started.
+◇ Test "times out of range are not written" started.
+◇ Test "text that is no duration throws Apple's error" started.
+◇ Test case passing 1 argument bytes → [0, 0] to "a tag with field number zero or an unknown wire type is refused" started.
+◇ Test case passing 1 argument bytes → [6, 0] to "a tag with field number zero or an unknown wire type is refused" started.
+◇ Test case passing 1 argument bytes → [7, 0] to "a tag with field number zero or an unknown wire type is refused" started.
+◇ Test case passing 1 argument bytes → [15, 1] to "a tag with field number zero or an unknown wire type is refused" started.
+◇ Test case passing 1 argument text → "=" to "text that is no base64 throws Apple's error" started.
+◇ Test case passing 1 argument text → "====" to "text that is no base64 throws Apple's error" started.
+◇ Test case passing 1 argument text → "A" to "text that is no base64 throws Apple's error" started.
+◇ Test case passing 1 argument text → "A===" to "text that is no base64 throws Apple's error" started.
+◇ Test case passing 1 argument text → "AA=" to "text that is no base64 throws Apple's error" started.
+◇ Test case passing 1 argument text → "+/8=" to "bytes are read from both alphabets, with spaces and an escaped slash" started.
+◇ Test case passing 1 argument text → "AA===" to "text that is no base64 throws Apple's error" started.
+◇ Test case passing 1 argument text → "+/8" to "bytes are read from both alphabets, with spaces and an escaped slash" started.
+◇ Test case passing 1 argument text → "+\/8=" to "bytes are read from both alphabets, with spaces and an escaped slash" started.
+◇ Test case passing 1 argument text → "AAA==" to "text that is no base64 throws Apple's error" started.
+◇ Test case passing 1 argument text → "-_8=" to "bytes are read from both alphabets, with spaces and an escaped slash" started.
+◇ Test case passing 1 argument text → "AAAA=" to "text that is no base64 throws Apple's error" started.
+◇ Test case passing 1 argument text → "-_8" to "bytes are read from both alphabets, with spaces and an escaped slash" started.
+◇ Test case passing 1 argument text → "AA==A" to "text that is no base64 throws Apple's error" started.
+◇ Test case passing 1 argument text → " + / 8 = " to "bytes are read from both alphabets, with spaces and an escaped slash" started.
+◇ Test case passing 1 argument text → "+_AA" to "text that is no base64 throws Apple's error" started.
+◇ Test case passing 1 argument text → "\/-AA" to "text that is no base64 throws Apple's error" started.
+◇ Test case passing 1 argument text → "\u0041AAA" to "text that is no base64 throws Apple's error" started.
+◇ Test case passing 1 argument text → "\n" to "text that is no base64 throws Apple's error" started.
+◇ Test case passing 1 argument text → "A!AA" to "text that is no base64 throws Apple's error" started.
+◇ Test case passing 1 argument text → "AAé" to "text that is no base64 throws Apple's error" started.
+◇ Test case passing 1 argument text → "" to "text that is no timestamp throws Apple's error" started.
+◇ Test case passing 1 argument text → "1970-01-01T00:00:00" to "text that is no timestamp throws Apple's error" started.
+◇ Test case passing 1 argument text → "1970-01-01t00:00:00Z" to "text that is no timestamp throws Apple's error" started.
+◇ Test case passing 1 argument text → "1970-01-01T00:00:00z" to "text that is no timestamp throws Apple's error" started.
+◇ Test case passing 1 argument text → "1970-01-01 00:00:00Z" to "text that is no timestamp throws Apple's error" started.
+◇ Test case passing 1 argument text → "1970-01-01T24:00:00Z" to "text that is no timestamp throws Apple's error" started.
+◇ Test case passing 1 argument text → "1970-02-29T00:00:00Z" to "text that is no timestamp throws Apple's error" started.
+◇ Test case passing 1 argument text → "1970-01-01T00:00:00.Z" to "text that is no timestamp throws Apple's error" started.
+◇ Test case passing 1 argument text → "1970-01-01T00:00:60Z" to "text that is no timestamp throws Apple's error" started.
+◇ Test case passing 1 argument text → "" to "text that is no duration throws Apple's error" started.
+◇ Test case passing 1 argument text → "1970-01-01T00:00:00.1234567890Z" to "text that is no timestamp throws Apple's error" started.
+◇ Test case passing 1 argument text → "s" to "text that is no duration throws Apple's error" started.
+◇ Test case passing 1 argument text → "0000-12-31T23:59:59Z" to "text that is no timestamp throws Apple's error" started.
+◇ Test case passing 1 argument text → "-s" to "text that is no duration throws Apple's error" started.
+◇ Test case passing 1 argument text → "0001-01-01T00:00:00+00:01" to "text that is no timestamp throws Apple's error" started.
+◇ Test case passing 1 argument text → ".5s" to "text that is no duration throws Apple's error" started.
+◇ Test case passing 1 argument text → "1.s" to "text that is no duration throws Apple's error" started.
+◇ Test case passing 1 argument text → "1970-01-01T00:00:00+24:00" to "text that is no timestamp throws Apple's error" started.
+◇ Test case passing 1 argument text → "+1s" to "text that is no duration throws Apple's error" started.
+◇ Test case passing 1 argument text → "1970-01-01T00:00:00+0100" to "text that is no timestamp throws Apple's error" started.
+◇ Test case passing 1 argument text → "1" to "text that is no duration throws Apple's error" started.
+◇ Test case passing 1 argument text → "1s " to "text that is no duration throws Apple's error" started.
+◇ Test case passing 1 argument text → "1.5.5s" to "text that is no duration throws Apple's error" started.
+◇ Test case passing 1 argument text → "1.0000000001s" to "text that is no duration throws Apple's error" started.
+◇ Test case passing 1 argument text → "315576000001s" to "text that is no duration throws Apple's error" started.
+◇ Test case passing 3 arguments text → "1970-01-01T00:00:00Z", seconds → 0, nanos → 0 to "a timestamp is read from RFC 3339 text" started.
+◇ Test case passing 3 arguments text → "9999-12-31T23:59:59.999999999Z", seconds → 253402300799, nanos → 999999999 to "a timestamp is read from RFC 3339 text" started.
+◇ Test case passing 3 arguments text → "0001-01-01T00:00:00Z", seconds → -62135596800, nanos → 0 to "a timestamp is read from RFC 3339 text" started.
+◇ Test case passing 3 arguments text → "2000-02-29T00:00:00.010Z", seconds → 951782400, nanos → 10000000 to "a timestamp is read from RFC 3339 text" started.
+◇ Test case passing 3 arguments text → "1970-01-01T01:30:00+01:30", seconds → 0, nanos → 0 to "a timestamp is read from RFC 3339 text" started.
+◇ Test case passing 3 arguments text → "1969-12-31T00:01:00-23:59", seconds → 0, nanos → 0 to "a timestamp is read from RFC 3339 text" started.
+◇ Test case passing 3 arguments text → "1970-01-01T00:00:00-00:00", seconds → 0, nanos → 0 to "a timestamp is read from RFC 3339 text" started.
+✔ Test "a tag with field number zero or an unknown wire type is refused" with 4 test cases passed after 0.035 seconds.
+✔ Test "signed varints keep their size at every width" passed after 0.035 seconds.
+✔ Test "text that is no base64 throws Apple's error" with 15 test cases passed after 0.035 seconds.
+✔ Test "bytes are read from both alphabets, with spaces and an escaped slash" with 6 test cases passed after 0.035 seconds.
+✔ Test "text that is no timestamp throws Apple's error" with 14 test cases passed after 0.035 seconds.
+✔ Test "bytes of every length are written as padded base64 and read again" passed after 0.035 seconds.
+✔ Test "times out of range are not written" passed after 0.035 seconds.
+✔ Test "text that is no duration throws Apple's error" with 11 test cases passed after 0.035 seconds.
+✔ Test "a timestamp is read from RFC 3339 text" with 7 test cases passed after 0.035 seconds.
+✔ Suite "SwiftProtobuf Tests" passed after 0.036 seconds.
+✔ Test run with 9 tests in 1 suite passed after 0.036 seconds.
