@@ -1,0 +1,1 @@
+rule codes fork surface: /Users/runner/work/_temp/w/src/pointfreeco-swift-macro-testing: not compared: the compiler wrote no SPI symbol graph of the upstream's MacroTesting (<unknown>:0: error: unable to load standard library for target 'arm64-apple-macos14.0'); see /Users/runner/work/_temp/w/surface/rule-forks-pointfreeco-swift-macro-testing/logs/upstream-spi-MacroTesting.log

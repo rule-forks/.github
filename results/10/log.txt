@@ -1,0 +1,4 @@
+rule-forks/pointfreeco-swift-macro-testing d984cc6
+lint --fix on rule-forks/pointfreeco-swift-macro-testing@d984cc6a4b3630de5c778472455780d8486e6451: exit 0, 0 files changed
+rule codes fork surface: /Users/runner/work/_temp/w/src/pointfreeco-swift-macro-testing: not compared: the compiler wrote no SPI symbol graph of the upstream's MacroTesting (<unknown>:0: error: unable to load standard library for target 'arm64-apple-macos14.0'); see /Users/runner/work/_temp/w/surface/rule-forks-pointfreeco-swift-macro-testing/logs/upstream-spi-MacroTesting.log
+rule codes fork surface exit 2
