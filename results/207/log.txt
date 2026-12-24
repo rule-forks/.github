@@ -1,0 +1,6 @@
+rule-forks/apple-swift-protobuf a89af3c7
+lint --fix on rule-forks/apple-swift-protobuf@a89af3c74491b23e0d1d0a42b0bfdc28df482849: exit 1, 63 files changed
+rule codes fork surface: rule-forks/apple-swift-protobuf@a89af3c74491 against https://github.com/apple/swift-protobuf 1.44.0: 2495 upstream symbols, 0 missing, 0 different, 0 relationships missing, 0 added, 0 SPI
+rule codes fork surface: rule-forks/apple-swift-protobuf: 0 gaps not listed in the README, 0 listed without a gap, 0 README differences not checked
+rule codes fork surface: the gaps are in /Users/runner/work/_temp/w/out/surface.jsonl
+rule codes fork surface exit 0
