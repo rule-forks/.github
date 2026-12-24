@@ -1,0 +1,13 @@
+===== SUMMARY (pkg rule-forks/phonenumberkit-phonenumberkit@984916dad188a0bb0b2cbd67f6a7be2bc7961431, exit 0) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.004) seconds
+	 Executed 142 tests, with 0 failures (0 unexpected) in 7.050 (7.086) seconds
+	 Executed 142 tests, with 0 failures (0 unexpected) in 7.050 (7.088) seconds
+	 Executed 42 tests, with 0 failures (0 unexpected) in 1.215 (1.226) seconds
+	 Executed 46 tests, with 0 failures (0 unexpected) in 0.959 (0.970) seconds
+	 Executed 48 tests, with 0 failures (0 unexpected) in 4.559 (4.572) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.317 (0.318) seconds
+rule-forks/phonenumberkit-phonenumberkit 984916d
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+✔ Test run with 8 tests in 1 suite passed after 0.323 seconds.
+----- failed expectations -----
+----- error lines -----
