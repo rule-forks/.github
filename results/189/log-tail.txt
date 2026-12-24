@@ -1,0 +1,399 @@
+◇ Test rendersReusableSVGContentWithBody() started.
+◇ Test rendersAdditionalGradientAndTextAttributes() started.
+◇ Test testFormatsRawInsideInlineElementAfterBlockSibling() started.
+◇ Test mergesClassAndStyleAttributes() started.
+◇ Test rendersStringLiteralSVGLinkAndTextPathAttributeValues() started.
+◇ Test keepsElementPairedWithKnownNonEmptyConditionalContent() started.
+◇ Test rendersFormattedLinksAndTextPathInline() started.
+◇ Test escapesAttributeValuesAsUTF8() started.
+◇ Test selfClosesElementWithKnownEmptyConditionalContent() started.
+◇ Test testRendersTuple14() started.
+◇ Test rendersFormattedTextLikeSVGElementsInline() started.
+◇ Test testRendersTuple8() started.
+◇ Test rendersAdditionalPresentationAttributesAndReferences() started.
+◇ Test testRendersTuple4() started.
+◇ Test rendersLinksStylesAndTextPathElements() started.
+◇ Test testRendersTuple15() started.
+◇ Test testRendersTuple5() started.
+◇ Test testRendersTuple13() started.
+◇ Test testRendersTuple3() started.
+◇ Test testRendersTuple7() started.
+◇ Test testRendersTuple10() started.
+◇ Test testRendersTuple9() started.
+◇ Test testRendersTuple2() started.
+◇ Test testRendersTuple6() started.
+◇ Test testRendersTuple11() started.
+◇ Test testStyleNameInPlainAttributeIsParsed() started.
+◇ Test testStructuredEmptyStylesYieldsEmptySequence() started.
+◇ Test testPlainEntriesAreNotDeduplicatedAgainstStructuredKeys() started.
+◇ Test testRendersTuple12() started.
+◇ Test testPlainStyleParsingToleratesEmptySemicolonParts() started.
+◇ Test testPlainStyleParsingCoreCases() started.
+◇ Test testMergedPlainStylesKeepAllDeclarationsInOrder() started.
+◇ Test testPlainStyleParsingSkipsInvalidDeclarations() started.
+◇ Test testRendersStylesFromDictionary() started.
+◇ Test testMixedStructuredAndPlainMergeKeepsExpectedOrder() started.
+◇ Test testStructuredStylesPreserveOrderAndAllowEmptyValue() started.
+◇ Test testMergesStylesKeepingSequence() started.
+◇ Test testMergesClassesKeepingSequence() started.
+◇ Test testNonStyleOrEmptyAttributesReturnNil() started.
+◇ Test testRendersStyles() started.
+◇ Test testRendersClasses() started.
+◇ Test testGetsOptionalTaskLocalValue() started.
+◇ Test testHoldsSendableValue() started.
+◇ Test testNestedOverridesRestoreValues() started.
+◇ Test testOptionalReads() started.
+◇ Test testOverridesByDefault() started.
+◇ Test testRendersFormEventAttribute() started.
+◇ Test testBufferFlushesExactlyOnceOnSmallInput() started.
+◇ Test testAppliesConditionalAttributes() started.
+◇ Test testSetsTaskLocalValue() started.
+◇ Test testRendersAttributesArray() started.
+◇ Test testHoldsNonSendable() started.
+◇ Test testBufferFlushesWhenChunkSizeExceeded() started.
+◇ Test testRendersSelectAttributes() started.
+◇ Test testRendersRequired() started.
+◇ Test testNestedImplicitAsyncContent() started.
+◇ Test testRendersDateInputConstraints() started.
+◇ Test testRendersTextInputConstraints() started.
+◇ Test testRendersAttributesArrayOnVoidElement() started.
+◇ Test testRendersKeyboardEventAttribute() started.
+◇ Test testRendersAppliedAttributes() started.
+◇ Test testRendersAsyncContent() started.
+◇ Test testImplicitlyAsyncContent() started.
+◇ Test testMergesAcrossComponentBoundaries() started.
+◇ Test testKeepsAttributeOrder() started.
+◇ Test testRendersMeterAndProgressAttributes() started.
+◇ Test testRespectsCustomMergeMode() started.
+◇ Test testRendersAppliedConditionalAttributesArray() started.
+◇ Test testAsyncElementInTuple() started.
+◇ Test testRendersAltForImg() started.
+◇ Test testMergesAllMatchesIntoFirstOccurrence() started.
+◇ Test testAsyncForEach() started.
+◇ Test testRendersWidthAndHeightAttributes() started.
+◇ Test testMergesClassAndStyleByDefault() started.
+◇ Test testAsyncForEachWithAsyncContent() started.
+◇ Test testMergesBeyond64Attributes() started.
+◇ Test testMergingDoesNotDependOnGrouping(name:) started.
+◇ Test testRendersFormEncodingAttributes() started.
+◇ Test testRendersMetaCharset() started.
+◇ Test testRendersMouseEventAttribute() started.
+◇ Test testRendersTextareaAttributes() started.
+◇ Test testRendersNumericInputConstraints() started.
+◇ Test testRendersAttributes() started.
+◇ Test testSpanContainsMergedAttributesInOrder() started.
+◇ Test testMergesWithinOneAttributeList() started.
+◇ Test testFlattenedIteratesMergedAttributes() started.
+◇ Test testIgnoredAttributeKeepsPendingAppendsAcrossGroupings() started.
+◇ Test testRendersAnAttribute() started.
+◇ Test testSpanOfSingleAndNoAttributes() started.
+◇ Test testContentBuilderBuildsHTML() started.
+◇ Test testEscapesAttributeValues() started.
+◇ Test testRendersConditionals() started.
+◇ Test testRendersDirectHTMLElement() started.
+◇ Test testStructuralContentCanStoreNonHTMLValues() started.
+◇ Test testRendersNestedTags() started.
+◇ Test testRendersSelfClosingTag() started.
+◇ Test testRendersLists() started.
+◇ Test testRendersARTLPage() started.
+◇ Test testRendersTuples() started.
+◇ Test testRendersADocument() started.
+◇ Test testRendersListsOfText() started.
+◇ Test testRendersAComponent() started.
+◇ Test testRendersOptionals() started.
+◇ Test testRendersForEachWithLazyMap() started.
+◇ Test testEscapesText() started.
+◇ Test testRendersTextWithInlineTags() started.
+◇ Test testRendersHTMLVoidElementAlias() started.
+◇ Test testRendersComment() started.
+◇ Test testRendersForEachWithRange() started.
+◇ Test testRendersVoidAliasWithAttributes() started.
+◇ Test testRendersGroup() started.
+◇ Test testRendersText() started.
+◇ Test testRendersEmptyTag() started.
+◇ Test testRendersHTMLVoidElement() started.
+◇ Test testDoesNotEscapeRawText() started.
+◇ Test testRendersRaw() started.
+✘ Test testFormatsLineBreaks() recorded an issue at FormattedRenderingTest.swift:42:33: Expectation failed: expected == html.renderFormatted()
+↳ expected == html.renderFormatted() → false
+↳   expected → "<p>
+      This,
+      is &lt;a&gt;
+        multiline test.
+    </p>"
+↳   html.renderFormatted() → "<p>This,
+    is &lt;a&gt;
+      multiline test.</p>"
+✘ Test testFormatsAttributes() recorded an issue at FormattedRenderingTest.swift:242:33: Expectation failed: expected == html.renderFormatted()
+↳ expected == html.renderFormatted() → false
+↳   expected → "<div id="1">
+      Hello <span class="foo">World</span>
+      <p class="bar">!</p>
+    </div>"
+↳   html.renderFormatted() → "<div id="1">Hello <span class="foo">World</span>
+      <p class="bar">!</p>
+    </div>"
+✘ Test testFormatsMixedContextInBlock() recorded an issue at FormattedRenderingTest.swift:70:33: Expectation failed: expected == html.renderFormatted()
+↳ expected == html.renderFormatted() → false
+↳   expected → "<div>
+      <!--Hello-->
+      <p>World</p>
+    </div>"
+↳   html.renderFormatted() → "<div><!--Hello-->
+      <p>World</p>
+    </div>"
+✘ Test testFormatsMixed() recorded an issue at FormattedRenderingTest.swift:140:33: Expectation failed: expected == html.renderFormatted()
+↳ expected == html.renderFormatted() → false
+↳   expected → "<div>
+      Hello
+      <p>World</p>
+      Ok
+      <img>
+      Ok
+    </div>"
+↳   html.renderFormatted() → "<div>Hello
+      <p>World</p>
+      Ok
+      <img>
+      Ok
+    </div>"
+✘ Test testManyUnpairedTags() recorded an issue at FormattedRenderingTest.swift:115:33: Expectation failed: expected == html.renderFormatted()
+↳ expected == html.renderFormatted() → false
+↳   expected → "<div>
+      <br>
+      <img>
+      <img>
+      <p>
+        <span></span>
+        <img>
+      </p>
+    </div>"
+↳   html.renderFormatted() → "<div>
+      <br>
+      <img>
+      <img>
+      <p><span></span>
+        <img>
+      </p>
+    </div>"
+✘ Test testFormatsUnpairedTags() recorded an issue at FormattedRenderingTest.swift:98:33: Expectation failed: expected == html.renderFormatted()
+↳ expected == html.renderFormatted() → false
+↳   expected → "<div>
+      Hello
+      <br>
+      World
+    </div>"
+↳   html.renderFormatted() → "<div>Hello
+      <br>
+      World
+    </div>"
+◇ Test case passing 1 argument name → "data-x" to testMergingDoesNotDependOnGrouping(name:) started.
+◇ Test case passing 1 argument name → "class" to testMergingDoesNotDependOnGrouping(name:) started.
+◇ Test case passing 1 argument name → "style" to testMergingDoesNotDependOnGrouping(name:) started.
+✘ Test testEscapesAttributeValues() recorded an issue at AttributeRenderingTests.swift:20:34: Expectation failed: expected == html.render()
+↳ expected == html.render() → false
+↳   expected → "<p id="foo&quot;" class="&amp;foo<>"></p>"
+↳   html.render() → "<p id="foo&quot;" class="&amp;foo&lt;&gt;"></p>"
+✘ Test testEscapesAttributeValues() recorded an issue at AttributeRenderingTests.swift:20:34: Expectation failed: expected == asyncText
+↳ expected == asyncText → false
+↳   expected → "<p id="foo&quot;" class="&amp;foo<>"></p>"
+↳   asyncText → "<p id="foo&quot;" class="&amp;foo&lt;&gt;"></p>"
+✔ Test testEmptyVsPlain() passed after 0.034 seconds.
+✔ Test testIgnoresNameAndMergeMode() passed after 0.034 seconds.
+✔ Test testStyles() passed after 0.034 seconds.
+✔ Test testPlainValues() passed after 0.034 seconds.
+✔ Test testUTF8EqualsSeparatelyBuiltLongStrings() passed after 0.034 seconds.
+✔ Test testUTF8EqualsDifferentLengths() passed after 0.034 seconds.
+✔ Test testUTF8EqualsDifferentStringsOfEqualLength() passed after 0.034 seconds.
+✔ Test testClasses() passed after 0.034 seconds.
+✔ Test testUTF8EqualsEmptyStrings() passed after 0.034 seconds.
+✔ Test testNeverTrueForDifferentRenderings() passed after 0.034 seconds.
+✔ Test rendersAsyncSVGContent() passed after 0.034 seconds.
+✔ Test testFormatsBlockSiblingAfterInlineAfterBlockSibling() passed after 0.034 seconds.
+✔ Test testUTF8EqualsIdenticalLiterals() passed after 0.034 seconds.
+✔ Test rendersSVGEmbeddedInHTML() passed after 0.034 seconds.
+✔ Test rendersRootSVGAndEmptyShape() passed after 0.034 seconds.
+✔ Test preservesAttributeValuesOnSelfClosingSVGElement() passed after 0.034 seconds.
+✔ Test testFormatsConsecutiveInlineSiblingsAfterBlockSibling() passed after 0.034 seconds.
+✘ Test testFormatsLineBreaks() failed after 0.034 seconds with 1 issue.
+✘ Test testFormatsAttributes() failed after 0.034 seconds with 1 issue.
+✔ Test testFormatsInlineTextAndRaw() passed after 0.034 seconds.
+✘ Test testFormatsMixedContextInBlock() failed after 0.034 seconds with 1 issue.
+✔ Test rendersRawSVGContent() passed after 0.034 seconds.
+✔ Test testFormatsInlineElements() passed after 0.034 seconds.
+✔ Test testFormatsInlineElementWithTextAfterBlockSibling() passed after 0.034 seconds.
+✘ Test testFormatsMixed() failed after 0.034 seconds with 1 issue.
+✔ Test rendersImagePatternAndMarkerElements() passed after 0.034 seconds.
+✔ Test wrapsReusableSVGContentWithAttributes() passed after 0.034 seconds.
+✔ Test rendersStringLiteralSVGAttributeValues() passed after 0.034 seconds.
+✔ Test rendersNestedGroupsAndAccessibilityText() passed after 0.034 seconds.
+✔ Test rendersSharedAndElementConstrainedSVGAttributes() passed after 0.034 seconds.
+✔ Test rendersFormattedSVG() passed after 0.033 seconds.
+✘ Test testManyUnpairedTags() failed after 0.034 seconds with 1 issue.
+✔ Test testFormatsBlocks() passed after 0.033 seconds.
+✘ Test testFormatsUnpairedTags() failed after 0.033 seconds with 1 issue.
+✔ Test testFormatsSelfClosingTagAfterInlineAfterBlockSibling() passed after 0.033 seconds.
+✔ Test selfClosesElementWithKnownEmptyOptionalContent() passed after 0.033 seconds.
+✔ Test rendersReusableSVGContentWithBody() passed after 0.033 seconds.
+✔ Test testFormatsRawInsideInlineElementAfterBlockSibling() passed after 0.033 seconds.
+✔ Test testFormatsComments() passed after 0.033 seconds.
+✔ Test mergesClassAndStyleAttributes() passed after 0.033 seconds.
+✔ Test rendersAdditionalGradientAndTextAttributes() passed after 0.033 seconds.
+✔ Test rendersBuilderStructuresInsideSVG() passed after 0.033 seconds.
+✔ Test rendersStringLiteralSVGLinkAndTextPathAttributeValues() passed after 0.033 seconds.
+✔ Test rendersFormattedLinksAndTextPathInline() passed after 0.033 seconds.
+✔ Test selfClosesElementWithKnownEmptyConditionalContent() passed after 0.032 seconds.
+✔ Test escapesAttributeValuesAsUTF8() passed after 0.033 seconds.
+✔ Test rendersFormattedTextLikeSVGElementsInline() passed after 0.032 seconds.
+✔ Test testRendersTuple8() passed after 0.032 seconds.
+✔ Test keepsElementPairedWithKnownNonEmptyConditionalContent() passed after 0.033 seconds.
+✔ Test testRendersTuple4() passed after 0.032 seconds.
+✔ Test testRendersTuple15() passed after 0.032 seconds.
+✔ Test rendersLinksStylesAndTextPathElements() passed after 0.032 seconds.
+✔ Test testRendersTuple5() passed after 0.032 seconds.
+✔ Test testRendersTuple14() passed after 0.033 seconds.
+✔ Test testRendersTuple3() passed after 0.032 seconds.
+✔ Test rendersAdditionalPresentationAttributesAndReferences() passed after 0.033 seconds.
+✔ Test testRendersTuple13() passed after 0.032 seconds.
+✔ Test testRendersTuple10() passed after 0.032 seconds.
+✔ Test testRendersTuple7() passed after 0.032 seconds.
+✔ Test testRendersTuple2() passed after 0.032 seconds.
+✔ Test testRendersTuple11() passed after 0.032 seconds.
+✔ Test testRendersTuple6() passed after 0.032 seconds.
+✔ Test testRendersTuple9() passed after 0.032 seconds.
+✔ Test testStructuredEmptyStylesYieldsEmptySequence() passed after 0.032 seconds.
+✔ Test testPlainEntriesAreNotDeduplicatedAgainstStructuredKeys() passed after 0.032 seconds.
+✔ Test testStyleNameInPlainAttributeIsParsed() passed after 0.032 seconds.
+✔ Test testPlainStyleParsingCoreCases() passed after 0.032 seconds.
+✔ Test testMergedPlainStylesKeepAllDeclarationsInOrder() passed after 0.032 seconds.
+✔ Test testPlainStyleParsingToleratesEmptySemicolonParts() passed after 0.032 seconds.
+✔ Test testPlainStyleParsingSkipsInvalidDeclarations() passed after 0.032 seconds.
+✔ Test testRendersTuple12() passed after 0.032 seconds.
+✔ Test testRendersStylesFromDictionary() passed after 0.032 seconds.
+✔ Test testStructuredStylesPreserveOrderAndAllowEmptyValue() passed after 0.032 seconds.
+✔ Test testMixedStructuredAndPlainMergeKeepsExpectedOrder() passed after 0.032 seconds.
+✔ Test testNonStyleOrEmptyAttributesReturnNil() passed after 0.032 seconds.
+✔ Test testRendersClasses() passed after 0.032 seconds.
+✔ Test testRendersStyles() passed after 0.032 seconds.
+✔ Test testMergesStylesKeepingSequence() passed after 0.032 seconds.
+✔ Test testMergesClassesKeepingSequence() passed after 0.032 seconds.
+✔ Test testHoldsSendableValue() passed after 0.031 seconds.
+✔ Test testOptionalReads() passed after 0.031 seconds.
+✔ Test testNestedOverridesRestoreValues() passed after 0.031 seconds.
+✔ Test testBufferFlushesExactlyOnceOnSmallInput() passed after 0.031 seconds.
+✔ Test testRendersFormEventAttribute() passed after 0.031 seconds.
+✔ Test testOverridesByDefault() passed after 0.031 seconds.
+✔ Test testRendersAttributesArray() passed after 0.031 seconds.
+✔ Test testAppliesConditionalAttributes() passed after 0.031 seconds.
+✔ Test testSetsTaskLocalValue() passed after 0.031 seconds.
+✔ Test testBufferFlushesWhenChunkSizeExceeded() passed after 0.031 seconds.
+✔ Test testRendersSelectAttributes() passed after 0.031 seconds.
+✔ Test testRendersRequired() passed after 0.031 seconds.
+✔ Test testRendersTextInputConstraints() passed after 0.031 seconds.
+✔ Test testRendersDateInputConstraints() passed after 0.031 seconds.
+✔ Test testRendersAttributesArrayOnVoidElement() passed after 0.031 seconds.
+✔ Test testRendersAppliedAttributes() passed after 0.031 seconds.
+✔ Test testRendersKeyboardEventAttribute() passed after 0.031 seconds.
+✔ Test testKeepsAttributeOrder() passed after 0.031 seconds.
+✔ Test testMergesAcrossComponentBoundaries() passed after 0.031 seconds.
+✔ Test testRespectsCustomMergeMode() passed after 0.031 seconds.
+✔ Test testRendersAppliedConditionalAttributesArray() passed after 0.031 seconds.
+✔ Test testHoldsNonSendable() passed after 0.031 seconds.
+✔ Test testRendersAltForImg() passed after 0.031 seconds.
+✔ Test testMergesAllMatchesIntoFirstOccurrence() passed after 0.031 seconds.
+✔ Test testMergesClassAndStyleByDefault() passed after 0.031 seconds.
+✔ Test testRendersWidthAndHeightAttributes() passed after 0.031 seconds.
+✔ Test testRendersMeterAndProgressAttributes() passed after 0.031 seconds.
+✔ Test testAsyncForEach() passed after 0.031 seconds.
+✔ Test testRendersFormEncodingAttributes() passed after 0.030 seconds.
+✔ Test testMergesBeyond64Attributes() passed after 0.031 seconds.
+✔ Test testRendersMetaCharset() passed after 0.030 seconds.
+✔ Test testRendersMouseEventAttribute() passed after 0.030 seconds.
+✔ Test testRendersTextareaAttributes() passed after 0.030 seconds.
+✔ Test testRendersNumericInputConstraints() passed after 0.030 seconds.
+✔ Test testRendersAttributes() passed after 0.030 seconds.
+✔ Test testMergesWithinOneAttributeList() passed after 0.030 seconds.
+✔ Test testSpanContainsMergedAttributesInOrder() passed after 0.030 seconds.
+✔ Test testFlattenedIteratesMergedAttributes() passed after 0.030 seconds.
+✔ Test testRendersAnAttribute() passed after 0.030 seconds.
+✔ Test testIgnoredAttributeKeepsPendingAppendsAcrossGroupings() passed after 0.030 seconds.
+✔ Test testSpanOfSingleAndNoAttributes() passed after 0.030 seconds.
+✔ Test testContentBuilderBuildsHTML() passed after 0.030 seconds.
+✔ Test testRendersConditionals() passed after 0.030 seconds.
+✔ Test testRendersDirectHTMLElement() passed after 0.030 seconds.
+✘ Test testEscapesAttributeValues() failed after 0.030 seconds with 2 issues.
+✔ Test testRendersNestedTags() passed after 0.030 seconds.
+✔ Test testStructuralContentCanStoreNonHTMLValues() passed after 0.030 seconds.
+✔ Test testRendersSelfClosingTag() passed after 0.030 seconds.
+✔ Test testRendersLists() passed after 0.030 seconds.
+✔ Test testRendersARTLPage() passed after 0.030 seconds.
+✔ Test testRendersTuples() passed after 0.030 seconds.
+✔ Test testRendersListsOfText() passed after 0.030 seconds.
+✔ Test testRendersADocument() passed after 0.030 seconds.
+✔ Test testRendersAComponent() passed after 0.030 seconds.
+✔ Test testEscapesText() passed after 0.030 seconds.
+✔ Test testRendersOptionals() passed after 0.030 seconds.
+✔ Test testRendersForEachWithLazyMap() passed after 0.030 seconds.
+✔ Test testRendersTextWithInlineTags() passed after 0.030 seconds.
+✔ Test testRendersHTMLVoidElementAlias() passed after 0.030 seconds.
+✔ Test testRendersForEachWithRange() passed after 0.030 seconds.
+✔ Test testRendersComment() passed after 0.030 seconds.
+✔ Test testRendersVoidAliasWithAttributes() passed after 0.030 seconds.
+✔ Test testRendersGroup() passed after 0.030 seconds.
+✔ Test testRendersText() passed after 0.030 seconds.
+✔ Test testRendersEmptyTag() passed after 0.030 seconds.
+✔ Test testRendersHTMLVoidElement() passed after 0.030 seconds.
+✔ Test testDoesNotEscapeRawText() passed after 0.030 seconds.
+✔ Test testRendersRaw() passed after 0.030 seconds.
+✔ Suite AttributeValueEqualityTests passed after 0.038 seconds.
+✘ Suite FormatedRenderingTests failed after 0.038 seconds with 6 issues.
+✔ Suite TupleRenderingTests passed after 0.038 seconds.
+✔ Suite ClassAndStyleRenderingTests passed after 0.038 seconds.
+✔ Suite StyleKeyValuePairsTests passed after 0.037 seconds.
+✔ Test rendersAsyncNestedSVGInitializerWithAttributeArray() passed after 0.035 seconds.
+✔ Suite SendOnceHTMLValueTests passed after 0.037 seconds.
+✔ Test testGetsOptionalTaskLocalValue() passed after 0.032 seconds.
+✔ Test testImplicitlyAsyncContent() passed after 0.032 seconds.
+✔ Test testRendersAsyncContent() passed after 0.032 seconds.
+✔ Suite ContentBuilderTests passed after 0.037 seconds.
+✘ Suite AttributeRenderingTests failed after 0.037 seconds with 2 issues.
+✔ Suite CompositionRenderingTests passed after 0.037 seconds.
+✔ Suite TagRenderingTests passed after 0.037 seconds.
+✔ Suite TextRenderingTests passed after 0.037 seconds.
+✔ Suite TaskLocalValueRenderingTests passed after 0.038 seconds.
+✔ Suite SVGRenderingTests passed after 0.038 seconds.
+✔ Test testAsyncForEachWithAsyncContent() passed after 0.032 seconds.
+✔ Test testNestedImplicitAsyncContent() passed after 0.032 seconds.
+✔ Test testMergingDoesNotDependOnGrouping(name:) with 3 test cases passed after 0.037 seconds.
+✔ Suite AttributeMergingTests passed after 0.043 seconds.
+✔ Test testAsyncElementInTuple() passed after 0.045 seconds.
+✔ Suite AsyncRenderingTests passed after 0.051 seconds.
+✘ Test run with 155 tests in 15 suites failed after 0.052 seconds with 8 issues.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Output Tests" started.
+◇ Test "an empty shape closes itself, indented or not" started.
+◇ Test "a value that is not Sendable is taken once" started.
+◇ Test "preformatted text keeps its whitespace when the page is indented" started.
+◇ Test "the first text of a block stays on its line" started.
+◇ Test "an attribute value escapes the angle brackets and keeps an apostrophe" started.
+◇ Test "an empty attribute value is written as the name alone" started.
+◇ Test "an attribute stays on its own element" started.
+◇ Test "the chunks of a page join to the page" started.
+◇ Test case passing 1 argument size → 1 to "the chunks of a page join to the page" started.
+◇ Test case passing 1 argument size → 7 to "the chunks of a page join to the page" started.
+◇ Test case passing 1 argument size → 64 to "the chunks of a page join to the page" started.
+◇ Test case passing 1 argument size → 100000 to "the chunks of a page join to the page" started.
+✔ Test "a value that is not Sendable is taken once" passed after 0.008 seconds.
+✔ Test "an empty shape closes itself, indented or not" passed after 0.008 seconds.
+✔ Test "preformatted text keeps its whitespace when the page is indented" passed after 0.008 seconds.
+✔ Test "an attribute value escapes the angle brackets and keeps an apostrophe" passed after 0.008 seconds.
+✔ Test "an attribute stays on its own element" passed after 0.008 seconds.
+✔ Test "the first text of a block stays on its line" passed after 0.008 seconds.
+✔ Test "an empty attribute value is written as the name alone" passed after 0.008 seconds.
+✔ Test "the chunks of a page join to the page" with 4 test cases passed after 0.010 seconds.
+✔ Suite "Output Tests" passed after 0.011 seconds.
+✔ Test run with 8 tests in 1 suite passed after 0.012 seconds.
+Note: Some test targets reported failures:
+  - ElementaryTests (Swift Testing)

@@ -1,0 +1,63 @@
+===== SUMMARY (pkg rule-forks/elementary-swift-elementary@7e97a690dd1900176fb6e78519e02c4ea39bc1a4, exit 1) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.003) seconds
+rule-forks/elementary-swift-elementary 7e97a69
+✔ Test run with 8 tests in 1 suite passed after 0.012 seconds.
+✘ Test run with 155 tests in 15 suites failed after 0.052 seconds with 8 issues.
+✘ Test testEscapesAttributeValues() failed after 0.030 seconds with 2 issues.
+✘ Test testEscapesAttributeValues() recorded an issue at AttributeRenderingTests.swift:20:34: Expectation failed: expected == asyncText
+✘ Test testEscapesAttributeValues() recorded an issue at AttributeRenderingTests.swift:20:34: Expectation failed: expected == html.render()
+✘ Test testFormatsAttributes() failed after 0.034 seconds with 1 issue.
+✘ Test testFormatsAttributes() recorded an issue at FormattedRenderingTest.swift:242:33: Expectation failed: expected == html.renderFormatted()
+✘ Test testFormatsLineBreaks() failed after 0.034 seconds with 1 issue.
+✘ Test testFormatsLineBreaks() recorded an issue at FormattedRenderingTest.swift:42:33: Expectation failed: expected == html.renderFormatted()
+✘ Test testFormatsMixed() failed after 0.034 seconds with 1 issue.
+✘ Test testFormatsMixed() recorded an issue at FormattedRenderingTest.swift:140:33: Expectation failed: expected == html.renderFormatted()
+✘ Test testFormatsMixedContextInBlock() failed after 0.034 seconds with 1 issue.
+✘ Test testFormatsMixedContextInBlock() recorded an issue at FormattedRenderingTest.swift:70:33: Expectation failed: expected == html.renderFormatted()
+✘ Test testFormatsUnpairedTags() failed after 0.033 seconds with 1 issue.
+✘ Test testFormatsUnpairedTags() recorded an issue at FormattedRenderingTest.swift:98:33: Expectation failed: expected == html.renderFormatted()
+✘ Test testManyUnpairedTags() failed after 0.034 seconds with 1 issue.
+✘ Test testManyUnpairedTags() recorded an issue at FormattedRenderingTest.swift:115:33: Expectation failed: expected == html.renderFormatted()
+----- failed expectations -----
+✘ Test testFormatsLineBreaks() recorded an issue at FormattedRenderingTest.swift:42:33: Expectation failed: expected == html.renderFormatted()
+↳ expected == html.renderFormatted() → false
+↳   expected → "<p>
+      This,
+      is &lt;a&gt;
+✘ Test testFormatsAttributes() recorded an issue at FormattedRenderingTest.swift:242:33: Expectation failed: expected == html.renderFormatted()
+↳ expected == html.renderFormatted() → false
+↳   expected → "<div id="1">
+      Hello <span class="foo">World</span>
+      <p class="bar">!</p>
+✘ Test testFormatsMixedContextInBlock() recorded an issue at FormattedRenderingTest.swift:70:33: Expectation failed: expected == html.renderFormatted()
+↳ expected == html.renderFormatted() → false
+↳   expected → "<div>
+      <!--Hello-->
+      <p>World</p>
+✘ Test testFormatsMixed() recorded an issue at FormattedRenderingTest.swift:140:33: Expectation failed: expected == html.renderFormatted()
+↳ expected == html.renderFormatted() → false
+↳   expected → "<div>
+      Hello
+      <p>World</p>
+✘ Test testManyUnpairedTags() recorded an issue at FormattedRenderingTest.swift:115:33: Expectation failed: expected == html.renderFormatted()
+↳ expected == html.renderFormatted() → false
+↳   expected → "<div>
+      <br>
+      <img>
+✘ Test testFormatsUnpairedTags() recorded an issue at FormattedRenderingTest.swift:98:33: Expectation failed: expected == html.renderFormatted()
+↳ expected == html.renderFormatted() → false
+↳   expected → "<div>
+      Hello
+      <br>
+✘ Test testEscapesAttributeValues() recorded an issue at AttributeRenderingTests.swift:20:34: Expectation failed: expected == html.render()
+↳ expected == html.render() → false
+↳   expected → "<p id="foo&quot;" class="&amp;foo<>"></p>"
+↳   html.render() → "<p id="foo&quot;" class="&amp;foo&lt;&gt;"></p>"
+✘ Test testEscapesAttributeValues() recorded an issue at AttributeRenderingTests.swift:20:34: Expectation failed: expected == asyncText
+✘ Test testEscapesAttributeValues() recorded an issue at AttributeRenderingTests.swift:20:34: Expectation failed: expected == asyncText
+↳ expected == asyncText → false
+↳   expected → "<p id="foo&quot;" class="&amp;foo<>"></p>"
+↳   asyncText → "<p id="foo&quot;" class="&amp;foo&lt;&gt;"></p>"
+✔ Test testEmptyVsPlain() passed after 0.034 seconds.
+----- error lines -----
