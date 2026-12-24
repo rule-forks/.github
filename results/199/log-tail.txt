@@ -1,0 +1,399 @@
+Test Suite 'ServiceGroupAddServiceTests' passed at 2026-12-24 14:25:10.534.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.028 (0.030) seconds
+Test Suite 'ServiceGroupTests' started at 2026-12-24 14:25:10.534.
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests test_whenRun_ShutdownGracefully]' started.
+2026-12-24T14:25:10+0000 debug Tests: sl-cancellationSignals=[] sl-gracefulShutdownSignals=[SIGALRM] sl-services=[Service1] [ServiceLifecycle] Starting service lifecycle
+2026-12-24T14:25:10+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Starting service
+2026-12-24T14:25:10+0000 debug Tests: sl-signal=SIGALRM [ServiceLifecycle] Signal caught. Shutting down the group.
+2026-12-24T14:25:10+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:10+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Service finished
+2026-12-24T14:25:10+0000 debug Tests: [ServiceLifecycle] Service lifecycle ended
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests test_whenRun_ShutdownGracefully]' passed (0.001 seconds).
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testCancellationEscalation]' started.
+2026-12-24T14:25:10+0000 debug Tests: sl-cancellationSignals=[] sl-gracefulShutdownSignals=[SIGALRM] sl-services=[Service1] [ServiceLifecycle] Starting service lifecycle
+2026-12-24T14:25:10+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Starting service
+2026-12-24T14:25:10+0000 debug Tests: [ServiceLifecycle] Caught cancellation.
+2026-12-24T14:25:10+0000 debug Tests: [ServiceLifecycle] Task cancellation timeout task started.
+2026-12-24T14:25:10+0000 debug Tests: [ServiceLifecycle] Service lifecycle ended
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testCancellationEscalation]' passed (0.246 seconds).
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testCancellationSignal_afterGracefulShutdownSignal]' started.
+2026-12-24T14:25:10+0000 debug Tests: sl-cancellationSignals=[SIGALRM] sl-gracefulShutdownSignals=[SIGWINCH] sl-services=[Service1, Service2, Service3] [ServiceLifecycle] Starting service lifecycle
+2026-12-24T14:25:10+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Starting service
+2026-12-24T14:25:10+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Starting service
+2026-12-24T14:25:10+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Starting service
+2026-12-24T14:25:10+0000 debug Tests: sl-signal=SIGWINCH [ServiceLifecycle] Signal caught. Shutting down the group.
+2026-12-24T14:25:10+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:10+0000 debug Tests: sl-signal=SIGALRM [ServiceLifecycle] Signal caught. Cancelling the group.
+2026-12-24T14:25:10+0000 debug Tests: [ServiceLifecycle] Task cancellation timeout task started.
+2026-12-24T14:25:10+0000 debug Tests: [ServiceLifecycle] Caught cancellation.
+2026-12-24T14:25:10+0000 debug Tests: [ServiceLifecycle] Task cancellation timeout task already running.
+2026-12-24T14:25:10+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:10+0000 debug Tests: [ServiceLifecycle] Service already finished. Skipping shutdown
+2026-12-24T14:25:10+0000 debug Tests: [ServiceLifecycle] Service lifecycle ended
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testCancellationSignal_afterGracefulShutdownSignal]' passed (0.004 seconds).
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testCancellationSignal]' started.
+2026-12-24T14:25:10+0000 debug Tests: sl-cancellationSignals=[SIGALRM] sl-gracefulShutdownSignals=[] sl-services=[Service1, Service2, Service3] [ServiceLifecycle] Starting service lifecycle
+2026-12-24T14:25:10+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Starting service
+2026-12-24T14:25:10+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Starting service
+2026-12-24T14:25:10+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Starting service
+2026-12-24T14:25:10+0000 debug Tests: sl-signal=SIGALRM [ServiceLifecycle] Signal caught. Cancelling the group.
+2026-12-24T14:25:10+0000 debug Tests: [ServiceLifecycle] Task cancellation timeout task started.
+2026-12-24T14:25:10+0000 debug Tests: [ServiceLifecycle] Caught cancellation.
+2026-12-24T14:25:10+0000 debug Tests: [ServiceLifecycle] Task cancellation timeout task already running.
+2026-12-24T14:25:10+0000 debug Tests: [ServiceLifecycle] Service lifecycle ended
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testCancellationSignal]' passed (0.002 seconds).
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testGracefulShutdownEscalation_whenNoCancellationEscalation]' started.
+2026-12-24T14:25:10+0000 debug Tests: sl-cancellationSignals=[] sl-gracefulShutdownSignals=[SIGALRM] sl-services=[Service1] [ServiceLifecycle] Starting service lifecycle
+2026-12-24T14:25:10+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Starting service
+2026-12-24T14:25:10+0000 debug Tests: [ServiceLifecycle] Graceful shutdown caught. Cascading shutdown to services
+2026-12-24T14:25:10+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:10+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Graceful shutdown took longer than allowed by the configuration. Cancelling the group now.
+2026-12-24T14:25:10+0000 debug Tests: [ServiceLifecycle] Caught cancellation.
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service lifecycle ended
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testGracefulShutdownEscalation_whenNoCancellationEscalation]' passed (0.342 seconds).
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testGracefulShutdownEscalation]' started.
+2026-12-24T14:25:11+0000 debug Tests: sl-cancellationSignals=[] sl-gracefulShutdownSignals=[SIGALRM] sl-services=[Service1] [ServiceLifecycle] Starting service lifecycle
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Graceful shutdown caught. Cascading shutdown to services
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Graceful shutdown took longer than allowed by the configuration. Cancelling the group now.
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Task cancellation timeout task started.
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Caught cancellation.
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Task cancellation timeout task already running.
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service lifecycle ended
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testGracefulShutdownEscalation]' passed (0.319 seconds).
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testGracefulShutdownOrdering_whenServiceExits_andIgnoringThrows]' started.
+2026-12-24T14:25:11+0000 debug Tests: sl-cancellationSignals=[] sl-gracefulShutdownSignals=[SIGALRM] sl-services=[Service1, Service2, Service3] [ServiceLifecycle] Starting service lifecycle
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-signal=SIGALRM [ServiceLifecycle] Signal caught. Shutting down the group.
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Service finished
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-error=ExampleError() sl-service=Service2 [ServiceLifecycle] The service that we were shutting down threw. Continuing with the next one.
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-error=ExampleError() sl-service=Service1 [ServiceLifecycle] The service that we were shutting down threw. Continuing with the next one.
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service lifecycle ended
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testGracefulShutdownOrdering_whenServiceExits_andIgnoringThrows]' passed (0.003 seconds).
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testGracefulShutdownOrdering_whenServiceExits]' started.
+2026-12-24T14:25:11+0000 debug Tests: sl-cancellationSignals=[] sl-gracefulShutdownSignals=[SIGALRM] sl-services=[Service1, Service2, Service3] [ServiceLifecycle] Starting service lifecycle
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-signal=SIGALRM [ServiceLifecycle] Signal caught. Shutting down the group.
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Service finished
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Service finished unexpectedly during graceful shutdown. Cancelling all other services now
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Task cancellation timeout task started.
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service lifecycle ended
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testGracefulShutdownOrdering_whenServiceExits]' passed (0.002 seconds).
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testGracefulShutdownOrdering_whenServiceThrows_andServiceGracefullyShutsdown]' started.
+2026-12-24T14:25:11+0000 debug Tests: sl-cancellationSignals=[] sl-gracefulShutdownSignals=[SIGALRM] sl-services=[Service1, Service2, Service3] [ServiceLifecycle] Starting service lifecycle
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-signal=SIGALRM [ServiceLifecycle] Signal caught. Shutting down the group.
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Service finished
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-error=ExampleError() sl-service=Service2 [ServiceLifecycle] The service that we were shutting down threw. Continuing with the next one.
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Service finished
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service lifecycle ended
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testGracefulShutdownOrdering_whenServiceThrows_andServiceGracefullyShutsdown]' passed (0.002 seconds).
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testGracefulShutdownOrdering_whenServiceThrows]' started.
+2026-12-24T14:25:11+0000 debug Tests: sl-cancellationSignals=[] sl-gracefulShutdownSignals=[SIGALRM] sl-services=[Service1, Service2, Service3] [ServiceLifecycle] Starting service lifecycle
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-signal=SIGALRM [ServiceLifecycle] Signal caught. Shutting down the group.
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Service finished
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-error=ExampleError() sl-service=Service2 [ServiceLifecycle] Service threw error during graceful shutdown. Cancelling group.
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service lifecycle ended
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testGracefulShutdownOrdering_whenServiceThrows]' passed (0.002 seconds).
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testGracefulShutdownOrdering]' started.
+2026-12-24T14:25:11+0000 debug Tests: sl-cancellationSignals=[] sl-gracefulShutdownSignals=[SIGALRM] sl-services=[Service1, Service2, Service3] [ServiceLifecycle] Starting service lifecycle
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-signal=SIGALRM [ServiceLifecycle] Signal caught. Shutting down the group.
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Service finished
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Service finished
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Service finished
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service lifecycle ended
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testGracefulShutdownOrdering]' passed (0.001 seconds).
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testGracefulShutdownWithMaximumDuration]' started.
+2026-12-24T14:25:11+0000 debug Tests: sl-cancellationSignals=[] sl-gracefulShutdownSignals=[SIGALRM] sl-services=[Service1] [ServiceLifecycle] Starting service lifecycle
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Graceful shutdown caught. Cascading shutdown to services
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Service finished
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service lifecycle ended
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testGracefulShutdownWithMaximumDuration]' passed (0.001 seconds).
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testNestedServiceLifecycle]' started.
+2026-12-24T14:25:11+0000 debug Tests: sl-cancellationSignals=[] sl-gracefulShutdownSignals=[SIGALRM] sl-services=[Service1, ServiceLifecycleTests.ServiceGroupTests.(unknown context at $10a7c2cd0).(unknown context at $10a7c2cdc).NestedGroupService(group: ServiceLifecycle.ServiceGroup)] [ServiceLifecycle] Starting service lifecycle
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=NestedGroupService(group: ServiceLifecycle.ServiceGroup) [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-cancellationSignals=[] sl-gracefulShutdownSignals=[] sl-services=[Service2] [ServiceLifecycle] Starting service lifecycle
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-signal=SIGALRM [ServiceLifecycle] Signal caught. Shutting down the group.
+2026-12-24T14:25:11+0000 debug Tests: sl-service=NestedGroupService(group: ServiceLifecycle.ServiceGroup) [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Graceful shutdown caught. Cascading shutdown to services
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Service finished
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service lifecycle ended
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Service finished unexpectedly during graceful shutdown. Cancelling all other services now
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Task cancellation timeout task started.
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service lifecycle ended
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testNestedServiceLifecycle]' passed (0.003 seconds).
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testRun_whenAlreadyFinished]' started.
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testRun_whenAlreadyFinished]' passed (0.001 seconds).
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testRun_whenAlreadyRunning]' started.
+2026-12-24T14:25:11+0000 debug Tests: sl-cancellationSignals=[] sl-gracefulShutdownSignals=[] sl-services=[Service1] [ServiceLifecycle] Starting service lifecycle
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Caught cancellation.
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Task cancellation timeout task started.
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service lifecycle ended
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testRun_whenAlreadyRunning]' passed (0.001 seconds).
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testRun_whenNoService_andNoSignal]' started.
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testRun_whenNoService_andNoSignal]' passed (0.002 seconds).
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testRun_whenNoSignal]' started.
+2026-12-24T14:25:11+0000 debug Tests: sl-cancellationSignals=[] sl-gracefulShutdownSignals=[] sl-services=[Service1] [ServiceLifecycle] Starting service lifecycle
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Caught cancellation.
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Task cancellation timeout task started.
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service lifecycle ended
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testRun_whenNoSignal]' passed (0.001 seconds).
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testRun_whenServiceExitsEarly_andIgnore]' started.
+2026-12-24T14:25:11+0000 debug Tests: sl-cancellationSignals=[] sl-gracefulShutdownSignals=[SIGALRM] sl-services=[Service1, Service2] [ServiceLifecycle] Starting service lifecycle
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Service finished.
+2026-12-24T14:25:11+0000 debug Tests: sl-error=ExampleError() sl-service=Service2 [ServiceLifecycle] Service threw error.
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] All services finished.
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Task cancellation timeout task started.
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service lifecycle ended
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testRun_whenServiceExitsEarly_andIgnore]' passed (0.001 seconds).
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testRun_whenServiceExitsEarly_andOtherRunningService]' started.
+2026-12-24T14:25:11+0000 debug Tests: sl-cancellationSignals=[] sl-gracefulShutdownSignals=[SIGALRM] sl-services=[Service1, Service2] [ServiceLifecycle] Starting service lifecycle
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Service finished unexpectedly. Cancelling group.
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Task cancellation timeout task started.
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service lifecycle ended
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testRun_whenServiceExitsEarly_andOtherRunningService]' passed (0.001 seconds).
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testRun_whenServiceExitsEarly_andShutdownGracefully_andThenCancels]' started.
+2026-12-24T14:25:11+0000 debug Tests: sl-cancellationSignals=[] sl-gracefulShutdownSignals=[] sl-services=[Service1, Service2, Service3] [ServiceLifecycle] Starting service lifecycle
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Service finished. Gracefully shutting down group.
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service already finished. Skipping shutdown
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Service finished
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Service finished
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service lifecycle ended
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testRun_whenServiceExitsEarly_andShutdownGracefully_andThenCancels]' passed (0.001 seconds).
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testRun_whenServiceExitsEarly_andShutdownGracefully]' started.
+2026-12-24T14:25:11+0000 debug Tests: sl-cancellationSignals=[] sl-gracefulShutdownSignals=[] sl-services=[Service1, Service2, Service3] [ServiceLifecycle] Starting service lifecycle
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Service finished. Gracefully shutting down group.
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Service finished
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service already finished. Skipping shutdown
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Service finished
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service lifecycle ended
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testRun_whenServiceExitsEarly_andShutdownGracefully]' passed (0.001 seconds).
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testRun_whenServiceExitsEarly]' started.
+2026-12-24T14:25:11+0000 debug Tests: sl-cancellationSignals=[] sl-gracefulShutdownSignals=[SIGALRM] sl-services=[Service1] [ServiceLifecycle] Starting service lifecycle
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Service finished unexpectedly. Cancelling group.
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Task cancellation timeout task started.
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service lifecycle ended
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testRun_whenServiceExitsEarly]' passed (0.001 seconds).
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testRun_whenServiceThrows_andIgnore]' started.
+2026-12-24T14:25:11+0000 debug Tests: sl-cancellationSignals=[] sl-gracefulShutdownSignals=[SIGALRM] sl-services=[Service1] [ServiceLifecycle] Starting service lifecycle
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-error=ExampleError() sl-service=Service1 [ServiceLifecycle] Service threw error.
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] All services finished.
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Task cancellation timeout task started.
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service lifecycle ended
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testRun_whenServiceThrows_andIgnore]' passed (0.001 seconds).
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testRun_whenServiceThrows_andShutdownGracefully_andOtherServiceThrows]' started.
+2026-12-24T14:25:11+0000 debug Tests: sl-cancellationSignals=[] sl-gracefulShutdownSignals=[] sl-services=[Service1, Service2, Service3] [ServiceLifecycle] Starting service lifecycle
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-error=ExampleError() sl-service=Service2 [ServiceLifecycle] Service threw error. Shutting down group.
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Service finished
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service already finished. Skipping shutdown
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-error=OtherError() sl-service=Service1 [ServiceLifecycle] Service threw error during graceful shutdown. Cancelling group.
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service lifecycle ended
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testRun_whenServiceThrows_andShutdownGracefully_andOtherServiceThrows]' passed (0.002 seconds).
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testRun_whenServiceThrows_andShutdownGracefully]' started.
+2026-12-24T14:25:11+0000 debug Tests: sl-cancellationSignals=[] sl-gracefulShutdownSignals=[] sl-services=[Service1, Service2, Service3] [ServiceLifecycle] Starting service lifecycle
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-error=ExampleError() sl-service=Service2 [ServiceLifecycle] Service threw error. Shutting down group.
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Service finished
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service already finished. Skipping shutdown
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Service finished
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service lifecycle ended
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testRun_whenServiceThrows_andShutdownGracefully]' passed (0.002 seconds).
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testRun_whenServiceThrows]' started.
+2026-12-24T14:25:11+0000 debug Tests: sl-cancellationSignals=[] sl-gracefulShutdownSignals=[SIGALRM] sl-services=[Service1, Service2] [ServiceLifecycle] Starting service lifecycle
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-error=ExampleError() sl-service=Service1 [ServiceLifecycle] Service threw error. Cancelling group.
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Task cancellation timeout task started.
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service lifecycle ended
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testRun_whenServiceThrows]' passed (0.001 seconds).
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testTriggerGracefulShutdown_serviceThrows_inOrder_gracefullyShutdownGroup]' started.
+2026-12-24T14:25:11+0000 debug Tests: sl-cancellationSignals=[] sl-gracefulShutdownSignals=[] sl-services=[Service1, Service2, Service3] [ServiceLifecycle] Starting service lifecycle
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Graceful shutdown caught. Cascading shutdown to services
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Service finished
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-error=ExampleError() sl-service=Service2 [ServiceLifecycle] The service that we were shutting down threw. Continuing with the next one.
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Service finished
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service lifecycle ended
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testTriggerGracefulShutdown_serviceThrows_inOrder_gracefullyShutdownGroup]' passed (0.001 seconds).
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testTriggerGracefulShutdown_serviceThrows_inOrder_ignore]' started.
+2026-12-24T14:25:11+0000 debug Tests: sl-cancellationSignals=[] sl-gracefulShutdownSignals=[] sl-services=[Service1, Service2, Service3] [ServiceLifecycle] Starting service lifecycle
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Graceful shutdown caught. Cascading shutdown to services
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Service finished
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-error=ExampleError() sl-service=Service2 [ServiceLifecycle] The service that we were shutting down threw. Continuing with the next one.
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Service finished
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service lifecycle ended
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testTriggerGracefulShutdown_serviceThrows_inOrder_ignore]' passed (0.001 seconds).
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testTriggerGracefulShutdown_serviceThrows_outOfOrder_gracefullyShutdownGroup]' started.
+2026-12-24T14:25:11+0000 debug Tests: sl-cancellationSignals=[] sl-gracefulShutdownSignals=[] sl-services=[Service1, Service2, Service3] [ServiceLifecycle] Starting service lifecycle
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Graceful shutdown caught. Cascading shutdown to services
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Service finished
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-error=ExampleError() sl-service=Service1 [ServiceLifecycle] Another service than the service that we were shutting down threw. Continuing with the next one.
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Service finished
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service already finished. Skipping shutdown
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service lifecycle ended
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testTriggerGracefulShutdown_serviceThrows_outOfOrder_gracefullyShutdownGroup]' passed (0.001 seconds).
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testTriggerGracefulShutdown_serviceThrows_outOfOrder_ignore]' started.
+2026-12-24T14:25:11+0000 debug Tests: sl-cancellationSignals=[] sl-gracefulShutdownSignals=[] sl-services=[Service1, Service2, Service3] [ServiceLifecycle] Starting service lifecycle
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Graceful shutdown caught. Cascading shutdown to services
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Service finished
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-error=ExampleError() sl-service=Service1 [ServiceLifecycle] Another service than the service that we were shutting down threw. Continuing with the next one.
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Service finished
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service already finished. Skipping shutdown
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service lifecycle ended
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testTriggerGracefulShutdown_serviceThrows_outOfOrder_ignore]' passed (0.123 seconds).
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testTriggerGracefulShutdown_whenNestedGroup]' started.
+2026-12-24T14:25:11+0000 debug Tests: sl-cancellationSignals=[] sl-gracefulShutdownSignals=[] sl-services=[ServiceLifecycle.ServiceGroup] [ServiceLifecycle] Starting service lifecycle
+2026-12-24T14:25:11+0000 debug Tests: sl-service=ServiceLifecycle.ServiceGroup [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-cancellationSignals=[] sl-gracefulShutdownSignals=[] sl-services=[Service1, Service2, Service3] [ServiceLifecycle] Starting service lifecycle
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Graceful shutdown caught. Cascading shutdown to services
+2026-12-24T14:25:11+0000 debug Tests: sl-service=ServiceLifecycle.ServiceGroup [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Graceful shutdown caught. Cascading shutdown to services
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Service finished
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Service finished unexpectedly during graceful shutdown. Cancelling all other services now
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Task cancellation timeout task started.
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service lifecycle ended
+2026-12-24T14:25:11+0000 debug Tests: sl-error=ServiceGroupError: errorCode: A service has finished unexpectedly., file: ServiceLifecycle/ServiceGroup+Run.swift, line: 185 , message: Service failed(Service1) sl-service=ServiceLifecycle.ServiceGroup [ServiceLifecycle] Service threw error during graceful shutdown. Cancelling group.
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service lifecycle ended
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testTriggerGracefulShutdown_whenNestedGroup]' passed (0.005 seconds).
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testTriggerGracefulShutdown]' started.
+2026-12-24T14:25:11+0000 debug Tests: sl-cancellationSignals=[] sl-gracefulShutdownSignals=[] sl-services=[Service1, Service2, Service3] [ServiceLifecycle] Starting service lifecycle
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Starting service
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Graceful shutdown caught. Cascading shutdown to services
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service3 [ServiceLifecycle] Service finished
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service2 [ServiceLifecycle] Triggering graceful shutdown for service
+2026-12-24T14:25:11+0000 debug Tests: sl-service=Service1 [ServiceLifecycle] Service finished unexpectedly during graceful shutdown. Cancelling all other services now
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Task cancellation timeout task started.
+2026-12-24T14:25:11+0000 debug Tests: [ServiceLifecycle] Service lifecycle ended
+Test Case '-[ServiceLifecycleTests.ServiceGroupTests testTriggerGracefulShutdown]' passed (0.003 seconds).
+Test Suite 'ServiceGroupTests' passed at 2026-12-24 14:25:11.618.
+	 Executed 32 tests, with 0 failures (0 unexpected) in 1.077 (1.084) seconds
+Test Suite 'ServiceLifecycleTests.xctest' passed at 2026-12-24 14:25:11.618.
+	 Executed 60 tests, with 0 failures (0 unexpected) in 3.041 (3.055) seconds
+Test Suite 'All tests' passed at 2026-12-24 14:25:11.618.
+	 Executed 60 tests, with 0 failures (0 unexpected) in 3.041 (3.057) seconds
+Test Suite 'All tests' started at 2026-12-24 14:25:12.084.
+Test Suite 'All tests' passed at 2026-12-24 14:25:12.087.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.003) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "UnixSignalsSequence Tests" started.
+◇ Suite "ServiceGroup Tests" started.
+◇ Suite "AsyncCancelOnGracefulShutdownSequence Tests" started.
+◇ Test "a group in a group is asked by the outer one and does not see a request made around it" started.
+◇ Test "services added before a shutdown is triggered are started and finish in reverse order" started.
+◇ Test "a trapped signal does not end the process after its sequence is gone" started.
+◇ Test "a shutdown reaches code that waits for a request of rule codes' async, and the other way round" started.
+◇ Test "a shutdown and a cancellation end the sequence while its base still waits" started.
+◇ Test "the error of a second run names the whole path of the caller's file" started.
+◇ Test case passing 1 argument isShutdown → true to "a shutdown and a cancellation end the sequence while its base still waits" started.
+◇ Test case passing 1 argument isShutdown → false to "a shutdown and a cancellation end the sequence while its base still waits" started.
+✔ Test "a shutdown and a cancellation end the sequence while its base still waits" with 2 test cases passed after 0.005 seconds.
+✔ Suite "AsyncCancelOnGracefulShutdownSequence Tests" passed after 0.005 seconds.
+✔ Test "a shutdown reaches code that waits for a request of rule codes' async, and the other way round" passed after 0.005 seconds.
+✔ Test "a group in a group is asked by the outer one and does not see a request made around it" passed after 0.005 seconds.
+✔ Test "a trapped signal does not end the process after its sequence is gone" passed after 0.006 seconds.
+◇ Test "signals of one number that come while nobody reads are not merged into one" started.
+✔ Test "the error of a second run names the whole path of the caller's file" passed after 0.007 seconds.
+✔ Test "signals of one number that come while nobody reads are not merged into one" passed after 0.002 seconds.
+◇ Test "each signal has the number of the platform and its own name" started.
+✔ Test "each signal has the number of the platform and its own name" passed after 0.001 seconds.
+✔ Suite "UnixSignalsSequence Tests" passed after 0.009 seconds.
+✔ Test "services added before a shutdown is triggered are started and finish in reverse order" passed after 0.018 seconds.
+✔ Suite "ServiceGroup Tests" passed after 0.018 seconds.
+✔ Test run with 8 tests in 3 suites passed after 0.019 seconds.
