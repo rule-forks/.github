@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/dduan-tomldecoder@e852c59938826dea0a2e8730e5d1a9f86be98f99, exit 0) =====
+lint --fix on rule-forks/dduan-tomldecoder@e852c59938826dea0a2e8730e5d1a9f86be98f99: exit 1, 10 files changed
+rule codes fork surface exit 0
+rule-forks/dduan-tomldecoder e852c59
+----- failed expectations -----
+----- error lines -----
