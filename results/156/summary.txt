@@ -1,0 +1,6 @@
+===== SUMMARY (pkg rule-forks/square-Valet@e5894325a177ac978eeca0946e4dbf464c8f9e05, exit 1) =====
+error: 'square-valet': product 'Valet' required by package 'square-valet' target 'AppTests' not found in package 'square-Valet'.
+rule-forks/square-Valet e589432
+----- failed expectations -----
+----- error lines -----
+error: 'square-valet': product 'Valet' required by package 'square-valet' target 'AppTests' not found in package 'square-Valet'.

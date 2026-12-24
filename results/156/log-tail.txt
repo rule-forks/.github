@@ -1,0 +1,5 @@
+rule-forks/square-Valet e589432
+$ swift package update
+Everything is already up-to-date
+$ env -u MACOS_READ_RULE_CODES -u MACOS_READ_RULE_WORKS swift test --enable-all-traits
+error: 'square-valet': product 'Valet' required by package 'square-valet' target 'AppTests' not found in package 'square-Valet'.
