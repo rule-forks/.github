@@ -1,0 +1,12 @@
+===== SUMMARY (pkg rule-forks/nicklockwood-LRUCache@23c30a6cef2d636af6e577ed792abe80339b518c, exit 0) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 189.044 (189.046) seconds
+	 Executed 23 tests, with 0 failures (0 unexpected) in 0.514 (0.518) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.017 (0.017) seconds
+	 Executed 36 tests, with 0 failures (0 unexpected) in 189.575 (189.581) seconds
+	 Executed 36 tests, with 0 failures (0 unexpected) in 189.575 (189.584) seconds
+rule-forks/nicklockwood-LRUCache 23c30a6
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+✔ Test run with 4 tests in 1 suite passed after 0.001 seconds.
+----- failed expectations -----
+----- error lines -----

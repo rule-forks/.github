@@ -1,0 +1,399 @@
+[Constructing description]
+[Pre-planning 1 / 2388]
+[Planning 1 / 2388]
+[Planning 1047 / 2388]
+[Planning 1753 / 2388]
+[Planning 2244 / 2388]
+[Planning deferred tasks]
+[Constructing 43 / 5659]
+[Constructing 2858 / 5659]
+[Starting]
+[12 / 1098]
+[160 / 1098] Ordinal
+[312 / 1098] Division
+[459 / 1098] Algebra
+[475 / 1098]
+[479 / 1114] Logic
+[484 / 1132] Either
+[488 / 1144] Carrier
+[490 / 1150] Always
+[492 / 1160] Algebra
+[493 / 1164]
+[496 / 1164] Pair
+[500 / 1164] Standard Library Extensions Span
+[512 / 1164] Pair
+[519 / 1164] Logic
+[526 / 1164] Error
+[540 / 1182] Empty
+[567 / 1182] Always
+[581 / 1182]
+[595 / 1182]
+[596 / 1182]
+[602 / 1182] Algebra
+[603 / 1182]
+[611 / 1182]
+[612 / 1182] Standard Library Extensions
+[617 / 1182] Single-product
+[621 / 1182] Logic
+[624 / 1182] Integer-product
+[626 / 1182] Logic
+[629 / 1182] Lock
+[630 / 1182] Lock
+[638 / 1182] Lock-product
+[641 / 1182] Error-product
+[645 / 1182] Effect
+[648 / 1182] Integer
+[652 / 1182] Contramap-product
+[656 / 1182] Checkpoint-product
+[660 / 1182] Checkpoint
+[665 / 1182] Always-product
+[667 / 1182] Always-product
+[670 / 1182]
+[672 / 1184] Standard Library Extensions
+[675 / 1184]
+[680 / 1184] Error
+[687 / 1192] Checkpoint
+[691 / 1192] Algebra
+[699 / 1192] Tagged
+[701 / 1192] Tagged-product
+[702 / 1192] Tagged-product
+[706 / 1192] Standard Library Extensions
+[713 / 1196] Polarity
+[720 / 1196] Polarity
+[725 / 1197]
+[730 / 1207] Optic
+[734 / 1211] Multiplication
+[747 / 1211] Ownership
+[756 / 1211] Multiplication
+[758 / 1211]
+[762 / 1214] Magnitude
+[764 / 1218] Property
+[766 / 1222] Predicate
+[775 / 1226] Property
+[787 / 1226] Property-product
+[790 / 1226] Multiplication
+[796 / 1226] Predicate
+[798 / 1227] Effect-product
+[803 / 1228] Ownership
+[808 / 1236] Hash
+[812 / 1236] Addition
+[827 / 1241] Subtraction
+[830 / 1241] Subtraction
+[841 / 1242] Magnitude-product
+[844 / 1243] Rational
+[848 / 1251] Cardinal
+[850 / 1251] Rational
+[852 / 1251] Rational
+[863 / 1251] Cardinal-product
+[867 / 1252]
+[869 / 1256] Search
+[871 / 1256] Search
+[879 / 1257] Repetition
+[880 / 1257]
+[881 / 1258]
+[884 / 1266] Difference
+[887 / 1266] Repetition
+[894 / 1266] Repetition-product
+[898 / 1266] Difference
+[904 / 1267]
+[906 / 1269] Async
+[911 / 1281] Ordinal
+[912 / 1281] Iterator
+[926 / 1281] Ordinal
+[928 / 1281] Ordinal
+[929 / 1281] Ordinal
+[935 / 1281] Index
+[941 / 1283]
+[945 / 1288] Scale
+[948 / 1296] Scale
+[962 / 1296] Sequence
+[963 / 1296] Sequence
+[971 / 1296] Scale
+[972 / 1296] Index
+[974 / 1296] Scale
+[978 / 1297] Difference
+[981 / 1298]
+[983 / 1303] Span
+[986 / 1307] Store
+[987 / 1307] Cursor
+[994 / 1311] Store
+[997 / 1311] Store
+[1004 / 1311] Store
+[1010 / 1311] Store
+[1016 / 1311]
+[1018 / 1313] Cursor
+[1021 / 1314]
+[1024 / 1323] Indexed
+[1025 / 1327] Cyclic
+[1026 / 1331] Async Continuation
+[1042 / 1331] Cyclic
+[1048 / 1331] Async Continuation
+[1050 / 1331] Async Continuation
+[1055 / 1331] Finite
+[1057 / 1331] Finite-product
+[1058 / 1331] Finite-product
+[1060 / 1331] Cyclic
+[1061 / 1331] Finite
+[1065 / 1331] Cyclic
+[1069 / 1335] Parity
+[1071 / 1338] Parity
+[1072 / 1338] Parity
+[1080 / 1346] Parity-product
+[1098 / 1346] Parity
+[1100 / 1346] Link-product
+[1101 / 1346] Link-product
+[1106 / 1347] Index
+[1109 / 1349]
+[1111 / 1353] Rounding
+[1113 / 1361] Collection
+[1114 / 1361] Rounding
+[1116 / 1361] Rounding
+[1127 / 1361] Rounding-product
+[1130 / 1361] Rounding
+[1132 / 1361] Collection
+[1134 / 1361] Collection
+[1139 / 1361] Collection-product
+[1142 / 1362]
+[1143 / 1363]
+[1148 / 1367] Indexed
+[1154 / 1371] Division
+[1163 / 1371] Division
+[1168 / 1371] Division
+[1174 / 1373]
+[1177 / 1373] Finite-product
+[1183 / 1381] Shear
+[1185 / 1381] Shear
+[1196 / 1381] Ratio
+[1198 / 1381] Shear-product
+[1200 / 1381] Link-product
+[1204 / 1383] Cyclic
+[1207 / 1391] Vector
+[1209 / 1391] Vector
+[1212 / 1391] Byte
+[1224 / 1391] Vector-product
+[1227 / 1392] Rounding-product
+[1230 / 1397] Division
+[1233 / 1397] Bit Vector
+[1234 / 1402] Memory
+[1235 / 1402] Bit Vector
+[1237 / 1402] Bit Vector
+[1249 / 1402] Memory-product
+[1251 / 1402] Storage
+[1253 / 1406] Division
+[1255 / 1406] Affine
+[1262 / 1406]
+[1265 / 1408] Memory Inline
+[1267 / 1412] Storage
+[1269 / 1416] Memory Inline
+[1271 / 1416] Storage
+[1284 / 1416] Memory Small
+[1287 / 1416] Bit Vector
+[1293 / 1418] Shear
+[1295 / 1418]
+[1300 / 1422] Memory Small
+[1302 / 1426] Storage
+[1307 / 1426] Memory Small
+[1320 / 1426]
+[1322 / 1427] Bit Vector
+[1325 / 1429]
+[1328 / 1436] Buffer Ring
+[1336 / 1440] Buffer Storage
+[1338 / 1440] Buffer Storage
+[1352 / 1440] Buffer Ring-product
+[1353 / 1440] Buffer Sharing
+[1355 / 1440] Buffer Linear
+[1356 / 1440] Buffer Ring
+[1358 / 1441] Buffer Sharing
+[1358 / 1441]
+[1360 / 1441] Buffer Linear
+[1363 / 1445] Buffer Sharing
+[1365 / 1445] Buffer Linear
+[1373 / 1446]
+[1374 / 1447]
+[1380 / 1455] Array
+[1384 / 1455] Queue
+[1398 / 1456]
+[1405 / 1460] Async Waiter
+[1412 / 1461] Async Waiter
+[1418 / 1465] Cache
+[1425 / 1466]
+[1425 / 1466] Cache
+[1427 / 1466] LRUCache
+[1431 / 1487]
+[1433 / 1487]
+[1434 / 1487]
+[1436 / 1487]
+[1439 / 1487]
+[1442 / 1487]
+[1443 / 1487]
+[1444 / 1487]
+[1445 / 1487]
+[1448 / 1487] LRUCache
+[1453 / 1487] LRUCache
+[1458 / 1487] LRUCache
+[1466 / 1489] LRUCacheTests-product
+[1467 / 1489] LRUCache Adapter Tests-product
+[1468 / 1493]
+[1471 / 1493] LRUCache Adapter Tests-product
+[1475 / 1493] LRUCache Adapter Tests-product
+[1476 / 1523]
+[1479 / 1529]
+[1480 / 1529]
+[1481 / 1529]
+[1484 / 1529]
+[1488 / 1529]
+[1491 / 1529]
+[1494 / 1529]
+[1495 / 1529]
+[1496 / 1529]
+[1498 / 1529]
+[1500 / 1529] LRUCache Adapter Tests-product
+[1503 / 1529]
+[1505 / 1529]
+[1507 / 1529]
+[1508 / 1529] LRUCache Adapter Tests-product
+[1510 / 1529]
+[1511 / 1529]
+[1513 / 1529]
+[1514 / 1529]
+[1518 / 1529] LRUCacheTests-product
+/Users/runner/work/_temp/w/src/nicklockwood-LRUCache/Tests/MetadataTests.swift:24:23: warning: 'init(contentsOf:)' was deprecated in macOS 15: Use `init(contentsOf:encoding:)` instead [#DeprecatedDeclaration]
+22 | 
+23 | private let projectVersion: String = {
+24 |     let string = try! String(contentsOf: projectURL)
+   |                       `- warning: 'init(contentsOf:)' was deprecated in macOS 15: Use `init(contentsOf:encoding:)` instead [#DeprecatedDeclaration]
+25 |     let start = string.range(of: "MARKETING_VERSION = ")!.upperBound
+26 |     let end = string.range(of: ";", range: start ..< string.endIndex)!
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[1519 / 1529] LRUCacheTests-product
+/Users/runner/work/_temp/w/src/nicklockwood-LRUCache/Tests/MetadataTests.swift:24:23: warning: 'init(contentsOf:)' was deprecated in macOS 15: Use `init(contentsOf:encoding:)` instead [#DeprecatedDeclaration]
+22 | 
+23 | private let projectVersion: String = {
+24 |     let string = try! String(contentsOf: projectURL)
+   |                       `- warning: 'init(contentsOf:)' was deprecated in macOS 15: Use `init(contentsOf:encoding:)` instead [#DeprecatedDeclaration]
+25 |     let start = string.range(of: "MARKETING_VERSION = ")!.upperBound
+26 |     let end = string.range(of: ";", range: start ..< string.endIndex)!
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[1523 / 1529] LRUCacheTests-product
+[1525 / 1529] LRUCacheTests-product
+Build complete! (75.48 sec)
+Test Suite 'All tests' started at 2026-12-24 10:17:51.392.
+Test Suite 'LRUCacheTests.xctest' started at 2026-12-24 10:17:51.395.
+Test Suite 'LRUCacheTests' started at 2026-12-24 10:17:51.395.
+Test Case '-[LRUCacheTests.LRUCacheTests testAdjustCostLimit]' started.
+Test Case '-[LRUCacheTests.LRUCacheTests testAdjustCostLimit]' passed (0.004 seconds).
+Test Case '-[LRUCacheTests.LRUCacheTests testAdjustCountLimit]' started.
+Test Case '-[LRUCacheTests.LRUCacheTests testAdjustCountLimit]' passed (0.000 seconds).
+Test Case '-[LRUCacheTests.LRUCacheTests testCacheWithZeroLimits]' started.
+Test Case '-[LRUCacheTests.LRUCacheTests testCacheWithZeroLimits]' passed (0.000 seconds).
+Test Case '-[LRUCacheTests.LRUCacheTests testConcurrentAccess]' started.
+Test Case '-[LRUCacheTests.LRUCacheTests testConcurrentAccess]' passed (0.106 seconds).
+Test Case '-[LRUCacheTests.LRUCacheTests testCostLimit]' started.
+Test Case '-[LRUCacheTests.LRUCacheTests testCostLimit]' passed (0.001 seconds).
+Test Case '-[LRUCacheTests.LRUCacheTests testCostLimitWithZeroCost]' started.
+Test Case '-[LRUCacheTests.LRUCacheTests testCostLimitWithZeroCost]' passed (0.000 seconds).
+Test Case '-[LRUCacheTests.LRUCacheTests testCountLimit]' started.
+Test Case '-[LRUCacheTests.LRUCacheTests testCountLimit]' passed (0.000 seconds).
+Test Case '-[LRUCacheTests.LRUCacheTests testEmptyCacheOperations]' started.
+Test Case '-[LRUCacheTests.LRUCacheTests testEmptyCacheOperations]' passed (0.000 seconds).
+Test Case '-[LRUCacheTests.LRUCacheTests testHasValue]' started.
+Test Case '-[LRUCacheTests.LRUCacheTests testHasValue]' passed (0.000 seconds).
+Test Case '-[LRUCacheTests.LRUCacheTests testLRUOrderConsistency]' started.
+Test Case '-[LRUCacheTests.LRUCacheTests testLRUOrderConsistency]' passed (0.000 seconds).
+Test Case '-[LRUCacheTests.LRUCacheTests testNegativeCostHandling]' started.
+Test Case '-[LRUCacheTests.LRUCacheTests testNegativeCostHandling]' passed (0.000 seconds).
+Test Case '-[LRUCacheTests.LRUCacheTests testNilValueHandling]' started.
+Test Case '-[LRUCacheTests.LRUCacheTests testNilValueHandling]' passed (0.000 seconds).
+Test Case '-[LRUCacheTests.LRUCacheTests testNoStackOverflowForlargeCache]' started.
+Test Case '-[LRUCacheTests.LRUCacheTests testNoStackOverflowForlargeCache]' passed (0.398 seconds).
+Test Case '-[LRUCacheTests.LRUCacheTests testObjectValueTypes]' started.
+Test Case '-[LRUCacheTests.LRUCacheTests testObjectValueTypes]' passed (0.000 seconds).
+Test Case '-[LRUCacheTests.LRUCacheTests testOrderedKeys]' started.
+Test Case '-[LRUCacheTests.LRUCacheTests testOrderedKeys]' passed (0.001 seconds).
+Test Case '-[LRUCacheTests.LRUCacheTests testOrderedValues]' started.
+Test Case '-[LRUCacheTests.LRUCacheTests testOrderedValues]' passed (0.000 seconds).
+Test Case '-[LRUCacheTests.LRUCacheTests testPropertyGetters]' started.
+Test Case '-[LRUCacheTests.LRUCacheTests testPropertyGetters]' passed (0.000 seconds).
+Test Case '-[LRUCacheTests.LRUCacheTests testRemoveAll]' started.
+Test Case '-[LRUCacheTests.LRUCacheTests testRemoveAll]' passed (0.000 seconds).
+Test Case '-[LRUCacheTests.LRUCacheTests testRemoveValue]' started.
+Test Case '-[LRUCacheTests.LRUCacheTests testRemoveValue]' passed (0.000 seconds).
+Test Case '-[LRUCacheTests.LRUCacheTests testReplaceValue]' started.
+Test Case '-[LRUCacheTests.LRUCacheTests testReplaceValue]' passed (0.000 seconds).
+Test Case '-[LRUCacheTests.LRUCacheTests testSendableConformanceWhenValueIsSendable]' started.
+Test Case '-[LRUCacheTests.LRUCacheTests testSendableConformanceWhenValueIsSendable]' passed (0.000 seconds).
+Test Case '-[LRUCacheTests.LRUCacheTests testStringKeyAndValueTypes]' started.
+Test Case '-[LRUCacheTests.LRUCacheTests testStringKeyAndValueTypes]' passed (0.000 seconds).
+Test Case '-[LRUCacheTests.LRUCacheTests testValuesProperty]' started.
+Test Case '-[LRUCacheTests.LRUCacheTests testValuesProperty]' passed (0.000 seconds).
+Test Suite 'LRUCacheTests' passed at 2026-12-24 10:17:51.913.
+	 Executed 23 tests, with 0 failures (0 unexpected) in 0.514 (0.518) seconds
+Test Suite 'LRUPerformanceTests' started at 2026-12-24 10:17:51.913.
+Test Case '-[LRUCacheTests.LRUPerformanceTests testConcurrentAccess]' started.
+/Users/runner/work/_temp/w/src/nicklockwood-LRUCache/Tests/LRUPerformanceTests.swift:114: Test Case '-[LRUCacheTests.LRUPerformanceTests testConcurrentAccess]' measured [Time, seconds] average: 0.094, relative standard deviation: 3.261%, values: [0.099676, 0.089152, 0.094530, 0.091403, 0.095951, 0.089651, 0.095776, 0.094324, 0.092508, 0.095710], performanceMetricID:com.apple.XCTPerformanceMetric_WallClockTime, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.100, maxStandardDeviation: 0.100
+Test Case '-[LRUCacheTests.LRUPerformanceTests testConcurrentAccess]' passed (1.930 seconds).
+Test Case '-[LRUCacheTests.LRUPerformanceTests testInsertionPerformance]' started.
+/Users/runner/work/_temp/w/src/nicklockwood-LRUCache/Tests/LRUPerformanceTests.swift:40: Test Case '-[LRUCacheTests.LRUPerformanceTests testInsertionPerformance]' measured [Time, seconds] average: 0.039, relative standard deviation: 11.985%, values: [0.051823, 0.037866, 0.035221, 0.034880, 0.037298, 0.037778, 0.037326, 0.038261, 0.036363, 0.041233], performanceMetricID:com.apple.XCTPerformanceMetric_WallClockTime, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.100, maxStandardDeviation: 0.100
+Test Case '-[LRUCacheTests.LRUPerformanceTests testInsertionPerformance]' passed (0.780 seconds).
+Test Case '-[LRUCacheTests.LRUPerformanceTests testKeysPerformance]' started.
+/Users/runner/work/_temp/w/src/nicklockwood-LRUCache/Tests/LRUPerformanceTests.swift:91: Test Case '-[LRUCacheTests.LRUPerformanceTests testKeysPerformance]' measured [Time, seconds] average: 0.006, relative standard deviation: 38.359%, values: [0.011142, 0.011080, 0.007018, 0.004696, 0.004898, 0.005013, 0.004967, 0.005034, 0.005054, 0.004888], performanceMetricID:com.apple.XCTPerformanceMetric_WallClockTime, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.100, maxStandardDeviation: 0.100
+Test Case '-[LRUCacheTests.LRUPerformanceTests testKeysPerformance]' passed (0.457 seconds).
+Test Case '-[LRUCacheTests.LRUPerformanceTests testLookupPerformance]' started.
+/Users/runner/work/_temp/w/src/nicklockwood-LRUCache/Tests/LRUPerformanceTests.swift:59: Test Case '-[LRUCacheTests.LRUPerformanceTests testLookupPerformance]' measured [Time, seconds] average: 0.034, relative standard deviation: 16.402%, values: [0.050469, 0.030313, 0.030971, 0.032807, 0.032319, 0.033236, 0.033571, 0.035154, 0.031409, 0.031340], performanceMetricID:com.apple.XCTPerformanceMetric_WallClockTime, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.100, maxStandardDeviation: 0.100
+Test Case '-[LRUCacheTests.LRUPerformanceTests testLookupPerformance]' passed (0.786 seconds).
+Test Case '-[LRUCacheTests.LRUPerformanceTests testOrderedKeysPerformance]' started.
+/Users/runner/work/_temp/w/src/nicklockwood-LRUCache/Tests/LRUPerformanceTests.swift:146: Test Case '-[LRUCacheTests.LRUPerformanceTests testOrderedKeysPerformance]' measured [Clock Monotonic Time, s] average: 45.945, relative standard deviation: 0.000%, values: [45.945351], performanceMetricID:com.apple.dt.XCTMetric_Clock.time.monotonic, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+Test Case '-[LRUCacheTests.LRUPerformanceTests testOrderedKeysPerformance]' passed (87.063 seconds).
+Test Case '-[LRUCacheTests.LRUPerformanceTests testOrderedValuesPerformance]' started.
+/Users/runner/work/_temp/w/src/nicklockwood-LRUCache/Tests/LRUPerformanceTests.swift:160: Test Case '-[LRUCacheTests.LRUPerformanceTests testOrderedValuesPerformance]' measured [Clock Monotonic Time, s] average: 42.900, relative standard deviation: 0.000%, values: [42.899771], performanceMetricID:com.apple.dt.XCTMetric_Clock.time.monotonic, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+Test Case '-[LRUCacheTests.LRUPerformanceTests testOrderedValuesPerformance]' passed (94.221 seconds).
+Test Case '-[LRUCacheTests.LRUPerformanceTests testOverflowInsertionPerformance]' started.
+/Users/runner/work/_temp/w/src/nicklockwood-LRUCache/Tests/LRUPerformanceTests.swift:82: Test Case '-[LRUCacheTests.LRUPerformanceTests testOverflowInsertionPerformance]' measured [Time, seconds] average: 0.080, relative standard deviation: 13.579%, values: [0.111597, 0.075104, 0.076554, 0.080751, 0.080461, 0.080702, 0.076830, 0.071760, 0.072693, 0.075573], performanceMetricID:com.apple.XCTPerformanceMetric_WallClockTime, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.100, maxStandardDeviation: 0.100
+Test Case '-[LRUCacheTests.LRUPerformanceTests testOverflowInsertionPerformance]' passed (1.155 seconds).
+Test Case '-[LRUCacheTests.LRUPerformanceTests testReinsertionPerformance]' started.
+/Users/runner/work/_temp/w/src/nicklockwood-LRUCache/Tests/LRUPerformanceTests.swift:50: Test Case '-[LRUCacheTests.LRUPerformanceTests testReinsertionPerformance]' measured [Time, seconds] average: 0.045, relative standard deviation: 22.421%, values: [0.073984, 0.044947, 0.044051, 0.039128, 0.038804, 0.041599, 0.042253, 0.039940, 0.039792, 0.041171], performanceMetricID:com.apple.XCTPerformanceMetric_WallClockTime, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.100, maxStandardDeviation: 0.100
+Test Case '-[LRUCacheTests.LRUPerformanceTests testReinsertionPerformance]' passed (0.876 seconds).
+Test Case '-[LRUCacheTests.LRUPerformanceTests testRemovalPerformance]' started.
+/Users/runner/work/_temp/w/src/nicklockwood-LRUCache/Tests/LRUPerformanceTests.swift:70: Test Case '-[LRUCacheTests.LRUPerformanceTests testRemovalPerformance]' measured [Time, seconds] average: 0.045, relative standard deviation: 24.974%, values: [0.078744, 0.042479, 0.040485, 0.040851, 0.040201, 0.045135, 0.041352, 0.038798, 0.042874, 0.041277], performanceMetricID:com.apple.XCTPerformanceMetric_WallClockTime, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.100, maxStandardDeviation: 0.100
+Test Case '-[LRUCacheTests.LRUPerformanceTests testRemovalPerformance]' passed (1.277 seconds).
+Test Case '-[LRUCacheTests.LRUPerformanceTests testValuesPerformance]' started.
+/Users/runner/work/_temp/w/src/nicklockwood-LRUCache/Tests/LRUPerformanceTests.swift:102: Test Case '-[LRUCacheTests.LRUPerformanceTests testValuesPerformance]' measured [Time, seconds] average: 0.006, relative standard deviation: 40.504%, values: [0.011208, 0.011164, 0.007086, 0.005024, 0.004686, 0.004777, 0.004798, 0.004668, 0.004788, 0.004659], performanceMetricID:com.apple.XCTPerformanceMetric_WallClockTime, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.100, maxStandardDeviation: 0.100
+Test Case '-[LRUCacheTests.LRUPerformanceTests testValuesPerformance]' passed (0.499 seconds).
+Test Suite 'LRUPerformanceTests' passed at 2026-12-24 10:21:00.959.
+	 Executed 10 tests, with 0 failures (0 unexpected) in 189.044 (189.046) seconds
+Test Suite 'MetadataTests' started at 2026-12-24 10:21:00.959.
+Test Case '-[LRUCacheTests.MetadataTests testChangelogDatesAreAscending]' started.
+Test Case '-[LRUCacheTests.MetadataTests testChangelogDatesAreAscending]' passed (0.013 seconds).
+Test Case '-[LRUCacheTests.MetadataTests testLatestVersionInChangelog]' started.
+Test Case '-[LRUCacheTests.MetadataTests testLatestVersionInChangelog]' passed (0.003 seconds).
+Test Case '-[LRUCacheTests.MetadataTests testProjectVersionMatchesChangelog]' started.
+Test Case '-[LRUCacheTests.MetadataTests testProjectVersionMatchesChangelog]' passed (0.000 seconds).
+Test Suite 'MetadataTests' passed at 2026-12-24 10:21:00.976.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.017 (0.017) seconds
+Test Suite 'LRUCacheTests.xctest' passed at 2026-12-24 10:21:00.976.
+	 Executed 36 tests, with 0 failures (0 unexpected) in 189.575 (189.581) seconds
+Test Suite 'All tests' passed at 2026-12-24 10:21:00.976.
+	 Executed 36 tests, with 0 failures (0 unexpected) in 189.575 (189.584) seconds
+Test Suite 'All tests' started at 2026-12-24 10:21:01.329.
+Test Suite 'All tests' passed at 2026-12-24 10:21:01.331.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "LRUCache Adapter Tests" started.
+◇ Test "keys and values stay as they were taken" started.
+◇ Test "values need not be Sendable" started.
+◇ Test "a negative count limit is kept as given and holds nothing" started.
+◇ Test "removing a value of negative cost puts out nothing until the next change" started.
+✔ Test "keys and values stay as they were taken" passed after 0.001 seconds.
+✔ Test "removing a value of negative cost puts out nothing until the next change" passed after 0.001 seconds.
+✔ Test "values need not be Sendable" passed after 0.001 seconds.
+✔ Test "a negative count limit is kept as given and holds nothing" passed after 0.001 seconds.
+✔ Suite "LRUCache Adapter Tests" passed after 0.001 seconds.
+✔ Test run with 4 tests in 1 suite passed after 0.001 seconds.
