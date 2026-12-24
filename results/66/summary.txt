@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/pointfreeco-swift-case-paths@0f0939ed6b41ac1d71ea69ba11310f549bdf94bb, exit 0) =====
+lint --fix on rule-forks/pointfreeco-swift-case-paths@0f0939ed6b41ac1d71ea69ba11310f549bdf94bb: exit 0, 0 files changed
+rule codes fork surface exit 0
+rule-forks/pointfreeco-swift-case-paths 0f0939e
+----- failed expectations -----
+----- error lines -----
