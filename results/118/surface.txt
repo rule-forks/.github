@@ -1,0 +1,3 @@
+rule codes fork surface: rule-forks/cemolcay-musictheory@a55848cf5959 against https://github.com/cemolcay/MusicTheory 2.0.2: 434 upstream symbols, 0 missing, 0 different, 0 relationships missing, 0 added, 0 SPI
+rule codes fork surface: rule-forks/cemolcay-musictheory: 0 gaps not listed in the README, 0 listed without a gap, 0 README differences not checked
+rule codes fork surface: the gaps are in /Users/runner/work/_temp/w/out/surface.jsonl

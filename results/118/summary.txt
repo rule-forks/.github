@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/cemolcay-musictheory@a55848cf5959bdfd0dc2e8c9057b7e093e7f9e15, exit 0) =====
+lint --fix on rule-forks/cemolcay-musictheory@a55848cf5959bdfd0dc2e8c9057b7e093e7f9e15: exit 0, 0 files changed
+rule codes fork surface exit 0
+rule-forks/cemolcay-musictheory a55848c
+----- failed expectations -----
+----- error lines -----

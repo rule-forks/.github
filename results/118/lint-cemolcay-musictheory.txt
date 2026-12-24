@@ -1,0 +1,6 @@
+rule codes lint: https://github.com/cemolcay/MusicTheory 2.0.2 states no one list of default traits
+ratchet: no rule has more findings than at a14a97e
+rule codes lint: rule-forks/cemolcay-MusicTheory@a55848cf5959: measure: the fork's own code is 252 declarations in 954 lines that are not a typealias, a re-export or a one-call forwarder
+rule codes lint: rule-forks/cemolcay-MusicTheory@a55848cf5959, working tree: clean; Quality · source would pass (exit 0)
+target import edge: /var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/rule-source-repair-2fc12a7dfc4ae193871d16fa2cde08cb/cemolcay-musictheory: could not read the manifest of pitch, tempo (no sibling checkout, no .build/checkouts); imports of this package are not checked
+target import edge: /Users/runner/work/_temp/w/src/cemolcay-musictheory: could not read the manifest of pitch, tempo (no sibling checkout, no .build/checkouts); imports of this package are not checked
