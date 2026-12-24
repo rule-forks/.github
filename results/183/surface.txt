@@ -1,0 +1,8 @@
+rule codes fork surface: rule-forks/jpsim-Yams@a871eac56d3a against https://github.com/jpsim/Yams 6.4.1: 1066 upstream symbols, 591 missing, 0 different, 0 relationships missing, 0 added, 0 SPI
+README line 45: the README lists missing `CYaml.*`, and the tool finds no such gap
+README line 46: not checked: - Text that YAML 1.2.2 allows and libyaml refuses is read here: a tab after an indicator, a mapping entry without a key, a colon at the start of a word between brackets, a key and its colon on two lines between brackets. libyaml reads YAML 1.1, and rule.codes' yaml reads YAML 1.2.2.
+README line 47: not checked: - The characters U+0085, U+2028 and U+2029, written as themselves, are text here. libyaml ends a line at them.
+README line 48: not checked: - Between brackets, `?a` is a text here and a key in libyaml, and a lone `-` is refused here. A directive that follows a document without `...` is refused here, and so is a block scalar without text whose blank lines are deeper than the comment after it.
+README line 49: not checked: - In a file with more than one fault, or an unusual one, the message can name another fault or another place than libyaml's. No test of Yams reaches this difference or the ones above.
+rule codes fork surface: rule-forks/jpsim-Yams: 591 gaps not listed in the README, 1 listed without a gap, 4 README differences not checked
+rule codes fork surface: the gaps are in /Users/runner/work/_temp/w/out/surface.jsonl

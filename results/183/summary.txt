@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/jpsim-Yams@a871eac56d3a822c97afacbf8a9b55d2bfbcd214, exit 1) =====
+lint --fix on rule-forks/jpsim-Yams@a871eac56d3a822c97afacbf8a9b55d2bfbcd214: exit 0, 0 files changed
+rule codes fork surface exit 1
+rule-forks/jpsim-Yams a871eac
+----- failed expectations -----
+----- error lines -----
