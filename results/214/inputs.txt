@@ -1,0 +1,25 @@
+arguments: --enable-all-traits
+60b08e1c0f463b2b25aede3ecdfae3e13c859faf
+
+Apple Swift version 6.4.4 (swiftlang-6.4.4.3.6 clang-2100.5.3.3)
+Target: arm64-apple-macosx27.0.0
+
+ProductName:		macOS
+ProductVersion:		27.0.1
+BuildVersion:		26A434
+
+{
+  "originHash" : "ad3850f9a3582ea1482fecd8e8163acf113e0e1e45c5c2288ad76406d8a74f5b",
+  "pins" : [
+    {
+      "identity" : "sqlite-handle",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/rule-codes/sqlite-handle",
+      "state" : {
+        "branch" : "main",
+        "revision" : "92a9c276d705af8d036c4981194ac8f866970780"
+      }
+    }
+  ],
+  "version" : 3
+}

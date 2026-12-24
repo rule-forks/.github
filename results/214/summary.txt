@@ -1,0 +1,33 @@
+===== SUMMARY (pkg rule-forks/groue-GRDB.swift@60b08e1c0f463b2b25aede3ecdfae3e13c859faf, exit 0) =====
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.004 (0.006) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.040 (0.042) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.046 (0.048) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.074 (0.076) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.121 (0.123) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.124 (0.126) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 2.267 (2.270) seconds
+	 Executed 10 tests, with 1 test skipped and 0 failures (0 unexpected) in 0.050 (0.052) seconds
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.013 (0.016) seconds
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.014 (0.015) seconds
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.044 (0.046) seconds
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.104 (0.108) seconds
+	 Executed 11 tests, with 0 failures (0 unexpected) in 8.959 (8.966) seconds
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.031 (0.034) seconds
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.037 (0.040) seconds
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.060 (0.062) seconds
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.065 (0.068) seconds
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.100 (0.103) seconds
+	 Executed 13 tests, with 0 failures (0 unexpected) in 0.892 (0.896) seconds
+	 Executed 13 tests, with 0 failures (0 unexpected) in 1.156 (1.159) seconds
+	 Executed 14 tests, with 0 failures (0 unexpected) in 0.005 (0.007) seconds
+	 Executed 14 tests, with 0 failures (0 unexpected) in 0.039 (0.041) seconds
+	 Executed 14 tests, with 0 failures (0 unexpected) in 0.079 (0.081) seconds
+	 Executed 14 tests, with 0 failures (0 unexpected) in 0.142 (0.145) seconds
+	 Executed 15 tests, with 0 failures (0 unexpected) in 0.092 (0.094) seconds
+	 Executed 15 tests, with 0 failures (0 unexpected) in 0.098 (0.101) seconds
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.058 (0.061) seconds
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.121 (0.125) seconds
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.131 (0.135) seconds
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.171 (0.175) seconds
+----- failed expectations -----
+----- error lines -----
