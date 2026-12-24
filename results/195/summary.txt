@@ -1,0 +1,11 @@
+===== SUMMARY (pkg rule-forks/swhitty-flyingfox@977e5dcb682d0a5ebb963a6ff6ed0a3636c8998f, exit 0) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.003) seconds
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.004) seconds
+rule-forks/swhitty-flyingfox 977e5dc
+✔ Test run with 274 tests in 22 suites passed after 1.418 seconds.
+✔ Test run with 4 tests in 3 suites passed after 0.042 seconds.
+✔ Test run with 437 tests in 39 suites passed after 1.441 seconds.
+----- failed expectations -----
+----- error lines -----
+[Fox] error: delta
