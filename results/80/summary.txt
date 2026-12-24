@@ -1,0 +1,10 @@
+===== SUMMARY (pkg rule-forks/pointfreeco-combine-schedulers@054c411772d05c275a294be7158b7e34c2daeeb4, exit 0) =====
+	 Executed 14 tests, with 0 failures (0 unexpected) in 1.631 (1.634) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+	 Executed 24 tests, with 0 failures (0 unexpected) in 4.665 (4.671) seconds
+	 Executed 24 tests, with 0 failures (0 unexpected) in 4.665 (4.673) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.789 (0.790) seconds
+rule-forks/pointfreeco-combine-schedulers 054c411
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+----- failed expectations -----
+----- error lines -----

@@ -1,0 +1,399 @@
+[2295 / 2925] Shear
+[2297 / 2925] Buffer Slots
+[2305 / 2929] ISO 9899 String-product
+[2315 / 2929] Buffer Slots
+[2317 / 2929] Buffer Storage
+[2325 / 2929] Buffer Linear
+[2328 / 2929] Buffer Slots
+[2329 / 2929] Buffer Ring-product
+[2331 / 2929] Buffer Sharing
+[2333 / 2930] Shear
+[2338 / 2935] Vector
+[2342 / 2939] Stack
+[2352 / 2939] Heap
+[2360 / 2942] Stack Atomic
+[2364 / 2950] Hash Table
+[2364 / 2950] Memory
+[2367 / 2954] Fixed
+[2381 / 2954] Heap Bucket
+[2388 / 2954] Hash Table
+[2391 / 2954] Hash Table-product
+[2393 / 2954] Fixed-product
+[2401 / 2955] Memory Inline
+[2404 / 2955] Memory Inline
+[2408 / 2956]
+[2414 / 2960] Heap Bucket
+[2416 / 2964] Heap Bucket
+[2419 / 2964] Heap Bucket
+[2433 / 2964] Time
+[2435 / 2965]
+[2437 / 2966]
+[2441 / 2971] Queue
+[2442 / 2975] Hash Table Indexed
+[2444 / 2980] Queue
+[2446 / 2980] Queue
+[2451 / 2980] Queue
+[2453 / 2980] Executor
+[2468 / 2980] Hash Table Indexed-product
+[2470 / 2980] Set
+[2471 / 2980] Set
+[2473 / 2981] Clock
+[2476 / 2985] Array
+[2477 / 2985] Executor
+[2484 / 2985] Array
+[2488 / 2986] Heap
+[2490 / 2986] Stack
+[2494 / 2986] Heap Bucket
+[2496 / 2986]
+[2499 / 2990] Set
+[2500 / 2990] Set
+[2501 / 2990] Array
+[2511 / 2991] Set
+[2511 / 2991] Set Ordered
+[2515 / 2995] Set Ordered
+[2521 / 2995] Set Ordered
+[2524 / 2996] Set Ordered
+[2524 / 2996] Graph
+[2528 / 3000] Graph
+[2529 / 3000] Graph
+[2535 / 3001] Graph
+[2541 / 3005] Machine
+[2548 / 3006]
+[2548 / 3006] Machine
+[2550 / 3006] Parser
+[2554 / 3012] Parser
+[2558 / 3012] Parser
+[2559 / 3012] Parser
+[2563 / 3013]
+[2565 / 3013] Parser
+[2569 / 3017] Binary
+[2576 / 3018]
+[2579 / 3023] Path
+[2580 / 3027] Coder
+[2594 / 3027] Path-product
+[2595 / 3027] Path-product
+[2596 / 3027] Path-product
+[2599 / 3027] Binary
+[2601 / 3028] Binary
+[2604 / 3032] Binary Parser
+[2605 / 3032] Coder
+[2608 / 3032] Binary Parser
+[2613 / 3033] Binary-product
+[2617 / 3039] Coder
+[2619 / 3039] Binary Parser
+[2621 / 3039] Binary Parser
+[2622 / 3039] Binary Parser
+[2624 / 3039] ASCII
+[2630 / 3040]
+[2632 / 3042] ISO 9945
+[2633 / 3046] Terminal
+[2634 / 3050] Loader
+[2635 / 3050] Terminal
+[2639 / 3057] Terminal
+[2646 / 3057] Loader
+[2652 / 3057] Loader
+[2656 / 3057] ISO 9945
+[2659 / 3057] ISO 9945
+[2665 / 3057] ISO 9945
+[2666 / 3057] ISO 9945-product
+[2667 / 3057] ISO 9945-product
+[2669 / 3058] POSIX
+[2671 / 3065] ISO 9945 Loader
+[2673 / 3073] POSIX
+[2676 / 3082] ISO 9945 Kernel Terminal
+[2677 / 3082] POSIX
+[2690 / 3082] ISO 9945 Kernel Signal
+[2692 / 3090] IETF RFC 791
+[2694 / 3094] ISO 9945 Kernel Thread
+[2703 / 3098] ISO 9945 Kernel System
+[2706 / 3098] ISO 9945 Kernel System
+[2736 / 3098] POSIX Kernel Descriptor
+[2740 / 3098] POSIX
+[2741 / 3098] POSIX
+[2743 / 3098] ISO 9945 Loader-product
+[2746 / 3098] ISO 9945 Kernel Thread
+[2748 / 3098] POSIX Loader
+[2751 / 3098] ISO 9945 Kernel Thread
+[2752 / 3098] POSIX Kernel Thread
+[2755 / 3098] ISO 9945 Kernel Terminal
+[2755 / 3098] POSIX Kernel Thread
+[2757 / 3098] ISO 9945 Kernel Terminal
+[2758 / 3098] ISO 9945 Kernel System-product
+[2762 / 3098] ISO 9945 Kernel System
+[2762 / 3098] ISO 9945 Kernel Signal-product
+[2763 / 3098] POSIX Kernel Signal
+[2764 / 3098] POSIX Kernel Signal
+[2765 / 3098] IETF RFC 791
+[2768 / 3106] ISO 9945 Kernel Memory
+[2770 / 3115] ISO 9945 Kernel Identity
+[2773 / 3119] ISO 9945 Kernel Poll
+[2779 / 3119] ISO 9945 Kernel Environment
+[2780 / 3123] ISO 9945 Kernel File
+[2790 / 3131] ISO 9945 Kernel Environment
+[2791 / 3131] ISO 9945 Kernel Identity
+[2799 / 3135] ISO 9945 Kernel Environment
+[2806 / 3135] ISO 9945 Kernel Directory
+[2814 / 3139] ISO 9945 Kernel File
+[2828 / 3139] ISO 9945 Kernel Process
+[2829 / 3139] ISO 9945 Kernel Process
+[2837 / 3139] ISO 9945 Kernel Process
+[2839 / 3139] ISO 9945 Kernel Process-product
+[2842 / 3139] ISO 9945 Kernel Memory-product
+[2845 / 3139] ISO 9945 Kernel Memory
+[2846 / 3139] POSIX Kernel Identity
+[2849 / 3139] ISO 9945 Kernel Identity
+[2850 / 3139] ISO 9945 Kernel Identity
+[2851 / 3139] POSIX Kernel File
+[2853 / 3139] ISO 9945 Kernel File
+[2855 / 3139] ISO 9945 Kernel Environment
+[2856 / 3139] ISO 9945 Kernel Directory
+[2858 / 3139] ISO 9945 Kernel Environment
+[2859 / 3139] ISO 9945 Kernel Clock
+[2860 / 3139] IETF RFC 768
+[2864 / 3140] Binary Parser-product
+[2865 / 3142] POSIX Kernel Thread
+[2866 / 3145] POSIX Kernel Thread
+[2868 / 3153] POSIX Loader
+[2870 / 3159] POSIX Kernel Thread
+[2884 / 3159] POSIX Kernel Descriptor
+[2886 / 3159] POSIX Kernel Thread
+[2886 / 3163] POSIX Kernel Descriptor
+[2893 / 3167] POSIX Kernel Descriptor
+[2894 / 3167] POSIX Kernel Signal
+[2908 / 3167] Apple Darwin Kernel Event
+[2914 / 3167] POSIX Loader-product
+[2916 / 3167] POSIX Kernel Thread
+[2920 / 3167] POSIX Kernel Signal
+[2921 / 3167] POSIX Kernel Signal
+[2925 / 3167] POSIX Kernel Descriptor
+[2927 / 3167] POSIX Kernel Signal-product
+[2931 / 3167] Apple Darwin Kernel Event-product
+[2932 / 3167] Apple Darwin Kernel Event-product
+[2933 / 3168]
+[2935 / 3169]
+[2937 / 3173] POSIX Kernel Terminal
+[2940 / 3177] POSIX Kernel Terminal
+[2946 / 3177] POSIX Kernel Process
+[2953 / 3177] POSIX Kernel Process-product
+[2956 / 3177] POSIX Kernel Process
+[2958 / 3180] POSIX Kernel Memory
+[2959 / 3180] POSIX Kernel Identity
+[2960 / 3183] POSIX Kernel Poll
+[2961 / 3187] POSIX Kernel Memory
+[2963 / 3191] POSIX Kernel Poll
+[2979 / 3191] POSIX Kernel Identity
+[2984 / 3191] POSIX Kernel Poll-product
+[2988 / 3191] POSIX Kernel Poll
+[2990 / 3191] POSIX Kernel Identity
+[2993 / 3194] ISO 9945 Kernel Lock
+[2996 / 3196] IETF RFC 768
+[2999 / 3208] ISO 9945 Kernel Lock
+[3002 / 3212] POSIX Kernel Environment
+[3017 / 3212] ISO 9945 Kernel Lock
+[3028 / 3212] POSIX Kernel File-product
+[3030 / 3218] POSIX Kernel File-product
+[3034 / 3218] Apple Darwin Loader
+[3037 / 3218] POSIX Kernel File
+[3046 / 3218] ISO 9945 Kernel Lock-product
+[3048 / 3218] POSIX Kernel Lock
+[3050 / 3218] ISO 9945 Kernel Lock
+[3050 / 3218] POSIX Kernel Lock
+[3052 / 3218] Apple Darwin Loader-product
+[3054 / 3218] IETF RFC 768
+[3055 / 3219]
+[3057 / 3221] ISO 9945 Kernel Socket Address
+[3059 / 3225] POSIX Kernel Directory
+[3060 / 3229] POSIX Kernel Lock
+[3062 / 3229] POSIX Kernel Directory
+[3077 / 3233] POSIX Kernel Directory
+[3079 / 3233] POSIX Kernel Lock
+[3082 / 3233] POSIX Kernel Directory
+[3085 / 3233] ISO 9945 Kernel Socket Address
+[3090 / 3233] Apple Darwin Loader
+[3093 / 3233] ISO 9945
+[3094 / 3233] Terminal
+[3095 / 3234]
+[3099 / 3234] ISO 9945 Kernel Time
+[3101 / 3234] ISO 9945 Kernel System
+[3102 / 3236] ISO 9945 Kernel Socket
+[3106 / 3238] ISO 9945 Kernel Signal
+[3107 / 3238] ISO 9945 Kernel Socket
+[3109 / 3238] ISO 9945 Kernel Socket
+[3115 / 3238] ISO 9945 Kernel Memory
+[3119 / 3238] ISO 9945 Kernel Directory
+[3121 / 3238] Apple Darwin Kernel Event
+[3122 / 3238] POSIX Kernel Socket
+[3122 / 3238] ISO 9945 Kernel Socket
+[3124 / 3239]
+[3126 / 3240]
+[3128 / 3244] POSIX Kernel Socket
+[3129 / 3244] POSIX Kernel Socket
+[3130 / 3248] ISO 9945 Kernel Socket
+[3136 / 3248] POSIX Kernel Socket
+[3137 / 3248] POSIX Kernel Socket-product
+[3140 / 3248] POSIX Kernel Socket-product
+[3144 / 3248] Apple Darwin Kernel
+[3148 / 3248] Apple Darwin Kernel
+[3151 / 3248] POSIX Kernel Thread
+[3154 / 3248] ISO 9945 Kernel Lock
+[3159 / 3249] POSIX Loader
+[3163 / 3249] POSIX Kernel Directory
+[3165 / 3249] ISO 9945 Kernel Lock-product
+[3167 / 3249] Apple Darwin Kernel System
+[3170 / 3253] Apple Darwin Kernel System
+[3172 / 3253] Apple Darwin Kernel System
+[3179 / 3254] Darwin Kernel
+[3182 / 3258] Darwin Kernel
+[3183 / 3258] Apple Darwin Kernel
+[3194 / 3260] Apple Darwin Kernel
+[3196 / 3260] Darwin Kernel
+[3196 / 3260] Kernel Loader
+[3201 / 3269] Kernel Loader
+[3204 / 3269] Kernel Loader
+[3205 / 3269] Kernel
+[3212 / 3269] Kernel Loader
+[3221 / 3271]
+[3223 / 3271] Environment
+[3226 / 3275] Environment
+[3227 / 3275] Environment
+[3228 / 3275] Environment
+[3234 / 3276]
+[3236 / 3276] IssueReporting
+[3239 / 3298]
+[3243 / 3298]
+[3244 / 3302]
+[3247 / 3302]
+[3251 / 3302]
+[3252 / 3302]
+[3253 / 3302]
+[3254 / 3302]
+[3258 / 3302] IssueReporting
+[3259 / 3302] ConcurrencyExtras
+[3262 / 3302] IssueReporting
+[3272 / 3302] ConcurrencyExtras
+[3272 / 3302] IssueReporting
+[3275 / 3302] ConcurrencyExtras-product
+[3275 / 3302] IssueReporting
+[3277 / 3303]
+[3279 / 3303] ConcurrencyExtras
+[3279 / 3303] CombineSchedulers
+[3283 / 3349]
+[3285 / 3349]
+[3287 / 3349]
+[3291 / 3349]
+[3294 / 3349]
+[3296 / 3349]
+[3299 / 3349]
+[3302 / 3349]
+[3306 / 3349]
+[3307 / 3349]
+[3309 / 3349]
+[3312 / 3349]
+[3315 / 3349]
+[3318 / 3349]
+[3320 / 3349]
+[3325 / 3349] CombineSchedulers
+[3326 / 3349] CombineSchedulers
+/Users/runner/work/_temp/w/src/pointfreeco-combine-schedulers/Sources/CombineSchedulers/Scheduler.swift:54:46: warning: capture of non-Sendable type 'Self.SchedulerTimeType.Type' in an isolated closure [#SendableMetatypes]
+ 52 |                     }
+ 53 |                 )
+ 54 |                 continuation.onTermination = { _ in
+    |                                              `- warning: capture of non-Sendable type 'Self.SchedulerTimeType.Type' in an isolated closure [#SendableMetatypes]
+ 55 |                     cancellable.wrappedValue.cancel()
+ 56 |                 }
+
+[#SendableMetatypes]: <https://docs.swift.org/compiler/documentation/diagnostics/sendable-metatypes>
+[3333 / 3349] CombineSchedulers
+[3339 / 3350] CombineSchedulers-product
+[3339 / 3350] CombineSchedulersTests-product
+[3341 / 3359]
+[3343 / 3359]
+[3344 / 3359]
+[3348 / 3359] CombineSchedulersTests-product
+[3349 / 3359] CombineSchedulersTests-product
+[3355 / 3359] CombineSchedulersTests-product
+[3357 / 3359] CombineSchedulersTests-product
+Build complete! (152.49 sec)
+Test Suite 'All tests' started at 2026-12-24 11:41:48.822.
+Test Suite 'CombineSchedulersTests.xctest' started at 2026-12-24 11:41:48.825.
+Test Suite 'CombineSchedulerTests' started at 2026-12-24 11:41:48.825.
+Test Case '-[CombineSchedulersTests.CombineSchedulerTests testAdvance]' started.
+Test Case '-[CombineSchedulersTests.CombineSchedulerTests testAdvance]' passed (0.006 seconds).
+Test Case '-[CombineSchedulersTests.CombineSchedulerTests testAdvanceTo]' started.
+Test Case '-[CombineSchedulersTests.CombineSchedulerTests testAdvanceTo]' passed (0.000 seconds).
+Test Case '-[CombineSchedulersTests.CombineSchedulerTests testAdvanceToFarFuture]' started.
+Test Case '-[CombineSchedulersTests.CombineSchedulerTests testAdvanceToFarFuture]' passed (1.570 seconds).
+Test Case '-[CombineSchedulersTests.CombineSchedulerTests testAsyncRun]' started.
+Test Case '-[CombineSchedulersTests.CombineSchedulerTests testAsyncRun]' passed (0.030 seconds).
+Test Case '-[CombineSchedulersTests.CombineSchedulerTests testAsyncSleep]' started.
+Test Case '-[CombineSchedulersTests.CombineSchedulerTests testAsyncSleep]' passed (0.003 seconds).
+Test Case '-[CombineSchedulersTests.CombineSchedulerTests testAsyncTimer]' started.
+Test Case '-[CombineSchedulersTests.CombineSchedulerTests testAsyncTimer]' passed (0.015 seconds).
+Test Case '-[CombineSchedulersTests.CombineSchedulerTests testDelay0Advance]' started.
+Test Case '-[CombineSchedulersTests.CombineSchedulerTests testDelay0Advance]' passed (0.000 seconds).
+Test Case '-[CombineSchedulersTests.CombineSchedulerTests testDelay0Advance_Async]' started.
+Test Case '-[CombineSchedulersTests.CombineSchedulerTests testDelay0Advance_Async]' passed (0.005 seconds).
+Test Case '-[CombineSchedulersTests.CombineSchedulerTests testDispatchQueueDefaults]' started.
+Test Case '-[CombineSchedulersTests.CombineSchedulerTests testDispatchQueueDefaults]' passed (0.000 seconds).
+Test Case '-[CombineSchedulersTests.CombineSchedulerTests testNowIsAdvanced]' started.
+Test Case '-[CombineSchedulersTests.CombineSchedulerTests testNowIsAdvanced]' passed (0.000 seconds).
+Test Case '-[CombineSchedulersTests.CombineSchedulerTests testReceiveOnAdvance]' started.
+Test Case '-[CombineSchedulersTests.CombineSchedulerTests testReceiveOnAdvance]' passed (0.000 seconds).
+Test Case '-[CombineSchedulersTests.CombineSchedulerTests testRunScheduler]' started.
+Test Case '-[CombineSchedulersTests.CombineSchedulerTests testRunScheduler]' passed (0.000 seconds).
+Test Case '-[CombineSchedulersTests.CombineSchedulerTests testSubscribeOnAdvance]' started.
+Test Case '-[CombineSchedulersTests.CombineSchedulerTests testSubscribeOnAdvance]' passed (0.000 seconds).
+Test Case '-[CombineSchedulersTests.CombineSchedulerTests testTwoIntervalOrdering]' started.
+Test Case '-[CombineSchedulersTests.CombineSchedulerTests testTwoIntervalOrdering]' passed (0.000 seconds).
+Test Suite 'CombineSchedulerTests' passed at 2026-12-24 11:41:50.458.
+	 Executed 14 tests, with 0 failures (0 unexpected) in 1.631 (1.634) seconds
+Test Suite 'ImmediateSchedulerTests' started at 2026-12-24 11:41:50.458.
+Test Case '-[CombineSchedulersTests.ImmediateSchedulerTests testSchedulesImmediately]' started.
+Test Case '-[CombineSchedulersTests.ImmediateSchedulerTests testSchedulesImmediately]' passed (0.000 seconds).
+Test Suite 'ImmediateSchedulerTests' passed at 2026-12-24 11:41:50.459.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'TimerTests' started at 2026-12-24 11:41:50.459.
+Test Case '-[CombineSchedulersTests.TimerTests testInterleavingTimers]' started.
+Test Case '-[CombineSchedulersTests.TimerTests testInterleavingTimers]' passed (0.002 seconds).
+Test Case '-[CombineSchedulersTests.TimerTests testTimerCancellation]' started.
+Test Case '-[CombineSchedulersTests.TimerTests testTimerCancellation]' passed (0.000 seconds).
+Test Case '-[CombineSchedulersTests.TimerTests testTimerCompletion]' started.
+Test Case '-[CombineSchedulersTests.TimerTests testTimerCompletion]' passed (0.001 seconds).
+Test Case '-[CombineSchedulersTests.TimerTests testWithDispatchQueue]' started.
+Test Case '-[CombineSchedulersTests.TimerTests testWithDispatchQueue]' passed (0.378 seconds).
+Test Case '-[CombineSchedulersTests.TimerTests testWithRunLoop]' started.
+Test Case '-[CombineSchedulersTests.TimerTests testWithRunLoop]' passed (0.406 seconds).
+Test Case '-[CombineSchedulersTests.TimerTests testWithTestScheduler]' started.
+Test Case '-[CombineSchedulersTests.TimerTests testWithTestScheduler]' passed (0.001 seconds).
+Test Suite 'TimerTests' passed at 2026-12-24 11:41:51.249.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.789 (0.790) seconds
+Test Suite 'UISchedulerTests' started at 2026-12-24 11:41:51.249.
+Test Case '-[CombineSchedulersTests.UISchedulerTests testRunsOnMain]' started.
+Test Case '-[CombineSchedulersTests.UISchedulerTests testRunsOnMain]' passed (0.001 seconds).
+Test Case '-[CombineSchedulersTests.UISchedulerTests testVoidsThreadHop]' started.
+Test Case '-[CombineSchedulersTests.UISchedulerTests testVoidsThreadHop]' passed (0.001 seconds).
+Test Suite 'UISchedulerTests' passed at 2026-12-24 11:41:51.251.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+Test Suite 'UnimplementedSchedulerTests' started at 2026-12-24 11:41:51.251.
+Test Case '-[CombineSchedulersTests.UnimplementedSchedulerTests testFailure]' started.
+XCTExpectFailure: matcher accepted Assertion Failure at UnimplementedScheduler.swift:114: failed - RunLoop - An unimplemented scheduler was asked the current time.
+UnimplementedScheduler.swift:114: Expected failure in -[CombineSchedulersTests.UnimplementedSchedulerTests testFailure]: failed - RunLoop - An unimplemented scheduler was asked the current time.
+XCTExpectFailure: matcher accepted Assertion Failure at UnimplementedScheduler.swift:104: failed - RunLoop - An unimplemented scheduler was asked its minimum tolerance.
+UnimplementedScheduler.swift:104: Expected failure in -[CombineSchedulersTests.UnimplementedSchedulerTests testFailure]: failed - RunLoop - An unimplemented scheduler was asked its minimum tolerance.
+XCTExpectFailure: matcher accepted Assertion Failure at UnimplementedScheduler.swift:124: failed - RunLoop - An unimplemented scheduler scheduled an action to run immediately.
+UnimplementedScheduler.swift:124: Expected failure in -[CombineSchedulersTests.UnimplementedSchedulerTests testFailure]: failed - RunLoop - An unimplemented scheduler scheduled an action to run immediately.
+XCTExpectFailure: matcher accepted Assertion Failure at UnimplementedScheduler.swift:139: failed - RunLoop - An unimplemented scheduler scheduled an action to run later.
+UnimplementedScheduler.swift:139: Expected failure in -[CombineSchedulersTests.UnimplementedSchedulerTests testFailure]: failed - RunLoop - An unimplemented scheduler scheduled an action to run later.
+XCTExpectFailure: matcher accepted Assertion Failure at UnimplementedScheduler.swift:155: failed - RunLoop - An unimplemented scheduler scheduled an action to run on a timer.
+UnimplementedScheduler.swift:155: Expected failure in -[CombineSchedulersTests.UnimplementedSchedulerTests testFailure]: failed - RunLoop - An unimplemented scheduler scheduled an action to run on a timer.
+Test Case '-[CombineSchedulersTests.UnimplementedSchedulerTests testFailure]' passed (2.244 seconds).
+Test Suite 'UnimplementedSchedulerTests' passed at 2026-12-24 11:41:53.496.
+	 Executed 1 test, with 0 failures (0 unexpected) in 2.244 (2.244) seconds
+Test Suite 'CombineSchedulersTests.xctest' passed at 2026-12-24 11:41:53.496.
+	 Executed 24 tests, with 0 failures (0 unexpected) in 4.665 (4.671) seconds
+Test Suite 'All tests' passed at 2026-12-24 11:41:53.496.
+	 Executed 24 tests, with 0 failures (0 unexpected) in 4.665 (4.673) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
