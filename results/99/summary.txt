@@ -1,0 +1,9 @@
+===== SUMMARY (pkg rule-forks/apple-swift-numerics@0d6d0e82695a77e79c9c4c37275136b5fcca7140, exit 1) =====
+rule-forks/apple-swift-numerics 0d6d0e8
+----- failed expectations -----
+----- error lines -----
+    |        `- error: public import of 'Numeric' was not used in public declarations or inlinable code [#UnusedImportAccess]
+/Users/runner/work/_temp/w/src/apple-swift-numerics/Sources/RealModule/Float80+Real.swift:14:8: error: public import of 'Numeric' was not used in public declarations or inlinable code [#UnusedImportAccess]
+error: Build failed
+error: SwiftCompile normal arm64 /Users/runner/work/_temp/w/src/apple-swift-numerics/Sources/RealModule/Float80+Real.swift failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+error: fatalError

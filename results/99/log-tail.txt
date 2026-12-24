@@ -1,0 +1,353 @@
+rule-forks/apple-swift-numerics 0d6d0e8
+$ swift package update
+Fetching https://github.com/rule-codes/numeric
+[1/356] Fetching numeric
+Fetched https://github.com/rule-codes/numeric (0.47s)
+Fetching https://github.com/rule-codes/ordinal
+[1/268] Fetching ordinal
+Fetched https://github.com/rule-codes/ordinal (0.51s)
+Fetching https://github.com/rule-codes/index
+[1/56] Fetching index
+Fetched https://github.com/rule-codes/index (0.50s)
+Fetching https://github.com/rule-codes/finite
+[1/379] Fetching finite
+Fetched https://github.com/rule-codes/finite (0.47s)
+Fetching https://github.com/rule-codes/cardinal
+[1/477] Fetching cardinal
+Fetched https://github.com/rule-codes/cardinal (0.64s)
+Fetching https://github.com/rule-codes/complex
+[1/220] Fetching complex
+Fetched https://github.com/rule-codes/complex (0.60s)
+Fetching https://github.com/rule-codes/exponential
+[1/116] Fetching exponential
+Fetched https://github.com/rule-codes/exponential (0.44s)
+Fetching https://github.com/rule-codes/trigonometry
+[1/120] Fetching trigonometry
+Fetched https://github.com/rule-codes/trigonometry (0.69s)
+Fetching https://github.com/rule-codes/quantizer
+[1/80] Fetching quantizer
+Fetched https://github.com/rule-codes/quantizer (0.43s)
+Fetching https://github.com/rule-codes/rounding
+[1/93] Fetching rounding
+Fetched https://github.com/rule-codes/rounding (0.44s)
+Fetching https://github.com/rule-codes/addition
+[1/119] Fetching addition
+Fetched https://github.com/rule-codes/addition (0.49s)
+Fetching https://github.com/rule-codes/subtraction
+[1/118] Fetching subtraction
+Fetched https://github.com/rule-codes/subtraction (0.44s)
+Fetching https://github.com/rule-codes/multiplication
+[1/100] Fetching multiplication
+Fetched https://github.com/rule-codes/multiplication (0.41s)
+Fetching https://github.com/rule-codes/tagged
+[1/180] Fetching tagged
+Fetched https://github.com/rule-codes/tagged (0.43s)
+Fetching https://github.com/rule-codes/pair
+[1/91] Fetching pair
+Fetched https://github.com/rule-codes/pair (0.39s)
+Fetching https://github.com/rule-codes/magnitude
+[1/149] Fetching magnitude
+Fetched https://github.com/rule-codes/magnitude (0.41s)
+Fetching https://github.com/rule-codes/carrier
+[1/226] Fetching carrier
+Fetched https://github.com/rule-codes/carrier (0.42s)
+Fetching https://github.com/rule-codes/difference
+[1/182] Fetching difference
+Fetched https://github.com/rule-codes/difference (0.42s)
+Fetching https://github.com/rule-codes/property
+[1/270] Fetching property
+Fetched https://github.com/rule-codes/property (0.42s)
+Fetching https://github.com/rule-codes/iterator
+[1/237] Fetching iterator
+Fetched https://github.com/rule-codes/iterator (0.44s)
+Fetching https://github.com/rule-codes/algebra
+[1/932] Fetching algebra
+Fetched https://github.com/rule-codes/algebra (0.53s)
+Fetching https://github.com/rule-codes/polarity
+[1/71] Fetching polarity
+Fetched https://github.com/rule-codes/polarity (0.41s)
+Fetching https://github.com/rule-codes/tolerance
+[1/75] Fetching tolerance
+Fetched https://github.com/rule-codes/tolerance (0.43s)
+Fetching https://github.com/rule-codes/angle
+[1/156] Fetching angle
+Fetched https://github.com/rule-codes/angle (0.47s)
+Fetching https://github.com/rule-codes/order
+[1/140] Fetching order
+Fetched https://github.com/rule-codes/order (0.47s)
+Fetching https://github.com/rule-codes/parity
+[1/99] Fetching parity
+Fetched https://github.com/rule-codes/parity (0.41s)
+Fetching https://github.com/rule-codes/ownership
+[1/287] Fetching ownership
+Fetched https://github.com/rule-codes/ownership (0.46s)
+Fetching https://github.com/rule-codes/empty
+[1/71] Fetching empty
+Fetched https://github.com/rule-codes/empty (0.40s)
+Fetching https://github.com/rule-codes/single
+[1/63] Fetching single
+Fetched https://github.com/rule-codes/single (0.40s)
+Fetching https://github.com/rule-codes/repetition
+[1/78] Fetching repetition
+Fetched https://github.com/rule-codes/repetition (0.37s)
+Fetching https://github.com/rule-codes/predicate
+[1/121] Fetching predicate
+Fetched https://github.com/rule-codes/predicate (0.81s)
+Fetching https://github.com/rule-codes/search
+[1/107] Fetching search
+Fetched https://github.com/rule-codes/search (0.42s)
+Fetching https://github.com/rule-codes/either
+[1/106] Fetching either
+Fetched https://github.com/rule-codes/either (0.45s)
+Fetching https://github.com/rule-codes/rational
+[1/158] Fetching rational
+Fetched https://github.com/rule-codes/rational (0.50s)
+Fetching https://github.com/rule-codes/scale
+[1/128] Fetching scale
+Fetched https://github.com/rule-codes/scale (0.43s)
+Fetching https://github.com/rule-codes/quantity
+[1/86] Fetching quantity
+Fetched https://github.com/rule-codes/quantity (0.42s)
+Fetching https://github.com/rule-codes/optic
+[1/650] Fetching optic
+Fetched https://github.com/rule-codes/optic (0.60s)
+Fetching https://github.com/rule-codes/standard-library-extensions
+[1/728] Fetching standard-library-extensions
+Fetched https://github.com/rule-codes/standard-library-extensions (0.48s)
+Fetching https://github.com/rule-codes/logic
+[1/113] Fetching logic
+Fetched https://github.com/rule-codes/logic (0.49s)
+Fetching https://github.com/rule-codes/contramap
+[1/56] Fetching contramap
+Fetched https://github.com/rule-codes/contramap (0.43s)
+Fetching https://github.com/rule-codes/always
+[1/67] Fetching always
+Fetched https://github.com/rule-codes/always (0.42s)
+Fetching https://github.com/rule-codes/integer
+[1/223] Fetching integer
+Fetched https://github.com/rule-codes/integer (0.43s)
+Fetching https://github.com/swiftlang/swift-syntax.git
+[1/82848] Fetching swift-syntax
+Fetched https://github.com/swiftlang/swift-syntax.git (4.37s)
+Computing version for https://github.com/swiftlang/swift-syntax.git
+Computed https://github.com/swiftlang/swift-syntax.git at 604.0.0 (7.67s)
+Creating working copy for https://github.com/rule-codes/repetition
+Working copy of https://github.com/rule-codes/repetition resolved at main (c68ddbc)
+Creating working copy for https://github.com/rule-codes/angle
+Working copy of https://github.com/rule-codes/angle resolved at main (c03cd60)
+Creating working copy for https://github.com/rule-codes/multiplication
+Working copy of https://github.com/rule-codes/multiplication resolved at main (f50e499)
+Creating working copy for https://github.com/rule-codes/tolerance
+Working copy of https://github.com/rule-codes/tolerance resolved at main (e00a2fe)
+Creating working copy for https://github.com/rule-codes/ordinal
+Working copy of https://github.com/rule-codes/ordinal resolved at main (27b2d67)
+Creating working copy for https://github.com/rule-codes/addition
+Working copy of https://github.com/rule-codes/addition resolved at main (a69ba08)
+Creating working copy for https://github.com/rule-codes/carrier
+Working copy of https://github.com/rule-codes/carrier resolved at main (2f3ae34)
+Creating working copy for https://github.com/rule-codes/complex
+Working copy of https://github.com/rule-codes/complex resolved at main (856d241)
+Creating working copy for https://github.com/rule-codes/rounding
+Working copy of https://github.com/rule-codes/rounding resolved at main (0119867)
+Creating working copy for https://github.com/rule-codes/predicate
+Working copy of https://github.com/rule-codes/predicate resolved at main (9d30b9e)
+Creating working copy for https://github.com/rule-codes/always
+Working copy of https://github.com/rule-codes/always resolved at main (ae30251)
+Creating working copy for https://github.com/rule-codes/search
+Working copy of https://github.com/rule-codes/search resolved at main (996cf6b)
+Creating working copy for https://github.com/rule-codes/trigonometry
+Working copy of https://github.com/rule-codes/trigonometry resolved at main (d353008)
+Creating working copy for https://github.com/rule-codes/polarity
+Working copy of https://github.com/rule-codes/polarity resolved at main (b3c976c)
+Creating working copy for https://github.com/rule-codes/tagged
+Working copy of https://github.com/rule-codes/tagged resolved at main (95e1cf6)
+Creating working copy for https://github.com/rule-codes/difference
+Working copy of https://github.com/rule-codes/difference resolved at main (f3936aa)
+Creating working copy for https://github.com/rule-codes/order
+Working copy of https://github.com/rule-codes/order resolved at main (beb3e0a)
+Creating working copy for https://github.com/rule-codes/logic
+Working copy of https://github.com/rule-codes/logic resolved at main (192730c)
+Creating working copy for https://github.com/rule-codes/standard-library-extensions
+Working copy of https://github.com/rule-codes/standard-library-extensions resolved at main (8fc28bc)
+Creating working copy for https://github.com/rule-codes/cardinal
+Working copy of https://github.com/rule-codes/cardinal resolved at main (b3ce48c)
+Creating working copy for https://github.com/rule-codes/either
+Working copy of https://github.com/rule-codes/either resolved at main (0818555)
+Creating working copy for https://github.com/rule-codes/numeric
+Working copy of https://github.com/rule-codes/numeric resolved at main (fc8825f)
+Creating working copy for https://github.com/rule-codes/ownership
+Working copy of https://github.com/rule-codes/ownership resolved at main (220be1a)
+Creating working copy for https://github.com/rule-codes/parity
+Working copy of https://github.com/rule-codes/parity resolved at main (320471f)
+Creating working copy for https://github.com/rule-codes/empty
+Working copy of https://github.com/rule-codes/empty resolved at main (7a5204d)
+Creating working copy for https://github.com/rule-codes/magnitude
+Working copy of https://github.com/rule-codes/magnitude resolved at main (8b50419)
+Creating working copy for https://github.com/rule-codes/finite
+Working copy of https://github.com/rule-codes/finite resolved at main (099b9f2)
+Creating working copy for https://github.com/rule-codes/single
+Working copy of https://github.com/rule-codes/single resolved at main (f28c217)
+Creating working copy for https://github.com/rule-codes/subtraction
+Working copy of https://github.com/rule-codes/subtraction resolved at main (52e12ad)
+Creating working copy for https://github.com/rule-codes/pair
+Working copy of https://github.com/rule-codes/pair resolved at main (15a7e0a)
+Creating working copy for https://github.com/rule-codes/quantizer
+Working copy of https://github.com/rule-codes/quantizer resolved at main (b90dc07)
+Creating working copy for https://github.com/rule-codes/property
+Working copy of https://github.com/rule-codes/property resolved at main (71581c3)
+Creating working copy for https://github.com/rule-codes/exponential
+Working copy of https://github.com/rule-codes/exponential resolved at main (06c60b6)
+Creating working copy for https://github.com/rule-codes/index
+Working copy of https://github.com/rule-codes/index resolved at main (1de8fac)
+Creating working copy for https://github.com/rule-codes/optic
+Working copy of https://github.com/rule-codes/optic resolved at main (56b594d)
+Creating working copy for https://github.com/rule-codes/rational
+Working copy of https://github.com/rule-codes/rational resolved at main (6cdc244)
+Creating working copy for https://github.com/rule-codes/scale
+Working copy of https://github.com/rule-codes/scale resolved at main (effe905)
+Creating working copy for https://github.com/swiftlang/swift-syntax.git
+Working copy of https://github.com/swiftlang/swift-syntax.git resolved at 604.0.0
+Creating working copy for https://github.com/rule-codes/quantity
+Working copy of https://github.com/rule-codes/quantity resolved at main (77d4feb)
+Creating working copy for https://github.com/rule-codes/algebra
+Working copy of https://github.com/rule-codes/algebra resolved at main (f4a0aa5)
+Creating working copy for https://github.com/rule-codes/iterator
+Working copy of https://github.com/rule-codes/iterator resolved at main (44e199e)
+Creating working copy for https://github.com/rule-codes/integer
+Working copy of https://github.com/rule-codes/integer resolved at main (e63afe9)
+Creating working copy for https://github.com/rule-codes/contramap
+Working copy of https://github.com/rule-codes/contramap resolved at main (0296407)
+$ env -u MACOS_READ_RULE_CODES -u MACOS_READ_RULE_WORKS swift test --enable-all-traits
+Building for debugging...
+[Computing dependencies]
+[Provisioning 2 / 99]
+[Constructing description]
+[Pre-planning 1 / 1734]
+[Planning 1 / 1734]
+[Planning 533 / 1734]
+[Planning 749 / 1734]
+[Planning 1052 / 1734]
+[Planning 1364 / 1734]
+[Planning deferred tasks]
+[Constructing 600 / 3991]
+[Starting]
+[10 / 756]
+[124 / 756] Predicate
+[254 / 756] Empty
+[332 / 756]
+[336 / 770] Standard Library Extensions Span
+[340 / 784] Logic
+[347 / 803] Always
+[351 / 813] Algebra
+[355 / 817] Exponential Shims
+[360 / 817] Single
+[376 / 817] Single
+[390 / 817] Pair
+[406 / 817] Logic
+[428 / 817] Either
+[447 / 817] Carrier
+[459 / 817] Trigonometry-product
+[462 / 817] Tolerance
+[468 / 817] Single-product
+[472 / 817] Logic-product
+[476 / 817] Integer-product
+[478 / 817] Logic
+[479 / 817] Exponential-product
+[481 / 817] Exponential Shims
+[485 / 817] Empty
+[489 / 817] Carrier
+[493 / 817] Always-product
+[498 / 817] Carrier
+[508 / 817] Carrier
+[515 / 820]
+[518 / 827] Optic
+[521 / 827] Polarity
+[534 / 827] Optic-product
+[537 / 845]
+[540 / 845]
+[542 / 846] Pair
+[547 / 850]
+[556 / 850] Predicate-product
+[563 / 855] Predicate
+[569 / 855] Multiplication
+[582 / 860] Addition
+[584 / 860] Addition
+[586 / 860] Addition
+[596 / 865] Subtraction
+[601 / 865] Subtraction
+[608 / 865] Tagged
+[615 / 866] Predicate-product
+[616 / 867]
+[618 / 871] Quantity
+[621 / 875] Tagged
+[630 / 875] Quantity-product
+[634 / 875] Ownership
+[641 / 877] Tagged
+[644 / 885] Quantity
+[648 / 885] Property
+[665 / 885] Magnitude-product
+[666 / 886] Ownership
+[670 / 887]
+[673 / 891] Rational
+[681 / 895] Rational
+[683 / 895] Cardinal
+[684 / 895] Cardinal
+[690 / 895] Cardinal
+[692 / 896]
+[693 / 897]
+[696 / 901] Search
+[698 / 905] Search
+[709 / 905] Repetition
+[714 / 905] Repetition-product
+[719 / 907] Subtraction
+[723 / 907] Search
+[727 / 915] Iterator
+[729 / 915] Difference
+[743 / 915] Iterator
+[744 / 916]
+[752 / 920] Ordinal
+[762 / 922] Index
+[766 / 929] Scale
+[775 / 929] Scale
+[786 / 930] Index
+[787 / 931] Finite
+[791 / 939] Angle
+[797 / 939] Finite
+[800 / 939] Finite-product
+[808 / 939] Angle-product
+[812 / 941] Angle
+[815 / 945] Angle
+[825 / 949] Parity
+[834 / 949] Order-product
+[835 / 950] Finite
+[839 / 951] Rounding
+[843 / 955] Rounding
+[845 / 959] Rounding
+[853 / 959] Rounding-product
+[855 / 959] Complex
+[862 / 960]
+[865 / 964] Quantizer
+[867 / 964] Quantizer
+[875 / 965] Complex
+[878 / 970]
+[881 / 970] Numeric
+[882 / 970] Numeric
+[889 / 971]
+[892 / 978]
+[895 / 978] RealModule
+[905 / 979]
+error: SwiftCompile normal arm64 /Users/runner/work/_temp/w/src/apple-swift-numerics/Sources/RealModule/Float80+Real.swift failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+    builtin-SwiftPerFileCompile Float80+Real.swift
+/Users/runner/work/_temp/w/src/apple-swift-numerics/Sources/RealModule/Float80+Real.swift:14:8: error: public import of 'Numeric' was not used in public declarations or inlinable code [#UnusedImportAccess]
+ 12 | // ===----------------------------------------------------------------------===//
+ 13 | 
+ 14 | public import Numeric
+    |        `- error: public import of 'Numeric' was not used in public declarations or inlinable code [#UnusedImportAccess]
+ 15 | 
+ 16 | #if (arch(i386) || arch(x86_64)) && !os(Windows) && !os(Android)
+
+[#UnusedImportAccess]: <https://docs.swift.org/compiler/documentation/diagnostics/unused-import-access>
+Failed frontend command:
+/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -c /Users/runner/work/_temp/w/src/apple-swift-numerics/Sources/RealModule/AlgebraicField.swift /Users/runner/work/_temp/w/src/apple-swift-numerics/Sources/RealModule/ApproximateEquality.swift /Users/runner/work/_temp/w/src/apple-swift-numerics/Sources/RealModule/Augmented.swift /Users/runner/work/_temp/w/src/apple-swift-numerics/Sources/RealModule/Double+Real.swift -primary-file /Users/runner/work/_temp/w/src/apple-swift-numerics/Sources/RealModule/ElementaryFunctions.swift -primary-file /Users/runner/work/_temp/w/src/apple-swift-numerics/Sources/RealModule/Float+Real.swift -primary-file /Users/runner/work/_temp/w/src/apple-swift-numerics/Sources/RealModule/Float16+Real.swift -primary-file /Users/runner/work/_temp/w/src/apple-swift-numerics/Sources/RealModule/Float80+Real.swift /Users/runner/work/_temp/w/src/apple-swift-numerics/Sources/RealModule/Real.swift /Users/runner/work/_temp/w/src/apple-swift-numerics/Sources/RealModule/RealFunctions.swift /Users/runner/work/_temp/w/src/apple-swift-numerics/Sources/RealModule/Relaxed.swift -supplementary-output-file-map /Users/runner/work/_temp/w/src/apple-swift-numerics/.build/out/Intermediates.noindex/apple-swift-numerics.build/Debug/RealModule-t.build/Objects-normal/arm64/supplementaryOutputs-57 -target arm64-apple-macos27.0 -disable-cross-import-overlay-search -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libSwiftMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#SwiftMacros -disable-implicit-swift-modules -Xcc -fno-implicit-modules -Xcc -fno-implicit-module-maps -explicit-swift-module-map-file /Users/runner/work/_temp/w/src/apple-swift-numerics/.build/out/Intermediates.noindex/apple-swift-numerics.build/Debug/RealModule-t.build/Objects-normal/arm64/RealModule-dependencies-1.json -Xllvm -aarch64-use-tbi -enable-objc-interop -stack-check -sdk /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -I /Users/runner/work/_temp/w/src/apple-swift-numerics/.build/out/Products/Debug -Isystem /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /Users/runner/work/_temp/w/src/apple-swift-numerics/.build/out/Products/Debug/PackageFrameworks -F /Users/runner/work/_temp/w/src/apple-swift-numerics/.build/out/Products/Debug -F /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -module-cache-path /Users/runner/work/_temp/w/src/apple-swift-numerics/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -color-diagnostics -Xcc -fcolor-diagnostics -enable-testing -g -debug-info-format\=dwarf -dwarf-version\=5 -warnings-as-errors -warnings-as-errors -swift-version 6 -Onone -D SWIFT_PACKAGE -D DEBUG -D SWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -D Xcode -serialize-debugging-options -enable-upcoming-feature ExistentialAny -enable-upcoming-feature InternalImportsByDefault -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-upcoming-feature InferIsolatedConformances -enable-experimental-feature Lifetimes -enable-experimental-feature DebugDescriptionMacro -strict-memory-safety -empty-abi-descriptor -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/w/src/apple-swift-numerics/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -working-directory -Xcc /Users/runner/work/_temp/w/src -enable-anonymous-context-mangled-names -file-compilation-dir /Users/runner/work/_temp/w/src -Xcc -fmodule-map-file\=/Users/runner/work/_temp/w/src/apple-swift-numerics/.build/out/Intermediates.noindex/GeneratedModuleMaps/Exponential\ Shims.modulemap -Xcc -fmodule-map-file\=/Users/runner/work/_temp/w/src/apple-swift-numerics/.build/out/Intermediates.noindex/GeneratedModuleMaps/Trigonometry\ Shims.modulemap -Xcc -fmodule-map-file\=/Users/runner/work/_temp/w/src/apple-swift-numerics/.build/out/Intermediates.noindex/GeneratedModuleMaps/Numeric\ Shims.modulemap -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/w/src/apple-swift-numerics/.build/out/SDKStatCaches.noindex/macosx27.3-26C57-a0facfad118c1a7a18f0aad9463f6549008fdbce4333eae4a4cf0161b16a1204.sdkstatcache -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -Xcc -I/Users/runner/work/_temp/w/src/apple-swift-numerics/.build/checkouts/exponential/Sources/Exponential\ Shims/include -Xcc -I/Users/runner/work/_temp/w/src/apple-swift-numerics/.build/checkouts/trigonometry/Sources/Trigonometry\ Shims/include -Xcc -I/Users/runner/work/_temp/w/src/apple-swift-numerics/.build/checkouts/numeric/Sources/Numeric\ Shims/include -Xcc -I/Users/runner/work/_temp/w/src/apple-swift-numerics/.build/out/Products/Debug/include -Xcc -I/Users/runner/work/_temp/w/src/apple-swift-numerics/.build/out/Intermediates.noindex/apple-swift-numerics.build/Debug/RealModule-t.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/w/src/apple-swift-numerics/.build/out/Intermediates.noindex/apple-swift-numerics.build/Debug/RealModule-t.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/w/src/apple-swift-numerics/.build/out/Intermediates.noindex/apple-swift-numerics.build/Debug/RealModule-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -no-auto-bridging-header-chaining -module-name RealModule -package-name apple_swift_numerics -const-gather-protocols-file /Users/runner/work/_temp/w/src/apple-swift-numerics/.build/out/Intermediates.noindex/apple-swift-numerics.build/Debug/RealModule-t.build/Objects-normal/arm64/RealModule_const_extract_protocols.json -disable-clang-spi -clang-target arm64-apple-macos27.3 -target-sdk-version 27.3 -target-sdk-name macosx27.3 -in-process-plugin-server-path /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -parse-as-library -o /Users/runner/work/_temp/w/src/apple-swift-numerics/.build/out/Intermediates.noindex/apple-swift-numerics.build/Debug/RealModule-t.build/Objects-normal/arm64/ElementaryFunctions.o -o /Users/runner/work/_temp/w/src/apple-swift-numerics/.build/out/Intermediates.noindex/apple-swift-numerics.build/Debug/RealModule-t.build/Objects-normal/arm64/Float+Real.o -o /Users/runner/work/_temp/w/src/apple-swift-numerics/.build/out/Intermediates.noindex/apple-swift-numerics.build/Debug/RealModule-t.build/Objects-normal/arm64/Float16+Real.o -o /Users/runner/work/_temp/w/src/apple-swift-numerics/.build/out/Intermediates.noindex/apple-swift-numerics.build/Debug/RealModule-t.build/Objects-normal/arm64/Float80+Real.o -debug-module-path /Users/runner/work/_temp/w/src/apple-swift-numerics/.build/out/Intermediates.noindex/apple-swift-numerics.build/Debug/RealModule-t.build/Objects-normal/arm64/RealModule.swiftmodule -index-unit-output-path /apple-swift-numerics.build/Debug/RealModule-t.build/Objects-normal/arm64/ElementaryFunctions.o -index-unit-output-path /apple-swift-numerics.build/Debug/RealModule-t.build/Objects-normal/arm64/Float+Real.o -index-unit-output-path /apple-swift-numerics.build/Debug/RealModule-t.build/Objects-normal/arm64/Float16+Real.o -index-unit-output-path /apple-swift-numerics.build/Debug/RealModule-t.build/Objects-normal/arm64/Float80+Real.o -index-store-path /Users/runner/work/_temp/w/src/apple-swift-numerics/.build/out -index-system-modules
+error: Build failed
+error: fatalError

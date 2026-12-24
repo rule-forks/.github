@@ -1,0 +1,1 @@
+apple-swift-numerics/Sources/RealModule/Float80+Real.swift:14:8: error: public import of 'Numeric' was not used in public declarations or inlinable code [#UnusedImportAccess]
