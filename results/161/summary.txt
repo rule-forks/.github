@@ -1,0 +1,8 @@
+===== SUMMARY (fork-surface rule-forks/apple-swift-protobuf@9c75888b9adf23bc229ebffa8d73f44a14f7e686, exit 2) =====
+lint --fix on rule-forks/apple-swift-protobuf@9c75888b9adf23bc229ebffa8d73f44a14f7e686: exit 1, 63 files changed
+rule codes fork surface exit 2
+rule codes fork surface: /Users/runner/work/_temp/w/src/apple-swift-protobuf: not compared: the compiler wrote no symbol graphs of the upstream (/Users/runner/work/_temp/w/surface/rule-forks-apple-swift-protobuf/upstream/Sources/protobuf/abseil/absl/base/internal/atomic_hook.h:18:10: fatal error: 'atomic' file not found); see /Users/runner/work/_temp/w/surface/rule-forks-apple-swift-protobuf/logs/upstream.log
+rule-forks/apple-swift-protobuf 9c75888b
+----- failed expectations -----
+----- error lines -----
+rule codes fork surface: /Users/runner/work/_temp/w/src/apple-swift-protobuf: not compared: the compiler wrote no symbol graphs of the upstream (/Users/runner/work/_temp/w/surface/rule-forks-apple-swift-protobuf/upstream/Sources/protobuf/abseil/absl/base/internal/atomic_hook.h:18:10: fatal error: 'a
