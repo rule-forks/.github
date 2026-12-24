@@ -1,0 +1,4 @@
+rule codes fork surface: rule-forks/swift-server-swift-service-lifecycle@fac8b3f9307d against https://github.com/swift-server/swift-service-lifecycle 2.9.1: 113 upstream symbols, 9 missing, 5 different, 0 relationships missing, 0 added, 0 SPI
+README line 63: the README lists missing `ConcurrencyHelpers.*`, and the tool finds no such gap
+rule codes fork surface: rule-forks/swift-server-swift-service-lifecycle: 14 gaps not listed in the README, 1 listed without a gap, 0 README differences not checked
+rule codes fork surface: the gaps are in /Users/runner/work/_temp/w/out/surface.jsonl
