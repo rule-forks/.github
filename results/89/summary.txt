@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/apple-swift-metrics@79afefb2eb6d4916bc9e33f79175607b986b6e5f, exit 0) =====
+lint --fix on rule-forks/apple-swift-metrics@79afefb2eb6d4916bc9e33f79175607b986b6e5f: exit 1, 4 files changed
+rule codes fork surface exit 0
+rule-forks/apple-swift-metrics 79afefb
+----- failed expectations -----
+----- error lines -----

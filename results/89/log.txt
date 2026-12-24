@@ -1,0 +1,6 @@
+rule-forks/apple-swift-metrics 79afefb
+lint --fix on rule-forks/apple-swift-metrics@79afefb2eb6d4916bc9e33f79175607b986b6e5f: exit 1, 4 files changed
+rule codes fork surface: rule-forks/apple-swift-metrics@79afefb2eb6d against https://github.com/apple/swift-metrics 2.13.1: 292 upstream symbols, 0 missing, 0 different, 0 relationships missing, 0 added, 0 SPI
+rule codes fork surface: rule-forks/apple-swift-metrics: 0 gaps not listed in the README, 0 listed without a gap, 0 README differences not checked
+rule codes fork surface: the gaps are in /Users/runner/work/_temp/w/out/surface.jsonl
+rule codes fork surface exit 0
