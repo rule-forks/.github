@@ -1,0 +1,7 @@
+===== SUMMARY (pkg rule-forks/pointfreeco-swift-snapshot-testing@d65ee2e4347b6214bee7204cd3ec7d2d6376f462 --triple arm64-apple-ios27.0-simulator -Xswiftc -continue-building-after-errors, exit 1) =====
+rule-forks/pointfreeco-swift-snapshot-testing d65ee2e
+----- failed expectations -----
+----- error lines -----
+error: Process '/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/libexec/swift/pm/swiftpm-testing-helper --test-bundle-path /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/SnapshotTes
+swiftpm_testing_helper/Entrypoint.swift:34: Fatal error: Failed to open test bundle at path /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/InlineSnapshotTestingTests.xctest/Contents/MacOS/InlineSnapshotTestingTests: dlopen(/Users/runner/wo
+swiftpm_testing_helper/Entrypoint.swift:34: Fatal error: Failed to open test bundle at path /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/SnapshotTestingTests.xctest/Contents/MacOS/SnapshotTestingTests: dlopen(/Users/runner/work/_temp/w/s
