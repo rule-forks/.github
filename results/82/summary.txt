@@ -1,0 +1,7 @@
+===== SUMMARY (pkg rule-forks/groue-grdb.swift@2ac11b11b76eeff31b05ea4fbca930d541d80489 --build-system native -v --filter DatabaseQueueTests, exit 0) =====
+	 Executed 20 tests, with 0 failures (0 unexpected) in 0.254 (0.259) seconds
+	 Executed 20 tests, with 0 failures (0 unexpected) in 0.254 (0.262) seconds
+	 Executed 20 tests, wiwarning: '--build-system native' has been deprecated and will be removed in a future release; please report an issue at https://github.com/swiftlang/swift-package-manager/issues if you are unable to adopt the default build system.
+rule-forks/groue-grdb.swift 2ac11b11
+----- failed expectations -----
+----- error lines -----

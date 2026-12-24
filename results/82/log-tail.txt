@@ -1,0 +1,399 @@
+ 295 | extension Row {
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/Tests/GRDBTests/ValueObservation/ValueObservationRowTests.swift:57:13: warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+ 55 |         let request = SQLRequest<Row>(sql: "SELECT * FROM t ORDER BY id DESC")
+ 56 |         
+ 57 |         try assertValueObservation(
+    |             `- warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+ 58 |             ValueObservation.trackingConstantRegion(request.fetchOne),
+ 59 |             records: [
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/GRDB/Core/Row.swift:293:1: note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 291 | // copied rows.
+ 292 | @available(*, unavailable)
+ 293 | extension Row: Sendable { }
+     | `- note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 294 | 
+ 295 | extension Row {
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/Tests/GRDBTests/ValueObservation/ValueObservationRowTests.swift:58:13: warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+ 56 |         
+ 57 |         try assertValueObservation(
+ 58 |             ValueObservation.trackingConstantRegion(request.fetchOne),
+    |             `- warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+ 59 |             records: [
+ 60 |                 nil,
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/GRDB/Core/Row.swift:293:1: note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 291 | // copied rows.
+ 292 | @available(*, unavailable)
+ 293 | extension Row: Sendable { }
+     | `- note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 294 | 
+ 295 | extension Row {
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/Tests/GRDBTests/ValueObservation/ValueObservationRowTests.swift:58:13: warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+ 56 |         
+ 57 |         try assertValueObservation(
+ 58 |             ValueObservation.trackingConstantRegion(request.fetchOne),
+    |             `- warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+ 59 |             records: [
+ 60 |                 nil,
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/GRDB/Core/Row.swift:293:1: note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 291 | // copied rows.
+ 292 | @available(*, unavailable)
+ 293 | extension Row: Sendable { }
+     | `- note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 294 | 
+ 295 | extension Row {
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/Tests/GRDBTests/ValueObservation/ValueObservationRowTests.swift:58:30: warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+ 56 |         
+ 57 |         try assertValueObservation(
+ 58 |             ValueObservation.trackingConstantRegion(request.fetchOne),
+    |                              `- warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+ 59 |             records: [
+ 60 |                 nil,
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/GRDB/Core/Row.swift:293:1: note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 291 | // copied rows.
+ 292 | @available(*, unavailable)
+ 293 | extension Row: Sendable { }
+     | `- note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 294 | 
+ 295 | extension Row {
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/Tests/GRDBTests/ValueObservation/ValueObservationRowTests.swift:82:13: warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+ 80 |         })
+ 81 |         
+ 82 |         try assertValueObservation(
+    |             `- warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+ 83 |             ValueObservation.trackingConstantRegion(request.fetchOne).removeDuplicates(),
+ 84 |             records: [
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/GRDB/Core/Row.swift:293:1: note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 291 | // copied rows.
+ 292 | @available(*, unavailable)
+ 293 | extension Row: Sendable { }
+     | `- note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 294 | 
+ 295 | extension Row {
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/Tests/GRDBTests/ValueObservation/ValueObservationRowTests.swift:83:13: warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+ 81 |         
+ 82 |         try assertValueObservation(
+ 83 |             ValueObservation.trackingConstantRegion(request.fetchOne).removeDuplicates(),
+    |             `- warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+ 84 |             records: [
+ 85 |                 nil,
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/GRDB/Core/Row.swift:293:1: note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 291 | // copied rows.
+ 292 | @available(*, unavailable)
+ 293 | extension Row: Sendable { }
+     | `- note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 294 | 
+ 295 | extension Row {
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/Tests/GRDBTests/ValueObservation/ValueObservationRowTests.swift:83:13: warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+ 81 |         
+ 82 |         try assertValueObservation(
+ 83 |             ValueObservation.trackingConstantRegion(request.fetchOne).removeDuplicates(),
+    |             `- warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+ 84 |             records: [
+ 85 |                 nil,
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/GRDB/Core/Row.swift:293:1: note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 291 | // copied rows.
+ 292 | @available(*, unavailable)
+ 293 | extension Row: Sendable { }
+     | `- note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 294 | 
+ 295 | extension Row {
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/Tests/GRDBTests/ValueObservation/ValueObservationRowTests.swift:83:30: warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+ 81 |         
+ 82 |         try assertValueObservation(
+ 83 |             ValueObservation.trackingConstantRegion(request.fetchOne).removeDuplicates(),
+    |                              `- warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+ 84 |             records: [
+ 85 |                 nil,
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/GRDB/Core/Row.swift:293:1: note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 291 | // copied rows.
+ 292 | @available(*, unavailable)
+ 293 | extension Row: Sendable { }
+     | `- note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 294 | 
+ 295 | extension Row {
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/Tests/GRDBTests/ValueObservation/ValueObservationRowTests.swift:83:71: warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+ 81 |         
+ 82 |         try assertValueObservation(
+ 83 |             ValueObservation.trackingConstantRegion(request.fetchOne).removeDuplicates(),
+    |                                                                       `- warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+ 84 |             records: [
+ 85 |                 nil,
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/GRDB/Core/Row.swift:293:1: note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 291 | // copied rows.
+ 292 | @available(*, unavailable)
+ 293 | extension Row: Sendable { }
+     | `- note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 294 | 
+ 295 | extension Row {
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/Tests/GRDBTests/ValueObservation/ValueObservationRowTests.swift:108:13: warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+106 |     
+107 |     func testFTS4Observation() throws {
+108 |         try assertValueObservation(
+    |             `- warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+109 |             ValueObservation.trackingConstantRegion(SQLRequest<Row>(sql: "SELECT * FROM ft_documents").fetchAll),
+110 |             records: [
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/GRDB/Core/Row.swift:293:1: note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 291 | // copied rows.
+ 292 | @available(*, unavailable)
+ 293 | extension Row: Sendable { }
+     | `- note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 294 | 
+ 295 | extension Row {
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/Tests/GRDBTests/ValueObservation/ValueObservationRowTests.swift:109:13: warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+107 |     func testFTS4Observation() throws {
+108 |         try assertValueObservation(
+109 |             ValueObservation.trackingConstantRegion(SQLRequest<Row>(sql: "SELECT * FROM ft_documents").fetchAll),
+    |             `- warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+110 |             records: [
+111 |                 [],
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/GRDB/Core/Row.swift:293:1: note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 291 | // copied rows.
+ 292 | @available(*, unavailable)
+ 293 | extension Row: Sendable { }
+     | `- note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 294 | 
+ 295 | extension Row {
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/Tests/GRDBTests/ValueObservation/ValueObservationRowTests.swift:109:13: warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+107 |     func testFTS4Observation() throws {
+108 |         try assertValueObservation(
+109 |             ValueObservation.trackingConstantRegion(SQLRequest<Row>(sql: "SELECT * FROM ft_documents").fetchAll),
+    |             `- warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+110 |             records: [
+111 |                 [],
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/GRDB/Core/Row.swift:293:1: note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 291 | // copied rows.
+ 292 | @available(*, unavailable)
+ 293 | extension Row: Sendable { }
+     | `- note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 294 | 
+ 295 | extension Row {
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/Tests/GRDBTests/ValueObservation/ValueObservationRowTests.swift:109:30: warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+107 |     func testFTS4Observation() throws {
+108 |         try assertValueObservation(
+109 |             ValueObservation.trackingConstantRegion(SQLRequest<Row>(sql: "SELECT * FROM ft_documents").fetchAll),
+    |                              `- warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+110 |             records: [
+111 |                 [],
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/GRDB/Core/Row.swift:293:1: note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 291 | // copied rows.
+ 292 | @available(*, unavailable)
+ 293 | extension Row: Sendable { }
+     | `- note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 294 | 
+ 295 | extension Row {
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/Tests/GRDBTests/ValueObservation/ValueObservationRowTests.swift:122:13: warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+120 |     
+121 |     func testSynchronizedFTS4Observation() throws {
+122 |         try assertValueObservation(
+    |             `- warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+123 |             ValueObservation.trackingConstantRegion(SQLRequest<Row>(sql: "SELECT * FROM ft_documents").fetchAll),
+124 |             records: [
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/GRDB/Core/Row.swift:293:1: note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 291 | // copied rows.
+ 292 | @available(*, unavailable)
+ 293 | extension Row: Sendable { }
+     | `- note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 294 | 
+ 295 | extension Row {
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/Tests/GRDBTests/ValueObservation/ValueObservationRowTests.swift:123:13: warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+121 |     func testSynchronizedFTS4Observation() throws {
+122 |         try assertValueObservation(
+123 |             ValueObservation.trackingConstantRegion(SQLRequest<Row>(sql: "SELECT * FROM ft_documents").fetchAll),
+    |             `- warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+124 |             records: [
+125 |                 [],
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/GRDB/Core/Row.swift:293:1: note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 291 | // copied rows.
+ 292 | @available(*, unavailable)
+ 293 | extension Row: Sendable { }
+     | `- note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 294 | 
+ 295 | extension Row {
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/Tests/GRDBTests/ValueObservation/ValueObservationRowTests.swift:123:13: warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+121 |     func testSynchronizedFTS4Observation() throws {
+122 |         try assertValueObservation(
+123 |             ValueObservation.trackingConstantRegion(SQLRequest<Row>(sql: "SELECT * FROM ft_documents").fetchAll),
+    |             `- warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+124 |             records: [
+125 |                 [],
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/GRDB/Core/Row.swift:293:1: note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 291 | // copied rows.
+ 292 | @available(*, unavailable)
+ 293 | extension Row: Sendable { }
+     | `- note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 294 | 
+ 295 | extension Row {
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/Tests/GRDBTests/ValueObservation/ValueObservationRowTests.swift:123:30: warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+121 |     func testSynchronizedFTS4Observation() throws {
+122 |         try assertValueObservation(
+123 |             ValueObservation.trackingConstantRegion(SQLRequest<Row>(sql: "SELECT * FROM ft_documents").fetchAll),
+    |                              `- warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+124 |             records: [
+125 |                 [],
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/GRDB/Core/Row.swift:293:1: note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 291 | // copied rows.
+ 292 | @available(*, unavailable)
+ 293 | extension Row: Sendable { }
+     | `- note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 294 | 
+ 295 | extension Row {
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/Tests/GRDBTests/ValueObservation/ValueObservationRowTests.swift:143:13: warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+141 |     
+142 |     func testJoinedFTS4Observation() throws {
+143 |         try assertValueObservation(
+    |             `- warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+144 |             ValueObservation.trackingConstantRegion(SQLRequest<Row>(sql: """
+145 |                 SELECT document.* FROM document
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/GRDB/Core/Row.swift:293:1: note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 291 | // copied rows.
+ 292 | @available(*, unavailable)
+ 293 | extension Row: Sendable { }
+     | `- note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 294 | 
+ 295 | extension Row {
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/Tests/GRDBTests/ValueObservation/ValueObservationRowTests.swift:144:13: warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+142 |     func testJoinedFTS4Observation() throws {
+143 |         try assertValueObservation(
+144 |             ValueObservation.trackingConstantRegion(SQLRequest<Row>(sql: """
+    |             `- warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+145 |                 SELECT document.* FROM document
+146 |                 JOIN ft_document ON ft_document.rowid = document.id
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/GRDB/Core/Row.swift:293:1: note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 291 | // copied rows.
+ 292 | @available(*, unavailable)
+ 293 | extension Row: Sendable { }
+     | `- note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 294 | 
+ 295 | extension Row {
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/Tests/GRDBTests/ValueObservation/ValueObservationRowTests.swift:144:13: warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+142 |     func testJoinedFTS4Observation() throws {
+143 |         try assertValueObservation(
+144 |             ValueObservation.trackingConstantRegion(SQLRequest<Row>(sql: """
+    |             `- warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+145 |                 SELECT document.* FROM document
+146 |                 JOIN ft_document ON ft_document.rowid = document.id
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/GRDB/Core/Row.swift:293:1: note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 291 | // copied rows.
+ 292 | @available(*, unavailable)
+ 293 | extension Row: Sendable { }
+     | `- note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 294 | 
+ 295 | extension Row {
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/Tests/GRDBTests/ValueObservation/ValueObservationRowTests.swift:144:30: warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+142 |     func testJoinedFTS4Observation() throws {
+143 |         try assertValueObservation(
+144 |             ValueObservation.trackingConstantRegion(SQLRequest<Row>(sql: """
+    |                              `- warning: conformance of 'Row' to 'Sendable' is unavailable; this is an error in the Swift 6 language mode
+145 |                 SELECT document.* FROM document
+146 |                 JOIN ft_document ON ft_document.rowid = document.id
+
+/Users/runner/work/_temp/w/src/groue-grdb.swift/GRDB/Core/Row.swift:293:1: note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 291 | // copied rows.
+ 292 | @available(*, unavailable)
+ 293 | extension Row: Sendable { }
+     | `- note: conformance of 'Row' to 'Sendable' has been explicitly marked unavailable here
+ 294 | 
+ 295 | extension Row {
+/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name GRDBPackageTests -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/Modules/GRDBPackageTests.swiftmodule -output-file-map /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/GRDBPackageTests.build/output-file-map.json -parse-as-library -incremental -c @/Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/GRDBPackageTests.build/sources -I /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/Modules -target arm64-apple-macosx27.0 -v -incremental -enable-batch-mode -serialize-diagnostics -index-store-path /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/index/store -Onone -enable-testing -Xfrontend -enable-cross-import-overlays -j3 -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -Xcc -fmodule-map-file=/Users/runner/work/_temp/w/src/groue-grdb.swift/Sources/GRDBSQLite/include/module.modulemap -Xcc -I -Xcc /Users/runner/work/_temp/w/src/groue-grdb.swift/Sources/GRDBSQLite/include -Xcc -fmodule-map-file=/Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/SQLite_C_Library_Shims.build/module.modulemap -Xcc -I -Xcc '/Users/runner/work/_temp/w/src/groue-grdb.swift/.build/checkouts/sqlite-handle/Sources/SQLite C Library Shims/include' -module-cache-path /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/ModuleCache -parseable-output -parse-as-library -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/GRDBPackageTests.build/include/GRDBPackageTests-Swift.h -plugin-path /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -sdk /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -F /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -I /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -L /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -g -Xcc -isysroot -Xcc /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -Xcc -F -Xcc /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -Xcc -fPIC -Xcc -g -package-name groue_grdb_swift
+Apple Swift version 6.4.4 (swiftlang-6.4.4.3.6 clang-2100.5.3.3)
+Target: arm64-apple-macosx27.0
+/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -emit-module -experimental-skip-non-inlinable-function-bodies-without-types /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/GRDBPackageTests.derived/runner.swift -target arm64-apple-macosx27.0 -Xllvm -aarch64-use-tbi -enable-objc-interop -stack-check -sdk /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -I /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/Modules -I /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -module-cache-path /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/ModuleCache -no-color-diagnostics -Xcc -fno-color-diagnostics -enable-testing -g -debug-info-format=dwarf -dwarf-version=5 -Onone -D SWIFT_PACKAGE -D DEBUG -D SWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -new-driver-path /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-driver -enable-cross-import-overlays -empty-abi-descriptor -plugin-path /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-anonymous-context-mangled-names -file-compilation-dir /Users/runner/work/_temp/w/src/groue-grdb.swift -Xcc -fmodule-map-file=/Users/runner/work/_temp/w/src/groue-grdb.swift/Sources/GRDBSQLite/include/module.modulemap -Xcc -I -Xcc /Users/runner/work/_temp/w/src/groue-grdb.swift/Sources/GRDBSQLite/include -Xcc -fmodule-map-file=/Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/SQLite_C_Library_Shims.build/module.modulemap -Xcc -I -Xcc /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/checkouts/sqlite-handle/Sources/SQLite C Library Shims/include -Xcc -isysroot -Xcc /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -Xcc -F -Xcc /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -Xcc -fPIC -Xcc -g -no-auto-bridging-header-chaining -module-name GRDBPackageTests -package-name groue_grdb_swift -disable-clang-spi -target-sdk-version 27.3 -target-sdk-name macosx27.3 -external-plugin-path /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins#/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server -external-plugin-path /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/local/lib/swift/host/plugins#/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server -in-process-plugin-server-path /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -plugin-path /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins -plugin-path /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/local/lib/swift/host/plugins -emit-module-doc-path /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/Modules/GRDBPackageTests.swiftdoc -emit-module-source-info-path /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/Modules/GRDBPackageTests.swiftsourceinfo -emit-objc-header-path /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/GRDBPackageTests.build/include/GRDBPackageTests-Swift.h -serialize-diagnostics-path /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/GRDBPackageTests.build/GRDBPackageTests.emit-module.dia -emit-dependencies-path /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/GRDBPackageTests.build/GRDBPackageTests.emit-module.d -parse-as-library -o /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/Modules/GRDBPackageTests.swiftmodule -emit-abi-descriptor-path /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/Modules/GRDBPackageTests.abi.json
+/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -c -primary-file /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/GRDBPackageTests.derived/runner.swift -emit-dependencies-path /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/GRDBPackageTests.build/runner.d -emit-reference-dependencies-path /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/GRDBPackageTests.build/runner.swiftdeps -serialize-diagnostics-path /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/GRDBPackageTests.build/runner.dia -target arm64-apple-macosx27.0 -Xllvm -aarch64-use-tbi -enable-objc-interop -stack-check -sdk /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -I /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/Modules -I /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -module-cache-path /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/ModuleCache -no-color-diagnostics -Xcc -fno-color-diagnostics -enable-testing -g -debug-info-format=dwarf -dwarf-version=5 -Onone -D SWIFT_PACKAGE -D DEBUG -D SWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -new-driver-path /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-driver -enable-cross-import-overlays -empty-abi-descriptor -plugin-path /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-anonymous-context-mangled-names -file-compilation-dir /Users/runner/work/_temp/w/src/groue-grdb.swift -Xcc -fmodule-map-file=/Users/runner/work/_temp/w/src/groue-grdb.swift/Sources/GRDBSQLite/include/module.modulemap -Xcc -I -Xcc /Users/runner/work/_temp/w/src/groue-grdb.swift/Sources/GRDBSQLite/include -Xcc -fmodule-map-file=/Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/SQLite_C_Library_Shims.build/module.modulemap -Xcc -I -Xcc /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/checkouts/sqlite-handle/Sources/SQLite C Library Shims/include -Xcc -isysroot -Xcc /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -Xcc -F -Xcc /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -Xcc -fPIC -Xcc -g -no-auto-bridging-header-chaining -module-name GRDBPackageTests -package-name groue_grdb_swift -disable-clang-spi -target-sdk-version 27.3 -target-sdk-name macosx27.3 -external-plugin-path /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins#/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server -external-plugin-path /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/local/lib/swift/host/plugins#/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server -in-process-plugin-server-path /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -plugin-path /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins -plugin-path /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/local/lib/swift/host/plugins -parse-as-library -o /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/GRDBPackageTests.build/runner.swift.o -index-store-path /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/index/store -index-system-modules
+Write auxiliary file /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/GRDBPackageTests.product/Objects.LinkFileList
+/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -v -L /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug -o /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/GRDBPackageTests.xctest/Contents/MacOS/GRDBPackageTests -module-name GRDBPackageTests -Xlinker -no_warn_duplicate_libraries -Xlinker -bundle -Xlinker -rpath -Xlinker @loader_path/../../../ @/Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/GRDBPackageTests.product/Objects.LinkFileList -target arm64-apple-macosx27.0 -lsqlite3 -Xlinker -add_ast_path -Xlinker /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/Modules/GRDB.swiftmodule -Xlinker -add_ast_path -Xlinker /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/Modules/GRDBPackageTests.swiftmodule -Xlinker -add_ast_path -Xlinker /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/Modules/GRDBTests.swiftmodule -plugin-path /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -sdk /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -F /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -I /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -L /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -g
+Apple Swift version 6.4.4 (swiftlang-6.4.4.3.6 clang-2100.5.3.3)
+Target: arm64-apple-macosx27.0
+/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -filelist /var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/TemporaryDirectory.zzO9Ti/inputs-1.LinkFileList -F /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks --sysroot /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk --target=arm64-apple-macosx27.0 -L /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx -L /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk/usr/lib/swift -L /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug -L /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -lsqlite3 -Xlinker -no_warn_duplicate_libraries -Xlinker -bundle -Xlinker -rpath -Xlinker @loader_path/../../../ -Xlinker -add_ast_path -Xlinker /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/Modules/GRDB.swiftmodule -Xlinker -add_ast_path -Xlinker /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/Modules/GRDBPackageTests.swiftmodule -Xlinker -add_ast_path -Xlinker /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/Modules/GRDBTests.swiftmodule -o /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/GRDBPackageTests.xctest/Contents/MacOS/GRDBPackageTests
+/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/GRDBPackageTests.xctest/Contents/MacOS/GRDBPackageTests -o /Users/runner/work/_temp/w/src/groue-grdb.swift/.build/arm64-apple-macosx/debug/GRDBPackageTests.xctest/Contents/MacOS/GRDBPackageTests.dSYM
+Build complete! (105.87s)
+Test Suite 'Selected tests' started at 2026-12-24 11:38:06.133.
+Test Suite 'GRDBPackageTests.xctest' started at 2026-12-24 11:38:06.136.
+Test Suite 'DatabaseQueueTests' started at 2026-12-24 11:38:06.136.
+Test Case '-[GRDBTests.DatabaseQueueTests test_busy_timeout_and_IMMEDIATE_transactions_do_prevent_SQLITE_BUSY]' started.
+Test Case '-[GRDBTests.DatabaseQueueTests test_busy_timeout_and_IMMEDIATE_transactions_do_prevent_SQLITE_BUSY]' passed (0.127 seconds).
+Test Case '-[GRDBTests.DatabaseQueueTests test_busy_timeout_does_not_prevent_SQLITE_BUSY_when_write_lock_is_acquired_by_other_connection]' started.
+Test Case '-[GRDBTests.DatabaseQueueTests test_busy_timeout_does_not_prevent_SQLITE_BUSY_when_write_lock_is_acquired_by_other_connection]' passed (0.050 seconds).
+Test Case '-[GRDBTests.DatabaseQueueTests test_busy_timeout_does_not_prevent_SQLITE_BUSY_when_write_lock_was_acquired_by_other_connection]' started.
+Test Case '-[GRDBTests.DatabaseQueueTests test_busy_timeout_does_not_prevent_SQLITE_BUSY_when_write_lock_was_acquired_by_other_connection]' passed (0.011 seconds).
+Test Case '-[GRDBTests.DatabaseQueueTests test_releaseMemory_after_close]' started.
+Test Case '-[GRDBTests.DatabaseQueueTests test_releaseMemory_after_close]' passed (0.001 seconds).
+Test Case '-[GRDBTests.DatabaseQueueTests testAddRemoveCollation]' started.
+Test Case '-[GRDBTests.DatabaseQueueTests testAddRemoveCollation]' passed (0.003 seconds).
+Test Case '-[GRDBTests.DatabaseQueueTests testAddRemoveFunction]' started.
+Test Case '-[GRDBTests.DatabaseQueueTests testAddRemoveFunction]' passed (0.004 seconds).
+Test Case '-[GRDBTests.DatabaseQueueTests testAllowsUnsafeTransactions]' started.
+Test Case '-[GRDBTests.DatabaseQueueTests testAllowsUnsafeTransactions]' passed (0.005 seconds).
+Test Case '-[GRDBTests.DatabaseQueueTests testClose]' started.
+Test Case '-[GRDBTests.DatabaseQueueTests testClose]' passed (0.001 seconds).
+Test Case '-[GRDBTests.DatabaseQueueTests testCloseAfterUse]' started.
+Test Case '-[GRDBTests.DatabaseQueueTests testCloseAfterUse]' passed (0.001 seconds).
+Test Case '-[GRDBTests.DatabaseQueueTests testCloseWithCachedStatement]' started.
+Test Case '-[GRDBTests.DatabaseQueueTests testCloseWithCachedStatement]' passed (0.001 seconds).
+Test Case '-[GRDBTests.DatabaseQueueTests testCustomLabel]' started.
+Test Case '-[GRDBTests.DatabaseQueueTests testCustomLabel]' passed (0.001 seconds).
+Test Case '-[GRDBTests.DatabaseQueueTests testDefaultLabel]' started.
+Test Case '-[GRDBTests.DatabaseQueueTests testDefaultLabel]' passed (0.002 seconds).
+Test Case '-[GRDBTests.DatabaseQueueTests testFailedClose]' started.
+Test Case '-[GRDBTests.DatabaseQueueTests testFailedClose]' passed (0.002 seconds).
+Test Case '-[GRDBTests.DatabaseQueueTests testInvalidFileFormat]' started.
+Test Case '-[GRDBTests.DatabaseQueueTests testInvalidFileFormat]' passed (0.003 seconds).
+Test Case '-[GRDBTests.DatabaseQueueTests testJournalModeConfiguration]' started.
+Test Case '-[GRDBTests.DatabaseQueueTests testJournalModeConfiguration]' passed (0.013 seconds).
+Test Case '-[GRDBTests.DatabaseQueueTests testOpenErrorMessage]' started.
+Test Case '-[GRDBTests.DatabaseQueueTests testOpenErrorMessage]' passed (0.002 seconds).
+Test Case '-[GRDBTests.DatabaseQueueTests testQoS]' started.
+Test Case '-[GRDBTests.DatabaseQueueTests testQoS]' passed (0.010 seconds).
+Test Case '-[GRDBTests.DatabaseQueueTests testTargetQueue]' started.
+Test Case '-[GRDBTests.DatabaseQueueTests testTargetQueue]' passed (0.008 seconds).
+Test Case '-[GRDBTests.DatabaseQueueTests testWriteTargetQueue]' started.
+Test Case '-[GRDBTests.DatabaseQueueTests testWriteTargetQueue]' passed (0.008 seconds).
+Test Case '-[GRDBTests.DatabaseQueueTests testWriteTargetQueueReadOnly]' started.
+Test Case '-[GRDBTests.DatabaseQueueTests testWriteTargetQueueReadOnly]' passed (0.001 seconds).
+Test Suite 'DatabaseQueueTests' passed at 2026-12-24 11:38:06.395.
+	 Executed 20 tests, with 0 failures (0 unexpected) in 0.254 (0.259) seconds
+Test Suite 'GRDBPackageTests.xctest' passed at 2026-12-24 11:38:06.395.
+	 Executed 20 tests, wiwarning: '--build-system native' has been deprecated and will be removed in a future release; please report an issue at https://github.com/swiftlang/swift-package-manager/issues if you are unable to adopt the default build system.
+th 0 failures (0 unexpected) in 0.254 (0.259) seconds
+Test Suite 'Selected tests' passed at 2026-12-24 11:38:06.395.
+	 Executed 20 tests, with 0 failures (0 unexpected) in 0.254 (0.262) seconds
