@@ -1,0 +1,399 @@
+[1990 / 2909] Cardinal
+[1999 / 2909] Cardinal-product
+[2002 / 2911] Apple Darwin Kernel Time
+[2005 / 2919] Search
+[2008 / 2919] Repetition
+[2015 / 2919] Search
+[2017 / 2919] Search
+[2026 / 2921] Difference
+[2027 / 2922] Iterator
+[2029 / 2925] Iterator
+[2030 / 2929] Difference
+[2030 / 2929] Iterator
+[2038 / 2929] Iterator
+[2042 / 2929] Difference
+[2049 / 2929] Difference-product
+[2053 / 2930]
+[2055 / 2930]
+[2059 / 2931] Difference
+[2065 / 2939] Ordinal
+[2066 / 2939] Cursor
+[2075 / 2939] Ordinal
+[2081 / 2939] Cursor
+[2082 / 2940]
+[2086 / 2942]
+[2090 / 2955] Radix
+[2091 / 2955] Scale
+[2104 / 2955] Sequence
+[2106 / 2955] Sequence
+[2109 / 2955] Sequence
+[2114 / 2955] Scale
+[2115 / 2955] Radix
+[2118 / 2955] Sequence
+[2122 / 2956]
+[2127 / 2957] Scale
+[2127 / 2957] Index
+[2130 / 2960] Index
+[2138 / 2967] Index
+[2144 / 2975] Store
+[2145 / 2975] Store
+[2162 / 2975] CPU
+[2168 / 2975] Store-product
+[2171 / 2975] Span
+[2173 / 2975] Store
+[2176 / 2978] Cyclic
+[2179 / 2986] Indexed
+[2181 / 2990] Finite
+[2193 / 2990] Indexed
+[2195 / 2990] Cyclic
+[2204 / 2990] Finite-product
+[2205 / 2990] Finite-product
+[2208 / 2990] Finite
+[2213 / 2993] Order
+[2216 / 3001] Bit Pattern
+[2224 / 3005] Parity
+[2226 / 3005] Bit Pattern
+[2243 / 3005] Collection
+[2244 / 3005] Bit Pattern
+[2248 / 3007] CPU
+[2250 / 3008] Index
+[2255 / 3020] Rounding
+[2268 / 3020] Rounding-product
+[2271 / 3020] Quantizer
+[2272 / 3020] Link-product
+[2280 / 3020] Collection
+[2286 / 3020] Cyclic
+[2287 / 3020] Collection-product
+[2290 / 3022] Axis
+[2290 / 3022] Finite
+[2293 / 3030] Axis
+[2301 / 3030] Quantizer
+[2312 / 3030] Axis
+[2313 / 3031]
+[2315 / 3033] Indexed-product
+[2319 / 3041] Shear
+[2321 / 3045] Space
+[2324 / 3045] Space
+[2341 / 3045] Space-product
+[2343 / 3045] Shear-product
+[2347 / 3045] Division-product
+[2351 / 3047]
+[2358 / 3051] Vector
+[2360 / 3055] Vector
+[2370 / 3055] Ratio
+[2376 / 3055]
+[2379 / 3057] Rounding
+[2385 / 3065] Coordinate
+[2399 / 3065] Coordinate-product
+[2401 / 3065] Byte
+[2404 / 3067] Rounding-product
+[2409 / 3072] Byte
+[2412 / 3080] Memory
+[2413 / 3080] Byte
+[2416 / 3080] Bit Vector
+[2428 / 3080] Space
+[2430 / 3080] Space
+[2433 / 3080] Memory
+[2438 / 3080] Memory
+[2440 / 3080] Shear
+[2446 / 3082] Shear
+[2449 / 3093] Storage
+[2452 / 3097] String
+[2456 / 3101] Memory Inline
+[2461 / 3101] Memory Allocation
+[2473 / 3105] String-product
+[2476 / 3105] Buffer
+[2484 / 3105] Storage
+[2486 / 3105] Storage
+[2492 / 3105] Storage-product
+[2493 / 3105] Storage-product
+[2495 / 3105] Memory Small
+[2500 / 3105] Memory Allocation-product
+[2503 / 3105] Memory Allocation
+[2508 / 3107] Ratio-product
+[2509 / 3107] Memory
+[2510 / 3108] Buffer Storage
+[2511 / 3108] Memory
+[2514 / 3116] Time
+[2516 / 3119] Buffer Storage
+[2518 / 3119] Buffer Storage
+[2530 / 3119] Time
+[2531 / 3119] Time
+[2533 / 3119] Time
+[2538 / 3119] Clock
+[2541 / 3119] Buffer Slots
+[2544 / 3123] Buffer Ring
+[2546 / 3127] Clock
+[2547 / 3131] Buffer Slots
+[2551 / 3139] Clock
+[2563 / 3139] Clock
+[2564 / 3139] Clock-product
+[2580 / 3139] Buffer Slots-product
+[2584 / 3139] Buffer Ring
+[2586 / 3139] Buffer Slots
+[2588 / 3139] Buffer Ring-product
+[2589 / 3139] Buffer Sharing
+[2593 / 3140] Affine
+[2595 / 3140] Memory-product
+[2604 / 3144] Stack
+[2608 / 3148] Stack
+[2616 / 3156] Hash Table
+[2620 / 3164] Heap
+[2641 / 3164] Hash Table
+[2643 / 3164] Hash Table
+[2650 / 3164] Hash Table-product
+[2652 / 3164] Hash Table-product
+[2655 / 3164] Hash Table-product
+[2660 / 3166] Hash Table Indexed
+[2660 / 3166] Affine
+[2666 / 3174] Hash Table Indexed
+[2669 / 3174] Queue
+[2681 / 3174] Hash Table Indexed
+[2686 / 3175] Buffer Slots
+[2688 / 3175]
+[2689 / 3176] Buffer Linear
+[2692 / 3180] Hash Table Indexed
+[2694 / 3184] Set
+[2696 / 3184] Array
+[2699 / 3184] Set
+[2712 / 3184]
+[2714 / 3185]
+[2718 / 3185] Fixed
+[2722 / 3189] Set Ordered
+[2723 / 3189]
+[2730 / 3189] Set Ordered
+[2734 / 3190]
+[2736 / 3190] Set Ordered
+[2740 / 3194] Graph
+[2747 / 3195] Graph
+[2753 / 3199] Machine
+[2760 / 3200] Parser
+[2764 / 3206] Parser
+[2766 / 3206] Parser
+[2772 / 3206] Parser
+[2775 / 3207]
+[2775 / 3207] Binary
+[2778 / 3211] Binary
+[2779 / 3211] Parser
+[2781 / 3211] Parser
+[2788 / 3212] Parser
+[2790 / 3214] Binary Parser
+[2791 / 3218] Path
+[2792 / 3218] Path
+[2794 / 3226] Binary Parser
+[2794 / 3226] Path
+[2807 / 3226] Path-product
+[2811 / 3226] Binary Parser
+[2816 / 3226] Coder-product
+[2820 / 3226] Path
+[2821 / 3226] Binary Parser-product
+[2823 / 3226] ASCII
+[2824 / 3226]
+[2827 / 3227] Path
+[2827 / 3227] ASCII
+[2830 / 3233] ASCII
+[2833 / 3233] Binary Parser
+[2834 / 3233] Binary Parser
+[2841 / 3233] ASCII-product
+[2842 / 3234]
+[2845 / 3238] Terminal
+[2847 / 3238] Terminal
+[2854 / 3238] Terminal
+[2855 / 3239] Terminal-product
+[2858 / 3245] Loader
+[2859 / 3245] Terminal
+[2864 / 3256] Loader
+[2871 / 3256] Loader-product
+[2880 / 3256] ISO 9945
+[2882 / 3256] ISO 9945
+[2889 / 3256] ISO 9945-product
+[2890 / 3256] IETF RFC 791
+[2891 / 3256] IETF RFC 791-product
+[2893 / 3256] ISO 9945
+[2895 / 3259] ISO 9945 Loader
+[2899 / 3263] POSIX
+[2900 / 3263] POSIX
+[2909 / 3272]
+[2911 / 3272] POSIX-product
+[2921 / 3272] ISO 9945 Loader
+[2923 / 3272] ISO 9945 Loader
+[2930 / 3272] POSIX Kernel Thread
+[2931 / 3273]
+[2936 / 3279] POSIX Loader
+[2939 / 3282] POSIX Loader
+[2945 / 3286] POSIX Loader
+[2950 / 3286] POSIX Kernel Thread
+[2959 / 3286] POSIX Kernel Thread
+[2960 / 3286] ISO 9945 Kernel Terminal
+[2965 / 3286] POSIX Kernel Thread
+[2968 / 3291] ISO 9945 Kernel Process
+[2969 / 3291] ISO 9945 Kernel Poll
+[2971 / 3299] ISO 9945 Kernel Signal
+[2973 / 3308] ISO 9945 Kernel Memory
+[2974 / 3308] ISO 9945 Kernel System
+[2993 / 3312] ISO 9945 Kernel Signal
+[2995 / 3312] ISO 9945 Kernel Terminal-product
+[2996 / 3312] ISO 9945 Kernel Terminal-product
+[3003 / 3312] ISO 9945 Kernel System
+[3005 / 3312] ISO 9945 Kernel Process
+[3007 / 3312] ISO 9945 Kernel Process
+[3012 / 3312] POSIX Kernel System
+[3013 / 3312] POSIX Kernel System
+[3016 / 3312] ISO 9945 Kernel Signal
+[3016 / 3312] POSIX Kernel Signal
+[3019 / 3312] ISO 9945 Kernel Poll
+[3020 / 3312] ISO 9945 Kernel Process
+[3020 / 3312] ISO 9945 Kernel Poll-product
+[3022 / 3312] ISO 9945 Kernel Memory
+[3024 / 3312] ISO 9945 Kernel Poll-product
+[3026 / 3312] ISO 9945 Kernel Poll
+[3026 / 3312] ISO 9945 Kernel Memory
+[3031 / 3318] ISO 9945 Kernel Environment
+[3034 / 3330] ISO 9945 Kernel File
+[3049 / 3334] ISO 9945 Kernel Clock
+[3049 / 3334] ISO 9945 Kernel Directory
+[3058 / 3342] ISO 9945 Kernel Clock
+[3067 / 3342] ISO 9945 Kernel Memory-product
+[3076 / 3342] ISO 9945 Kernel Clock
+[3082 / 3342] ISO 9945 Kernel Identity-product
+[3083 / 3342] ISO 9945 Kernel Identity-product
+[3086 / 3342] ISO 9945 Kernel Identity
+[3088 / 3342] POSIX Kernel File
+[3091 / 3342] ISO 9945 Kernel File
+[3093 / 3342] POSIX Kernel Directory
+[3096 / 3342] ISO 9945 Kernel Directory
+[3097 / 3342] ISO 9945 Kernel Clock
+[3101 / 3346] IETF RFC 768
+[3103 / 3353] POSIX Kernel Terminal
+[3108 / 3357] POSIX Kernel System
+[3118 / 3357] POSIX Kernel Terminal
+[3121 / 3361] IETF RFC 768
+[3126 / 3361] POSIX Kernel Terminal-product
+[3127 / 3361] POSIX Kernel Terminal-product
+[3136 / 3361] POSIX Kernel Terminal
+[3138 / 3361] POSIX Kernel System-product
+[3140 / 3361] POSIX Kernel System-product
+[3142 / 3361] ISO 9945 Kernel Socket Address
+[3144 / 3361] Apple Darwin Kernel Event-product
+[3147 / 3365] POSIX Kernel Poll
+[3148 / 3370] POSIX Kernel Process
+[3150 / 3379] POSIX Kernel Poll
+[3153 / 3383] POSIX Kernel Signal
+[3160 / 3386] POSIX Kernel Process
+[3174 / 3390] POSIX Kernel Memory
+[3176 / 3398] POSIX Kernel File
+[3190 / 3398] POSIX Kernel Directory
+[3193 / 3402] POSIX Kernel File
+[3207 / 3406] POSIX Kernel Signal-product
+[3211 / 3406] Apple Darwin Loader
+[3225 / 3406] POSIX Kernel Process-product
+[3228 / 3406] POSIX Kernel Process-product
+[3230 / 3406] POSIX Kernel Process
+[3232 / 3406] POSIX Kernel Identity
+[3233 / 3406] POSIX Kernel Poll
+[3234 / 3406] POSIX Kernel Poll
+[3237 / 3406] POSIX Kernel Memory-product
+[3239 / 3406] POSIX Kernel Identity-product
+[3241 / 3406] POSIX Kernel File-product
+[3243 / 3406] POSIX Kernel Environment
+[3243 / 3406] POSIX Kernel Environment-product
+[3245 / 3406] POSIX Kernel Environment-product
+[3250 / 3406] POSIX Kernel Directory
+[3252 / 3406] POSIX Kernel File
+[3254 / 3407] ISO 9945 Kernel Lock
+[3257 / 3408]
+[3260 / 3408] IETF RFC 791
+[3263 / 3408] ISO 9945 Kernel Terminal
+[3268 / 3408] ISO 9945 Kernel Memory
+[3275 / 3416] ISO 9945 Kernel Lock
+[3276 / 3416] ISO 9945 Kernel Socket Address
+[3291 / 3416] ISO 9945 Kernel Clock
+[3292 / 3416] POSIX
+[3294 / 3416] POSIX
+[3298 / 3417]
+[3299 / 3418] POSIX Kernel Lock
+[3303 / 3422] POSIX Kernel Lock
+[3306 / 3426] POSIX Kernel Lock
+[3314 / 3426] POSIX Kernel Lock
+[3321 / 3426] ISO 9945 Kernel Socket-product
+[3322 / 3426] ISO 9945 Kernel Lock
+[3326 / 3427] POSIX Kernel System
+[3329 / 3428] POSIX Kernel Signal
+[3330 / 3428] POSIX Kernel Signal
+[3335 / 3432] POSIX Kernel Identity
+[3341 / 3436] POSIX Kernel Socket
+[3348 / 3436] ISO 9945 Kernel Socket Address
+[3350 / 3436] POSIX Kernel Socket-product
+[3352 / 3436] Apple Darwin Kernel
+[3361 / 3436] POSIX Kernel Terminal
+[3364 / 3437]
+[3365 / 3437] Apple Darwin Kernel System
+[3368 / 3441] Apple Darwin Kernel System
+[3370 / 3441] Apple Darwin Kernel System
+[3376 / 3442]
+[3377 / 3442] Darwin Kernel
+[3380 / 3446] Darwin Kernel
+[3382 / 3446] Darwin Kernel
+[3389 / 3447] Kernel Loader
+[3393 / 3452] Kernel Loader
+[3396 / 3452] Kernel Loader
+[3401 / 3452] Kernel Loader
+[3406 / 3453]
+[3407 / 3453] IssueReporting
+[3411 / 3457] IssueReporting
+[3412 / 3457] IssueReporting
+[3418 / 3458] IssueReporting
+[3420 / 3458] IssueReporting
+[3420 / 3458] CustomDump
+[3423 / 3479]
+[3428 / 3479]
+[3430 / 3479]
+[3432 / 3479]
+[3433 / 3479]
+[3435 / 3479]
+[3439 / 3479] CustomDump
+[3440 / 3479] CustomDump
+[3441 / 3479] CustomDump
+[3442 / 3479] CustomDump
+[3447 / 3479] CustomDump
+[3448 / 3480]
+[3448 / 3480] CustomDump
+[3450 / 3480] CustomDump
+[3450 / 3480] SnapshotTestingCustomDump
+[3455 / 3487]
+[3457 / 3487] SnapshotTestingCustomDump
+[3465 / 3488] SnapshotTestingCustomDump
+[3467 / 3488] SnapshotTestingCustomDump-product
+[3467 / 3488] InlineSnapshotTesting
+[3468 / 3493]
+[3472 / 3493] InlineSnapshotTesting
+[3479 / 3494] InlineSnapshotTesting
+[3483 / 3494] InlineSnapshotTesting-product
+[3483 / 3494] InlineSnapshotTestingTests-product
+[3488 / 3519]
+[3492 / 3519]
+[3495 / 3519]
+[3498 / 3519]
+[3499 / 3519]
+[3501 / 3519]
+[3502 / 3519]
+[3504 / 3519]
+[3508 / 3519] InlineSnapshotTestingTests-product
+[3509 / 3519] InlineSnapshotTestingTests-product
+[3513 / 3519] InlineSnapshotTestingTests-product
+[3515 / 3519] InlineSnapshotTestingTests-product
+[3517 / 3519] InlineSnapshotTestingTests-product
+Build complete! (193.19 sec)
+error: Process '/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/libexec/swift/pm/swiftpm-testing-helper --test-bundle-path /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/SnapshotTestingTests.xctest/Contents/MacOS/SnapshotTestingTests --enable-all-traits --triple arm64-apple-ios27.0-simulator -Xswiftc -continue-building-after-errors /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/SnapshotTestingTests.xctest/Contents/MacOS/SnapshotTestingTests --testing-library swift-testing' exited with unexpected signal code 5
+The bundle “SnapshotTestingTests” couldn’t be loaded. Try reinstalling the bundle.
+(dlopen(/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/SnapshotTestingTests.xctest/SnapshotTestingTests, 0x0109): tried: '/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/SnapshotTestingTests' (no such file), '/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/SnapshotTestingTests' (no such file), '/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/SnapshotTestingTests' (no such file), '/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/SnapshotTestingTests.xctest/SnapshotTestingTests' (mach-o file (/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/SnapshotTestingTests.xctest/SnapshotTestingTests), but incompatible platform (have 'iOS-simulator', need 'macO<…>)
+The bundle “InlineSnapshotTestingTests” couldn’t be loaded. Try reinstalling the bundle.
+(dlopen(/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/InlineSnapshotTestingTests.xctest/InlineSnapshotTestingTests, 0x0109): tried: '/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/InlineSnapshotTestingTests' (no such file), '/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/InlineSnapshotTestingTests' (no such file), '/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/InlineSnapshotTestingTests' (no such file), '/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/InlineSnapshotTestingTests.xctest/InlineSnapshotTestingTests' (mach-o file (/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/InlineSnapshotTestingTests.xctest/InlineSnapshotTestingTests), but i<…>)
+swiftpm_testing_helper/Entrypoint.swift:34: Fatal error: Failed to open test bundle at path /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/SnapshotTestingTests.xctest/Contents/MacOS/SnapshotTestingTests: dlopen(/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/SnapshotTestingTests.xctest/Contents/MacOS/SnapshotTestingTests, 0x0101): tried: '/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/SnapshotTestingTests' (no such file), '/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/SnapshotTestingTests' (no such file), '/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/SnapshotTestingTests' (no such file), '/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/SnapshotTestingTests.xctest/Contents/MacOS/SnapshotTestingTests' (no such file), '/System/Volumes/Preboot/Cryptexes/OS/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/SnapshotTestingTests.xctest/Contents/MacOS/SnapshotTestingTests' (no such file), '/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/SnapshotTestingTests.xctest/Contents/MacOS/SnapshotTestingTests' (no such file)
+swiftpm_testing_helper/Entrypoint.swift:34: Fatal error: Failed to open test bundle at path /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/InlineSnapshotTestingTests.xctest/Contents/MacOS/InlineSnapshotTestingTests: dlopen(/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/error: Process '/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/libexec/swift/pm/swiftpm-testing-helper --test-bundle-path /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/InlineSnapshotTestingTests.xctest/Contents/MacOS/InlineSnapshotTestingTests --enable-all-traits --triple arm64-apple-ios27.0-simulator -Xswiftc -continue-building-after-errors /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/InlineSnapshotTestingTests.xctest/Contents/MacOS/InlineSnapshotTestingTests --testing-library swift-testing' exited with unexpected signal code 5
+out/Products/Debug-iphonesimulator/InlineSnapshotTestingTests.xctest/Contents/MacOS/InlineSnapshotTestingTests, 0x0101): tried: '/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/InlineSnapshotTestingTests' (no such file), '/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/InlineSnapshotTestingTests' (no such file), '/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/InlineSnapshotTestingTests' (no such file), '/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/InlineSnapshotTestingTests.xctest/Contents/MacOS/InlineSnapshotTestingTests' (no such file), '/System/Volumes/Preboot/Cryptexes/OS/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/InlineSnapshotTestingTests.xctest/Contents/MacOS/InlineSnapshotTestingTests' (no such file), '/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/InlineSnapshotTestingTests.xctest/Contents/MacOS/InlineSnapshotTestingTests' (no such file)
+Note: Some test targets reported failures:
+  - SnapshotTestingTests (XCTest)
+  - InlineSnapshotTestingTests (XCTest)
+  - SnapshotTestingTests (Swift Testing)
+  - InlineSnapshotTestingTests (Swift Testing)
