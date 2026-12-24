@@ -1,0 +1,7 @@
+===== SUMMARY (fork-surface rule-forks/pointfreeco-swift-snapshot-testing@215338d9cb1590e9a17e0ed450e8897da462e8b5, exit 2) =====
+lint --fix on rule-forks/pointfreeco-swift-snapshot-testing@215338d9cb1590e9a17e0ed450e8897da462e8b5: exit 1, 0 files changed
+rule codes fork surface exit 2
+rule-forks/pointfreeco-swift-snapshot-testing 215338d
+----- failed expectations -----
+----- error lines -----
+rule codes fork surface: /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing: not compared: the compiler wrote no SPI symbol graph of the upstream's InlineSnapshotTesting (<unknown>:0: error: unable to load standard library for target 'arm64-apple-macos14.0'); see /Users/runner/work/_t
