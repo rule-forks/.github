@@ -1,0 +1,11 @@
+===== SUMMARY (pkg rule-forks/apple-swift-protobuf@05956e3f1ff8bc562d19a2089c1639e34426bca8 --filter protoc_gen_swiftTests, exit 0) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+	 Executed 14 tests, with 0 failures (0 unexpected) in 0.016 (0.018) seconds
+	 Executed 23 tests, with 0 failures (0 unexpected) in 0.060 (0.065) seconds
+	 Executed 23 tests, with 0 failures (0 unexpected) in 0.060 (0.067) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.011 (0.012) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.030 (0.031) seconds
+rule-forks/apple-swift-protobuf 05956e3f
+----- failed expectations -----
+----- error lines -----
