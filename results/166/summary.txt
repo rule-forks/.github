@@ -1,0 +1,34 @@
+===== SUMMARY (pkg rule-forks/sideeffect-io-AsyncExtensions@b8f1256f46c7220b907555c3784276dc490d1473, exit 1) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.003) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 2.431 (2.434) seconds
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.007 (0.008) seconds
+	 Executed 12 tests, with 0 failures (0 unexpected) in 32.906 (32.908) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.108 (0.108) seconds
+	 Executed 204 tests, with 1 failure (0 unexpected) in 62.474 (62.517) seconds
+	 Executed 204 tests, with 1 failure (0 unexpected) in 62.474 (62.519) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.227 (0.227) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 2.330 (2.331) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.005 (0.006) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.579 (0.580) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 1.603 (1.604) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.006 (0.008) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.014 (0.015) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.616 (0.617) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 9.250 (9.252) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.005 (0.006) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.009 (0.011) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.153 (0.155) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 1.562 (1.564) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 1.712 (1.714) seconds
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.028 (0.030) seconds
+----- failed expectations -----
+----- error lines -----
+/Users/runner/work/_temp/w/src/sideeffect-io-AsyncExtensions/Tests/Operators/AsyncFlatMapLatestLifetimeTests.swift:50: error: -[AsyncExtensionsTests.AsyncFlatMapLatestLifetimeTests test_removing_feature_releases_it_while_its_inner_subject_remains_subscribed] : Asynchronous wait failed: Exceeded time
