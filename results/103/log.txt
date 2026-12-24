@@ -1,0 +1,6 @@
+rule-forks/apple-swift-log a877d90
+lint --fix on rule-forks/apple-swift-log@a877d90e828a6c6ba6ef00b9dfa93bfbfd80e2ba: exit 1, 0 files changed
+rule codes fork surface: rule-forks/apple-swift-log@a877d90e828a against https://github.com/apple/swift-log 1.18.0: 185 upstream symbols, 0 missing, 0 different, 0 relationships missing, 0 added, 0 SPI
+rule codes fork surface: rule-forks/apple-swift-log: 0 gaps not listed in the README, 0 listed without a gap, 0 README differences not checked
+rule codes fork surface: the gaps are in /Users/runner/work/_temp/w/out/surface.jsonl
+rule codes fork surface exit 0
