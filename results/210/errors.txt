@@ -1,0 +1,7 @@
+nicklockwood-euclid/Sources/Euclid+RealityKit.swift:1261:84: error: property 'cgColor' is not available due to missing import of defining module 'AppKit' [#MemberImportVisibility]
+nicklockwood-euclid/Sources/Euclid+RealityKit.swift:1262:88: error: property 'cgColor' is not available due to missing import of defining module 'AppKit' [#MemberImportVisibility]
+nicklockwood-euclid/Sources/Euclid+RealityKit.swift:1263:86: error: property 'cgColor' is not available due to missing import of defining module 'AppKit' [#MemberImportVisibility]
+nicklockwood-euclid/Sources/Euclid+RealityKit.swift:1264:103: error: property 'cgColor' is not available due to missing import of defining module 'AppKit' [#MemberImportVisibility]
+nicklockwood-euclid/Sources/Euclid+RealityKit.swift:1265:110: error: property 'cgColor' is not available due to missing import of defining module 'AppKit' [#MemberImportVisibility]
+nicklockwood-euclid/Sources/Euclid+RealityKit.swift:150:52: error: class property 'white' is not available due to missing import of defining module 'AppKit' [#MemberImportVisibility]
+nicklockwood-euclid/Sources/Euclid+RealityKit.swift:78:38: error: initializer 'init(cgColor:)' is not available due to missing import of defining module 'AppKit' [#MemberImportVisibility]

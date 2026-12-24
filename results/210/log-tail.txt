@@ -1,0 +1,182 @@
+rule-forks/nicklockwood-euclid 4ec09d9
+$ swift package update
+Everything is already up-to-date
+$ env -u MACOS_READ_RULE_CODES -u MACOS_READ_RULE_WORKS swift test --enable-all-traits
+Building for debugging...
+[Computing dependencies]
+[Pre-planning 1 / 98]
+[Planning deferred tasks]
+[24 / 52] Euclid
+[28 / 52]
+[29 / 53] Euclid
+[33 / 148]
+[39 / 148]
+[43 / 148]
+[45 / 148]
+[49 / 148]
+[53 / 148]
+[54 / 148]
+[55 / 148]
+[56 / 148]
+[59 / 148]
+[60 / 148]
+[62 / 148]
+[63 / 148]
+[65 / 148]
+[67 / 148]
+[71 / 148]
+[73 / 148]
+[75 / 148]
+[76 / 148]
+[78 / 148]
+[79 / 148]
+[83 / 148]
+[86 / 148]
+[89 / 148]
+[91 / 148]
+[95 / 148]
+[96 / 148]
+[99 / 148]
+[101 / 148]
+[104 / 148]
+[105 / 148]
+[108 / 148]
+[110 / 148]
+[111 / 148]
+[113 / 148]
+[114 / 148]
+[117 / 148]
+[119 / 148]
+[120 / 148]
+[124 / 148] Euclid
+error: SwiftCompile normal arm64 /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Euclid+RealityKit.swift failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+    builtin-SwiftPerFileCompile Euclid+RealityKit.swift
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Euclid+RealityKit.swift:86:44: warning: 'generate(from:withName:options:)' was deprecated in macOS 15.0: replaced by 'init(image:withName:options:)' [#DeprecatedDeclaration]
+  84 |         let texture = try? TextureResource(image: image, options: options)
+  85 |         #else
+  86 |         let texture = try? TextureResource.generate(from: image, options: options)
+     |                                            |- warning: 'generate(from:withName:options:)' was deprecated in macOS 15.0: replaced by 'init(image:withName:options:)' [#DeprecatedDeclaration]
+     |                                            `- note: use 'init(image:withName:options:)' instead
+  87 |         #endif
+  88 |         guard let texture else { return nil }
+
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Euclid+RealityKit.swift:123:49: warning: 'generate(from:withName:options:)' was deprecated in macOS 15.0: replaced by 'init(image:withName:options:)' [#DeprecatedDeclaration]
+ 121 |             let resource = try? TextureResource(image: image, options: options)
+ 122 |             #else
+ 123 |             let resource = try? TextureResource.generate(from: image, options: options)
+     |                                                 |- warning: 'generate(from:withName:options:)' was deprecated in macOS 15.0: replaced by 'init(image:withName:options:)' [#DeprecatedDeclaration]
+     |                                                 `- note: use 'init(image:withName:options:)' instead
+ 124 |             #endif
+ 125 |             guard let resource else { return nil }
+
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Euclid+RealityKit.swift:1261:84: error: property 'cgColor' is not available due to missing import of defining module 'AppKit' [#MemberImportVisibility]
+  36 | import ModelIO
+  37 | import RealityKit
+  38 | 
+     | `- note: add import of module 'AppKit'
+  39 | @available(tvOS 26.0, *)
+  40 | private final class MaterialWrapper: NSObject, @unchecked Sendable {
+     :
+1259 |         }
+1260 |         // Managed primaries map linear sRGB vertex attributes into the shader's working space.
+1261 |         try shader.setParameter(name: "redBasis", value: .color(OSColor(Color.red).cgColor))
+     |                                                                                    `- error: property 'cgColor' is not available due to missing import of defining module 'AppKit' [#MemberImportVisibility]
+1262 |         try shader.setParameter(name: "greenBasis", value: .color(OSColor(Color.green).cgColor))
+1263 |         try shader.setParameter(name: "blueBasis", value: .color(OSColor(Color.blue).cgColor))
+
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Euclid+RealityKit.swift:1262:88: error: property 'cgColor' is not available due to missing import of defining module 'AppKit' [#MemberImportVisibility]
+  36 | import ModelIO
+  37 | import RealityKit
+  38 | 
+     | `- note: add import of module 'AppKit'
+  39 | @available(tvOS 26.0, *)
+  40 | private final class MaterialWrapper: NSObject, @unchecked Sendable {
+     :
+1260 |         // Managed primaries map linear sRGB vertex attributes into the shader's working space.
+1261 |         try shader.setParameter(name: "redBasis", value: .color(OSColor(Color.red).cgColor))
+1262 |         try shader.setParameter(name: "greenBasis", value: .color(OSColor(Color.green).cgColor))
+     |                                                                                        `- error: property 'cgColor' is not available due to missing import of defining module 'AppKit' [#MemberImportVisibility]
+1263 |         try shader.setParameter(name: "blueBasis", value: .color(OSColor(Color.blue).cgColor))
+1264 |         try shader.setParameter(name: "baseColor", value: .color(OSColor(color.withAlphaComponent(1)).cgColor))
+
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Euclid+RealityKit.swift:1263:86: error: property 'cgColor' is not available due to missing import of defining module 'AppKit' [#MemberImportVisibility]
+  36 | import ModelIO
+  37 | import RealityKit
+  38 | 
+     | `- note: add import of module 'AppKit'
+  39 | @available(tvOS 26.0, *)
+  40 | private final class MaterialWrapper: NSObject, @unchecked Sendable {
+     :
+1261 |         try shader.setParameter(name: "redBasis", value: .color(OSColor(Color.red).cgColor))
+1262 |         try shader.setParameter(name: "greenBasis", value: .color(OSColor(Color.green).cgColor))
+1263 |         try shader.setParameter(name: "blueBasis", value: .color(OSColor(Color.blue).cgColor))
+     |                                                                                      `- error: property 'cgColor' is not available due to missing import of defining module 'AppKit' [#MemberImportVisibility]
+1264 |         try shader.setParameter(name: "baseColor", value: .color(OSColor(color.withAlphaComponent(1)).cgColor))
+1265 |         try shader.setParameter(name: "emissiveColor", value: .color(OSColor(emission.withAlphaComponent(1)).cgColor))
+
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Euclid+RealityKit.swift:1264:103: error: property 'cgColor' is not available due to missing import of defining module 'AppKit' [#MemberImportVisibility]
+  36 | import ModelIO
+  37 | import RealityKit
+  38 | 
+     | `- note: add import of module 'AppKit'
+  39 | @available(tvOS 26.0, *)
+  40 | private final class MaterialWrapper: NSObject, @unchecked Sendable {
+     :
+1262 |         try shader.setParameter(name: "greenBasis", value: .color(OSColor(Color.green).cgColor))
+1263 |         try shader.setParameter(name: "blueBasis", value: .color(OSColor(Color.blue).cgColor))
+1264 |         try shader.setParameter(name: "baseColor", value: .color(OSColor(color.withAlphaComponent(1)).cgColor))
+     |                                                                                                       `- error: property 'cgColor' is not available due to missing import of defining module 'AppKit' [#MemberImportVisibility]
+1265 |         try shader.setParameter(name: "emissiveColor", value: .color(OSColor(emission.withAlphaComponent(1)).cgColor))
+1266 |         try shader.setParameter(name: "emissiveIntensity", value: .float(emissionIntensity))
+
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Euclid+RealityKit.swift:1265:110: error: property 'cgColor' is not available due to missing import of defining module 'AppKit' [#MemberImportVisibility]
+  36 | import ModelIO
+  37 | import RealityKit
+  38 | 
+     | `- note: add import of module 'AppKit'
+  39 | @available(tvOS 26.0, *)
+  40 | private final class MaterialWrapper: NSObject, @unchecked Sendable {
+     :
+1263 |         try shader.setParameter(name: "blueBasis", value: .color(OSColor(Color.blue).cgColor))
+1264 |         try shader.setParameter(name: "baseColor", value: .color(OSColor(color.withAlphaComponent(1)).cgColor))
+1265 |         try shader.setParameter(name: "emissiveColor", value: .color(OSColor(emission.withAlphaComponent(1)).cgColor))
+     |                                                                                                              `- error: property 'cgColor' is not available due to missing import of defining module 'AppKit' [#MemberImportVisibility]
+1266 |         try shader.setParameter(name: "emissiveIntensity", value: .float(emissionIntensity))
+1267 |         if !unlit {
+
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Euclid+RealityKit.swift:150:52: error: class property 'white' is not available due to missing import of defining module 'AppKit' [#MemberImportVisibility]
+  36 | import ModelIO
+  37 | import RealityKit
+  38 | 
+     | `- note: add import of module 'AppKit'
+  39 | @available(tvOS 26.0, *)
+  40 | private final class MaterialWrapper: NSObject, @unchecked Sendable {
+     :
+ 148 |             material.emissiveColor = .init(color: OSColor(emission), texture: texture(.emission, .color))
+ 149 |         } else if let emission = texture(.emission, .color) {
+ 150 |             material.emissiveColor = .init(color: .white, texture: emission)
+     |                                                    `- error: class property 'white' is not available due to missing import of defining module 'AppKit' [#MemberImportVisibility]
+ 151 |         }
+ 152 |         let opacity = scalar(.opacity, default: 1) * Float(color.alpha)
+
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Euclid+RealityKit.swift:78:38: error: initializer 'init(cgColor:)' is not available due to missing import of defining module 'AppKit' [#MemberImportVisibility]
+  36 | import ModelIO
+  37 | import RealityKit
+  38 | 
+     | `- note: add import of module 'AppKit'
+  39 | @available(tvOS 26.0, *)
+  40 | private final class MaterialWrapper: NSObject, @unchecked Sendable {
+     :
+  76 |         return material
+  77 |     case let color as CGColor where CFGetTypeID(color) == CGColor.typeID:
+  78 |         return defaultMaterialLookup(OSColor(cgColor: color))
+     |                                      `- error: initializer 'init(cgColor:)' is not available due to missing import of defining module 'AppKit' [#MemberImportVisibility]
+  79 |     case let image as OSImage:
+  80 |         return defaultMaterialLookup(image.cgImage)
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[#MemberImportVisibility]: <https://docs.swift.org/compiler/documentation/diagnostics/member-import-visibility>
+Failed frontend command:
+/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -c -primary-file /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Angle.swift -primary-file /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/ApproximateEquality.swift -primary-file /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/BSP.swift -primary-file /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Bounded.swift -primary-file /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Bounds.swift -primary-file /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Color.swift -primary-file /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Euclid+AppKit.swift -primary-file /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Euclid+CoreGraphics.swift -primary-file /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Euclid+CoreText.swift -primary-file /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Euclid+ModelIO.swift -primary-file /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Euclid+RealityKit.swift -primary-file /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Euclid+SIMD.swift -primary-file /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Euclid+SceneKit.swift -primary-file /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Euclid+UIKit.swift -primary-file /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Interpolatable.swift -primary-file /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Line.swift -primary-file /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/LineComparable.swift /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/LineSegment+CSG.swift /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/LineSegment.swift /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Mesh+CSG.swift /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Mesh+IO.swift /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Mesh+Inset.swift /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Mesh+OBJ.swift /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Mesh+OFF.swift /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Mesh+PLY.swift /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Mesh+STL.swift /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Mesh+Shapes.swift /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Mesh+Texcoords.swift /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Mesh.swift /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/MiterLimit.swift /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/OBJMaterial.swift /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Path+CSG.swift /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Path+Inset.swift /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Path+Shapes.swift /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Path.swift /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/PathPoint.swift /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Plane.swift /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/PlaneComparable.swift /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/PointComparable.swift /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Polygon+CSG.swift /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Polygon+Inset.swift /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Polygon.swift /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Rotation.swift /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Stretchable.swift /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Transform.swift /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Transformable.swift /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Utilities.swift /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Vector.swift /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Vertex.swift /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/VertexSet.swift -supplementary-output-file-map /Users/runner/work/_temp/w/src/nicklockwood-euclid/.build/out/Intermediates.noindex/nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/supplementaryOutputs-1 -target arm64-apple-macos27.0 -module-can-import-version AppKit 2775.30.113 2775.30.113 -module-can-import-version CoreGraphics 2050.2.3 2050.2.3 -module-can-import-version CoreText 910.2.0.2 910.2.0 -module-can-import-version Dispatch 1605.60.5 0 -module-can-import-version ImageIO 2851.2.5 1.0.0 -module-can-import-version ModelIO 1 270.3.1 -module-can-import-version RealityKit 453.60.2.0 0 -module-can-import-version SceneKit 1.2 612.200.0 -module-can-import-version SceneKit.ModelIO 612.200.0 612.200.0 -module-can-import-version simd 25 0 -disable-cross-import-overlay-search -swift-module-cross-import RealityKit /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk/System/Library/Frameworks/RealityKit.framework/Modules/RealityKit.swiftcrossimport/ComputeGraph.swiftoverlay -swift-module-cross-import RealityKit /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk/System/Library/Frameworks/RealityKit.framework/Modules/RealityKit.swiftcrossimport/SwiftUI.swiftoverlay -swift-module-cross-import SceneKit /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SceneKit.framework/Modules/SceneKit.swiftcrossimport/SwiftUI.swiftoverlay -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libFoundationMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#FoundationMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libObservationMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#ObservationMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libPreviewsMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#PreviewsMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libSwiftMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#SwiftMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libSwiftUIMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#SwiftUIMacros -disable-implicit-swift-modules -Xcc -fno-implicit-modules -Xcc -fno-implicit-module-maps -explicit-swift-module-map-file /Users/runner/work/_temp/w/src/nicklockwood-euclid/.build/out/Intermediates.noindex/nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/Euclid-dependencies-1.json -Xllvm -aarch64-use-tbi -enable-objc-interop -stack-check -sdk /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -I /Users/runner/work/_temp/w/src/nicklockwood-euclid/.build/out/Products/Debug -Isystem /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /Users/runner/work/_temp/w/src/nicklockwood-euclid/.build/out/Products/Debug -F /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -module-cache-path /Users/runner/work/_temp/w/src/nicklockwood-euclid/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -color-diagnostics -Xcc -fcolor-diagnostics -enable-testing -g -debug-info-format\=dwarf -dwarf-version\=5 -swift-version 5 -Onone -D SWIFT_PACKAGE -D DEBUG -D SWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -D Xcode -serialize-debugging-options -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-upcoming-feature InferIsolatedConformances -enable-experimental-feature Lifetimes -enable-experimental-feature DebugDescriptionMacro -empty-abi-descriptor -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/w/src/nicklockwood-euclid/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -working-directory -Xcc /Users/runner/work/_temp/w/src -enable-anonymous-context-mangled-names -file-compilation-dir /Users/runner/work/_temp/w/src -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/w/src/nicklockwood-euclid/.build/out/SDKStatCaches.noindex/macosx27.3-26C57-a0facfad118c1a7a18f0aad9463f6549008fdbce4333eae4a4cf0161b16a1204.sdkstatcache -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -Xcc -I/Users/runner/work/_temp/w/src/nicklockwood-euclid/.build/out/Products/Debug/include -Xcc -I/Users/runner/work/_temp/w/src/nicklockwood-euclid/.build/out/Intermediates.noindex/nicklockwood-euclid.build/Debug/Euclid-t.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/w/src/nicklockwood-euclid/.build/out/Intermediates.noindex/nicklockwood-euclid.build/Debug/Euclid-t.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/w/src/nicklockwood-euclid/.build/out/Intermediates.noindex/nicklockwood-euclid.build/Debug/Euclid-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -no-auto-bridging-header-chaining -module-name Euclid -package-name nicklockwood_euclid -const-gather-protocols-file /Users/runner/work/_temp/w/src/nicklockwood-euclid/.build/out/Intermediates.noindex/nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/Euclid_const_extract_protocols.json -disable-clang-spi -clang-target arm64-apple-macos27.3 -target-sdk-version 27.3 -target-sdk-name macosx27.3 -in-process-plugin-server-path /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -parse-as-library -o /Users/runner/work/_temp/w/src/nicklockwood-euclid/.build/out/Intermediates.noindex/nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/Angle.o -o /Users/runner/work/_temp/w/src/nicklockwood-euclid/.build/out/Intermediates.noindex/nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/ApproximateEquality.o -o /Users/runner/work/_temp/w/src/nicklockwood-euclid/.build/out/Intermediates.noindex/nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/BSP.o -o /Users/runner/work/_temp/w/src/nicklockwood-euclid/.build/out/Intermediates.noindex/nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/Bounded.o -o /Users/runner/work/_temp/w/src/nicklockwood-euclid/.build/out/Intermediates.noindex/nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/Bounds.o -o /Users/runner/work/_temp/w/src/nicklockwood-euclid/.build/out/Intermediates.noindex/nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/Color.o -o /Users/runner/work/_temp/w/src/nicklockwood-euclid/.build/out/Intermediates.noindex/nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/Euclid+AppKit.o -o /Users/runner/work/_temp/w/src/nicklockwood-euclid/.build/out/Intermediates.noindex/nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/Euclid+CoreGraphics.o -o /Users/runner/work/_temp/w/src/nicklockwood-euclid/.build/out/Intermediates.noindex/nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/Euclid+CoreText.o -o /Users/runner/work/_temp/w/src/nicklockwood-euclid/.build/out/Intermediates.noindex/nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/Euclid+ModelIO.o -o /Users/runner/work/_temp/w/src/nicklockwood-euclid/.build/out/Intermediates.noindex/nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/Euclid+RealityKit.o -o /Users/runner/work/_temp/w/src/nicklockwood-euclid/.build/out/Intermediates.noindex/nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/Euclid+SIMD.o -o /Users/runner/work/_temp/w/src/nicklockwood-euclid/.build/out/Intermediates.noindex/nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/Euclid+SceneKit.o -o /Users/runner/work/_temp/w/src/nicklockwood-euclid/.build/out/Intermediates.noindex/nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/Euclid+UIKit.o -o /Users/runner/work/_temp/w/src/nicklockwood-euclid/.build/out/Intermediates.noindex/nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/Interpolatable.o -o /Users/runner/work/_temp/w/src/nicklockwood-euclid/.build/out/Intermediates.noindex/nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/Line.o -o /Users/runner/work/_temp/w/src/nicklockwood-euclid/.build/out/Intermediates.noindex/nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/LineComparable.o -debug-module-path /Users/runner/work/_temp/w/src/nicklockwood-euclid/.build/out/Intermediates.noindex/nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/Euclid.swiftmodule -index-unit-output-path /nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/Angle.o -index-unit-output-path /nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/ApproximateEquality.o -index-unit-output-path /nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/BSP.o -index-unit-output-path /nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/Bounded.o -index-unit-output-path /nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/Bounds.o -index-unit-output-path /nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/Color.o -index-unit-output-path /nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/Euclid+AppKit.o -index-unit-output-path /nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/Euclid+CoreGraphics.o -index-unit-output-path /nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/Euclid+CoreText.o -index-unit-output-path /nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/Euclid+ModelIO.o -index-unit-output-path /nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/Euclid+RealityKit.o -index-unit-output-path /nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/Euclid+SIMD.o -index-unit-output-path /nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/Euclid+SceneKit.o -index-unit-output-path /nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/Euclid+UIKit.o -index-unit-output-path /nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/Interpolatable.o -index-unit-output-path /nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/Line.o -index-unit-output-path /nicklockwood-euclid.build/Debug/Euclid-t.build/Objects-normal/arm64/LineComparable.o -index-store-path /Users/runner/work/_temp/w/src/nicklockwood-euclid/.build/out -index-system-modules
+error: Build failed
+error: fatalError
