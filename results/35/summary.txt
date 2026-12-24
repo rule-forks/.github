@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/OpenCombine-OpenCombine@6d8a318cba5b1aef76704cec66057e03d2b511ad, exit 0) =====
+lint --fix on rule-forks/OpenCombine-OpenCombine@6d8a318cba5b1aef76704cec66057e03d2b511ad: exit 0, 0 files changed
+rule codes fork surface exit 0
+rule-forks/OpenCombine-OpenCombine 6d8a318
+----- failed expectations -----
+----- error lines -----
