@@ -1,0 +1,399 @@
+[2505 / 3115] Storage
+[2519 / 3115] Storage-product
+[2521 / 3115] Memory Small
+[2523 / 3115] Memory Allocation
+[2525 / 3115] Memory Inline
+[2527 / 3115] Memory Allocation-product
+[2532 / 3116] Memory
+[2533 / 3117] Buffer
+[2537 / 3124] Buffer
+[2540 / 3124] Clock
+[2556 / 3124] Affine
+[2562 / 3124] Affine
+[2566 / 3127] Memory Small
+[2570 / 3139] Buffer Linear
+[2571 / 3139] Buffer Slots
+[2573 / 3139] Buffer Slots
+[2580 / 3139] Buffer Ring
+[2588 / 3139] Buffer Slots
+[2595 / 3139] Buffer Ring-product
+[2598 / 3139]
+[2600 / 3140] Affine
+[2602 / 3145] Stack
+[2604 / 3145] Buffer Sharing
+[2606 / 3145] Buffer Sharing
+[2608 / 3149] Buffer Sharing
+[2621 / 3149] Stack-product
+[2625 / 3150] Queue
+[2628 / 3151] Memory Small-product
+[2631 / 3151] Heap
+[2635 / 3160] Queue
+[2643 / 3164] Heap
+[2645 / 3164] Queue
+[2652 / 3164] Hash Table
+[2659 / 3164] Queue-product
+[2662 / 3164] Queue-product
+[2666 / 3166]
+[2670 / 3174] Hash Table
+[2679 / 3174] Hash Table Indexed
+[2687 / 3174] Clock
+[2690 / 3176] Buffer Storage
+[2698 / 3184] Array
+[2700 / 3184] Set
+[2701 / 3184] Set
+[2705 / 3184] Set
+[2714 / 3184] Set Ordered
+[2716 / 3184] Set
+[2718 / 3185]
+[2722 / 3189] Set Ordered
+[2723 / 3189] Array
+[2728 / 3189] Set Ordered
+[2736 / 3190] Set Ordered
+[2736 / 3190] Graph
+[2740 / 3194] Graph
+[2741 / 3194] Graph
+[2748 / 3195] Graph
+[2749 / 3195] Machine
+[2753 / 3199] Machine
+[2760 / 3200]
+[2760 / 3200] Machine
+[2766 / 3206] Parser
+[2768 / 3206] Parser
+[2770 / 3206] Parser
+[2775 / 3207]
+[2781 / 3211] Binary
+[2781 / 3211]
+[2788 / 3212]
+[2791 / 3218] Path
+[2793 / 3226] Binary Parser
+[2794 / 3226] Path
+[2795 / 3226] Coder
+[2809 / 3226] Binary Parser
+[2811 / 3226] Binary Parser
+[2816 / 3226] Coder-product
+[2820 / 3226] Binary Parser-product
+[2822 / 3226] Binary Parser
+[2823 / 3226] Binary Parser
+[2824 / 3226] Coder
+[2825 / 3227]
+[2827 / 3227] Binary Parser
+[2827 / 3227] ASCII
+[2831 / 3233] Binary Parser
+[2833 / 3233] Binary Parser
+[2840 / 3233] ASCII
+[2842 / 3234]
+[2844 / 3238] Terminal
+[2845 / 3238] Terminal
+[2847 / 3238] Terminal
+[2852 / 3238] Terminal
+[2855 / 3239] Terminal-product
+[2857 / 3241] IETF RFC 791
+[2858 / 3245] Loader
+[2859 / 3245] Terminal
+[2863 / 3256] Loader
+[2864 / 3256] Loader
+[2872 / 3256] IETF RFC 791
+[2886 / 3256] ISO 9945
+[2887 / 3256] ISO 9945-product
+[2888 / 3256] ISO 9945-product
+[2889 / 3256] POSIX
+[2890 / 3256] POSIX
+[2891 / 3256] IETF RFC 791-product
+[2893 / 3256] ISO 9945
+[2893 / 3256] IETF RFC 791
+[2896 / 3259] ISO 9945 Kernel Thread
+[2898 / 3268]
+[2907 / 3272] POSIX
+[2908 / 3272] POSIX
+[2911 / 3272] ISO 9945 Kernel Thread
+[2920 / 3272] POSIX-product
+[2923 / 3272] ISO 9945 Loader
+[2929 / 3272] ISO 9945 Loader-product
+[2931 / 3273]
+[2933 / 3275] POSIX Kernel Thread
+[2938 / 3286] POSIX Loader
+[2942 / 3286] POSIX Kernel Thread
+[2957 / 3286] ISO 9945 Kernel Terminal
+[2962 / 3286] ISO 9945 Kernel Terminal
+[2965 / 3286] ISO 9945 Kernel Terminal-product
+[2967 / 3292] ISO 9945 Kernel Identity
+[2968 / 3296] ISO 9945 Kernel Process
+[2969 / 3296] ISO 9945 Kernel Poll
+[2971 / 3304] ISO 9945 Kernel System
+[2972 / 3309] ISO 9945 Kernel Memory
+[2973 / 3313] ISO 9945 Kernel Poll
+[2987 / 3313] ISO 9945 Kernel File
+[2988 / 3317] ISO 9945 Kernel Memory
+[2989 / 3321] ISO 9945 Kernel Identity
+[3004 / 3325] ISO 9945 Kernel Directory
+[3005 / 3329] ISO 9945 Kernel Directory
+[3008 / 3333] ISO 9945 Kernel Identity
+[3016 / 3337] ISO 9945 Kernel Environment
+[3035 / 3337] ISO 9945 Kernel System-product
+[3039 / 3337] ISO 9945 Kernel Clock
+[3051 / 3337] ISO 9945 Kernel Clock
+[3052 / 3337] POSIX Kernel System
+[3055 / 3337] ISO 9945 Kernel Process
+[3055 / 3337] POSIX Kernel Signal
+[3058 / 3337] ISO 9945 Kernel Process
+[3060 / 3337] ISO 9945 Kernel Process-product
+[3063 / 3337] ISO 9945 Kernel Memory
+[3065 / 3337] POSIX Kernel Process
+[3068 / 3337] POSIX Kernel Process
+[3069 / 3337] ISO 9945 Kernel Memory-product
+[3071 / 3337] ISO 9945 Kernel Identity-product
+[3073 / 3337] POSIX Kernel Identity
+[3075 / 3337] ISO 9945 Kernel Identity
+[3075 / 3337] ISO 9945 Kernel Environment
+[3076 / 3337] POSIX Kernel File
+[3078 / 3337] POSIX Kernel Environment
+[3080 / 3337] POSIX Kernel Environment
+[3082 / 3337] ISO 9945 Kernel Environment
+[3084 / 3337] ISO 9945 Kernel Lock
+[3087 / 3340] IETF RFC 768
+[3088 / 3340] Apple Darwin Kernel Event
+[3089 / 3344] POSIX Kernel Descriptor
+[3091 / 3352] Apple Darwin Kernel Event
+[3104 / 3352] POSIX Kernel Descriptor
+[3108 / 3352] Apple Darwin Kernel Event
+[3114 / 3352] IETF RFC 768
+[3116 / 3352] POSIX Kernel Descriptor
+[3117 / 3352] IETF RFC 768-product
+[3119 / 3352] ISO 9945 Kernel Socket Address
+[3121 / 3352] Apple Darwin Kernel Event-product
+[3124 / 3354] Apple Darwin Kernel Event
+[3126 / 3361] POSIX Kernel System
+[3129 / 3361] POSIX Kernel Terminal
+[3142 / 3361] POSIX Kernel Terminal-product
+[3146 / 3363] POSIX Kernel Process
+[3147 / 3363] POSIX Kernel System
+[3150 / 3371] POSIX Kernel Process
+[3152 / 3371] POSIX Kernel Signal
+[3161 / 3371] POSIX Kernel Process
+[3168 / 3371] POSIX Kernel Signal-product
+[3171 / 3373] POSIX Kernel Process
+[3174 / 3380] POSIX Kernel Memory
+[3177 / 3380] POSIX Kernel Poll
+[3192 / 3380]
+[3195 / 3383] POSIX Kernel File
+[3196 / 3383] POSIX Kernel Memory
+[3198 / 3392] POSIX Kernel Identity
+[3208 / 3396]
+[3210 / 3396] POSIX Kernel Identity-product
+[3221 / 3396] Apple Darwin Loader
+[3227 / 3396] POSIX Kernel File
+[3229 / 3396] Apple Darwin Loader-product
+[3232 / 3400] POSIX Kernel Directory
+[3234 / 3400] Loader
+[3236 / 3400] ISO 9945 Kernel Lock
+[3238 / 3408] POSIX Kernel Directory
+[3242 / 3416] POSIX Kernel Environment
+[3255 / 3416] POSIX Kernel Environment
+[3259 / 3416] ISO 9945 Kernel Lock
+[3267 / 3416] ISO 9945 Kernel Socket Address
+[3275 / 3416] ISO 9945 Kernel Socket Address
+[3275 / 3416] POSIX Kernel Environment-product
+[3277 / 3416] POSIX Kernel Directory
+[3277 / 3416] ISO 9945 Kernel Socket
+[3279 / 3416] ISO 9945 Kernel Lock-product
+[3283 / 3418] ISO 9945 Kernel Lock
+[3287 / 3418] ISO 9945 Kernel Terminal
+[3292 / 3418] ISO 9945 Kernel Identity
+[3292 / 3422] POSIX Kernel Lock
+[3296 / 3426] ISO 9945 Kernel Socket
+[3303 / 3426] ISO 9945 Kernel Clock
+[3310 / 3426] POSIX Kernel Lock
+[3317 / 3426] ISO 9945 Kernel Socket
+[3319 / 3426] ISO 9945 Kernel Socket
+[3323 / 3427]
+[3327 / 3428] Apple Darwin Loader
+[3328 / 3428]
+[3332 / 3432] POSIX Kernel Socket
+[3334 / 3436] POSIX Kernel Socket
+[3336 / 3436] POSIX Kernel Socket
+[3349 / 3436] POSIX Kernel Socket
+[3350 / 3436] Apple Darwin Kernel System
+[3350 / 3436] ISO 9945 Kernel System
+[3357 / 3436] ISO 9945 Kernel Environment-product
+[3363 / 3437]
+[3365 / 3437] Apple Darwin Kernel
+[3365 / 3437] Apple Darwin Kernel System
+[3368 / 3441] Apple Darwin Kernel System
+[3370 / 3441] Apple Darwin Kernel System
+[3376 / 3442]
+[3377 / 3442] Darwin Kernel
+[3380 / 3446] Darwin Kernel
+[3382 / 3446] Darwin Kernel
+[3389 / 3447] Kernel Loader
+[3393 / 3452] Kernel Loader
+[3394 / 3452] Apple Darwin Kernel
+[3404 / 3453] Apple Darwin Kernel System
+[3405 / 3453] Kernel Loader
+[3407 / 3453] IssueReporting
+[3411 / 3457] IssueReporting
+[3412 / 3457] IssueReporting
+[3418 / 3458] IssueReporting
+[3420 / 3458] CustomDump
+[3425 / 3479]
+[3427 / 3479]
+[3430 / 3479]
+[3431 / 3479]
+[3432 / 3479]
+[3433 / 3479]
+[3435 / 3479]
+[3439 / 3479] CustomDump
+[3440 / 3479] CustomDump
+[3441 / 3479] CustomDump
+[3442 / 3479] CustomDump
+[3447 / 3479] CustomDump
+[3448 / 3480]
+[3448 / 3480] CustomDump
+[3450 / 3480] SnapshotTestingCustomDump
+[3455 / 3487]
+[3457 / 3487] SnapshotTestingCustomDump
+[3465 / 3488] SnapshotTestingCustomDump
+[3467 / 3488] SnapshotTestingCustomDump-product
+[3467 / 3488] InlineSnapshotTesting
+[3472 / 3493] InlineSnapshotTesting
+[3479 / 3494] InlineSnapshotTesting
+[3483 / 3494] InlineSnapshotTesting-product
+[3483 / 3494] InlineSnapshotTestingTests-product
+[3487 / 3519]
+[3491 / 3519]
+[3493 / 3519]
+[3496 / 3519]
+[3497 / 3519]
+[3501 / 3519]
+[3502 / 3519]
+[3504 / 3519]
+[3508 / 3519] InlineSnapshotTestingTests-product
+/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/Tests/InlineSnapshotTestingTests/InlineSnapshotTestingTests.swift:286:60: warning: type 'File' does not conform to the 'Sendable' protocol; this is an error in the Swift 6 language mode
+284 |   #if canImport(Darwin)
+285 |     func testRecordFailed_IncorrectExpectation() throws {
+286 |       let initialInlineSnapshotState = inlineSnapshotState.withLock { $0 }
+    |                                                            `- warning: type 'File' does not conform to the 'Sendable' protocol; this is an error in the Swift 6 language mode
+287 |       defer { inlineSnapshotState.withLock { $0 = initialInlineSnapshotState } }
+288 | 
+
+InlineSnapshotTesting.File:1:15: note: struct 'File' does not conform to the 'Sendable' protocol
+1 | public struct File : Hashable {
+  |               `- note: struct 'File' does not conform to the 'Sendable' protocol
+2 |     public let path: StaticString
+3 |     public var hashValue: Int { get }
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/Tests/InlineSnapshotTestingTests/InlineSnapshotTestingTests.swift:286:60: warning: type 'InlineSnapshot' does not conform to the 'Sendable' protocol; this is an error in the Swift 6 language mode
+284 |   #if canImport(Darwin)
+285 |     func testRecordFailed_IncorrectExpectation() throws {
+286 |       let initialInlineSnapshotState = inlineSnapshotState.withLock { $0 }
+    |                                                            `- warning: type 'InlineSnapshot' does not conform to the 'Sendable' protocol; this is an error in the Swift 6 language mode
+287 |       defer { inlineSnapshotState.withLock { $0 = initialInlineSnapshotState } }
+288 | 
+
+InlineSnapshotTesting.InlineSnapshot:1:15: note: struct 'InlineSnapshot' does not conform to the 'Sendable' protocol
+ 1 | public struct InlineSnapshot : Hashable {
+   |               `- note: struct 'InlineSnapshot' does not conform to the 'Sendable' protocol
+ 2 |     public var expected: String?
+ 3 |     public var actual: String?
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/Tests/InlineSnapshotTestingTests/InlineSnapshotTestingTests.swift:287:51: warning: capture of 'initialInlineSnapshotState' with non-Sendable type '[File : [InlineSnapshot]]' in a '@Sendable' closure; this is an error in the Swift 6 language mode [#SendableClosureCaptures]
+285 |     func testRecordFailed_IncorrectExpectation() throws {
+286 |       let initialInlineSnapshotState = inlineSnapshotState.withLock { $0 }
+287 |       defer { inlineSnapshotState.withLock { $0 = initialInlineSnapshotState } }
+    |                                                   `- warning: capture of 'initialInlineSnapshotState' with non-Sendable type '[File : [InlineSnapshot]]' in a '@Sendable' closure; this is an error in the Swift 6 language mode [#SendableClosureCaptures]
+288 | 
+289 |       XCTExpectFailure {
+
+InlineSnapshotTesting.File:1:15: note: struct 'File' does not conform to the 'Sendable' protocol
+1 | public struct File : Hashable {
+  |               `- note: struct 'File' does not conform to the 'Sendable' protocol
+2 |     public let path: StaticString
+3 |     public var hashValue: Int { get }
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/Tests/InlineSnapshotTestingTests/InlineSnapshotTestingTests.swift:287:51: warning: capture of 'initialInlineSnapshotState' with non-Sendable type '[File : [InlineSnapshot]]' in a '@Sendable' closure; this is an error in the Swift 6 language mode [#SendableClosureCaptures]
+285 |     func testRecordFailed_IncorrectExpectation() throws {
+286 |       let initialInlineSnapshotState = inlineSnapshotState.withLock { $0 }
+287 |       defer { inlineSnapshotState.withLock { $0 = initialInlineSnapshotState } }
+    |                                                   `- warning: capture of 'initialInlineSnapshotState' with non-Sendable type '[File : [InlineSnapshot]]' in a '@Sendable' closure; this is an error in the Swift 6 language mode [#SendableClosureCaptures]
+288 | 
+289 |       XCTExpectFailure {
+
+InlineSnapshotTesting.InlineSnapshot:1:15: note: struct 'InlineSnapshot' does not conform to the 'Sendable' protocol
+ 1 | public struct InlineSnapshot : Hashable {
+   |               `- note: struct 'InlineSnapshot' does not conform to the 'Sendable' protocol
+ 2 |     public var expected: String?
+ 3 |     public var actual: String?
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/Tests/InlineSnapshotTestingTests/InlineSnapshotTestingTests.swift:322:60: warning: type 'File' does not conform to the 'Sendable' protocol; this is an error in the Swift 6 language mode
+320 |   #if canImport(Darwin)
+321 |     func testRecordFailed_MissingExpectation() throws {
+322 |       let initialInlineSnapshotState = inlineSnapshotState.withLock { $0 }
+    |                                                            `- warning: type 'File' does not conform to the 'Sendable' protocol; this is an error in the Swift 6 language mode
+323 |       defer { inlineSnapshotState.withLock { $0 = initialInlineSnapshotState } }
+324 | 
+
+InlineSnapshotTesting.File:1:15: note: struct 'File' does not conform to the 'Sendable' protocol
+1 | public struct File : Hashable {
+  |               `- note: struct 'File' does not conform to the 'Sendable' protocol
+2 |     public let path: StaticString
+3 |     public var hashValue: Int { get }
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/Tests/InlineSnapshotTestingTests/InlineSnapshotTestingTests.swift:322:60: warning: type 'InlineSnapshot' does not conform to the 'Sendable' protocol; this is an error in the Swift 6 language mode
+320 |   #if canImport(Darwin)
+321 |     func testRecordFailed_MissingExpectation() throws {
+322 |       let initialInlineSnapshotState = inlineSnapshotState.withLock { $0 }
+    |                                                            `- warning: type 'InlineSnapshot' does not conform to the 'Sendable' protocol; this is an error in the Swift 6 language mode
+323 |       defer { inlineSnapshotState.withLock { $0 = initialInlineSnapshotState } }
+324 | 
+
+InlineSnapshotTesting.InlineSnapshot:1:15: note: struct 'InlineSnapshot' does not conform to the 'Sendable' protocol
+ 1 | public struct InlineSnapshot : Hashable {
+   |               `- note: struct 'InlineSnapshot' does not conform to the 'Sendable' protocol
+ 2 |     public var expected: String?
+ 3 |     public var actual: String?
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/Tests/InlineSnapshotTestingTests/InlineSnapshotTestingTests.swift:323:51: warning: capture of 'initialInlineSnapshotState' with non-Sendable type '[File : [InlineSnapshot]]' in a '@Sendable' closure; this is an error in the Swift 6 language mode [#SendableClosureCaptures]
+321 |     func testRecordFailed_MissingExpectation() throws {
+322 |       let initialInlineSnapshotState = inlineSnapshotState.withLock { $0 }
+323 |       defer { inlineSnapshotState.withLock { $0 = initialInlineSnapshotState } }
+    |                                                   `- warning: capture of 'initialInlineSnapshotState' with non-Sendable type '[File : [InlineSnapshot]]' in a '@Sendable' closure; this is an error in the Swift 6 language mode [#SendableClosureCaptures]
+324 | 
+325 |       XCTExpectFailure {
+
+InlineSnapshotTesting.File:1:15: note: struct 'File' does not conform to the 'Sendable' protocol
+1 | public struct File : Hashable {
+  |               `- note: struct 'File' does not conform to the 'Sendable' protocol
+2 |     public let path: StaticString
+3 |     public var hashValue: Int { get }
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/Tests/InlineSnapshotTestingTests/InlineSnapshotTestingTests.swift:323:51: warning: capture of 'initialInlineSnapshotState' with non-Sendable type '[File : [InlineSnapshot]]' in a '@Sendable' closure; this is an error in the Swift 6 language mode [#SendableClosureCaptures]
+321 |     func testRecordFailed_MissingExpectation() throws {
+322 |       let initialInlineSnapshotState = inlineSnapshotState.withLock { $0 }
+323 |       defer { inlineSnapshotState.withLock { $0 = initialInlineSnapshotState } }
+    |                                                   `- warning: capture of 'initialInlineSnapshotState' with non-Sendable type '[File : [InlineSnapshot]]' in a '@Sendable' closure; this is an error in the Swift 6 language mode [#SendableClosureCaptures]
+324 | 
+325 |       XCTExpectFailure {
+
+InlineSnapshotTesting.InlineSnapshot:1:15: note: struct 'InlineSnapshot' does not conform to the 'Sendable' protocol
+ 1 | public struct InlineSnapshot : Hashable {
+   |               `- note: struct 'InlineSnapshot' does not conform to the 'Sendable' protocol
+ 2 |     public var expected: String?
+ 3 |     public var actual: String?
+
+[#SendableClosureCaptures]: <https://docs.swift.org/compiler/documentation/diagnostics/sendable-closure-captures>
+[3513 / 3519] InlineSnapshotTestingTests-product
+[3515 / 3519] InlineSnapshotTestingTests-product
+[3517 / 3519] InlineSnapshotTestingTests-product
+Build complete! (177.01 sec)
+error: Process '/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/libexec/swift/pm/swiftpm-testing-helper --test-bundle-path /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/SnapshotTestingTests.xctest/Contents/MacOS/SnapshotTestingTests --enable-all-traits --triple arm64-apple-ios27.0-simulator -Xswiftc -continue-building-after-errors /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/SnapshotTestingTests.xctest/Contents/MacOS/SnapshotTestingTests --testing-library swift-testing' exited with unexpected signal code 5
+The bundle “SnapshotTestingTests” couldn’t be loaded. Try reinstalling the bundle.
+(dlopen(/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/SnapshotTestingTests.xctest/SnapshotTestingTests, 0x0109): tried: '/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/SnapshotTestingTests' (no such file), '/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/SnapshotTestingTests' (no such file), '/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/SnapshotTestingTests' (no such file), '/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/SnapshotTestingTests.xctest/SnapshotTestingTests' (mach-o file (/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/SnapshotTestingTests.xctest/SnapshotTestingTests), but incompatible platform (have 'iOS-simulator', need 'macO<…>)
+The bundle “InlineSnapshotTestingTests” couldn’t be loaded. Try reinstalling the bundle.
+(dlopen(/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/InlineSnapshotTestingTests.xctest/InlineSnapshotTestingTests, 0x0109): tried: '/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/InlineSnapshotTestingTests' (no such file), '/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/InlineSnapshotTestingTests' (no such file), '/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/InlineSnapshotTestingTests' (no such file), '/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/InlineSnapshotTestingTests.xctest/InlineSnapshotTestingTests' (mach-o file (/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/InlineSnapshotTestingTests.xctest/InlineSnapshotTestingTests), but i<…>)
+swiftpm_testing_helper/Entrypoint.swift:34: Fatal error: Failed to open test bundle at path /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/SnapshotTestingTests.xctest/Contents/MacOS/SnapshotTestingTests: dlopen(/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/SnapshotTestingTests.xctest/Contents/MacOS/SnapshotTestingTests, 0x0101): tried: '/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/SnapshotTestingTests' (no such file), '/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/SnapshotTestingTests' (no such file), '/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/SnapshotTestingTests' (no such file), '/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/SnapshotTestingTests.xctest/Contents/MacOS/SnapshotTestingTests' (no such file), '/System/Volumes/Preboot/Cryptexes/OS/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/SnapshotTestingTests.xctest/Contents/MacOS/SnapshotTestingTests' (no such file), '/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/SnapshotTestingTests.xctest/Contents/MacOS/SnapshotTestingTests' (no such file)
+swiftpm_testing_helper/Entrypoint.swift:34: Fatal error: Failed to open test bundle at path /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/InlineSnapshotTestingTests.xctest/Contents/MacOS/InlineSnapshotTestingTests: dlopen(/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/error: Process '/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/libexec/swift/pm/swiftpm-testing-helper --test-bundle-path /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/InlineSnapshotTestingTests.xctest/Contents/MacOS/InlineSnapshotTestingTests --enable-all-traits --triple arm64-apple-ios27.0-simulator -Xswiftc -continue-building-after-errors /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/InlineSnapshotTestingTests.xctest/Contents/MacOS/InlineSnapshotTestingTests --testing-library swift-testing' exited with unexpected signal code 5
+out/Products/Debug-iphonesimulator/InlineSnapshotTestingTests.xctest/Contents/MacOS/InlineSnapshotTestingTests, 0x0101): tried: '/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/InlineSnapshotTestingTests' (no such file), '/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/InlineSnapshotTestingTests' (no such file), '/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/InlineSnapshotTestingTests' (no such file), '/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/InlineSnapshotTestingTests.xctest/Contents/MacOS/InlineSnapshotTestingTests' (no such file), '/System/Volumes/Preboot/Cryptexes/OS/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/InlineSnapshotTestingTests.xctest/Contents/MacOS/InlineSnapshotTestingTests' (no such file), '/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/InlineSnapshotTestingTests.xctest/Contents/MacOS/InlineSnapshotTestingTests' (no such file)
+Note: Some test targets reported failures:
+  - SnapshotTestingTests (XCTest)
+  - InlineSnapshotTestingTests (XCTest)
+  - SnapshotTestingTests (Swift Testing)
+  - InlineSnapshotTestingTests (Swift Testing)
