@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/swhitty-flyingfox@977e5dcb682d0a5ebb963a6ff6ed0a3636c8998f, exit 0) =====
+lint --fix on rule-forks/swhitty-flyingfox@977e5dcb682d0a5ebb963a6ff6ed0a3636c8998f: exit 1, 173 files changed
+rule codes fork surface exit 0
+rule-forks/swhitty-flyingfox 977e5dc
+----- failed expectations -----
+----- error lines -----

@@ -1,0 +1,6 @@
+rule-forks/swhitty-flyingfox 977e5dc
+lint --fix on rule-forks/swhitty-flyingfox@977e5dcb682d0a5ebb963a6ff6ed0a3636c8998f: exit 1, 173 files changed
+rule codes fork surface: rule-forks/swhitty-flyingfox@977e5dcb682d against https://github.com/swhitty/FlyingFox 0.29.0: 717 upstream symbols, 0 missing, 0 different, 0 relationships missing, 0 added, 0 SPI
+rule codes fork surface: rule-forks/swhitty-flyingfox: 0 gaps not listed in the README, 0 listed without a gap, 0 README differences not checked
+rule codes fork surface: the gaps are in /Users/runner/work/_temp/w/out/surface.jsonl
+rule codes fork surface exit 0
