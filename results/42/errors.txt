@@ -1,0 +1,2 @@
+pointfreeco-swift-snapshot-testing/Sources/SnapshotTesting/Common/View.swift:779:36: error: main actor-isolated default value in a nonisolated context
+pointfreeco-swift-snapshot-testing/Sources/SnapshotTesting/Common/View.swift:785:36: error: main actor-isolated default value in a nonisolated context

@@ -1,0 +1,10 @@
+===== SUMMARY (pkg rule-forks/pointfreeco-swift-snapshot-testing@ae404d7314cda54a6c129365a5670053777ae035 --triple arm64-apple-ios27.0-simulator -Xswiftc -continue-building-after-errors, exit 1) =====
+rule-forks/pointfreeco-swift-snapshot-testing ae404d7
+----- failed expectations -----
+----- error lines -----
+     |                                    `- error: main actor-isolated default value in a nonisolated context
+/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/Sources/SnapshotTesting/Common/View.swift:779:36: error: main actor-isolated default value in a nonisolated context
+/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/Sources/SnapshotTesting/Common/View.swift:785:36: error: main actor-isolated default value in a nonisolated context
+error: Build failed
+error: SwiftCompile normal arm64 failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+error: fatalError
