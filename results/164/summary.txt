@@ -1,0 +1,12 @@
+===== SUMMARY (pkg rule-forks/apple-swift-asn1@587cb150aa2918e25a1d4a00979ff4f6e7792eaa, exit 0) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+	 Executed 121 tests, with 0 failures (0 unexpected) in 0.087 (0.104) seconds
+	 Executed 121 tests, with 0 failures (0 unexpected) in 0.087 (0.105) seconds
+	 Executed 26 tests, with 0 failures (0 unexpected) in 0.032 (0.036) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.005 (0.007) seconds
+	 Executed 89 tests, with 0 failures (0 unexpected) in 0.049 (0.060) seconds
+rule-forks/apple-swift-asn1 587cb15
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+✔ Test run with 17 tests in 1 suite passed after 0.008 seconds.
+----- failed expectations -----
+----- error lines -----
