@@ -1,0 +1,399 @@
+Creating working copy for https://github.com/rule-codes/trigonometry
+Working copy of https://github.com/rule-codes/trigonometry resolved at main (d353008)
+Creating working copy for https://github.com/rule-codes/integer
+Working copy of https://github.com/rule-codes/integer resolved at main (e63afe9)
+Creating working copy for https://github.com/rule-codes/optic
+Working copy of https://github.com/rule-codes/optic resolved at main (56b594d)
+Creating working copy for https://github.com/rule-codes/predicate
+Working copy of https://github.com/rule-codes/predicate resolved at main (9d30b9e)
+Creating working copy for https://github.com/rule-codes/complex
+Working copy of https://github.com/rule-codes/complex resolved at main (856d241)
+Creating working copy for https://github.com/rule-codes/rational
+Working copy of https://github.com/rule-codes/rational resolved at main (6cdc244)
+Creating working copy for https://github.com/rule-codes/carrier
+Working copy of https://github.com/rule-codes/carrier resolved at main (2f3ae34)
+Creating working copy for https://github.com/rule-codes/parity
+Working copy of https://github.com/rule-codes/parity resolved at main (320471f)
+Creating working copy for https://github.com/rule-codes/polarity
+Working copy of https://github.com/rule-codes/polarity resolved at main (b3c976c)
+Creating working copy for https://github.com/rule-codes/single
+Working copy of https://github.com/rule-codes/single resolved at main (f28c217)
+Creating working copy for https://github.com/rule-codes/subtraction
+Working copy of https://github.com/rule-codes/subtraction resolved at main (52e12ad)
+Creating working copy for https://github.com/rule-codes/rounding
+Working copy of https://github.com/rule-codes/rounding resolved at main (0119867)
+Creating working copy for https://github.com/rule-codes/index
+Working copy of https://github.com/rule-codes/index resolved at main (1de8fac)
+Creating working copy for https://github.com/rule-codes/algebra
+Working copy of https://github.com/rule-codes/algebra resolved at main (f4a0aa5)
+Creating working copy for https://github.com/rule-codes/tagged
+Working copy of https://github.com/rule-codes/tagged resolved at main (95e1cf6)
+Creating working copy for https://github.com/rule-codes/addition
+Working copy of https://github.com/rule-codes/addition resolved at main (a69ba08)
+Creating working copy for https://github.com/rule-codes/scale
+Working copy of https://github.com/rule-codes/scale resolved at main (effe905)
+Creating working copy for https://github.com/rule-codes/cardinal
+Working copy of https://github.com/rule-codes/cardinal resolved at main (b3ce48c)
+Creating working copy for https://github.com/rule-codes/iterator
+Working copy of https://github.com/rule-codes/iterator resolved at main (44e199e)
+Creating working copy for https://github.com/rule-codes/finite
+Working copy of https://github.com/rule-codes/finite resolved at main (099b9f2)
+Creating working copy for https://github.com/rule-codes/ordinal
+Working copy of https://github.com/rule-codes/ordinal resolved at main (27b2d67)
+Creating working copy for https://github.com/rule-codes/standard-library-extensions
+Working copy of https://github.com/rule-codes/standard-library-extensions resolved at main (1092588)
+Creating working copy for https://github.com/rule-codes/quantity
+Working copy of https://github.com/rule-codes/quantity resolved at main (77d4feb)
+Creating working copy for https://github.com/rule-codes/pair
+Working copy of https://github.com/rule-codes/pair resolved at main (15a7e0a)
+Creating working copy for https://github.com/rule-codes/always
+Working copy of https://github.com/rule-codes/always resolved at main (ae30251)
+Creating working copy for https://github.com/rule-codes/multiplication
+Working copy of https://github.com/rule-codes/multiplication resolved at main (f50e499)
+Creating working copy for https://github.com/rule-codes/angle
+Working copy of https://github.com/rule-codes/angle resolved at main (c03cd60)
+Creating working copy for https://github.com/rule-codes/quantizer
+Working copy of https://github.com/rule-codes/quantizer resolved at main (b90dc07)
+Creating working copy for https://github.com/rule-codes/exponential
+Working copy of https://github.com/rule-codes/exponential resolved at main (06c60b6)
+Creating working copy for https://github.com/rule-codes/search
+Working copy of https://github.com/rule-codes/search resolved at main (996cf6b)
+Creating working copy for https://github.com/rule-codes/difference
+Working copy of https://github.com/rule-codes/difference resolved at main (f3936aa)
+Creating working copy for https://github.com/rule-codes/ownership
+Working copy of https://github.com/rule-codes/ownership resolved at main (220be1a)
+Creating working copy for https://github.com/rule-codes/repetition
+Working copy of https://github.com/rule-codes/repetition resolved at main (c68ddbc)
+Creating working copy for https://github.com/rule-codes/empty
+Working copy of https://github.com/rule-codes/empty resolved at main (7a5204d)
+Creating working copy for https://github.com/rule-codes/logic
+Working copy of https://github.com/rule-codes/logic resolved at main (192730c)
+Creating working copy for https://github.com/rule-codes/property
+Working copy of https://github.com/rule-codes/property resolved at main (71581c3)
+$ env -u MACOS_READ_RULE_CODES -u MACOS_READ_RULE_WORKS swift test --enable-all-traits
+Building for debugging...
+[Computing dependencies]
+[Constructing description]
+[Pre-planning 1 / 1734]
+[Planning 309 / 1734]
+[Planning 944 / 1734]
+[Planning 1709 / 1734]
+[Planning deferred tasks]
+[Constructing 1963 / 3991]
+[81 / 756] Repetition
+[239 / 756] Finite
+[332 / 756]
+[335 / 770] _NumericsShims
+[341 / 770] Single
+[348 / 792] Either
+[354 / 809]
+[357 / 817] _NumericsShims
+[361 / 817] Single
+[361 / 817] Trigonometry
+[383 / 817] Pair
+[404 / 817] Either
+[418 / 817] Carrier
+[432 / 817] Algebra
+[447 / 817] Carrier
+[459 / 817] Trigonometry Shims
+[461 / 817] Tolerance-product
+[465 / 817] Standard Library Extensions Span-product
+[470 / 817] Standard Library Extensions Span
+[473 / 817] Single
+[478 / 817] Logic
+[479 / 817] Integer-product
+[481 / 817] Exponential
+[483 / 817] Empty
+[486 / 817] Empty
+[490 / 817] Either
+[493 / 817] Integer
+[496 / 817] Algebra
+[498 / 817] Carrier
+[500 / 817]
+[502 / 818]
+[507 / 818] Integer
+[513 / 818]
+[517 / 823] Polarity
+[520 / 827] Polarity
+[521 / 827] Polarity
+[534 / 827] Optic
+[537 / 845]
+[539 / 845]
+[541 / 845] Optic-product
+[545 / 850] Predicate
+[549 / 850] Predicate
+[559 / 851]
+[564 / 855]
+[568 / 855] Multiplication
+[574 / 855] Either-product
+[579 / 856]
+[583 / 860] Addition
+[584 / 860] Addition
+[596 / 865] Subtraction
+[599 / 865] Subtraction
+[606 / 865] Tagged
+[612 / 865] Tagged-product
+[614 / 866]
+[617 / 867] Subtraction
+[619 / 871] Quantity
+[623 / 875] Tagged
+[633 / 875] Ownership
+[640 / 875] Ownership-product
+[643 / 877] Quantity
+[648 / 881] Property
+[649 / 885] Magnitude
+[657 / 885] Property
+[660 / 885] Magnitude
+[667 / 885] Magnitude-product
+[669 / 887]
+[671 / 887] Rational
+[675 / 895] Cardinal
+[678 / 895] Rational
+[683 / 895] Rational
+[687 / 895] Cardinal
+[694 / 896]
+[695 / 897]
+[698 / 905] Repetition
+[700 / 905] Search
+[703 / 905] Search
+[715 / 905] Search-product
+[722 / 907] Repetition
+[723 / 907] Iterator
+[727 / 915] Difference
+[728 / 915] Iterator
+[729 / 915] Iterator
+[731 / 915] Iterator
+[744 / 915] Iterator-product
+[746 / 916] Ordinal
+[750 / 920] Ordinal
+[760 / 922]
+[763 / 929] Index
+[765 / 929] Scale
+[780 / 929] Scale-product
+[785 / 931] Ordinal
+[787 / 931] Finite
+[791 / 939] Angle
+[794 / 939] Finite
+[800 / 939] Finite-product
+[808 / 939] Parity
+[811 / 941]
+[814 / 945] Parity
+[820 / 945] Parity
+[825 / 949] Angle
+[828 / 949] Order
+[835 / 950]
+[836 / 951] Finite-product
+[838 / 955] Rounding
+[841 / 959] Rounding
+[843 / 959] Rounding
+[852 / 959] Parity
+[854 / 959] Complex
+[859 / 959] Order
+[860 / 959] Complex-product
+[861 / 960]
+[867 / 964] Quantizer
+[868 / 964] Complex
+[875 / 965] Quantizer
+[877 / 965] Numeric
+[882 / 970] Numeric
+[889 / 971]
+[892 / 978]
+[895 / 978] RealModule
+[904 / 978] RealModule
+[905 / 979] RealModule
+[910 / 983] RealModule
+[919 / 984]
+[919 / 984] Numerics
+[928 / 986] Numerics
+[935 / 987] ComplexModule-product
+[939 / 988] _TestSupport
+[942 / 1012]
+[944 / 1012]
+[947 / 1012]
+[951 / 1019]
+[953 / 1019]
+[956 / 1019]
+[957 / 1019]
+[960 / 1019]
+[962 / 1019]
+[965 / 1019] Numerics Fork Tests-product
+[966 / 1019] Numerics Fork Tests-product
+[968 / 1019] Numerics Fork Tests-product
+[974 / 1019] _TestSupport
+[975 / 1019] _TestSupport
+[977 / 1019] _TestSupport
+[987 / 1019] ComplexTests-product
+[987 / 1019] _TestSupport
+[995 / 1021] ComplexTests-product
+[998 / 1081]
+[1001 / 1081]
+[1003 / 1081]
+[1004 / 1081]
+[1005 / 1081]
+[1008 / 1081]
+[1010 / 1081]
+[1011 / 1081]
+[1012 / 1081]
+[1013 / 1081]
+[1015 / 1081]
+[1017 / 1081]
+[1018 / 1081]
+[1019 / 1081]
+[1020 / 1081]
+[1021 / 1081]
+[1022 / 1081]
+[1023 / 1081]
+[1025 / 1081]
+[1025 / 1081] Numerics Fork Tests-product
+[1027 / 1081] Numerics Fork Tests-product
+[1029 / 1081] Numerics Fork Tests-product
+[1030 / 1081]
+[1034 / 1081]
+[1036 / 1081]
+[1038 / 1081]
+[1039 / 1081]
+[1041 / 1081]
+[1042 / 1081]
+[1045 / 1081]
+[1047 / 1081]
+[1048 / 1081]
+[1050 / 1081]
+[1051 / 1081]
+[1055 / 1081] RealTests-product
+[1058 / 1081] RealTests-product
+[1068 / 1081] RealTests-product
+/Users/runner/work/_temp/w/src/apple-swift-numerics/Tests/RealTests/IntegerExponentTests.swift:160:18: warning: '1.7976931348623159721893102860411089e308' overflows to inf because its magnitude exceeds the limits of a float literal
+158 |     assertClose( 1.7976931348623151738531864721534215e308, Double.pow(-u, 3196577161300664268), allowedError: tol)
+159 |     assertClose(-1.7976931348623155730212483790972209e308, Double.pow(-u, 3196577161300664269), allowedError: tol)
+160 |     assertClose( 1.7976931348623159721893102860411089e308, Double.pow(-u, 3196577161300664270), allowedError: tol)  // warning expected on non-x86
+    |                  `- warning: '1.7976931348623159721893102860411089e308' overflows to inf because its magnitude exceeds the limits of a float literal
+161 |     assertClose( 1.7976931348623157075547244136070910e308, Double.pow(-d, -6393154322601327474), allowedError: tol)
+162 |     assertClose(-1.7976931348623159071387553670790721e308, Double.pow(-d, -6393154322601327475), allowedError: tol) // warning expected on non-x86
+
+/Users/runner/work/_temp/w/src/apple-swift-numerics/Tests/RealTests/IntegerExponentTests.swift:162:17: warning: '-1.7976931348623159071387553670790721e308' overflows to -inf because its magnitude exceeds the limits of a float literal
+160 |     assertClose( 1.7976931348623159721893102860411089e308, Double.pow(-u, 3196577161300664270), allowedError: tol)  // warning expected on non-x86
+161 |     assertClose( 1.7976931348623157075547244136070910e308, Double.pow(-d, -6393154322601327474), allowedError: tol)
+162 |     assertClose(-1.7976931348623159071387553670790721e308, Double.pow(-d, -6393154322601327475), allowedError: tol) // warning expected on non-x86
+    |                 `- warning: '-1.7976931348623159071387553670790721e308' overflows to -inf because its magnitude exceeds the limits of a float literal
+163 |     assertClose( 1.7976931348623161067227863205510754e308, Double.pow(-d, -6393154322601327476), allowedError: tol) // warning expected on non-x86
+164 |     // Exponents close to underflow boundary.
+
+/Users/runner/work/_temp/w/src/apple-swift-numerics/Tests/RealTests/IntegerExponentTests.swift:163:18: warning: '1.7976931348623161067227863205510754e308' overflows to inf because its magnitude exceeds the limits of a float literal
+161 |     assertClose( 1.7976931348623157075547244136070910e308, Double.pow(-d, -6393154322601327474), allowedError: tol)
+162 |     assertClose(-1.7976931348623159071387553670790721e308, Double.pow(-d, -6393154322601327475), allowedError: tol) // warning expected on non-x86
+163 |     assertClose( 1.7976931348623161067227863205510754e308, Double.pow(-d, -6393154322601327476), allowedError: tol) // warning expected on non-x86
+    |                  `- warning: '1.7976931348623161067227863205510754e308' overflows to inf because its magnitude exceeds the limits of a float literal
+164 |     // Exponents close to underflow boundary.
+165 |     assertClose( 2.4703282292062334560337346683707907e-324, Double.pow(-u, -3355781687888880946))
+[1071 / 1081] AllIncludingTests
+[1071 / 1081] RealTests-product
+[1075 / 1081] ComplexTests-product
+[1077 / 1081] ComplexTests-product
+Build complete! (55.14 sec)
+Test Suite 'All tests' started at 2026-12-24 12:34:26.650.
+Test Suite 'RealTests.xctest' started at 2026-12-24 12:34:26.651.
+Test Suite 'ApproximateEqualityTests' started at 2026-12-24 12:34:26.651.
+Test Case '-[RealTests.ApproximateEqualityTests testDouble]' started.
+Test Case '-[RealTests.ApproximateEqualityTests testDouble]' passed (0.063 seconds).
+Test Case '-[RealTests.ApproximateEqualityTests testFloat]' started.
+Test Case '-[RealTests.ApproximateEqualityTests testFloat]' passed (0.063 seconds).
+Test Suite 'ApproximateEqualityTests' passed at 2026-12-24 12:34:26.778.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.126 (0.127) seconds
+Test Suite 'AugmentedArithmeticTests' started at 2026-12-24 12:34:26.778.
+Test Case '-[RealTests.AugmentedArithmeticTests testTwoSum]' started.
+Test Case '-[RealTests.AugmentedArithmeticTests testTwoSum]' passed (0.036 seconds).
+Test Suite 'AugmentedArithmeticTests' passed at 2026-12-24 12:34:26.814.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.036 (0.036) seconds
+Test Suite 'ElementaryFunctionChecks' started at 2026-12-24 12:34:26.814.
+Test Case '-[RealTests.ElementaryFunctionChecks testDouble]' started.
+Test Case '-[RealTests.ElementaryFunctionChecks testDouble]' passed (0.002 seconds).
+Test Case '-[RealTests.ElementaryFunctionChecks testFloat]' started.
+Test Case '-[RealTests.ElementaryFunctionChecks testFloat]' passed (0.000 seconds).
+Test Case '-[RealTests.ElementaryFunctionChecks testFloat16]' started.
+Test Case '-[RealTests.ElementaryFunctionChecks testFloat16]' passed (0.000 seconds).
+Test Suite 'ElementaryFunctionChecks' passed at 2026-12-24 12:34:26.817.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
+Test Suite 'IntegerExponentTests' started at 2026-12-24 12:34:26.817.
+Test Case '-[RealTests.IntegerExponentTests testDouble]' started.
+Test Case '-[RealTests.IntegerExponentTests testDouble]' passed (0.000 seconds).
+Test Case '-[RealTests.IntegerExponentTests testFloat]' started.
+Test Case '-[RealTests.IntegerExponentTests testFloat]' passed (0.000 seconds).
+Test Case '-[RealTests.IntegerExponentTests testFloat16]' started.
+Test Case '-[RealTests.IntegerExponentTests testFloat16]' passed (0.001 seconds).
+Test Suite 'IntegerExponentTests' passed at 2026-12-24 12:34:26.819.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+Test Suite 'RealTests.xctest' passed at 2026-12-24 12:34:26.820.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.166 (0.168) seconds
+Test Suite 'All tests' passed at 2026-12-24 12:34:26.820.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.166 (0.170) seconds
+Test Suite 'All tests' started at 2026-12-24 12:34:26.958.
+Test Suite 'All tests' passed at 2026-12-24 12:34:26.959.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'All tests' started at 2026-12-24 12:34:27.105.
+Test Suite 'ComplexTests.xctest' started at 2026-12-24 12:34:27.107.
+Test Suite 'ApproximateEqualityTests' started at 2026-12-24 12:34:27.107.
+Test Case '-[ComplexTests.ApproximateEqualityTests testDouble]' started.
+Test Case '-[ComplexTests.ApproximateEqualityTests testDouble]' passed (0.001 seconds).
+Test Case '-[ComplexTests.ApproximateEqualityTests testFloat]' started.
+Test Case '-[ComplexTests.ApproximateEqualityTests testFloat]' passed (0.000 seconds).
+Test Suite 'ApproximateEqualityTests' passed at 2026-12-24 12:34:27.109.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+Test Suite 'ArithmeticTests' started at 2026-12-24 12:34:27.109.
+Test Case '-[ComplexTests.ArithmeticTests testBaudinSmith]' started.
+Test Case '-[ComplexTests.ArithmeticTests testBaudinSmith]' passed (0.001 seconds).
+Test Case '-[ComplexTests.ArithmeticTests testDivisionByZero]' started.
+Test Case '-[ComplexTests.ArithmeticTests testDivisionByZero]' passed (0.001 seconds).
+Test Case '-[ComplexTests.ArithmeticTests testPolar]' started.
+Test Case '-[ComplexTests.ArithmeticTests testPolar]' passed (0.172 seconds).
+Test Suite 'ArithmeticTests' passed at 2026-12-24 12:34:27.284.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.174 (0.175) seconds
+Test Suite 'ElementaryFunctionTests' started at 2026-12-24 12:34:27.284.
+Test Case '-[ComplexTests.ElementaryFunctionTests testDouble]' started.
+Test Case '-[ComplexTests.ElementaryFunctionTests testDouble]' passed (0.391 seconds).
+Test Case '-[ComplexTests.ElementaryFunctionTests testFloat]' started.
+Test Case '-[ComplexTests.ElementaryFunctionTests testFloat]' passed (0.416 seconds).
+Test Suite 'ElementaryFunctionTests' passed at 2026-12-24 12:34:28.092.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.807 (0.808) seconds
+Test Suite 'PropertyTests' started at 2026-12-24 12:34:28.092.
+Test Case '-[ComplexTests.PropertyTests testCodable]' started.
+Test Case '-[ComplexTests.PropertyTests testCodable]' passed (0.001 seconds).
+Test Case '-[ComplexTests.PropertyTests testEquatableHashable]' started.
+Test Case '-[ComplexTests.PropertyTests testEquatableHashable]' passed (0.000 seconds).
+Test Case '-[ComplexTests.PropertyTests testProperties]' started.
+Test Case '-[ComplexTests.PropertyTests testProperties]' passed (0.000 seconds).
+Test Suite 'PropertyTests' passed at 2026-12-24 12:34:28.094.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+Test Suite 'ComplexTests.xctest' passed at 2026-12-24 12:34:28.094.
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.984 (0.987) seconds
+Test Suite 'All tests' passed at 2026-12-24 12:34:28.094.
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.984 (0.989) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Complex Tests" started.
+◇ Suite "Real Tests" started.
+◇ Test "Every value that is not finite is the one point at infinity" started.
+◇ Test "A division by zero is infinity and one by infinity is zero" started.
+◇ Test "Float16 follows the same rules as the wider types" started.
+◇ Test "The tail of a sum is what the head lost" started.
+◇ Test "The sign of gamma is plus at its poles" started.
+◇ Test "A whole exponent keeps its parity beyond what the type holds exactly" started.
+◇ Test "A power with a real exponent has no value for a negative base" started.
+✔ Test "A division by zero is infinity and one by infinity is zero" passed after 0.001 seconds.
+✔ Test "The sign of gamma is plus at its poles" passed after 0.001 seconds.
+✔ Test "Every value that is not finite is the one point at infinity" passed after 0.001 seconds.
+✔ Test "Float16 follows the same rules as the wider types" passed after 0.001 seconds.
+✔ Test "The tail of a sum is what the head lost" passed after 0.001 seconds.
+✔ Test "A whole exponent keeps its parity beyond what the type holds exactly" passed after 0.001 seconds.
+✔ Test "A power with a real exponent has no value for a negative base" passed after 0.001 seconds.
+✔ Suite "Complex Tests" passed after 0.001 seconds.
+✔ Suite "Real Tests" passed after 0.001 seconds.
+✔ Test run with 7 tests in 2 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
