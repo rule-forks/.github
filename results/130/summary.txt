@@ -1,0 +1,9 @@
+===== SUMMARY (pkg rule-forks/apple-swift-log@ffc924310eee043e9c130468bead4198a085050b --disable-default-traits, exit 0) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+rule-forks/apple-swift-log ffc9243
+✔ Test run with 10 tests in 2 suites passed after 0.018 seconds.
+✔ Test run with 10 tests in 5 suites passed after 0.009 seconds.
+✔ Test run with 177 tests in 15 suites passed after 0.682 seconds.
+----- failed expectations -----
+----- error lines -----
