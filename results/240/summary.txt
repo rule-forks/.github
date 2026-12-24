@@ -1,0 +1,7 @@
+===== SUMMARY (fork-surface rule-forks/nicklockwood-euclid@63f315c5e153085e79fdb79154e6b6208cb59e65, exit 2) =====
+lint --fix on rule-forks/nicklockwood-euclid@63f315c5e153085e79fdb79154e6b6208cb59e65: exit 1, 74 files changed
+rule codes fork surface exit 2
+rule-forks/nicklockwood-euclid 63f315c
+----- failed expectations -----
+----- error lines -----
+rule codes fork surface: /Users/runner/work/_temp/w/src/nicklockwood-euclid: not compared: the compiler wrote no symbol graphs of the fork (error: /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/MaterialWrapper.swift:1220:9 insufficient indentation of line in multi-line string literal); s
