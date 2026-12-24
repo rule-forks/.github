@@ -1,0 +1,7 @@
+rule-forks/square-Valet 6782460
+$ swift package update
+Fetching https://github.com/rule-codes/keychain
+[1/178] Fetching keychain
+Fetched https://github.com/rule-codes/keychain (0.52s)
+error: Couldn’t get revision ‘job-6200^{commit}’:
+    fatal: Needed a single revision

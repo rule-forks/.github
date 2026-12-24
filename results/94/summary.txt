@@ -1,0 +1,5 @@
+===== SUMMARY (pkg rule-forks/square-Valet@6782460977bdcf67c65c6f469e2eee701b6766e9, exit 1) =====
+rule-forks/square-Valet 6782460
+----- failed expectations -----
+----- error lines -----
+error: Couldn’t get revision ‘job-6200^{commit}’:
