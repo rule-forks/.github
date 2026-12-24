@@ -1,0 +1,6 @@
+rule-forks/tadija-aexml f3e5d2a
+lint --fix on rule-forks/tadija-aexml@f3e5d2a68988a1c3f8575afb91c2668f34d66c18: exit 0, 0 files changed
+rule codes fork surface: rule-forks/tadija-aexml@f3e5d2a68988 against https://github.com/tadija/AEXML 4.8.0: 78 upstream symbols, 0 missing, 0 different, 0 relationships missing, 0 added, 0 SPI
+rule codes fork surface: rule-forks/tadija-aexml: 0 gaps not listed in the README, 0 listed without a gap, 0 README differences not checked
+rule codes fork surface: the gaps are in /Users/runner/work/_temp/w/out/surface.jsonl
+rule codes fork surface exit 0

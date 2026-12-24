@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/tadija-aexml@f3e5d2a68988a1c3f8575afb91c2668f34d66c18, exit 0) =====
+lint --fix on rule-forks/tadija-aexml@f3e5d2a68988a1c3f8575afb91c2668f34d66c18: exit 0, 0 files changed
+rule codes fork surface exit 0
+rule-forks/tadija-aexml f3e5d2a
+----- failed expectations -----
+----- error lines -----
