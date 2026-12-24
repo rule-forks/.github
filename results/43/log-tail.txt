@@ -1,0 +1,399 @@
+[2653 / 3073] Loader
+[2658 / 3073] Terminal-product
+[2659 / 3073] Terminal-product
+[2663 / 3073]
+[2665 / 3075] Loader-product
+[2668 / 3075] Terminal
+[2668 / 3075] IETF RFC 791
+[2672 / 3086] ISO 9945
+[2673 / 3086] IETF RFC 791
+[2674 / 3086] IETF RFC 791
+[2675 / 3086] IETF RFC 791
+[2681 / 3086] ISO 9945
+[2682 / 3086] ISO 9945
+[2683 / 3086] ISO 9945
+[2684 / 3086] ISO 9945
+[2689 / 3086] ISO 9945
+[2690 / 3086] ISO 9945-product
+[2691 / 3086] IETF RFC 791-product
+[2693 / 3089] ISO 9945 Loader
+[2695 / 3093] ISO 9945 Kernel Time
+[2696 / 3093] POSIX
+[2704 / 3102]
+[2704 / 3102] POSIX
+[2707 / 3102] ISO 9945 Kernel Time
+[2723 / 3102] ISO 9945 Loader
+[2725 / 3102] ISO 9945 Loader
+[2726 / 3102] ISO 9945 Kernel Time
+[2729 / 3102] IETF RFC 791
+[2734 / 3106] ISO 9945 Kernel System
+[2735 / 3106] ISO 9945 Kernel Signal
+[2738 / 3118] ISO 9945 Kernel System
+[2753 / 3122] ISO 9945 Kernel Thread
+[2765 / 3122] ISO 9945 Kernel Signal
+[2767 / 3122] ISO 9945 Kernel Thread-product
+[2769 / 3122] POSIX Kernel Thread
+[2772 / 3122] ISO 9945 Kernel Thread
+[2773 / 3122] ISO 9945 Kernel System-product
+[2775 / 3122] ISO 9945 Kernel Signal
+[2776 / 3122] ISO 9945 Kernel Terminal
+[2779 / 3122] ISO 9945 Kernel System
+[2781 / 3130] ISO 9945 Kernel Poll
+[2783 / 3130] ISO 9945 Kernel Process
+[2785 / 3139] ISO 9945 Kernel Poll
+[2787 / 3147] ISO 9945 Kernel Memory
+[2802 / 3151] ISO 9945 Kernel Directory
+[2805 / 3155] ISO 9945 Kernel Memory
+[2811 / 3159] ISO 9945 Kernel Directory
+[2826 / 3163] ISO 9945
+[2836 / 3163] ISO 9945 Kernel Poll
+[2842 / 3163] ISO 9945 Kernel Clock
+[2844 / 3163] ISO 9945 Kernel Process
+[2846 / 3163] ISO 9945 Kernel Process
+[2848 / 3163] ISO 9945 Kernel Process
+[2856 / 3163] ISO 9945 Kernel Poll
+[2856 / 3163] ISO 9945 Kernel Process-product
+[2859 / 3163] POSIX Kernel Process
+[2861 / 3163] ISO 9945 Kernel Identity-product
+[2863 / 3163] POSIX Kernel Identity
+[2865 / 3163] ISO 9945 Kernel Identity
+[2865 / 3163] POSIX Kernel Identity
+[2868 / 3163] POSIX Kernel File
+[2873 / 3163] ISO 9945 Kernel Lock
+[2875 / 3163] ISO 9945 Kernel Directory
+[2877 / 3167] POSIX Kernel Thread
+[2878 / 3167] POSIX Kernel Descriptor
+[2880 / 3174] POSIX Kernel Thread
+[2883 / 3178] POSIX Loader
+[2890 / 3178] POSIX Kernel Thread
+[2901 / 3178] POSIX Loader-product
+[2904 / 3182] POSIX Loader
+[2904 / 3182] POSIX Kernel Thread
+[2909 / 3182] Apple Darwin Kernel Event
+[2915 / 3182] POSIX Kernel Descriptor
+[2917 / 3182] POSIX Kernel Thread
+[2921 / 3182] POSIX Kernel Descriptor
+[2922 / 3182] Apple Darwin Kernel Event-product
+[2923 / 3183]
+[2925 / 3184]
+[2927 / 3187] POSIX Kernel System
+[2929 / 3191] POSIX Kernel System
+[2931 / 3191] IETF RFC 768
+[2936 / 3191] POSIX Kernel System
+[2944 / 3191] POSIX Kernel System-product
+[2945 / 3191] POSIX Kernel System-product
+[2947 / 3193] POSIX Kernel Signal
+[2948 / 3193] IETF RFC 768
+[2950 / 3197] POSIX Kernel Terminal
+[2953 / 3201] POSIX Kernel Terminal
+[2959 / 3201] POSIX Kernel Signal
+[2965 / 3201] POSIX Kernel Terminal-product
+[2968 / 3201] POSIX Kernel Signal-product
+[2969 / 3201] POSIX Kernel Signal
+[2972 / 3207] POSIX Kernel File
+[2973 / 3207] POSIX Kernel Environment
+[2975 / 3215] POSIX Kernel Identity
+[2978 / 3219] POSIX Kernel Process
+[2986 / 3223] POSIX Kernel Identity
+[2993 / 3223] POSIX Kernel Environment
+[2998 / 3227] POSIX Kernel Signal-product
+[3006 / 3227] Apple Darwin Loader
+[3008 / 3233]
+[3010 / 3233] POSIX Kernel Process-product
+[3012 / 3233] ISO 9945 Kernel Lock
+[3019 / 3233] Apple Darwin Loader
+[3022 / 3233] POSIX Kernel File
+[3022 / 3233] POSIX Kernel Identity
+[3024 / 3233] Apple Darwin Loader
+[3026 / 3233] Apple Darwin Loader
+[3032 / 3233] POSIX Kernel Identity
+[3032 / 3233] POSIX Kernel File-product
+[3034 / 3233] POSIX Kernel Environment
+[3035 / 3233] POSIX Kernel Environment-product
+[3038 / 3233] ISO 9945 Kernel Lock
+[3041 / 3233] ISO 9945 Kernel Directory
+[3042 / 3233] POSIX Kernel Lock
+[3043 / 3233] Apple Darwin Loader
+[3048 / 3236] POSIX Kernel Directory
+[3050 / 3243] POSIX Kernel Memory
+[3053 / 3247] POSIX Kernel Poll
+[3062 / 3247] POSIX Kernel Memory
+[3071 / 3247] ISO 9945 Kernel Identity
+[3078 / 3247] ISO 9945 Kernel Identity
+[3078 / 3247] POSIX Kernel Poll
+[3081 / 3247] POSIX Kernel Memory
+[3082 / 3247] POSIX Kernel Directory
+[3084 / 3247] POSIX Kernel Poll
+[3095 / 3247] POSIX Kernel Memory-product
+[3098 / 3249] IETF RFC 768
+[3103 / 3254] ISO 9945 Kernel Socket Address
+[3104 / 3257] POSIX Loader
+[3107 / 3257] POSIX Kernel Lock
+[3116 / 3257] POSIX Kernel Lock-product
+[3123 / 3257] ISO 9945 Kernel Socket Address
+[3123 / 3257] ISO 9945 Kernel Socket
+[3125 / 3257] ISO 9945 Kernel Memory
+[3126 / 3258] POSIX Kernel System
+[3131 / 3258] ISO 9945 Kernel Socket Address
+[3137 / 3258] POSIX Kernel Poll
+[3139 / 3258] ISO 9945 Kernel Socket
+[3143 / 3262] ISO 9945 Kernel Socket
+[3144 / 3262] ISO 9945 Kernel Socket
+[3151 / 3264] ISO 9945 Kernel Socket
+[3155 / 3268] Apple Darwin Kernel
+[3158 / 3272] POSIX Kernel Socket
+[3159 / 3272] ISO 9945 Kernel Socket
+[3165 / 3272] POSIX Kernel Socket
+[3167 / 3272] POSIX Kernel Socket-product
+[3169 / 3272] Apple Darwin Kernel
+[3176 / 3273]
+[3176 / 3273] Apple Darwin Kernel System
+[3179 / 3277] Apple Darwin Kernel System
+[3181 / 3277] Apple Darwin Kernel System
+[3188 / 3278] Darwin Kernel
+[3191 / 3282] Darwin Kernel
+[3193 / 3282] Darwin Kernel
+[3201 / 3284]
+[3203 / 3284]
+[3205 / 3284] Kernel Loader
+[3209 / 3293] Kernel
+[3210 / 3293] Kernel Loader
+[3213 / 3293] Kernel Loader
+[3221 / 3293] Kernel Loader
+[3228 / 3293] Kernel-product
+[3229 / 3294]
+[3232 / 3295] Environment
+[3235 / 3299] Environment
+[3236 / 3299] Environment
+[3243 / 3300]
+[3245 / 3300] IssueReporting
+[3250 / 3322]
+[3251 / 3326]
+[3253 / 3326]
+[3256 / 3326]
+[3260 / 3326]
+[3261 / 3326]
+[3262 / 3326]
+[3263 / 3326]
+[3267 / 3326] IssueReporting
+[3268 / 3326] ConcurrencyExtras
+[3280 / 3326] IssueReporting-product
+[3281 / 3326] IssueReporting-product
+[3283 / 3326] IssueReporting
+[3285 / 3326] ConcurrencyExtras-product
+[3286 / 3327]
+[3288 / 3327]
+[3288 / 3327] Clocks
+[3292 / 3373]
+[3296 / 3373]
+[3300 / 3373]
+[3303 / 3373]
+[3308 / 3373]
+[3311 / 3373]
+[3316 / 3373]
+[3319 / 3373]
+[3320 / 3373]
+[3321 / 3373]
+[3324 / 3373]
+[3327 / 3373]
+[3329 / 3373]
+[3334 / 3373] Clocks
+[3335 / 3373] Clocks
+[3344 / 3373] Clocks
+[3352 / 3375] ClocksTests-product
+[3353 / 3375] Clocks Fork Tests-product
+[3355 / 3388]
+[3357 / 3388]
+[3358 / 3388]
+[3361 / 3388] Clocks Fork Tests-product
+[3362 / 3388] ClocksTests-product
+[3363 / 3388] Clocks Fork Tests-product
+[3365 / 3388] ClocksTests-product
+[3376 / 3388] Clocks Fork Tests-product
+[3378 / 3388] AllIncludingTests
+/Users/runner/work/_temp/w/src/pointfreeco-swift-clocks/Tests/ClocksTests/TestClocksTests.swift:16:5: warning: unstructured throwing task created by 'init(name:priority:operation:)' is not used, which may accidentally ignore errors thrown inside the task [#NoUseUnstructuredThrowingTask]
+ 14 |   func testAdvance() async {
+ 15 |     let isFinished = ActorIsolated(false)
+ 16 |     Task {
+    |     |- warning: unstructured throwing task created by 'init(name:priority:operation:)' is not used, which may accidentally ignore errors thrown inside the task [#NoUseUnstructuredThrowingTask]
+    |     `- note: to silence this warning, handle the error inside the task, or store/discard the task value explicitly
+ 17 |       try await self.clock.sleep(until: self.clock.now.advanced(by: .seconds(1)))
+ 18 |       await isFinished.setValue(true)
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-clocks/Tests/ClocksTests/TestClocksTests.swift:52:5: warning: unstructured throwing task created by 'init(name:priority:operation:)' is not used, which may accidentally ignore errors thrown inside the task [#NoUseUnstructuredThrowingTask]
+ 50 |   func testRun() async throws {
+ 51 |     let isFinished = ActorIsolated(false)
+ 52 |     Task {
+    |     |- warning: unstructured throwing task created by 'init(name:priority:operation:)' is not used, which may accidentally ignore errors thrown inside the task [#NoUseUnstructuredThrowingTask]
+    |     `- note: to silence this warning, handle the error inside the task, or store/discard the task value explicitly
+ 53 |       try await self.clock.sleep(until: self.clock.now.advanced(by: .seconds(1)))
+ 54 |       await isFinished.setValue(true)
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-clocks/Tests/ClocksTests/TestClocksTests.swift:83:7: warning: unstructured throwing task created by 'init(name:priority:operation:)' is not used, which may accidentally ignore errors thrown inside the task [#NoUseUnstructuredThrowingTask]
+ 81 |       let (stream, continuation) = AsyncStream<Never>.streamWithContinuation()
+ 82 |       let isRunning = ActorIsolated(true)
+ 83 |       Task {
+    |       |- warning: unstructured throwing task created by 'init(name:priority:operation:)' is not used, which may accidentally ignore errors thrown inside the task [#NoUseUnstructuredThrowingTask]
+    |       `- note: to silence this warning, handle the error inside the task, or store/discard the task value explicitly
+ 84 |         continuation.finish()
+ 85 |         while await isRunning.value {
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-clocks/Tests/ClocksTests/TestClocksTests.swift:141:5: warning: unstructured throwing task created by 'init(name:priority:operation:)' is not used, which may accidentally ignore errors thrown inside the task [#NoUseUnstructuredThrowingTask]
+139 | 
+140 |   func testCheckScheduledWork() async throws {
+141 |     Task { try await self.clock.sleep(for: .seconds(1)) }
+    |     |- warning: unstructured throwing task created by 'init(name:priority:operation:)' is not used, which may accidentally ignore errors thrown inside the task [#NoUseUnstructuredThrowingTask]
+    |     `- note: to silence this warning, handle the error inside the task, or store/discard the task value explicitly
+142 | 
+143 |     let didThrow: Bool
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-clocks/Tests/ClocksTests/TestClocksTests.swift:231:5: warning: unstructured throwing task created by 'init(name:priority:operation:)' is not used, which may accidentally ignore errors thrown inside the task [#NoUseUnstructuredThrowingTask]
+229 | 
+230 |   func testSleepUntilExactlyNow() async throws {
+231 |     Task {
+    |     |- warning: unstructured throwing task created by 'init(name:priority:operation:)' is not used, which may accidentally ignore errors thrown inside the task [#NoUseUnstructuredThrowingTask]
+    |     `- note: to silence this warning, handle the error inside the task, or store/discard the task value explicitly
+232 |       try await Task.sleep(for: .seconds(1))
+233 |       await clock.advance()
+
+[#NoUseUnstructuredThrowingTask]: <https://docs.swift.org/compiler/documentation/diagnostics/no-use-throwing-unstructured-task>
+[3380 / 3388] Clocks Fork Tests-product
+[3381 / 3388] Clocks Fork Tests-product
+[3382 / 3388] Clocks Fork Tests-product
+[3384 / 3388] ClocksTests-product
+[3388 / 3388] ClocksTests-product
+Build complete! (154.57 sec)
+Test Suite 'All tests' started at 2026-12-24 04:10:51.978.
+Test Suite 'ClocksTests.xctest' started at 2026-12-24 04:10:51.979.
+Test Suite 'ImmediateClockTests' started at 2026-12-24 04:10:51.979.
+Test Case '-[ClocksTests.ImmediateClockTests testCooperativeCancellation]' started.
+Test Case '-[ClocksTests.ImmediateClockTests testCooperativeCancellation]' passed (0.003 seconds).
+Test Case '-[ClocksTests.ImmediateClockTests testNow]' started.
+Test Case '-[ClocksTests.ImmediateClockTests testNow]' passed (0.002 seconds).
+Test Case '-[ClocksTests.ImmediateClockTests testTimer]' started.
+Test Case '-[ClocksTests.ImmediateClockTests testTimer]' passed (0.004 seconds).
+Test Suite 'ImmediateClockTests' passed at 2026-12-24 04:10:51.990.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.009 (0.010) seconds
+Test Suite 'TestClockTests' started at 2026-12-24 04:10:51.990.
+Test Case '-[ClocksTests.TestClockTests testAdvance]' started.
+Test Case '-[ClocksTests.TestClockTests testAdvance]' passed (0.003 seconds).
+Test Case '-[ClocksTests.TestClockTests testAdvanceWithReentrantUnitsOfWork]' started.
+Test Case '-[ClocksTests.TestClockTests testAdvanceWithReentrantUnitsOfWork]' passed (0.006 seconds).
+Test Case '-[ClocksTests.TestClockTests testCancellationRemovesScheduledItem]' started.
+Test Case '-[ClocksTests.TestClockTests testCancellationRemovesScheduledItem]' passed (0.001 seconds).
+Test Case '-[ClocksTests.TestClockTests testCheckScheduledWork]' started.
+Test Case '-[ClocksTests.TestClockTests testCheckScheduledWork]' passed (0.003 seconds).
+Test Case '-[ClocksTests.TestClockTests testCooperativeCancellation]' started.
+Test Case '-[ClocksTests.TestClockTests testCooperativeCancellation]' passed (0.005 seconds).
+Test Case '-[ClocksTests.TestClockTests testNow]' started.
+Test Case '-[ClocksTests.TestClockTests testNow]' passed (0.003 seconds).
+Test Case '-[ClocksTests.TestClockTests testRunMultipleUnitsOfWork]' started.
+Test Case '-[ClocksTests.TestClockTests testRunMultipleUnitsOfWork]' passed (0.014 seconds).
+Test Case '-[ClocksTests.TestClockTests testRunSorting]' started.
+Test Case '-[ClocksTests.TestClockTests testRunSorting]' passed (0.006 seconds).
+Test Case '-[ClocksTests.TestClockTests testRun]' started.
+Test Case '-[ClocksTests.TestClockTests testRun]' passed (0.122 seconds).
+Test Case '-[ClocksTests.TestClockTests testRunWithReentrantUnitsOfWork]' started.
+Test Case '-[ClocksTests.TestClockTests testRunWithReentrantUnitsOfWork]' passed (0.009 seconds).
+Test Case '-[ClocksTests.TestClockTests testRunWithTimeout]' started.
+XCTExpectFailure: matcher accepted Assertion Failure at TestClocksTests.swift:90: failed - Expected all sleeps to finish, but some are still suspending after 1.0 seconds.
+
+There are sleeps suspending. This could mean you are not advancing the test clock far enough for your feature to execute its logic, or there could be a bug in your feature's logic.
+
+You can also increase the timeout of 'run' to be greater than 1.0 seconds.
+TestClocksTests.swift:90: Expected failure in -[ClocksTests.TestClockTests testRunWithTimeout]: failed - Expected all sleeps to finish, but some are still suspending after 1.0 seconds.
+
+There are sleeps suspending. This could mean you are not advancing the test clock far enough for your feature to execute its logic, or there could be a bug in your feature's logic.
+
+You can also increase the timeout of 'run' to be greater than 1.0 seconds.
+Test Case '-[ClocksTests.TestClockTests testRunWithTimeout]' passed (2.844 seconds).
+Test Case '-[ClocksTests.TestClockTests testSleepUntilExactlyNow]' started.
+Test Case '-[ClocksTests.TestClockTests testSleepUntilExactlyNow]' passed (1.034 seconds).
+Test Suite 'TestClockTests' passed at 2026-12-24 04:10:56.042.
+	 Executed 12 tests, with 0 failures (0 unexpected) in 4.050 (4.053) seconds
+Test Suite 'UnimplementedClockTests' started at 2026-12-24 04:10:56.043.
+Test Case '-[ClocksTests.UnimplementedClockTests testCooperativeCancellation]' started.
+XCTExpectFailure: matcher accepted Assertion Failure at UnimplementedClock.swift:53: failed - Unimplemented: Clock.now
+XCTExpectFailure: matcher accepted Assertion Failure at UnimplementedClock.swift:53: failed - Unimplemented: Clock.sleep
+UnimplementedClock.swift:53: Expected failure in -[ClocksTests.UnimplementedClockTests testCooperativeCancellation]: failed - Unimplemented: Clock.now
+UnimplementedClock.swift:53: Expected failure in -[ClocksTests.UnimplementedClockTests testCooperativeCancellation]: failed - Unimplemented: Clock.sleep
+Test Case '-[ClocksTests.UnimplementedClockTests testCooperativeCancellation]' passed (0.004 seconds).
+Test Case '-[ClocksTests.UnimplementedClockTests testNow]' started.
+XCTExpectFailure: matcher accepted Assertion Failure at UnimplementedClock.swift:53: failed - Unimplemented: Clock.now
+XCTExpectFailure: matcher accepted Assertion Failure at UnimplementedClock.swift:53: failed - Unimplemented: Clock.sleep
+UnimplementedClock.swift:53: Expected failure in -[ClocksTests.UnimplementedClockTests testNow]: failed - Unimplemented: Clock.now
+UnimplementedClock.swift:53: Expected failure in -[ClocksTests.UnimplementedClockTests testNow]: failed - Unimplemented: Clock.sleep
+Test Case '-[ClocksTests.UnimplementedClockTests testNow]' passed (0.003 seconds).
+Test Case '-[ClocksTests.UnimplementedClockTests testUnimplementedClock_WithName]' started.
+XCTExpectFailure: matcher accepted Assertion Failure at UnimplementedClock.swift:53: failed - Unimplemented: ContinuousClock.now
+XCTExpectFailure: matcher accepted Assertion Failure at UnimplementedClock.swift:53: failed - Unimplemented: ContinuousClock.sleep
+UnimplementedClock.swift:53: Expected failure in -[ClocksTests.UnimplementedClockTests testUnimplementedClock_WithName]: failed - Unimplemented: ContinuousClock.now
+UnimplementedClock.swift:53: Expected failure in -[ClocksTests.UnimplementedClockTests testUnimplementedClock_WithName]: failed - Unimplemented: ContinuousClock.sleep
+Test Case '-[ClocksTests.UnimplementedClockTests testUnimplementedClock_WithName]' passed (0.003 seconds).
+Test Case '-[ClocksTests.UnimplementedClockTests testUnimplementedClock]' started.
+XCTExpectFailure: matcher accepted Assertion Failure at UnimplementedClockTests.swift:16: failed - Unimplemented: Clock.now
+XCTExpectFailure: matcher accepted Assertion Failure at UnimplementedClockTests.swift:16: failed - Unimplemented: Clock.sleep
+UnimplementedClockTests.swift:16: Expected failure in -[ClocksTests.UnimplementedClockTests testUnimplementedClock]: failed - Unimplemented: Clock.now
+UnimplementedClockTests.swift:16: Expected failure in -[ClocksTests.UnimplementedClockTests testUnimplementedClock]: failed - Unimplemented: Clock.sleep
+Test Case '-[ClocksTests.UnimplementedClockTests testUnimplementedClock]' passed (0.003 seconds).
+Test Suite 'UnimplementedClockTests' passed at 2026-12-24 04:10:56.056.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.013 (0.014) seconds
+Test Suite 'ClocksTests.xctest' passed at 2026-12-24 04:10:56.056.
+	 Executed 19 tests, with 0 failures (0 unexpected) in 4.072 (4.077) seconds
+Test Suite 'All tests' passed at 2026-12-24 04:10:56.056.
+	 Executed 19 tests, with 0 failures (0 unexpected) in 4.072 (4.079) seconds
+Test Suite 'All tests' started at 2026-12-24 04:10:56.243.
+Test Suite 'All tests' passed at 2026-12-24 04:10:56.249.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.006) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "ImmediateClock Tests" started.
+◇ Suite "TestClock Tests" started.
+◇ Test "a sleep until an earlier instant moves an immediate clock back" started.
+◇ Test "an immediate clock of a duration that is not Swift.Duration moves to each deadline" started.
+◇ Test "the erased and the unimplemented clock take a clock of a duration that is not Swift.Duration" started.
+◇ Test "an advance to an instant before now moves nothing" started.
+◇ Test "two advances at the same time wake every sleep and do not stop the program" started.
+◇ Test "a timer runs on a test clock of a duration that is not Swift.Duration" started.
+◇ Test "a test clock of a duration that is not Swift.Duration wakes its sleeps in order" started.
+◇ Test "a sleep until an instant before now returns at once" started.
+◇ Test "a sleep until exactly now waits for the next advance" started.
+◇ Test "a run whose sleeps never end is stopped by its watchdog" started.
+✔ Test "the erased and the unimplemented clock take a clock of a duration that is not Swift.Duration" passed after 0.005 seconds.
+✔ Test "an immediate clock of a duration that is not Swift.Duration moves to each deadline" passed after 0.005 seconds.
+✔ Test "a sleep until an earlier instant moves an immediate clock back" passed after 0.005 seconds.
+✔ Suite "ImmediateClock Tests" passed after 0.005 seconds.
+✔ Test "a sleep until an instant before now returns at once" passed after 0.011 seconds.
+✔ Test "an advance to an instant before now moves nothing" passed after 0.013 seconds.
+✔ Test "a run whose sleeps never end is stopped by its watchdog" passed after 0.016 seconds.
+✔ Test "a sleep until exactly now waits for the next advance" passed after 0.017 seconds.
+✔ Test "a test clock of a duration that is not Swift.Duration wakes its sleeps in order" passed after 0.022 seconds.
+✔ Test "a timer runs on a test clock of a duration that is not Swift.Duration" passed after 0.027 seconds.
+✔ Test "two advances at the same time wake every sleep and do not stop the program" passed after 0.034 seconds.
+✔ Suite "TestClock Tests" passed after 0.034 seconds.
+✔ Test run with 10 tests in 2 suites passed after 0.035 seconds.
+repeat: run 2 of 20, exit 0
+repeat: run 3 of 20, exit 0
+repeat: run 4 of 20, exit 0
+repeat: run 5 of 20, exit 0
+repeat: run 6 of 20, exit 0
+repeat: run 7 of 20, exit 0
+repeat: run 8 of 20, exit 0
+repeat: run 9 of 20, exit 0
+repeat: run 10 of 20, exit 0
+repeat: run 11 of 20, exit 0
+repeat: run 12 of 20, exit 0
+repeat: run 13 of 20, exit 0
+repeat: run 14 of 20, exit 0
+repeat: run 15 of 20, exit 0
+repeat: run 16 of 20, exit 0
+repeat: run 17 of 20, exit 0
+repeat: run 18 of 20, exit 0
+repeat: run 19 of 20, exit 0
+repeat: run 20 of 20, exit 0
+repeat: 0 of 20 runs failed

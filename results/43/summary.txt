@@ -1,0 +1,32 @@
+===== SUMMARY (pkg rule-forks/pointfreeco-swift-clocks@94bdb0c1ba2221209653c5938633efc10d02cdd0 --repeat 20, exit 0) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.006) seconds
+	 Executed 12 tests, with 0 failures (0 unexpected) in 4.050 (4.053) seconds
+	 Executed 19 tests, with 0 failures (0 unexpected) in 4.072 (4.077) seconds
+	 Executed 19 tests, with 0 failures (0 unexpected) in 4.072 (4.079) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.009 (0.010) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.013 (0.014) seconds
+repeat: 0 of 20 runs failed
+repeat: run 10 of 20, exit 0
+repeat: run 11 of 20, exit 0
+repeat: run 12 of 20, exit 0
+repeat: run 13 of 20, exit 0
+repeat: run 14 of 20, exit 0
+repeat: run 15 of 20, exit 0
+repeat: run 16 of 20, exit 0
+repeat: run 17 of 20, exit 0
+repeat: run 18 of 20, exit 0
+repeat: run 19 of 20, exit 0
+repeat: run 2 of 20, exit 0
+repeat: run 20 of 20, exit 0
+repeat: run 3 of 20, exit 0
+repeat: run 4 of 20, exit 0
+repeat: run 5 of 20, exit 0
+repeat: run 6 of 20, exit 0
+repeat: run 7 of 20, exit 0
+repeat: run 8 of 20, exit 0
+repeat: run 9 of 20, exit 0
+rule-forks/pointfreeco-swift-clocks 94bdb0c
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+✔ Test run with 10 tests in 2 suites passed after 0.035 seconds.
+----- failed expectations -----
+----- error lines -----
