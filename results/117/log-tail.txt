@@ -1,0 +1,399 @@
+Creating working copy for https://github.com/rule-codes/empty
+Working copy of https://github.com/rule-codes/empty resolved at main (7a5204d)
+Creating working copy for https://github.com/rule-codes/either
+Working copy of https://github.com/rule-codes/either resolved at main (0818555)
+Creating working copy for https://github.com/rule-codes/frequency
+Working copy of https://github.com/rule-codes/frequency resolved at main (557ac07)
+Creating working copy for https://github.com/rule-codes/multiplication
+Working copy of https://github.com/rule-codes/multiplication resolved at main (f50e499)
+Creating working copy for https://github.com/rule-codes/polarity
+Working copy of https://github.com/rule-codes/polarity resolved at main (b3c976c)
+Creating working copy for https://github.com/rule-codes/rate
+Working copy of https://github.com/rule-codes/rate resolved at main (72dfe2a)
+Creating working copy for https://github.com/rule-codes/axis
+Working copy of https://github.com/rule-codes/axis resolved at main (cff1ca9)
+Creating working copy for https://github.com/rule-codes/affine
+Working copy of https://github.com/rule-codes/affine resolved at main (24ed282)
+$ env -u MACOS_READ_RULE_CODES -u MACOS_READ_RULE_WORKS swift test --enable-all-traits
+Building for debugging...
+[Computing dependencies]
+[Constructing description]
+[Pre-planning 1 / 1956]
+[Planning 1 / 1956]
+[Planning 841 / 1956]
+[Planning 1594 / 1956]
+[Planning deferred tasks]
+[Constructing 474 / 4592]
+[Starting]
+[7 / 878] Trigonometry-product
+[127 / 878] Rate
+[266 / 878] Integer
+[385 / 878]
+[389 / 892] Standard Library Extensions Span
+[391 / 897] Single
+[393 / 906] Logic
+[396 / 910] Empty
+[399 / 923] Carrier
+[402 / 929]
+[403 / 931]
+[406 / 939] Numeric Shims
+[410 / 939] Standard Library Extensions Span
+[411 / 939] Single
+[418 / 939] Trigonometry
+[434 / 939] Single
+[442 / 939] Logic
+[455 / 939] Either
+[456 / 939] Exponential
+[459 / 939] Integer
+[485 / 939] Contramap
+[492 / 939] Carrier
+[499 / 939] Always
+[509 / 939] Trigonometry-product
+[511 / 939] Tolerance
+[513 / 939] Tolerance-product
+[514 / 939] Tolerance-product
+[517 / 939] Tolerance
+[519 / 939] Pair-product
+[521 / 939] Standard Library Extensions Span
+[526 / 939] Pair
+[527 / 939] Integer-product
+[530 / 939] Exponential
+[531 / 939] Exponential-product
+[532 / 939] Exponential-product
+[535 / 939] Either-product
+[537 / 939] Contramap-product
+[541 / 939] Carrier-product
+[543 / 939] Carrier-product
+[547 / 939] Integer
+[549 / 939] Carrier
+[552 / 939] Single
+[555 / 939] Integer
+[560 / 939] Standard Library Extensions Span
+[566 / 942]
+[569 / 949] Optic
+[570 / 949] Polarity
+[573 / 949] Polarity
+[585 / 949] Optic-product
+[588 / 967]
+[592 / 967] Multiplication
+[594 / 968] Pair
+[598 / 972] Predicate
+[605 / 972] Predicate
+[609 / 972] Predicate-product
+[619 / 977]
+[628 / 978] Always-product
+[634 / 982] Addition
+[637 / 982] Addition
+[644 / 983]
+[648 / 987] Tagged
+[657 / 987] Subtraction
+[663 / 987] Tagged
+[667 / 988]
+[669 / 990] Magnitude
+[671 / 994] Tagged
+[680 / 998] Quantity
+[683 / 1002] Ownership
+[690 / 1002] Ownership-product
+[699 / 1002] Property
+[700 / 1002] Magnitude-product
+[702 / 1002] Magnitude-product
+[706 / 1003] Ownership
+[710 / 1007] Property
+[719 / 1008]
+[720 / 1009]
+[725 / 1013] Rational
+[727 / 1017] Rational
+[728 / 1017] Rational
+[734 / 1017] Rational
+[743 / 1017] Cardinal-product
+[745 / 1018]
+[749 / 1022] Search
+[759 / 1024]
+[765 / 1032] Repetition
+[778 / 1032] Repetition-product
+[781 / 1032] Repetition
+[785 / 1035] Rate
+[789 / 1047] Difference
+[791 / 1047] Tempo
+[799 / 1047] Iterator
+[808 / 1047] Difference
+[813 / 1047] Iterator-product
+[814 / 1047] Iterator-product
+[817 / 1047] Iterator
+[818 / 1048] Cardinal-product
+[819 / 1052] Search
+[821 / 1052] Search
+[825 / 1052] Ordinal
+[826 / 1052] Ordinal
+[834 / 1053] Search
+[840 / 1060] Tempo
+[842 / 1064] Sequence
+[843 / 1064] Scale
+[853 / 1064] Sequence
+[858 / 1064] Sequence
+[861 / 1064] Sequence
+[864 / 1066] Angle
+[866 / 1066] Scale
+[869 / 1069] Scale
+[879 / 1073] Index-product
+[887 / 1073]
+[890 / 1075]
+[896 / 1083] Complex
+[898 / 1083] Finite
+[900 / 1083] Finite
+[906 / 1083] Finite-product
+[908 / 1083] Complex
+[915 / 1084]
+[918 / 1089] Parity
+[921 / 1089] Parity
+[928 / 1093] Parity-product
+[935 / 1093] Order
+[939 / 1094]
+[943 / 1095]
+[947 / 1099] Rounding
+[949 / 1103] Rounding
+[956 / 1103] Rounding-product
+[964 / 1103] Axis-product
+[970 / 1105]
+[971 / 1106] Division
+[975 / 1118] Division
+[983 / 1118] Shear
+[997 / 1118] Quantizer
+[999 / 1118] Shear
+[1004 / 1119]
+[1008 / 1120]
+[1011 / 1125] Vector
+[1012 / 1129] Ratio
+[1017 / 1134] Vector
+[1029 / 1134] Vector-product
+[1030 / 1134] Vector-product
+[1032 / 1134] Ratio-product
+[1035 / 1134] Ratio
+[1038 / 1134] Numeric
+[1043 / 1135]
+[1047 / 1139] Affine
+[1051 / 1143] Affine
+[1063 / 1143] Coordinate-product
+[1068 / 1144]
+[1071 / 1144] Coordinate
+[1071 / 1144] Time
+[1074 / 1148] Time
+[1075 / 1148] Time
+[1076 / 1148] Time
+[1083 / 1148] Time
+[1084 / 1149]
+[1087 / 1152] Time Quantity
+[1095 / 1153] Time
+[1098 / 1154] Frequency
+[1102 / 1157] Frequency
+[1109 / 1158] Frequency
+[1111 / 1158] Pitch
+[1115 / 1162] Pitch
+[1122 / 1163] Pitch
+[1124 / 1163] MusicTheory
+[1131 / 1188]
+[1134 / 1188]
+[1136 / 1188]
+[1139 / 1188]
+[1142 / 1188]
+[1144 / 1188]
+[1145 / 1188]
+[1149 / 1188] MusicTheory
+[1150 / 1188] MusicTheory
+[1158 / 1188]
+[1159 / 1188] MusicTheory
+[1166 / 1189]
+[1168 / 1190] MusicTheory-product
+[1168 / 1190] MusicTheory Adapter Tests-product
+[1169 / 1195]
+[1170 / 1195]
+[1173 / 1195] MusicTheory Adapter Tests-product
+[1174 / 1231]
+[1176 / 1231] MusicTheory Adapter Tests-product
+[1178 / 1231] MusicTheory Adapter Tests-product
+[1184 / 1231]
+[1186 / 1231]
+[1188 / 1231]
+[1191 / 1231]
+[1194 / 1231]
+[1195 / 1231]
+[1197 / 1231]
+[1199 / 1231]
+[1201 / 1231]
+[1204 / 1231] MusicTheory Adapter Tests-product
+[1206 / 1231] MusicTheory Adapter Tests-product
+[1208 / 1231]
+[1209 / 1231]
+[1211 / 1231]
+[1212 / 1231]
+[1215 / 1231] MusicTheoryTests-product
+[1217 / 1231] MusicTheory Adapter Tests-product
+[1222 / 1231] MusicTheory Adapter Tests-product
+[1224 / 1231] MusicTheory Adapter Tests-product
+[1225 / 1231] MusicTheoryTests-product
+[1227 / 1231] MusicTheoryTests-product
+Build complete! (63.87 sec)
+Test Suite 'All tests' started at 2026-12-24 12:23:43.804.
+Test Suite 'MusicTheoryTests.xctest' started at 2026-12-24 12:23:43.805.
+Test Suite 'MusicTheoryTests' started at 2026-12-24 12:23:43.805.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testAccidentals]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testAccidentals]' passed (0.001 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testAllScalesAreAscending]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testAllScalesAreAscending]' passed (0.001 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testAllScalesHasNoDuplicates]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testAllScalesHasNoDuplicates]' passed (0.001 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testAllScalesRoundTrip]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testAllScalesRoundTrip]' passed (0.009 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testChordFromIntervals]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testChordFromIntervals]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testChordFullNames]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testChordFullNames]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testChordInversions]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testChordInversions]' passed (0.001 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testChordNoteNames]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testChordNoteNames]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testChordPitches]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testChordPitches]' passed (0.001 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testChordSymbols]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testChordSymbols]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testCustomScaleConstruction]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testCustomScaleConstruction]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testDurations]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testDurations]' passed (0.002 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testIntervalDecodesAllForms]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testIntervalDecodesAllForms]' passed (0.001 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testIntervalEncodesV1Form]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testIntervalEncodesV1Form]' passed (0.001 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testIntervalFromSemitonesDegree]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testIntervalFromSemitonesDegree]' passed (0.004 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testIntervalHashable]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testIntervalHashable]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testIntervalInversion]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testIntervalInversion]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testIntervalRoundTrip]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testIntervalRoundTrip]' passed (0.001 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testIntervalSemitones]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testIntervalSemitones]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testInversionNotationUsesActualBassNote]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testInversionNotationUsesActualBassNote]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testJapaneseScales]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testJapaneseScales]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testLetterNameAdvanced]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testLetterNameAdvanced]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testLetterNameDiatonicDistance]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testLetterNameDiatonicDistance]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testNoteModifierMultipliers]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testNoteModifierMultipliers]' passed (0.001 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testNoteNameDecodesV1KeyData]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testNoteNameDecodesV1KeyData]' passed (0.003 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testNoteNameDecodesV201Data]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testNoteNameDecodesV201Data]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testNoteNameEncodesV1AndV2Fields]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testNoteNameEncodesV1AndV2Fields]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testNoteNamePitchClass]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testNoteNamePitchClass]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testNoteNameRejectsInvalidData]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testNoteNameRejectsInvalidData]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testNoteNameRoundTrip]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testNoteNameRoundTrip]' passed (0.001 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testNoteNameStringLiteral]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testNoteNameStringLiteral]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testNoteNameStructuralEquality]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testNoteNameStructuralEquality]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testNoteValueConversions]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testNoteValueConversions]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testNoteValueTypeAll]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testNoteValueTypeAll]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testPitchEnharmonic]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testPitchEnharmonic]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testPitchFrequency]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testPitchFrequency]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testPitchInterval]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testPitchInterval]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testPitchMIDI]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testPitchMIDI]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testPitchSemitonShift]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testPitchSemitonShift]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testPitchStringLiteral]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testPitchStringLiteral]' passed (0.001 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testPitchTransposition]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testPitchTransposition]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testSampleLengths]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testSampleLengths]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testScaleAliases]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testScaleAliases]' passed (0.001 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testScaleNoteNames]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testScaleNoteNames]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testScaleSpelling]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testScaleSpelling]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testScaleTypeBuiltins]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testScaleTypeBuiltins]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testScaleTypeCustomInitialization]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testScaleTypeCustomInitialization]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testScaleTypeDecodesV1Data]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testScaleTypeDecodesV1Data]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testScaleTypeDecodesV201Data]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testScaleTypeDecodesV201Data]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testScaleTypeEncodesV1Form]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testScaleTypeEncodesV1Form]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testScaleTypeEquality]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testScaleTypeEquality]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testScaleTypeRepairsV1DataRewrittenByV201]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testScaleTypeRepairsV1DataRewrittenByV201]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testSlashChord]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testSlashChord]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testTempoEquality]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testTempoEquality]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testTempoHashable]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testTempoHashable]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testTimeSignatureCompound]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testTimeSignatureCompound]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testTimeSignatureDescription]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testTimeSignatureDescription]' passed (0.000 seconds).
+Test Case '-[MusicTheoryTests.MusicTheoryTests testTimeSignatureFromNoteValue]' started.
+Test Case '-[MusicTheoryTests.MusicTheoryTests testTimeSignatureFromNoteValue]' passed (0.000 seconds).
+Test Suite 'MusicTheoryTests' passed at 2026-12-24 12:23:43.851.
+	 Executed 58 tests, with 0 failures (0 unexpected) in 0.037 (0.046) seconds
+Test Suite 'MusicTheoryTests.xctest' passed at 2026-12-24 12:23:43.851.
+	 Executed 58 tests, with 0 failures (0 unexpected) in 0.037 (0.046) seconds
+Test Suite 'All tests' passed at 2026-12-24 12:23:43.851.
+	 Executed 58 tests, with 0 failures (0 unexpected) in 0.037 (0.047) seconds
+Test Suite 'All tests' started at 2026-12-24 12:23:43.983.
+Test Suite 'All tests' passed at 2026-12-24 12:23:43.985.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "MusicTheory Adapter Tests" started.
+◇ Test "a pitch goes down by an interval with the right letter, over more than an octave" started.
+◇ Test "an alteration past six semitones is folded back" started.
+◇ Test "a chord inverted past its last note goes up as a whole" started.
+◇ Test "the multipliers are the nearest numbers to the exact fractions" started.
+◇ Test "a tone halfway between two notes goes to the note the original gives" started.
+◇ Test "quality and degree stay with the interval, also when it was made from semitones" started.
+◇ Test "a unison stays a unison when it is inverted, and an octave becomes one" started.
+◇ Test "a number below zero keeps the octave the original gives it" started.
+◇ Test "a chord cannot have two thirds or a part without a name" started.
+◇ Test "the interval between two pitches is measured upward, and a crossing one has the degree 1" started.
+◇ Test "a pitch is stored as its number and a chord with its parts" started.
+◇ Test "text without a note is C, and a note is found inside a text" started.
+◇ Test "a chord is named from every part of it" started.
+✔ Test "the multipliers are the nearest numbers to the exact fractions" passed after 0.002 seconds.
+✔ Test "a chord inverted past its last note goes up as a whole" passed after 0.002 seconds.
+✔ Test "a pitch goes down by an interval with the right letter, over more than an octave" passed after 0.002 seconds.
+✔ Test "a unison stays a unison when it is inverted, and an octave becomes one" passed after 0.002 seconds.
+✔ Test "a number below zero keeps the octave the original gives it" passed after 0.002 seconds.
+✔ Test "a chord cannot have two thirds or a part without a name" passed after 0.002 seconds.
+✔ Test "the interval between two pitches is measured upward, and a crossing one has the degree 1" passed after 0.002 seconds.
+✔ Test "quality and degree stay with the interval, also when it was made from semitones" passed after 0.002 seconds.
+✔ Test "text without a note is C, and a note is found inside a text" passed after 0.002 seconds.
+✔ Test "a pitch is stored as its number and a chord with its parts" passed after 0.002 seconds.
+✔ Test "a chord is named from every part of it" passed after 0.002 seconds.
+✔ Test "a tone halfway between two notes goes to the note the original gives" passed after 0.002 seconds.
+✔ Test "an alteration past six semitones is folded back" passed after 0.002 seconds.
+✔ Suite "MusicTheory Adapter Tests" passed after 0.002 seconds.
+✔ Test run with 13 tests in 1 suite passed after 0.003 seconds.

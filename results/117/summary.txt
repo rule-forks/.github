@@ -1,0 +1,9 @@
+===== SUMMARY (pkg rule-forks/cemolcay-musictheory@a55848cf5959bdfd0dc2e8c9057b7e093e7f9e15, exit 0) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+	 Executed 58 tests, with 0 failures (0 unexpected) in 0.037 (0.046) seconds
+	 Executed 58 tests, with 0 failures (0 unexpected) in 0.037 (0.047) seconds
+rule-forks/cemolcay-musictheory a55848c
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+✔ Test run with 13 tests in 1 suite passed after 0.003 seconds.
+----- failed expectations -----
+----- error lines -----
