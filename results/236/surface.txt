@@ -1,0 +1,1 @@
+rule codes fork surface: /Users/runner/work/_temp/w/src/nicklockwood-euclid: not compared: the compiler wrote no symbol graphs of the fork (error: /Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/MaterialWrapper.swift:1220:9 insufficient indentation of line in multi-line string literal); see /Users/runner/work/_temp/w/surface/rule-forks-nicklockwood-euclid/logs/fork.log
