@@ -1,0 +1,7 @@
+===== SUMMARY (fork-surface rule-forks/jpsim-Yams@6c4ab5167ff884526f834ab1bf49505422f3d0ce, exit 2) =====
+lint --fix on rule-forks/jpsim-Yams@6c4ab5167ff884526f834ab1bf49505422f3d0ce: exit 1, 0 files changed
+rule codes fork surface exit 2
+rule-forks/jpsim-Yams 6c4ab51
+----- failed expectations -----
+----- error lines -----
+rule codes fork surface: /Users/runner/work/_temp/w/src/jpsim-Yams: not compared: the compiler wrote no symbol graphs of the fork (/Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/Decoder.swift:468:28: error: cannot use protocol 'TopLevelDecoder' in a public or '@usableFromInline' conformance;
