@@ -1,0 +1,4 @@
+rule-forks/coreoffice-xmlcoder 2945d1d
+lint --fix on rule-forks/coreoffice-xmlcoder@2945d1d131c7c7eea4dcd08d6d4c0e2337f8d380: exit 1, 26 files changed
+rule codes fork surface: /Users/runner/work/_temp/w/src/coreoffice-xmlcoder: not compared: the compiler wrote no symbol graphs of the fork (/Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/XMLStackParser.swift:177:9: error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]); see /Users/runner/work/_temp/w/surface/rule-forks-coreoffice-xmlcoder/logs/fork.log
+rule codes fork surface exit 2
