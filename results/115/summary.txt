@@ -1,0 +1,12 @@
+===== SUMMARY (pkg rule-forks/apple-swift-http-structured-headers@232a5510d0ff24e87e1f8d9f93900c6c612eaa6b, exit 0) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.353 (0.353) seconds
+	 Executed 23 tests, with 0 failures (0 unexpected) in 0.019 (0.022) seconds
+	 Executed 42 tests, with 0 failures (0 unexpected) in 0.033 (0.041) seconds
+	 Executed 68 tests, with 0 failures (0 unexpected) in 0.789 (0.803) seconds
+	 Executed 68 tests, with 0 failures (0 unexpected) in 0.789 (0.804) seconds
+rule-forks/apple-swift-http-structured-headers 232a551
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+✔ Test run with 11 tests in 1 suite passed after 0.004 seconds.
+----- failed expectations -----
+----- error lines -----

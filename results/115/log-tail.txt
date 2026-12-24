@@ -1,0 +1,399 @@
+ 99 |         }
+100 |         #expect(throws: StructuredHeaderError.invalidKey) { try text(Item(bareItem: .integer(1), parameters: ["A": 1])) }
+    |         `- note: in expansion of macro 'expect' here
+    +--- macro expansion #expect ---------------------------------------
+    |1 | Testing.__checkClosureCall(throws: StructuredHeaderError.invalidKey,performing: { try text(Item(bareItem: .integer(1), parameters: ["A": 1])) },expression: .__fromPropertyAccess(.__fromSyntaxNode("StructuredHeaderError"),.__fromSyntaxNode("invalidKey")),comments: [],isRequired: false,sourceLocation: Testing.SourceLocation.__here()).__expected()
+    |  |                                                                                                                                          `- warning: 'init(integerLiteral:)' is deprecated [#DeprecatedDeclaration]
+    +-------------------------------------------------------------------
+101 |     }
+102 | 
+
+/Users/runner/work/_temp/w/src/apple-swift-http-structured-headers/Fork Tests/StructuredFieldValues Tests.swift:100:70: warning: 'init(bareItem:parameters:)' is deprecated [#DeprecatedDeclaration]
+ 98 |             #expect(throws: error) { try text(Item(bareItem: value, parameters: [:])) }
+ 99 |         }
+100 |         #expect(throws: StructuredHeaderError.invalidKey) { try text(Item(bareItem: .integer(1), parameters: ["A": 1])) }
+    |                                                                      `- warning: 'init(bareItem:parameters:)' is deprecated [#DeprecatedDeclaration]
+101 |     }
+102 | 
+
+/Users/runner/work/_temp/w/src/apple-swift-http-structured-headers/Fork Tests/StructuredFieldValues Tests.swift:100:116: warning: 'BareItem' is deprecated: renamed to 'RFC9651BareItem' [#DeprecatedDeclaration]
+ 98 |             #expect(throws: error) { try text(Item(bareItem: value, parameters: [:])) }
+ 99 |         }
+100 |         #expect(throws: StructuredHeaderError.invalidKey) { try text(Item(bareItem: .integer(1), parameters: ["A": 1])) }
+    |                                                                                                                    |- warning: 'BareItem' is deprecated: renamed to 'RFC9651BareItem' [#DeprecatedDeclaration]
+    |                                                                                                                    `- note: use 'RFC9651BareItem' instead
+101 |     }
+102 | 
+
+/Users/runner/work/_temp/w/src/apple-swift-http-structured-headers/Fork Tests/StructuredFieldValues Tests.swift:100:116: warning: 'init(integerLiteral:)' is deprecated [#DeprecatedDeclaration]
+ 98 |             #expect(throws: error) { try text(Item(bareItem: value, parameters: [:])) }
+ 99 |         }
+100 |         #expect(throws: StructuredHeaderError.invalidKey) { try text(Item(bareItem: .integer(1), parameters: ["A": 1])) }
+    |                                                                                                                    `- warning: 'init(integerLiteral:)' is deprecated [#DeprecatedDeclaration]
+101 |     }
+102 | 
+
+macro expansion #expect:1:31: warning: 'init(bareItem:parameters:)' is deprecated [#DeprecatedDeclaration]
+`- /Users/runner/work/_temp/w/src/apple-swift-http-structured-headers/Fork Tests/StructuredFieldValues Tests.swift:104:86: note: expanded code originates here
+102 | 
+103 |     @Test func `an empty key is written as it is`() throws {
+104 |         #expect(try text(Item(bareItem: .integer(1), parameters: ["": 2])) == "1;=2")
+    |         `- note: in expansion of macro 'expect' here
+    +--- macro expansion #expect ---------------------------------------
+    |1 | Testing.__checkValue(try text(Item(bareItem: .integer(1), parameters: ["": 2])) == "1;=2",expression: .__fromSyntaxNode(#"try text(Item(bareItem: .integer(1), parameters: ["": 2])) == "1;=2""#),comments: [],isRequired: false,sourceLocation: Testing.SourceLocation.__here()).__expected()
+    |  |                               `- warning: 'init(bareItem:parameters:)' is deprecated [#DeprecatedDeclaration]
+    +-------------------------------------------------------------------
+105 |     }
+106 | 
+
+macro expansion #expect:1:76: warning: 'BareItem' is deprecated: renamed to 'RFC9651BareItem' [#DeprecatedDeclaration]
+`- /Users/runner/work/_temp/w/src/apple-swift-http-structured-headers/Fork Tests/StructuredFieldValues Tests.swift:104:86: note: expanded code originates here
+102 | 
+103 |     @Test func `an empty key is written as it is`() throws {
+104 |         #expect(try text(Item(bareItem: .integer(1), parameters: ["": 2])) == "1;=2")
+    |         |- note: in expansion of macro 'expect' here
+    |         `- note: in expansion of macro 'expect' here
+    +--- macro expansion #expect ---------------------------------------
+    |1 | Testing.__checkValue(try text(Item(bareItem: .integer(1), parameters: ["": 2])) == "1;=2",expression: .__fromSyntaxNode(#"try text(Item(bareItem: .integer(1), parameters: ["": 2])) == "1;=2""#),comments: [],isRequired: false,sourceLocation: Testing.SourceLocation.__here()).__expected()
+    |  |                                                                            |- warning: 'BareItem' is deprecated: renamed to 'RFC9651BareItem' [#DeprecatedDeclaration]
+    |  |                                                                            `- note: use 'RFC9651BareItem' instead
+    +-------------------------------------------------------------------
+105 |     }
+106 | 
+
+macro expansion #expect:1:76: warning: 'init(integerLiteral:)' is deprecated [#DeprecatedDeclaration]
+`- /Users/runner/work/_temp/w/src/apple-swift-http-structured-headers/Fork Tests/StructuredFieldValues Tests.swift:104:86: note: expanded code originates here
+102 | 
+103 |     @Test func `an empty key is written as it is`() throws {
+104 |         #expect(try text(Item(bareItem: .integer(1), parameters: ["": 2])) == "1;=2")
+    |         `- note: in expansion of macro 'expect' here
+    +--- macro expansion #expect ---------------------------------------
+    |1 | Testing.__checkValue(try text(Item(bareItem: .integer(1), parameters: ["": 2])) == "1;=2",expression: .__fromSyntaxNode(#"try text(Item(bareItem: .integer(1), parameters: ["": 2])) == "1;=2""#),comments: [],isRequired: false,sourceLocation: Testing.SourceLocation.__here()).__expected()
+    |  |                                                                            `- warning: 'init(integerLiteral:)' is deprecated [#DeprecatedDeclaration]
+    +-------------------------------------------------------------------
+105 |     }
+106 | 
+
+/Users/runner/work/_temp/w/src/apple-swift-http-structured-headers/Fork Tests/StructuredFieldValues Tests.swift:104:26: warning: 'init(bareItem:parameters:)' is deprecated [#DeprecatedDeclaration]
+102 | 
+103 |     @Test func `an empty key is written as it is`() throws {
+104 |         #expect(try text(Item(bareItem: .integer(1), parameters: ["": 2])) == "1;=2")
+    |                          `- warning: 'init(bareItem:parameters:)' is deprecated [#DeprecatedDeclaration]
+105 |     }
+106 | 
+
+/Users/runner/work/_temp/w/src/apple-swift-http-structured-headers/Fork Tests/StructuredFieldValues Tests.swift:104:71: warning: 'BareItem' is deprecated: renamed to 'RFC9651BareItem' [#DeprecatedDeclaration]
+102 | 
+103 |     @Test func `an empty key is written as it is`() throws {
+104 |         #expect(try text(Item(bareItem: .integer(1), parameters: ["": 2])) == "1;=2")
+    |                                                                       |- warning: 'BareItem' is deprecated: renamed to 'RFC9651BareItem' [#DeprecatedDeclaration]
+    |                                                                       `- note: use 'RFC9651BareItem' instead
+105 |     }
+106 | 
+
+/Users/runner/work/_temp/w/src/apple-swift-http-structured-headers/Fork Tests/StructuredFieldValues Tests.swift:104:71: warning: 'init(integerLiteral:)' is deprecated [#DeprecatedDeclaration]
+102 | 
+103 |     @Test func `an empty key is written as it is`() throws {
+104 |         #expect(try text(Item(bareItem: .integer(1), parameters: ["": 2])) == "1;=2")
+    |                                                                       `- warning: 'init(integerLiteral:)' is deprecated [#DeprecatedDeclaration]
+105 |     }
+106 | 
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[2310 / 2338] StructuredFieldValues Fork Tests-product
+[2311 / 2338]
+[2315 / 2338] StructuredFieldValues-product
+[2315 / 2338] StructuredFieldValues Fork Tests-product
+[2316 / 2338] StructuredFieldValues Fork Tests-product
+[2320 / 2338]
+[2322 / 2338]
+[2323 / 2338]
+[2327 / 2338] StructuredFieldValuesTests-product
+/Users/runner/work/_temp/w/src/apple-swift-http-structured-headers/Tests/StructuredFieldValuesTests/Fixtures.swift:127:24: warning: use of protocol 'Decoder' as a type must be written 'any Decoder'; this will be an error in a future Swift language mode [#ExistentialAny]
+125 |     case bool(Bool)
+126 | 
+127 |     init(from decoder: Decoder) throws {
+    |                        `- warning: use of protocol 'Decoder' as a type must be written 'any Decoder'; this will be an error in a future Swift language mode [#ExistentialAny]
+128 |         let container = try decoder.singleValueContainer()
+129 |         if let value = try? container.decode(String.self) {
+
+[#ExistentialAny]: <https://docs.swift.org/compiler/documentation/diagnostics/existential-any>
+/Users/runner/work/_temp/w/src/apple-swift-http-structured-headers/Tests/StructuredFieldValuesTests/Fixtures.swift:127:24: warning: use of protocol 'Decoder' as a type must be written 'any Decoder'; this will be an error in a future Swift language mode [#ExistentialAny]
+125 |     case bool(Bool)
+126 | 
+127 |     init(from decoder: Decoder) throws {
+    |                        `- warning: use of protocol 'Decoder' as a type must be written 'any Decoder'; this will be an error in a future Swift language mode [#ExistentialAny]
+128 |         let container = try decoder.singleValueContainer()
+129 |         if let value = try? container.decode(String.self) {
+
+/Users/runner/work/_temp/w/src/apple-swift-http-structured-headers/Tests/StructuredFieldValuesTests/StructuredFieldDecoderTests.swift:69:29: warning: use of protocol 'Encoder' as a type must be written 'any Encoder'; this will be an error in a future Swift language mode [#ExistentialAny]
+ 67 |     }
+ 68 | 
+ 69 |     func encode(to encoder: Encoder) throws {
+    |                             `- warning: use of protocol 'Encoder' as a type must be written 'any Encoder'; this will be an error in a future Swift language mode [#ExistentialAny]
+ 70 |         try self.items.encode(to: encoder)
+ 71 |     }
+
+/Users/runner/work/_temp/w/src/apple-swift-http-structured-headers/Tests/StructuredFieldValuesTests/StructuredFieldDecoderTests.swift:73:24: warning: use of protocol 'Decoder' as a type must be written 'any Decoder'; this will be an error in a future Swift language mode [#ExistentialAny]
+ 71 |     }
+ 72 | 
+ 73 |     init(from decoder: Decoder) throws {
+    |                        `- warning: use of protocol 'Decoder' as a type must be written 'any Decoder'; this will be an error in a future Swift language mode [#ExistentialAny]
+ 74 |         self.items = try .init(from: decoder)
+ 75 |     }
+
+[#ExistentialAny]: <https://docs.swift.org/compiler/documentation/diagnostics/existential-any>
+[2332 / 2338] StructuredFieldValuesTests-product
+/Users/runner/work/_temp/w/src/apple-swift-http-structured-headers/Tests/StructuredFieldValuesTests/StructuredFieldDecoderTests.swift:69:29: warning: use of protocol 'Encoder' as a type must be written 'any Encoder'; this will be an error in a future Swift language mode [#ExistentialAny]
+ 67 |     }
+ 68 | 
+ 69 |     func encode(to encoder: Encoder) throws {
+    |                             `- warning: use of protocol 'Encoder' as a type must be written 'any Encoder'; this will be an error in a future Swift language mode [#ExistentialAny]
+ 70 |         try self.items.encode(to: encoder)
+ 71 |     }
+
+/Users/runner/work/_temp/w/src/apple-swift-http-structured-headers/Tests/StructuredFieldValuesTests/StructuredFieldDecoderTests.swift:73:24: warning: use of protocol 'Decoder' as a type must be written 'any Decoder'; this will be an error in a future Swift language mode [#ExistentialAny]
+ 71 |     }
+ 72 | 
+ 73 |     init(from decoder: Decoder) throws {
+    |                        `- warning: use of protocol 'Decoder' as a type must be written 'any Decoder'; this will be an error in a future Swift language mode [#ExistentialAny]
+ 74 |         self.items = try .init(from: decoder)
+ 75 |     }
+
+[#ExistentialAny]: <https://docs.swift.org/compiler/documentation/diagnostics/existential-any>
+[2334 / 2338] StructuredFieldValuesTests-product
+[2336 / 2338] StructuredFieldValuesTests-product
+Build complete! (110.36 sec)
+Test Suite 'All tests' started at 2026-12-24 12:23:16.195.
+Test Suite 'StructuredFieldValuesTests.xctest' started at 2026-12-24 12:23:16.197.
+Test Suite 'StructuredFieldDecoderTests' started at 2026-12-24 12:23:16.197.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testAskingForTheWrongType]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testAskingForTheWrongType]' passed (0.003 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testCanDecodeIntegersInVariousWays]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testCanDecodeIntegersInVariousWays]' passed (0.002 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testCanDecodeParameterisedItemsWithoutParameters]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testCanDecodeParameterisedItemsWithoutParameters]' passed (0.003 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingBinaryAsParameterisedData]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingBinaryAsParameterisedData]' passed (0.002 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingBinaryAsTopLevelData]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingBinaryAsTopLevelData]' passed (0.001 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingBinaryInDictionaries]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingBinaryInDictionaries]' passed (0.001 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingBinaryInInnerListKeyed]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingBinaryInInnerListKeyed]' passed (0.001 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingBinaryInInnerListRaw]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingBinaryInInnerListRaw]' passed (0.000 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingBinaryInOuterListKeyed]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingBinaryInOuterListKeyed]' passed (0.000 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingBinaryInOuterListRaw]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingBinaryInOuterListRaw]' passed (0.000 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingBinaryInParameterField]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingBinaryInParameterField]' passed (0.000 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDateAsParameterisedData]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDateAsParameterisedData]' passed (0.000 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDateAsTopLevelData]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDateAsTopLevelData]' passed (0.000 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDateInDictionaries]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDateInDictionaries]' passed (0.000 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDateInInnerListKeyed]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDateInInnerListKeyed]' passed (0.001 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDateInInnerListRaw]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDateInInnerListRaw]' passed (0.001 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDateInOuterListRaw]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDateInOuterListRaw]' passed (0.000 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDateInParameterField]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDateInParameterField]' passed (0.000 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDecimalAsDoubleIsCorrectlyRounded]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDecimalAsDoubleIsCorrectlyRounded]' passed (0.000 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDecimalAsParameterisedData]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDecimalAsParameterisedData]' passed (0.002 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDecimalAsTopLevelData]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDecimalAsTopLevelData]' passed (0.001 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDecimalInDictionaries]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDecimalInDictionaries]' passed (0.001 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDecimalInInnerListKeyed]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDecimalInInnerListKeyed]' passed (0.001 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDecimalInInnerListRaw]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDecimalInInnerListRaw]' passed (0.001 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDecimalInOuterListRaw]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDecimalInOuterListRaw]' passed (0.001 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDecimalInParameterField]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDecimalInParameterField]' passed (0.001 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDisplayStringAsParameterisedData]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDisplayStringAsParameterisedData]' passed (0.001 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDisplayStringAsTopLevelData]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDisplayStringAsTopLevelData]' passed (0.000 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDisplayStringInDictionaries]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDisplayStringInDictionaries]' passed (0.000 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDisplayStringInInnerListKeyed]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDisplayStringInInnerListKeyed]' passed (0.000 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDisplayStringInInnerListRaw]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDisplayStringInInnerListRaw]' passed (0.000 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDisplayStringInOuterListRaw]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDisplayStringInOuterListRaw]' passed (0.000 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDisplayStringInParameterField]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingDisplayStringInParameterField]' passed (0.000 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingKeyAsItemWantedInnerList]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingKeyAsItemWantedInnerList]' passed (0.000 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingKeyMissingFromDictionary]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingKeyMissingFromDictionary]' passed (0.001 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingLowercaseKeyStrategy]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingLowercaseKeyStrategy]' passed (0.001 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingLowercaseKeyStrategyParameters]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingLowercaseKeyStrategyParameters]' passed (0.001 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingTopLevelItemWithParameters]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingTopLevelItemWithParameters]' passed (0.000 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingTopLevelList]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDecodingTopLevelList]' passed (0.000 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDoubleAndFloatInterchangeable]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testDoubleAndFloatInterchangeable]' passed (0.000 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testOutOfRangeNumbersAreReported]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testOutOfRangeNumbersAreReported]' passed (0.000 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testSimpleCodableDecode]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldDecoderTests testSimpleCodableDecode]' passed (0.001 seconds).
+Test Suite 'StructuredFieldDecoderTests' passed at 2026-12-24 12:23:16.238.
+	 Executed 42 tests, with 0 failures (0 unexpected) in 0.033 (0.041) seconds
+Test Suite 'StructuredFieldEncoderTests' started at 2026-12-24 12:23:16.238.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testDictionaryFieldWithComplexInnerLists]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testDictionaryFieldWithComplexInnerLists]' passed (0.002 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testDictionaryFieldWithSimpleInnerLists]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testDictionaryFieldWithSimpleInnerLists]' passed (0.000 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testEmptyDictionaryField]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testEmptyDictionaryField]' passed (0.000 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testEmptyItemField]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testEmptyItemField]' passed (0.001 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testEmptyListField]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testEmptyListField]' passed (0.000 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testEncodeDictionaryOfParameterisedItems]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testEncodeDictionaryOfParameterisedItems]' passed (0.000 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testEncodeKeyedItemHeader]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testEncodeKeyedItemHeader]' passed (0.001 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testEncodeKeyedItemHeaderWithParamsAsStruct]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testEncodeKeyedItemHeaderWithParamsAsStruct]' passed (0.000 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testEncodeSimpleDictionary]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testEncodeSimpleDictionary]' passed (0.000 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testForbidEmptyItemWithActualParameters]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testForbidEmptyItemWithActualParameters]' passed (0.001 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testForbidItemWithExtraField]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testForbidItemWithExtraField]' passed (0.001 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testForbidJustParameters]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testForbidJustParameters]' passed (0.001 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testForbidNullInnerList]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testForbidNullInnerList]' passed (0.001 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testListFieldExplicitInnerListsWithItemsWithParameters]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testListFieldExplicitInnerListsWithItemsWithParameters]' passed (0.001 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testListFieldInnerItemsWithDict]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testListFieldInnerItemsWithDict]' passed (0.001 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testListFieldInnerItemsWithObject]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testListFieldInnerItemsWithObject]' passed (0.002 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testListFieldInnerListElementsWithParameters]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testListFieldInnerListElementsWithParameters]' passed (0.002 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testListFieldInnerListsBare]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testListFieldInnerListsBare]' passed (0.001 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testListFieldInnerListsParameters]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testListFieldInnerListsParameters]' passed (0.001 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testLowercaseKeysOnDictionaries]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testLowercaseKeysOnDictionaries]' passed (0.000 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testLowercaseKeysOnParameters]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testLowercaseKeysOnParameters]' passed (0.001 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testSimpleItemHeaderEncodeBareItem]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testSimpleItemHeaderEncodeBareItem]' passed (0.001 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testSimpleListField]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldEncoderTests testSimpleListField]' passed (0.001 seconds).
+Test Suite 'StructuredFieldEncoderTests' passed at 2026-12-24 12:23:16.261.
+	 Executed 23 tests, with 0 failures (0 unexpected) in 0.019 (0.022) seconds
+Test Suite 'StructuredFieldParserTests' started at 2026-12-24 12:23:16.261.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldParserTests testCanPassAllFixtures]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldParserTests testCanPassAllFixtures]' passed (0.385 seconds).
+Test Suite 'StructuredFieldParserTests' passed at 2026-12-24 12:23:16.646.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.385 (0.385) seconds
+Test Suite 'StructuredFieldSerializerTests' started at 2026-12-24 12:23:16.646.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldSerializerTests testCanPassAllParsingFixtures]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldSerializerTests testCanPassAllParsingFixtures]' passed (0.310 seconds).
+Test Case '-[StructuredFieldValuesTests.StructuredFieldSerializerTests testCanPassAllSerializationFixtures]' started.
+Test Case '-[StructuredFieldValuesTests.StructuredFieldSerializerTests testCanPassAllSerializationFixtures]' passed (0.042 seconds).
+Test Suite 'StructuredFieldSerializerTests' passed at 2026-12-24 12:23:16.999.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.353 (0.353) seconds
+Test Suite 'StructuredFieldValuesTests.xctest' passed at 2026-12-24 12:23:16.999.
+	 Executed 68 tests, with 0 failures (0 unexpected) in 0.789 (0.803) seconds
+Test Suite 'All tests' passed at 2026-12-24 12:23:16.999.
+	 Executed 68 tests, with 0 failures (0 unexpected) in 0.789 (0.804) seconds
+Test Suite 'All tests' started at 2026-12-24 12:23:17.125.
+Test Suite 'All tests' passed at 2026-12-24 12:23:17.126.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "StructuredFieldValues Tests" started.
+◇ Test "a parser is used up by the field it read" started.
+◇ Test "Foundation's values are coded as members of a dictionary" started.
+◇ Test "a value outside the limits of RFC 9651 is not written" started.
+◇ Test "an item that cannot be read names its kind" started.
+◇ Test "a dictionary that cannot be read names what is wrong" started.
+◇ Test "a byte sequence keeps its text, whether it is base64 or not" started.
+◇ Test "a list that cannot be read names what is wrong" started.
+◇ Test "a decimal is rounded after it is multiplied by a thousand" started.
+◇ Test "an empty key is written as it is" started.
+◇ Test "a decimal keeps the digits it came with" started.
+◇ Test "a map keeps each entry of a literal and the first place of a key" started.
+◇ Test case passing 2 arguments text → "", error → invalidItem to "an item that cannot be read names its kind" started.
+◇ Test case passing 2 arguments text → "a=1,", error → invalidList to "a dictionary that cannot be read names what is wrong" started.
+◇ Test case passing 2 arguments text → "(", error → invalidItem to "an item that cannot be read names its kind" started.
+◇ Test case passing 2 arguments text → "a=1 b", error → invalidDictionary to "a dictionary that cannot be read names what is wrong" started.
+◇ Test case passing 2 arguments text → "A=1", error → invalidKey to "a dictionary that cannot be read names what is wrong" started.
+◇ Test case passing 2 arguments text → "é", error → invalidItem to "an item that cannot be read names its kind" started.
+◇ Test case passing 2 arguments text → "a é", error → invalidTrailingBytes to "an item that cannot be read names its kind" started.
+◇ Test case passing 2 arguments text → "-", error → invalidIntegerOrDecimal to "an item that cannot be read names its kind" started.
+◇ Test case passing 1 argument content → "" to "a byte sequence keeps its text, whether it is base64 or not" started.
+◇ Test case passing 1 argument content → "aGVsbG8=" to "a byte sequence keeps its text, whether it is base64 or not" started.
+◇ Test case passing 1 argument content → "aGVsbG8" to "a byte sequence keeps its text, whether it is base64 or not" started.
+◇ Test case passing 2 arguments text → "1.2345", error → invalidIntegerOrDecimal to "an item that cannot be read names its kind" started.
+◇ Test case passing 1 argument content → "a" to "a byte sequence keeps its text, whether it is base64 or not" started.
+◇ Test case passing 2 arguments text → "1234567890123456", error → invalidIntegerOrDecimal to "an item that cannot be read names its kind" started.
+◇ Test case passing 1 argument content → "====" to "a byte sequence keeps its text, whether it is base64 or not" started.
+◇ Test case passing 1 argument content → "a=b" to "a byte sequence keeps its text, whether it is base64 or not" started.
+◇ Test case passing 2 arguments text → "a,", error → invalidList to "a list that cannot be read names what is wrong" started.
+◇ Test case passing 2 arguments text → "1234567890123.0", error → invalidIntegerOrDecimal to "an item that cannot be read names its kind" started.
+◇ Test case passing 2 arguments text → "1.", error → invalidIntegerOrDecimal to "an item that cannot be read names its kind" started.
+◇ Test case passing 2 arguments text → "a b", error → invalidList to "a list that cannot be read names what is wrong" started.
+◇ Test case passing 2 arguments text → "(a", error → invalidInnerList to "a list that cannot be read names what is wrong" started.
+◇ Test case passing 2 arguments text → ""a", error → invalidString to "an item that cannot be read names its kind" started.
+◇ Test case passing 2 arguments text → "( ", error → invalidItem to "a list that cannot be read names what is wrong" started.
+◇ Test case passing 2 arguments text → "(a"b")", error → invalidInnerList to "a list that cannot be read names what is wrong" started.
+◇ Test case passing 2 arguments text → ""\a"", error → invalidString to "an item that cannot be read names its kind" started.
+◇ Test case passing 2 arguments text → "a, ,b", error → invalidItem to "a list that cannot be read names what is wrong" started.
+◇ Test case passing 2 arguments text → ""é"", error → invalidString to "an item that cannot be read names its kind" started.
+◇ Test case passing 2 arguments text → ":a", error → invalidByteSequence to "an item that cannot be read names its kind" started.
+◇ Test case passing 2 arguments text → ":a b:", error → invalidByteSequence to "an item that cannot be read names its kind" started.
+◇ Test case passing 2 arguments text → "?2", error → invalidBoolean to "an item that cannot be read names its kind" started.
+◇ Test case passing 2 arguments text → "@", error → invalidIntegerOrDecimal to "an item that cannot be read names its kind" started.
+◇ Test case passing 2 arguments text → "@-x", error → invalidIntegerOrDecimal to "an item that cannot be read names its kind" started.
+◇ Test case passing 2 arguments text → "@1.5", error → invalidDate to "an item that cannot be read names its kind" started.
+◇ Test case passing 2 arguments text → "@1234567890123456", error → invalidDate to "an item that cannot be read names its kind" started.
+◇ Test case passing 2 arguments text → "%a", error → invalidDisplayString to "an item that cannot be read names its kind" started.
+◇ Test case passing 2 arguments text → "%"%C3"", error → invalidDisplayString to "an item that cannot be read names its kind" started.
+◇ Test case passing 2 arguments text → "%"%c3"", error → invalidDisplayString to "an item that cannot be read names its kind" started.
+◇ Test case passing 4 arguments source → "1.0", mantissa → 10, exponent → -1, canonical → "1.0" to "a decimal keeps the digits it came with" started.
+◇ Test case passing 2 arguments text → "a;B", error → invalidKey to "an item that cannot be read names its kind" started.
+◇ Test case passing 4 arguments source → "1.00", mantissa → 100, exponent → -2, canonical → "1.0" to "a decimal keeps the digits it came with" started.
+◇ Test case passing 2 arguments text → "a;b=", error → invalidItem to "an item that cannot be read names its kind" started.
+◇ Test case passing 4 arguments source → "-1.250", mantissa → -1250, exponent → -3, canonical → "-1.25" to "a decimal keeps the digits it came with" started.
+◇ Test case passing 4 arguments source → "-0.0", mantissa → 0, exponent → -1, canonical → "0.0" to "a decimal keeps the digits it came with" started.
+◇ Test case passing 4 arguments source → "999999999999.999", mantissa → 999999999999999, exponent → -3, canonical → "999999999999.999" to "a decimal keeps the digits it came with" started.
+✔ Test "a parser is used up by the field it read" passed after 0.003 seconds.
+✔ Test "a dictionary that cannot be read names what is wrong" with 3 test cases passed after 0.003 seconds.
+✔ Test "Foundation's values are coded as members of a dictionary" passed after 0.003 seconds.
+✔ Test "an item that cannot be read names its kind" with 24 test cases passed after 0.003 seconds.
+✔ Test "a value outside the limits of RFC 9651 is not written" passed after 0.003 seconds.
+✔ Test "a byte sequence keeps its text, whether it is base64 or not" with 6 test cases passed after 0.003 seconds.
+✔ Test "a decimal is rounded after it is multiplied by a thousand" passed after 0.003 seconds.
+✔ Test "an empty key is written as it is" passed after 0.003 seconds.
+✔ Test "a decimal keeps the digits it came with" with 5 test cases passed after 0.003 seconds.
+✔ Test "a map keeps each entry of a literal and the first place of a key" passed after 0.003 seconds.
+✔ Test "a list that cannot be read names what is wrong" with 6 test cases passed after 0.003 seconds.
+✔ Suite "StructuredFieldValues Tests" passed after 0.004 seconds.
+✔ Test run with 11 tests in 1 suite passed after 0.004 seconds.
