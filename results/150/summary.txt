@@ -1,0 +1,9 @@
+===== SUMMARY (pkg rule-forks/jpsim-Yams@6c4ab5167ff884526f834ab1bf49505422f3d0ce, exit 1) =====
+rule-forks/jpsim-Yams 6c4ab51
+----- failed expectations -----
+----- error lines -----
+    |                            `- error: cannot use protocol 'TopLevelDecoder' in a public or '@usableFromInline' conformance; 'Combine' was not imported publicly
+/Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/Decoder.swift:468:28: error: cannot use protocol 'TopLevelDecoder' in a public or '@usableFromInline' conformance; 'Combine' was not imported publicly
+error: Build failed
+error: SwiftCompile normal arm64 failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+error: fatalError
