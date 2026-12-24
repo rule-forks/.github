@@ -1,0 +1,4 @@
+rule-forks/pointfreeco-swift-custom-dump 3a6514f
+lint --fix on rule-forks/pointfreeco-swift-custom-dump@3a6514fe1203dc5d3c0525fffdca776f265e63d6: exit 0, 0 files changed
+rule codes fork surface: /Users/runner/work/_temp/w/src/pointfreeco-swift-custom-dump: not compared: the compiler wrote no SPI symbol graph of the upstream's CustomDump (<unknown>:0: error: missing required modules: 'Swift', 'SwiftOnoneSupport', '_Concurrency', '_StringProcessing', '_SwiftConcurrencyShims'); see /Users/runner/work/_temp/w/surface/rule-forks-pointfreeco-swift-custom-dump/logs/upstream-spi-CustomDump.log
+rule codes fork surface exit 2
