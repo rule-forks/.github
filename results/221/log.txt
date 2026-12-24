@@ -1,0 +1,8 @@
+rule-forks/apple-swift-asn1 6753ffb
+lint --fix on rule-forks/apple-swift-asn1@6753ffb798c7930b58a7573576758ac1dedfad7d: exit 0, 0 files changed
+rule codes fork surface: rule-forks/apple-swift-asn1@6753ffb798c7 against https://github.com/apple/swift-asn1 1.8.1: 405 upstream symbols, 0 missing, 0 different, 0 relationships missing, 0 added, 0 SPI
+README line 55: not checked: - A `GeneralizedTime` whose `rawFractionalSeconds` hold something else than digits, such as `1e-5`, is refused. Apple's keeps it and writes a time that it cannot read back itself. RFC 4517, section 3.3.13, gives the form of this ASN.1 type, and the fraction in it is one or more digits: `fraction = ( DOT / COMMA ) 1*(%x30-39)`.
+README line 56: not checked: - A `PEMDocument` whose Base64 has a `=` in the wrong place or one too many, such as `AQ=A`, `====` or `AQID=`, is refused. Apple's reads it on Linux as if it were good. RFC 7468, section 2, asks for Base64 as RFC 4648, section 4, defines it, and there `=` stands only at the end, and only to fill the last four characters.
+rule codes fork surface: rule-forks/apple-swift-asn1: 0 gaps not listed in the README, 0 listed without a gap, 2 README differences not checked
+rule codes fork surface: the gaps are in /Users/runner/work/_temp/w/out/surface.jsonl
+rule codes fork surface exit 0

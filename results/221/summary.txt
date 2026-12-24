@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/apple-swift-asn1@6753ffb798c7930b58a7573576758ac1dedfad7d, exit 0) =====
+lint --fix on rule-forks/apple-swift-asn1@6753ffb798c7930b58a7573576758ac1dedfad7d: exit 0, 0 files changed
+rule codes fork surface exit 0
+rule-forks/apple-swift-asn1 6753ffb
+----- failed expectations -----
+----- error lines -----
