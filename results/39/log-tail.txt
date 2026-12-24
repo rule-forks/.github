@@ -1,0 +1,399 @@
+Working copy of https://github.com/rule-codes/source resolved at main (760e638)
+Creating working copy for https://github.com/rule-codes/ietf-rfc
+Working copy of https://github.com/rule-codes/ietf-rfc resolved at main (ae4ba74)
+Creating working copy for https://github.com/rule-codes/tagged
+Working copy of https://github.com/rule-codes/tagged resolved at main (95e1cf6)
+Creating working copy for https://github.com/rule-codes/stream
+Working copy of https://github.com/rule-codes/stream resolved at main (cc6a3f7)
+Creating working copy for https://github.com/rule-codes/logic
+Working copy of https://github.com/rule-codes/logic resolved at main (192730c)
+Creating working copy for https://github.com/rule-codes/machine
+Working copy of https://github.com/rule-codes/machine resolved at main (5c78e29)
+Creating working copy for https://github.com/rule-codes/binary
+Working copy of https://github.com/rule-codes/binary resolved at main (edac1f8)
+Creating working copy for https://github.com/rule-codes/linux-kernel
+Working copy of https://github.com/rule-codes/linux-kernel resolved at main (0e6c4f0)
+Creating working copy for https://github.com/rule-codes/hash-table
+Working copy of https://github.com/rule-codes/hash-table resolved at main (fce8d7a)
+Creating working copy for https://github.com/rule-codes/clock
+Working copy of https://github.com/rule-codes/clock resolved at main (c9aea74)
+Creating working copy for https://github.com/rule-codes/byte
+Working copy of https://github.com/rule-codes/byte resolved at main (5bec0d6)
+Creating working copy for https://github.com/rule-codes/lazy
+Working copy of https://github.com/rule-codes/lazy resolved at main (7e31cc9)
+Creating working copy for https://github.com/rule-codes/repetition
+Working copy of https://github.com/rule-codes/repetition resolved at main (c68ddbc)
+Creating working copy for https://github.com/rule-codes/division
+Working copy of https://github.com/rule-codes/division resolved at main (43212d1)
+Creating working copy for https://github.com/rule-codes/subtraction
+Working copy of https://github.com/rule-codes/subtraction resolved at main (52e12ad)
+Creating working copy for https://github.com/rule-codes/test
+Working copy of https://github.com/rule-codes/test resolved at main (edb10c0)
+Creating working copy for https://github.com/rule-codes/snapshot
+Working copy of https://github.com/rule-codes/snapshot resolved at main (99b5263)
+Creating working copy for https://github.com/rule-codes/trigonometry
+Working copy of https://github.com/rule-codes/trigonometry resolved at main (d353008)
+Creating working copy for https://github.com/rule-codes/xml
+Working copy of https://github.com/rule-codes/xml resolved at main (fc4d2d5)
+Creating working copy for https://github.com/rule-codes/integer
+Working copy of https://github.com/rule-codes/integer resolved at main (924c0ad)
+Creating working copy for https://github.com/rule-codes/cursor
+Working copy of https://github.com/rule-codes/cursor resolved at main (5ac0a72)
+Creating working copy for https://github.com/rule-codes/single
+Working copy of https://github.com/rule-codes/single resolved at main (f28c217)
+Creating working copy for https://github.com/rule-codes/queue
+Working copy of https://github.com/rule-codes/queue resolved at main (8c397b8)
+Creating working copy for https://github.com/rule-codes/ordinal
+Working copy of https://github.com/rule-codes/ordinal resolved at main (27b2d67)
+Creating working copy for https://github.com/rule-codes/finite
+Working copy of https://github.com/rule-codes/finite resolved at main (099b9f2)
+Creating working copy for https://github.com/rule-codes/always
+Working copy of https://github.com/rule-codes/always resolved at main (ae30251)
+Creating working copy for https://github.com/rule-codes/sendability
+Working copy of https://github.com/rule-codes/sendability resolved at main (a9239e0)
+Creating working copy for https://github.com/rule-codes/link
+Working copy of https://github.com/rule-codes/link resolved at main (db8619a)
+Creating working copy for https://github.com/rule-codes/numeric
+Working copy of https://github.com/rule-codes/numeric resolved at main (57f60ca)
+Creating working copy for https://github.com/rule-codes/interval
+Working copy of https://github.com/rule-codes/interval resolved at main (c12c003)
+Creating working copy for https://github.com/rule-codes/standard-library-extensions
+Working copy of https://github.com/rule-codes/standard-library-extensions resolved at main (8fc28bc)
+Creating working copy for https://github.com/rule-codes/optic
+Working copy of https://github.com/rule-codes/optic resolved at main (af49c37)
+Creating working copy for https://github.com/rule-codes/cardinal
+Working copy of https://github.com/rule-codes/cardinal resolved at main (b3ce48c)
+Creating working copy for https://github.com/rule-codes/kernel
+Working copy of https://github.com/rule-codes/kernel resolved at main (5f6ee5b)
+Creating working copy for https://github.com/rule-codes/iso-8601-1
+Working copy of https://github.com/rule-codes/iso-8601-1 resolved at main (e6f952e)
+Creating working copy for https://github.com/rule-codes/lock
+Working copy of https://github.com/rule-codes/lock resolved at main (7b17313)
+Creating working copy for https://github.com/rule-codes/skip
+Working copy of https://github.com/rule-codes/skip resolved at main (573bdb6)
+Creating working copy for https://github.com/rule-codes/microsoft
+Working copy of https://github.com/rule-codes/microsoft resolved at main (f5f17f2)
+Creating working copy for https://github.com/rule-codes/buffer
+Working copy of https://github.com/rule-codes/buffer resolved at main (b28089c)
+Creating working copy for https://github.com/rule-codes/iso
+Working copy of https://github.com/rule-codes/iso resolved at main (be0f994)
+Creating working copy for https://github.com/rule-codes/algebra
+Working copy of https://github.com/rule-codes/algebra resolved at main (139cefd)
+Creating working copy for https://github.com/rule-codes/tolerance
+Working copy of https://github.com/rule-codes/tolerance resolved at main (e00a2fe)
+Creating working copy for https://github.com/rule-codes/plist
+Working copy of https://github.com/rule-codes/plist resolved at main (7e96d19)
+Creating working copy for https://github.com/rule-codes/rational
+Working copy of https://github.com/rule-codes/rational resolved at main (6cdc244)
+Creating working copy for https://github.com/rule-codes/storage
+Working copy of https://github.com/rule-codes/storage resolved at main (25b3af1)
+Creating working copy for https://github.com/rule-codes/order
+Working copy of https://github.com/rule-codes/order resolved at main (beb3e0a)
+Creating working copy for https://github.com/rule-codes/windows
+Working copy of https://github.com/rule-codes/windows resolved at main (bd6bc45)
+Creating working copy for https://github.com/rule-codes/property
+Working copy of https://github.com/rule-codes/property resolved at main (71581c3)
+Creating working copy for https://github.com/rule-codes/apple-darwin
+Working copy of https://github.com/rule-codes/apple-darwin resolved at main (7ca2857)
+Creating working copy for https://github.com/rule-codes/microsoft-windows-32
+Working copy of https://github.com/rule-codes/microsoft-windows-32 resolved at main (974274f)
+Creating working copy for https://github.com/rule-codes/checkpoint
+Working copy of https://github.com/rule-codes/checkpoint resolved at main (e341806)
+Creating working copy for https://github.com/rule-codes/parity
+Working copy of https://github.com/rule-codes/parity resolved at main (320471f)
+Creating working copy for https://github.com/rule-codes/linux
+Working copy of https://github.com/rule-codes/linux resolved at main (8a951da)
+Creating working copy for https://github.com/rule-codes/indexed
+Working copy of https://github.com/rule-codes/indexed resolved at main (6e9addc)
+Creating working copy for https://github.com/rule-codes/search
+Working copy of https://github.com/rule-codes/search resolved at main (996cf6b)
+Creating working copy for https://github.com/rule-codes/quantity
+Working copy of https://github.com/rule-codes/quantity resolved at main (77d4feb)
+Creating working copy for https://github.com/rule-codes/ietf-rfc-6838
+Working copy of https://github.com/rule-codes/ietf-rfc-6838 resolved at main (f14d6c2)
+Creating working copy for https://github.com/rule-codes/coordinate
+Working copy of https://github.com/rule-codes/coordinate resolved at main (f7a5128)
+Creating working copy for https://github.com/rule-codes/multiplication
+Working copy of https://github.com/rule-codes/multiplication resolved at main (f50e499)
+Creating working copy for https://github.com/rule-codes/span
+Working copy of https://github.com/rule-codes/span resolved at main (8cd089d)
+Creating working copy for https://github.com/rule-codes/loader
+Working copy of https://github.com/rule-codes/loader resolved at main (e0bb760)
+Creating working copy for https://github.com/swiftlang/swift-syntax.git
+Working copy of https://github.com/swiftlang/swift-syntax.git resolved at 604.0.0
+Creating working copy for https://github.com/rule-codes/dictionary
+Working copy of https://github.com/rule-codes/dictionary resolved at main (2646ccd)
+Creating working copy for https://github.com/rule-codes/predicate
+Working copy of https://github.com/rule-codes/predicate resolved at main (9d30b9e)
+Creating working copy for https://github.com/rule-codes/graph
+Working copy of https://github.com/rule-codes/graph resolved at main (15c0862)
+Creating working copy for https://github.com/rule-codes/angle
+Working copy of https://github.com/rule-codes/angle resolved at main (c03cd60)
+Creating working copy for https://github.com/rule-codes/ietf-rfc-768
+Working copy of https://github.com/rule-codes/ietf-rfc-768 resolved at main (7eb5d9e)
+Creating working copy for https://github.com/rule-codes/ietf
+Working copy of https://github.com/rule-codes/ietf resolved at main (681ff52)
+Creating working copy for https://github.com/rule-codes/sequence
+Working copy of https://github.com/rule-codes/sequence resolved at main (e28f8bd)
+Creating working copy for https://github.com/rule-codes/set
+Working copy of https://github.com/rule-codes/set resolved at main (aa34658)
+Creating working copy for https://github.com/rule-codes/w3c
+Working copy of https://github.com/rule-codes/w3c resolved at main (f6a00bb)
+Creating working copy for https://github.com/rule-codes/either
+Working copy of https://github.com/rule-codes/either resolved at main (0818555)
+Creating working copy for https://github.com/rule-codes/operation
+Working copy of https://github.com/rule-codes/operation resolved at main (b78fc2b)
+Creating working copy for https://github.com/rule-codes/addition
+Working copy of https://github.com/rule-codes/addition resolved at main (a69ba08)
+Creating working copy for https://github.com/rule-codes/parser
+Working copy of https://github.com/rule-codes/parser resolved at main (976e922)
+Creating working copy for https://github.com/rule-codes/stack
+Working copy of https://github.com/rule-codes/stack resolved at main (49cb94b)
+Creating working copy for https://github.com/rule-codes/complex
+Working copy of https://github.com/rule-codes/complex resolved at main (856d241)
+Creating working copy for https://github.com/rule-codes/terminal
+Working copy of https://github.com/rule-codes/terminal resolved at main (e295f7f)
+Creating working copy for https://github.com/rule-codes/iterator
+Working copy of https://github.com/rule-codes/iterator resolved at main (44e199e)
+Creating working copy for https://github.com/rule-codes/coder
+Working copy of https://github.com/rule-codes/coder resolved at main (dd4b70e)
+Creating working copy for https://github.com/rule-codes/empty
+Working copy of https://github.com/rule-codes/empty resolved at main (7a5204d)
+Creating working copy for https://github.com/rule-codes/append
+Working copy of https://github.com/rule-codes/append resolved at main (73c72b9)
+Creating working copy for https://github.com/rule-codes/rounding
+Working copy of https://github.com/rule-codes/rounding resolved at main (0119867)
+Creating working copy for https://github.com/rule-codes/collection
+Working copy of https://github.com/rule-codes/collection resolved at main (76b347d)
+Creating working copy for https://github.com/rule-codes/hash
+Working copy of https://github.com/rule-codes/hash resolved at main (9413259)
+Creating working copy for https://github.com/rule-codes/pair
+Working copy of https://github.com/rule-codes/pair resolved at main (15a7e0a)
+Creating working copy for https://github.com/rule-codes/carrier
+Working copy of https://github.com/rule-codes/carrier resolved at main (2f3ae34)
+Creating working copy for https://github.com/rule-codes/vector
+Working copy of https://github.com/rule-codes/vector resolved at main (4bc06f2)
+Creating working copy for https://github.com/rule-codes/fixed
+Working copy of https://github.com/rule-codes/fixed resolved at main (8a54c85)
+Creating working copy for https://github.com/rule-codes/ascii
+Working copy of https://github.com/rule-codes/ascii resolved at main (2f91f89)
+Creating working copy for https://github.com/rule-codes/array
+Working copy of https://github.com/rule-codes/array resolved at main (d1c3799)
+Creating working copy for https://github.com/rule-codes/time
+Working copy of https://github.com/rule-codes/time resolved at main (526a526)
+Creating working copy for https://github.com/rule-codes/string
+Working copy of https://github.com/rule-codes/string resolved at main (ceacf4f)
+Creating working copy for https://github.com/rule-codes/ietf-rfc-3987
+Working copy of https://github.com/rule-codes/ietf-rfc-3987 resolved at main (3ec261e)
+Creating working copy for https://github.com/rule-codes/map
+Working copy of https://github.com/rule-codes/map resolved at main (1031060)
+Creating working copy for https://github.com/rule-codes/product
+Working copy of https://github.com/rule-codes/product resolved at main (09cdd31)
+Creating working copy for https://github.com/rule-codes/sample
+Working copy of https://github.com/rule-codes/sample resolved at main (9518df7)
+Creating working copy for https://github.com/rule-codes/path
+Working copy of https://github.com/rule-codes/path resolved at main (b9469bf)
+Creating working copy for https://github.com/rule-codes/text
+Working copy of https://github.com/rule-codes/text resolved at main (83a644d)
+Creating working copy for https://github.com/rule-codes/cyclic
+Working copy of https://github.com/rule-codes/cyclic resolved at main (03b6410)
+Creating working copy for https://github.com/rule-codes/random
+Working copy of https://github.com/rule-codes/random resolved at main (b596d6e)
+Creating working copy for https://github.com/rule-codes/ietf-rfc-4648
+Working copy of https://github.com/rule-codes/ietf-rfc-4648 resolved at main (f253c86)
+Creating working copy for https://github.com/rule-codes/store
+Working copy of https://github.com/rule-codes/store resolved at main (163232e)
+Creating working copy for https://github.com/rule-codes/quantizer
+Working copy of https://github.com/rule-codes/quantizer resolved at main (b90dc07)
+Creating working copy for https://github.com/rule-codes/error
+Working copy of https://github.com/rule-codes/error resolved at main (637e3de)
+Creating working copy for https://github.com/rule-codes/axis
+Working copy of https://github.com/rule-codes/axis resolved at main (cff1ca9)
+Creating working copy for https://github.com/rule-codes/token
+Working copy of https://github.com/rule-codes/token resolved at main (f7c4e42)
+Creating working copy for https://github.com/rule-codes/index
+Working copy of https://github.com/rule-codes/index resolved at main (1de8fac)
+Creating working copy for https://github.com/rule-codes/apple
+Working copy of https://github.com/rule-codes/apple resolved at main (72b8491)
+Creating working copy for https://github.com/rule-codes/posix
+Working copy of https://github.com/rule-codes/posix resolved at main (6ccbd54)
+Creating working copy for https://github.com/rule-codes/heap
+Working copy of https://github.com/rule-codes/heap resolved at main (13aec67)
+Creating working copy for https://github.com/rule-codes/darwin
+Working copy of https://github.com/rule-codes/darwin resolved at main (3e8557d)
+Creating working copy for https://github.com/rule-codes/ietf-rfc-791
+Working copy of https://github.com/rule-codes/ietf-rfc-791 resolved at main (57728c7)
+Creating working copy for https://github.com/rule-forks/pointfreeco-swift-custom-dump
+Working copy of https://github.com/rule-forks/pointfreeco-swift-custom-dump resolved at main (2e514a4)
+Creating working copy for https://github.com/rule-codes/ratio
+Working copy of https://github.com/rule-codes/ratio resolved at main (1fd5886)
+Creating working copy for https://github.com/rule-codes/affine
+Working copy of https://github.com/rule-codes/affine resolved at main (24ed282)
+Creating working copy for https://github.com/rule-codes/space
+Working copy of https://github.com/rule-codes/space resolved at main (d921b50)
+Creating working copy for https://github.com/rule-codes/iso-8601
+Working copy of https://github.com/rule-codes/iso-8601 resolved at main (da4f922)
+Creating working copy for https://github.com/rule-codes/serializer
+Working copy of https://github.com/rule-codes/serializer resolved at main (3b6edaf)
+Creating working copy for https://github.com/rule-codes/radix
+Working copy of https://github.com/rule-codes/radix resolved at main (3c02b73)
+Creating working copy for https://github.com/rule-forks/pointfreeco-swift-issue-reporting
+Working copy of https://github.com/rule-forks/pointfreeco-swift-issue-reporting resolved at main (c7d7b89)
+$ env -u MACOS_READ_RULE_CODES -u MACOS_READ_RULE_WORKS swift test --enable-all-traits --triple arm64-apple-ios27.0-simulator -Xswiftc -continue-building-after-errors
+warning: 'pointfreeco-swift-snapshot-testing': found 1 file(s) which are unhandled; explicitly declare them as resources or exclude from the target
+    /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/Tests/InlineSnapshotTestingTests/InlineSnapshotTesting.xctestplan
+Building for debugging...
+[Computing dependencies]
+[Provisioning 1 / 334]
+[Constructing description]
+[Pre-planning 1 / 5654]
+[Planning 1 / 5654]
+[Planning 905 / 5654]
+[Planning 1493 / 5654]
+[Planning 1976 / 5654]
+[Planning 2658 / 5654]
+[Planning 2939 / 5654]
+[Planning 3102 / 5654]
+[Planning 3428 / 5654]
+[Planning 3781 / 5654]
+[Planning 4121 / 5654]
+[Planning 4503 / 5654]
+[Planning 4864 / 5654]
+[Planning 5210 / 5654]
+[Planning 5623 / 5654]
+[Planning deferred tasks]
+[Creating build graph]
+[Constructing 102 / 13155]
+[Constructing 2097 / 13155]
+[Constructing 6265 / 13155]
+[Constructing 10555 / 13155]
+[Writing build description]
+[Starting]
+[7 / 2488]
+[76 / 2488] SwiftSyntax600
+[163 / 2488] Space
+[211 / 2488] Single
+[301 / 2488] Quantizer
+[406 / 2488] POSIX Kernel Poll
+[493 / 2488] Memory
+[566 / 2488] Kernel Loader
+[689 / 2488] ISO 9945 Kernel Lock
+[770 / 2488] Hash Table Indexed
+[875 / 2488] Coder
+[990 / 2488] Array
+[1042 / 2488] Always
+[1073 / 2488]
+[1076 / 2523] Type Metadata Shims
+[1078 / 2523] Type Metadata Shims
+[1082 / 2531] SwiftSyntax600
+[1086 / 2539] SnapshotTesting WebKit
+[1087 / 2543] SnapshotTesting UIKit
+[1090 / 2545] Single
+[1093 / 2551] Pair
+[1094 / 2555] Pair
+[1095 / 2556] Map
+[1098 / 2567] Integer
+[1101 / 2575] ISO 9945 C Library
+[1102 / 2575] IETF
+[1106 / 2600] Either
+[1109 / 2651] Contramap
+[1115 / 2669]
+[1120 / 2679]
+[1124 / 2679] SwiftSyntax604
+[1130 / 2679] SwiftSyntax604
+[1171 / 2679] Skip
+[1203 / 2679] Pair
+[1227 / 2679] Map
+[1245 / 2679] ISO
+[1260 / 2679] Integer
+[1288 / 2679] Carrier
+[1303 / 2679] Checkpoint
+[1335 / 2679] Append
+[1347 / 2679] ISO 9945 Process Shims
+[1361 / 2679]
+[1365 / 2679]
+[1367 / 2679]
+[1369 / 2679] SwiftSyntax604
+[1373 / 2679] SwiftSyntax602
+[1378 / 2679] SwiftSyntax510
+[1383 / 2679]
+[1392 / 2679] SwiftSyntax
+[1396 / 2679] Skip
+[1402 / 2679]
+[1405 / 2679] Single-product
+[1412 / 2679] Product
+[1418 / 2679]
+[1422 / 2679] Operation
+[1426 / 2679]
+[1431 / 2679]
+[1435 / 2679]
+[1437 / 2679]
+[1440 / 2679] Operation
+[1442 / 2679] Operation-product
+[1445 / 2679] Operation-product
+[1452 / 2679] Logic-product
+[1457 / 2679] Integer
+[1458 / 2679] Integer-product
+[1461 / 2679] ISO 9945 Namespace
+[1463 / 2679] IETF
+[1467 / 2679] SnapshotTesting UIKit
+[1468 / 2679] SnapshotTesting UIKit
+[1471 / 2679] SnapshotTesting UIKit
+[1482 / 2679] SnapshotTesting WebKit
+/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/Sources/SnapshotTesting UIKit/merge.swift:5:9: warning: 'init(traitsFrom:)' was deprecated in iOS 17.0: Use UITraitCollection.init(mutations:) and UITraitCollection.modifyingTraits(_:) to create and modify trait collections [#DeprecatedDeclaration]
+3 | 
+4 |     package func merge(_ collections: [UITraitCollection]) -> UITraitCollection {
+5 |         UITraitCollection(traitsFrom: collections)
+  |         `- warning: 'init(traitsFrom:)' was deprecated in iOS 17.0: Use UITraitCollection.init(mutations:) and UITraitCollection.modifyingTraits(_:) to create and modify trait collections [#DeprecatedDeclaration]
+6 |     }
+7 | #endif
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+error: SwiftCompile normal arm64 /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/Sources/SnapshotTesting\ UIKit/Window.swift failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+    builtin-SwiftPerFileCompile Window.swift
+/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/Sources/SnapshotTesting UIKit/Window.swift:9:9: warning: call to main actor-isolated initializer 'init(size:safeArea:viewController:)' in a synchronous nonisolated context [#ActorIsolatedCall]
+ 2 |     package import UIKit
+ 3 | 
+ 4 |     package func makeWindow(
+   |                  `- note: add '@MainActor' to make global function 'makeWindow(size:safeArea:for:)' part of global actor 'MainActor'
+ 5 |         size: CGSize,
+ 6 |         safeArea: UIEdgeInsets,
+ 7 |         for viewController: UIViewController
+ 8 |     ) -> UIWindow {
+ 9 |         Window(size: size, safeArea: safeArea, viewController: viewController)
+   |         `- warning: call to main actor-isolated initializer 'init(size:safeArea:viewController:)' in a synchronous nonisolated context [#ActorIsolatedCall]
+10 |     }
+11 | 
+   :
+13 |         private var safeArea: UIEdgeInsets
+14 | 
+15 |         init(size: CGSize, safeArea: UIEdgeInsets, viewController: UIViewController) {
+   |         |- note: calls to initializer 'init(size:safeArea:viewController:)' from outside of its actor context are implicitly asynchronous
+   |         `- note: main actor isolation inferred from inheritance from class 'UIWindow'
+16 |             self.safeArea = safeArea
+17 |             super.init(frame: .init(origin: .zero, size: size))
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/Sources/SnapshotTesting UIKit/Window.swift:17:19: warning: 'init(frame:)' was deprecated in iOS 26.0: Use init(windowScene:) instead. [#DeprecatedDeclaration]
+15 |         init(size: CGSize, safeArea: UIEdgeInsets, viewController: UIViewController) {
+16 |             self.safeArea = safeArea
+17 |             super.init(frame: .init(origin: .zero, size: size))
+   |                   `- warning: 'init(frame:)' was deprecated in iOS 26.0: Use init(windowScene:) instead. [#DeprecatedDeclaration]
+18 | 
+19 |             if viewController is UINavigationController {
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/Sources/SnapshotTesting UIKit/Window.swift:25:20: error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+23 |                 self.frame.size.height -= self.safeArea.bottom
+24 |                 self.safeArea.bottom = 0
+25 |                 if viewController.selectedViewController is UINavigationController {
+   |                    |              `- note: reference to unowned(unsafe) property 'selectedViewController' is unsafe
+   |                    `- error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+26 |                     self.frame.size.height -= self.safeArea.top
+27 |                     self.safeArea.top = 0
+
+[#ActorIsolatedCall]: <https://docs.swift.org/compiler/documentation/diagnostics/actor-isolated-call>
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[#StrictMemorySafety]: <https://docs.swift.org/compiler/documentation/diagnostics/strict-memory-safety>
+Failed frontend command:
+/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -c -primary-file /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/Sources/SnapshotTesting\ UIKit/Window.swift /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/Sources/SnapshotTesting\ UIKit/apply.swift /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/Sources/SnapshotTesting\ UIKit/merge.swift -emit-dependencies-path /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Intermediates.noindex/pointfreeco-swift-snapshot-testing.build/Debug-iphonesimulator/SnapshotTesting\ UIKit-t.build/Objects-normal/arm64/Window.d -emit-const-values-path /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Intermediates.noindex/pointfreeco-swift-snapshot-testing.build/Debug-iphonesimulator/SnapshotTesting\ UIKit-t.build/Objects-normal/arm64/Window.swiftconstvalues -emit-reference-dependencies-path /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Intermediates.noindex/pointfreeco-swift-snapshot-testing.build/Debug-iphonesimulator/SnapshotTesting\ UIKit-t.build/Objects-normal/arm64/Window.swiftdeps -serialize-diagnostics-path /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Intermediates.noindex/pointfreeco-swift-snapshot-testing.build/Debug-iphonesimulator/SnapshotTesting\ UIKit-t.build/Objects-normal/arm64/Window.dia -target arm64-apple-ios27.0-simulator -disable-cross-import-overlay-search -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins/libFoundationMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server\#FoundationMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins/libObservationMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server\#ObservationMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins/libPreviewsMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server\#PreviewsMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins/libSwiftMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server\#SwiftMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins/libSwiftUIMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server\#SwiftUIMacros -disable-implicit-swift-modules -Xcc -fno-implicit-modules -Xcc -fno-implicit-module-maps -explicit-swift-module-map-file /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Intermediates.noindex/pointfreeco-swift-snapshot-testing.build/Debug-iphonesimulator/SnapshotTesting\ UIKit-t.build/Objects-normal/arm64/SnapshotTesting_UIKit-dependencies-1.json -Xllvm -aarch64-use-tbi -enable-objc-interop -sdk /Applications/Xcode_27.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk -I /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_27.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator -F /Applications/Xcode_27.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_27.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk/Developer/Library/Frameworks -module-cache-path /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -color-diagnostics -Xcc -fcolor-diagnostics -enable-testing -g -debug-info-format\=dwarf -dwarf-version\=5 -warnings-as-errors -Wwarning DeprecatedDeclaration -warnings-as-errors -Wwarning DeprecatedDeclaration -swift-version 6 -Onone -D SWIFT_PACKAGE -D DEBUG -D SWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -D Xcode -serialize-debugging-options -enable-upcoming-feature ExistentialAny -enable-upcoming-feature InternalImportsByDefault -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-upcoming-feature InferIsolatedConformances -enable-experimental-feature Lifetimes -enable-experimental-feature DebugDescriptionMacro -strict-memory-safety -empty-abi-descriptor -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -working-directory -Xcc /Users/runner/work/_temp/w/src -enable-anonymous-context-mangled-names -file-compilation-dir /Users/runner/work/_temp/w/src -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/SDKStatCaches.noindex/iphonesimulator27.3-24C60-a0facfad118c1a7a18f0aad9463f654974512c28684b42d3672d2e09d4faf98f.sdkstatcache -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -Xcc -I/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Intermediates.noindex/pointfreeco-swift-snapshot-testing.build/Debug-iphonesimulator/SnapshotTesting\ UIKit-t.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Intermediates.noindex/pointfreeco-swift-snapshot-testing.build/Debug-iphonesimulator/SnapshotTesting\ UIKit-t.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Intermediates.noindex/pointfreeco-swift-snapshot-testing.build/Debug-iphonesimulator/SnapshotTesting\ UIKit-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -no-auto-bridging-header-chaining -module-name SnapshotTesting_UIKit -package-name pointfreeco_swift_snapshot_testing -const-gather-protocols-file /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Intermediates.noindex/pointfreeco-swift-snapshot-testing.build/Debug-iphonesimulator/SnapshotTesting\ UIKit-t.build/Objects-normal/arm64/SnapshotTesting\ UIKit_const_extract_protocols.json -disable-clang-spi -clang-target arm64-apple-ios27.3-simulator -target-sdk-version 27.3 -target-sdk-name iphonesimulator27.3 -in-process-plugin-server-path /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -parse-as-library -o /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Intermediates.noindex/pointfreeco-swift-snapshot-testing.build/Debug-iphonesimulator/SnapshotTesting\ UIKit-t.build/Objects-normal/arm64/Window.o -debug-module-path /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out/Intermediates.noindex/pointfreeco-swift-snapshot-testing.build/Debug-iphonesimulator/SnapshotTesting\ UIKit-t.build/Objects-normal/arm64/SnapshotTesting_UIKit.swiftmodule -index-unit-output-path /pointfreeco-swift-snapshot-testing.build/Debug-iphonesimulator/SnapshotTesting\ UIKit-t.build/Objects-normal/arm64/Window.o -index-store-path /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/.build/out -index-system-modules
+error: Build failed
+error: fatalError

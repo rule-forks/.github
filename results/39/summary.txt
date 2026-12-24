@@ -1,0 +1,11 @@
+===== SUMMARY (pkg rule-forks/pointfreeco-swift-snapshot-testing@71af91271dfc0e89aafdae72073c6e9fe0ffde01 --triple arm64-apple-ios27.0-simulator -Xswiftc -continue-building-after-errors, exit 1) =====
+rule-forks/pointfreeco-swift-snapshot-testing 71af912
+----- failed expectations -----
+----- error lines -----
+   |                    `- error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/Sources/SnapshotTesting UIKit/Window.swift:25:20: error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+error: Build failed
+error: SwiftCompile normal arm64 /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/Sources/SnapshotTesting\ UIKit/Window.swift failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+error: fatalError
+warning: 'iso-9945': skipping cache due to an error: The file “maintenance.lock” doesn’t exist.
+warning: 'kernel': skipping cache due to an error: The file “maintenance.lock” doesn’t exist.
