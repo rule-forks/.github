@@ -1,0 +1,399 @@
+[1665 / 2239] Radix-product
+[1670 / 2239] Radix
+[1674 / 2241] Scale
+[1676 / 2241] Index
+[1678 / 2241]
+[1682 / 2251] Span
+[1684 / 2259] Cyclic
+[1697 / 2259] Store-product
+[1700 / 2259] Indexed
+[1703 / 2259] Indexed
+[1715 / 2259] Store
+[1716 / 2259] Span-product
+[1719 / 2259] Span
+[1721 / 2259] Link
+[1722 / 2259] Link
+[1724 / 2260] Index
+[1725 / 2262] Finite
+[1727 / 2266] Finite
+[1728 / 2270] Radix
+[1730 / 2274] Bit Pattern
+[1733 / 2274] Link
+[1740 / 2274] Finite
+[1749 / 2274] Bit Pattern
+[1752 / 2274] Bit Pattern
+[1757 / 2274] Parity
+[1758 / 2274] Bit Pattern
+[1760 / 2275]
+[1764 / 2281] Parity
+[1765 / 2281] Parity
+[1770 / 2289] Parity
+[1776 / 2289] Interval
+[1777 / 2289] Parity
+[1780 / 2289] Order
+[1788 / 2289] Interval
+[1793 / 2289] Rounding
+[1794 / 2289] Rounding
+[1796 / 2289] Span
+[1798 / 2289] Store
+[1800 / 2289] Finite
+[1802 / 2290]
+[1804 / 2290] Order
+[1808 / 2291] Axis
+[1809 / 2292] Bit Pattern
+[1812 / 2300] Axis
+[1814 / 2304] Rounding
+[1815 / 2304] Rounding
+[1827 / 2304] Rounding
+[1828 / 2304] Rounding-product
+[1830 / 2304] Division
+[1832 / 2304] Collection
+[1833 / 2304] Collection
+[1839 / 2304] Collection
+[1840 / 2304] Collection-product
+[1844 / 2305] Rounding
+[1845 / 2306]
+[1848 / 2314] Division
+[1850 / 2314] Shear
+[1851 / 2314] Shear
+[1861 / 2314] Division
+[1863 / 2314] Shear-product
+[1864 / 2314] Vector
+[1869 / 2315]
+[1870 / 2316] Rounding-product
+[1876 / 2324] Vector
+[1878 / 2324] Vector
+[1885 / 2324] Vector
+[1892 / 2324] Vector-product
+[1894 / 2325]
+[1896 / 2326] Coordinate
+[1899 / 2330] Vector
+[1902 / 2334] Coordinate
+[1904 / 2334] Coordinate
+[1910 / 2334] Coordinate-product
+[1918 / 2334] Byte-product
+[1922 / 2336]
+[1923 / 2337]
+[1924 / 2341] Bit Vector
+[1926 / 2345] Bit Vector
+[1927 / 2350] Memory
+[1927 / 2350] Text
+[1930 / 2350] Text
+[1935 / 2350] Text
+[1936 / 2350] Text
+[1939 / 2350] Memory
+[1945 / 2350] Token
+[1947 / 2350] Bit Vector
+[1949 / 2350] Bit Vector
+[1954 / 2350] Bit Vector
+[1956 / 2350] Memory
+[1957 / 2351] Bit Vector-product
+[1958 / 2354] Byte
+[1960 / 2354] Affine
+[1967 / 2355]
+[1969 / 2356]
+[1971 / 2360] Token
+[1972 / 2364] Storage
+[1975 / 2364] Token
+[1982 / 2364] Token-product
+[1991 / 2364]
+[1993 / 2365] Memory Inline
+[1993 / 2365] Storage-product
+[1994 / 2366] Axis-product
+[1995 / 2370] Shear
+[1997 / 2370] Shear
+[2002 / 2374] Memory Inline
+[2009 / 2374] Time
+[2010 / 2374] Time
+[2012 / 2374] Time
+[2018 / 2375] Calendar
+[2019 / 2376] Text
+[2022 / 2380] Buffer
+[2024 / 2384] Memory Small
+[2033 / 2384] Memory Small
+[2034 / 2384] Memory Small
+[2036 / 2384] Buffer
+[2043 / 2385] Text
+[2046 / 2386] Buffer Storage
+[2049 / 2389] Buffer Ring
+[2052 / 2400] Buffer Slots
+[2054 / 2400] Calendar
+[2067 / 2404] Buffer Ring
+[2068 / 2404] Buffer Slots
+[2071 / 2408] Buffer Slots
+[2076 / 2408] Calendar-product
+[2080 / 2408] Buffer Storage
+[2082 / 2408] Buffer Ring
+[2089 / 2408] Buffer Slots-product
+[2093 / 2408] Buffer Linear
+[2100 / 2408] Buffer Ring-product
+[2101 / 2408] Buffer Ring-product
+[2103 / 2408] Buffer Sharing
+[2105 / 2408] Buffer Linear-product
+[2109 / 2413] Heap
+[2111 / 2413] Fixed
+[2112 / 2417] Stack
+[2115 / 2429] Hash Table
+[2118 / 2429] Stack
+[2121 / 2429] Fixed
+[2122 / 2429] Stack
+[2137 / 2433] Stack
+[2145 / 2433] Heap-product
+[2155 / 2433] Hash Table-product
+[2159 / 2433] Fixed
+[2160 / 2433] Fixed-product
+[2163 / 2433] Hash Table
+[2166 / 2433] Fixed
+[2168 / 2433] Affine
+[2170 / 2434]
+[2172 / 2438] Buffer Sharing
+[2173 / 2438] Buffer Sharing
+[2176 / 2438] Calendar Gregorian
+[2185 / 2440] Hash Table Indexed
+[2186 / 2441] Array
+[2189 / 2449] Queue
+[2191 / 2453] Queue
+[2204 / 2453] Queue-product
+[2212 / 2453] Hash Table Indexed-product
+[2214 / 2453] Queue
+[2218 / 2453] Hash Table Indexed
+[2218 / 2453] Set
+[2223 / 2453] Buffer Linear
+[2225 / 2454]
+[2227 / 2454] Stack
+[2229 / 2454] Hash Table
+[2231 / 2454] Buffer Sharing
+[2232 / 2454] Stack-product
+[2235 / 2454]
+[2238 / 2458] Set
+[2239 / 2458] Set
+[2245 / 2459] Set Ordered
+[2246 / 2459] Set
+[2248 / 2459] Set Ordered
+[2252 / 2463] Set Ordered
+[2259 / 2464] Set Ordered
+[2261 / 2464] Graph
+[2265 / 2468] Graph
+[2266 / 2468] Graph
+[2272 / 2469] Graph
+[2277 / 2473] Graph
+[2279 / 2473] Graph
+[2285 / 2474] Machine
+[2287 / 2474] Parser
+[2291 / 2480] Parser
+[2293 / 2480] Parser
+[2295 / 2480] Parser
+[2300 / 2481]
+[2300 / 2481] Binary
+[2303 / 2485] Binary
+[2304 / 2485] Parser
+[2307 / 2485] Parser
+[2314 / 2487] Coder
+[2314 / 2487]
+[2317 / 2495] Google Protocol Buffers
+[2319 / 2495] Coder
+[2321 / 2495] Coder
+[2332 / 2495] Google Protocol Buffers-product
+[2333 / 2495] Google Protocol Buffers-product
+[2334 / 2495] Google Protocol Buffers-product
+[2337 / 2495]
+[2338 / 2496]
+[2339 / 2496] Coder
+[2342 / 2502] ASCII
+[2343 / 2502] Google Protocol Buffers
+[2344 / 2502] Google Protocol Buffers
+[2345 / 2502] Google Protocol Buffers
+[2346 / 2502] ASCII
+[2352 / 2502] ASCII
+[2353 / 2502] ASCII-product
+[2354 / 2503] ASCII
+[2354 / 2503] Google Protocol Buffers
+[2357 / 2504]
+[2358 / 2505] ASCII
+[2362 / 2517] IETF RFC 4648
+[2365 / 2517] IETF RFC 3339
+[2377 / 2517] Lexer-product
+[2379 / 2517] IETF RFC 8259
+[2382 / 2517] IETF RFC 4648
+[2383 / 2517] IETF RFC 4648
+[2390 / 2517] IETF RFC 4648
+[2392 / 2518] IETF RFC 4648
+[2393 / 2518] IETF RFC 8259
+[2397 / 2522] IETF RFC 8259
+[2398 / 2522] IETF RFC 8259
+[2399 / 2522] IETF RFC 8259
+[2406 / 2523] Google Protocol Buffers JSON
+[2409 / 2527] Google Protocol Buffers JSON
+[2418 / 2527] Google Protocol Buffers JSON-product
+[2419 / 2528]
+[2419 / 2528] Google Protocol Buffers JSON
+[2421 / 2528] SwiftProtobuf
+[2425 / 2552]
+[2427 / 2552]
+[2428 / 2552]
+[2429 / 2552]
+[2430 / 2552]
+[2431 / 2552]
+[2433 / 2552]
+[2436 / 2552]
+[2437 / 2552]
+[2438 / 2552]
+[2439 / 2552]
+[2443 / 2552] SwiftProtobuf
+[2444 / 2552] SwiftProtobuf
+[2446 / 2552] SwiftProtobuf
+[2455 / 2553] SwiftProtobuf Fork Tests-product
+[2458 / 2555] SwiftProtobuf Fork Tests-product
+[2465 / 2556]
+[2466 / 2556] SwiftProtobufTestHelpers
+[2466 / 2556] SwiftProtobufPluginLibrary
+[2469 / 2560] SwiftProtobufPluginLibrary
+[2471 / 2560] SwiftProtobufPluginLibrary
+[2472 / 2560] SwiftProtobufPluginLibrary
+[2478 / 2560] protoc-gen-swift-product
+[2483 / 2561]
+[2484 / 2562]
+[2486 / 2566] protoc-gen-swift-product
+[2487 / 2570] protoc-gen-swift
+[2488 / 2570] protoc-gen-swift-product
+[2489 / 2570] protoc-gen-swift-product
+[2491 / 2570] protoc-gen-swift
+[2492 / 2570] protoc-gen-swift
+[2493 / 2570] protoc-gen-swift
+[2499 / 2570] protoc-gen-swiftTests-product
+[2501 / 2570] SwiftProtobufPluginLibrary
+[2506 / 2570] SwiftProtobufPluginLibrary
+[2507 / 2570] SwiftProtobufTestHelpers
+[2509 / 2571] protoc-gen-swift
+[2513 / 2572] SwiftProtobuf Fork Tests-product
+[2517 / 2577] protoc-gen-swift
+[2518 / 2577]
+[2520 / 2577] SwiftProtobuf Fork Tests-product
+[2520 / 2577] protoc-gen-swift
+[2529 / 2615]
+[2531 / 2615]
+[2533 / 2615]
+[2534 / 2615]
+[2537 / 2615]
+[2538 / 2615]
+[2540 / 2615]
+[2541 / 2615]
+[2543 / 2615]
+[2545 / 2615]
+[2546 / 2615] SwiftProtobufPluginLibrary-product
+[2548 / 2615]
+[2549 / 2615]
+[2550 / 2615]
+[2552 / 2615]
+[2553 / 2615]
+[2554 / 2615] SwiftProtobuf Fork Tests-product
+[2557 / 2615]
+[2561 / 2616] SwiftProtobufPluginLibraryTests-product
+[2565 / 2620]
+[2571 / 2621]
+[2573 / 2621] SwiftProtobuf Fork Tests-product
+[2575 / 2621]
+[2579 / 2621] SwiftProtobufTests-product
+[2580 / 2625] protoc-gen-swiftTests-product
+[2581 / 2625] SwiftProtobufPluginLibraryTests-product
+[2584 / 2625] protoc-gen-swiftTests-product
+[2592 / 2625] SwiftProtobufPluginLibraryTests-product
+[2592 / 2625] protoc-gen-swiftTests-product
+[2594 / 2625] SwiftProtobufTests-product
+[2595 / 2625] protoc-gen-swiftTests-product
+[2596 / 2625] protoc-gen-swiftTests-product
+[2597 / 2625] protoc-gen-swiftTests-product
+[2599 / 2625] SwiftProtobufTests-product
+[2604 / 2625] SwiftProtobufTests-product
+[2605 / 2625] SwiftProtobufPluginLibraryTests-product
+[2607 / 2625] SwiftProtobufPluginLibraryTests-product
+[2610 / 2625] SwiftProtobufPluginLibraryTests-product
+[2614 / 2625]
+[2619 / 2625] SwiftProtobufTests-product
+[2620 / 2625] SwiftProtobufTests-product
+[2621 / 2625] SwiftProtobufTests-product
+[2622 / 2625] SwiftProtobufTests-product
+[2623 / 2625] SwiftProtobufTests-product
+Build complete! (469.09 sec)
+Test Suite 'Selected tests' started at 2026-12-24 14:06:29.286.
+Test Suite 'protoc-gen-swiftTests.xctest' started at 2026-12-24 14:06:29.287.
+Test Suite 'Test_Bytecode' started at 2026-12-24 14:06:29.287.
+Test Case '-[protoc_gen_swiftTests.Test_Bytecode testExecution]' started.
+Test Case '-[protoc_gen_swiftTests.Test_Bytecode testExecution]' passed (0.008 seconds).
+Test Case '-[protoc_gen_swiftTests.Test_Bytecode testProtoNameWriter_adjacentToInt32Min]' started.
+Test Case '-[protoc_gen_swiftTests.Test_Bytecode testProtoNameWriter_adjacentToInt32Min]' passed (0.002 seconds).
+Test Case '-[protoc_gen_swiftTests.Test_Bytecode testProtoNameWriter_deltasWiderThanInt32]' started.
+Test Case '-[protoc_gen_swiftTests.Test_Bytecode testProtoNameWriter_deltasWiderThanInt32]' passed (0.000 seconds).
+Test Case '-[protoc_gen_swiftTests.Test_Bytecode testProtoNameWriter_int32MinToInt32Max]' started.
+Test Case '-[protoc_gen_swiftTests.Test_Bytecode testProtoNameWriter_int32MinToInt32Max]' passed (0.000 seconds).
+Test Case '-[protoc_gen_swiftTests.Test_Bytecode testProtoNameWriter_smallDeltas]' started.
+Test Case '-[protoc_gen_swiftTests.Test_Bytecode testProtoNameWriter_smallDeltas]' passed (0.000 seconds).
+Test Case '-[protoc_gen_swiftTests.Test_Bytecode testReader_integers]' started.
+Test Case '-[protoc_gen_swiftTests.Test_Bytecode testReader_integers]' passed (0.000 seconds).
+Test Case '-[protoc_gen_swiftTests.Test_Bytecode testReader_opcodes]' started.
+Test Case '-[protoc_gen_swiftTests.Test_Bytecode testReader_opcodes]' passed (0.000 seconds).
+Test Case '-[protoc_gen_swiftTests.Test_Bytecode testReader_stringArray]' started.
+Test Case '-[protoc_gen_swiftTests.Test_Bytecode testReader_stringArray]' passed (0.001 seconds).
+Test Case '-[protoc_gen_swiftTests.Test_Bytecode testReader_strings]' started.
+Test Case '-[protoc_gen_swiftTests.Test_Bytecode testReader_strings]' passed (0.000 seconds).
+Test Case '-[protoc_gen_swiftTests.Test_Bytecode testWriter_hasInstructions]' started.
+Test Case '-[protoc_gen_swiftTests.Test_Bytecode testWriter_hasInstructions]' passed (0.000 seconds).
+Test Case '-[protoc_gen_swiftTests.Test_Bytecode testWriter_integers]' started.
+Test Case '-[protoc_gen_swiftTests.Test_Bytecode testWriter_integers]' passed (0.000 seconds).
+Test Case '-[protoc_gen_swiftTests.Test_Bytecode testWriter_opcodes]' started.
+Test Case '-[protoc_gen_swiftTests.Test_Bytecode testWriter_opcodes]' passed (0.000 seconds).
+Test Case '-[protoc_gen_swiftTests.Test_Bytecode testWriter_stringArray]' started.
+Test Case '-[protoc_gen_swiftTests.Test_Bytecode testWriter_stringArray]' passed (0.000 seconds).
+Test Case '-[protoc_gen_swiftTests.Test_Bytecode testWriter_strings]' started.
+Test Case '-[protoc_gen_swiftTests.Test_Bytecode testWriter_strings]' passed (0.000 seconds).
+Test Suite 'Test_Bytecode' passed at 2026-12-24 14:06:29.302.
+	 Executed 14 tests, with 0 failures (0 unexpected) in 0.014 (0.016) seconds
+Test Suite 'Test_DescriptorExtensions' started at 2026-12-24 14:06:29.302.
+Test Case '-[protoc_gen_swiftTests.Test_DescriptorExtensions test_File_computeImports_noImportPublic]' started.
+Test Case '-[protoc_gen_swiftTests.Test_DescriptorExtensions test_File_computeImports_noImportPublic]' passed (0.013 seconds).
+Test Case '-[protoc_gen_swiftTests.Test_DescriptorExtensions test_File_computeImports_PublicImports]' started.
+Test Case '-[protoc_gen_swiftTests.Test_DescriptorExtensions test_File_computeImports_PublicImports]' passed (0.005 seconds).
+Test Case '-[protoc_gen_swiftTests.Test_DescriptorExtensions testEnumValueAliasing]' started.
+Test Case '-[protoc_gen_swiftTests.Test_DescriptorExtensions testEnumValueAliasing]' passed (0.001 seconds).
+Test Case '-[protoc_gen_swiftTests.Test_DescriptorExtensions testExtensionRanges]' started.
+Test Case '-[protoc_gen_swiftTests.Test_DescriptorExtensions testExtensionRanges]' passed (0.001 seconds).
+Test Suite 'Test_DescriptorExtensions' passed at 2026-12-24 14:06:29.323.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.020 (0.021) seconds
+Test Suite 'Test_GeneratorOptions' started at 2026-12-24 14:06:29.323.
+Test Case '-[protoc_gen_swiftTests.Test_GeneratorOptions testExperimentalHiddenNames]' started.
+Test Case '-[protoc_gen_swiftTests.Test_GeneratorOptions testExperimentalHiddenNames]' passed (0.001 seconds).
+Test Suite 'Test_GeneratorOptions' passed at 2026-12-24 14:06:29.324.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'Test_SwiftProtobufNamer' started at 2026-12-24 14:06:29.324.
+Test Case '-[protoc_gen_swiftTests.Test_SwiftProtobufNamer testEnumValueHandling_AliasNameMatches]' started.
+Test Case '-[protoc_gen_swiftTests.Test_SwiftProtobufNamer testEnumValueHandling_AliasNameMatches]' passed (0.002 seconds).
+Test Case '-[protoc_gen_swiftTests.Test_SwiftProtobufNamer testEnumValueHandling_NameCollisions]' started.
+Test Case '-[protoc_gen_swiftTests.Test_SwiftProtobufNamer testEnumValueHandling_NameCollisions]' passed (0.000 seconds).
+Test Case '-[protoc_gen_swiftTests.Test_SwiftProtobufNamer testEnumValueHandling_NameCollisionsAndAliasMatches]' started.
+Test Case '-[protoc_gen_swiftTests.Test_SwiftProtobufNamer testEnumValueHandling_NameCollisionsAndAliasMatches]' passed (0.000 seconds).
+Test Case '-[protoc_gen_swiftTests.Test_SwiftProtobufNamer testEnumValueHandling_UniqueAliasNameCollisions]' started.
+Test Case '-[protoc_gen_swiftTests.Test_SwiftProtobufNamer testEnumValueHandling_UniqueAliasNameCollisions]' passed (0.000 seconds).
+Test Suite 'Test_SwiftProtobufNamer' passed at 2026-12-24 14:06:29.328.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
+Test Suite 'protoc-gen-swiftTests.xctest' passed at 2026-12-24 14:06:29.328.
+	 Executed 23 tests, with 0 failures (0 unexpected) in 0.038 (0.041) seconds
+Test Suite 'Selected tests' passed at 2026-12-24 14:06:29.328.
+	 Executed 23 tests, with 0 failures (0 unexpected) in 0.038 (0.042) seconds
+Test Suite 'Selected tests' started at 2026-12-24 14:06:29.495.
+Test Suite 'SwiftProtobufTests.xctest' started at 2026-12-24 14:06:29.496.
+Test Suite 'SwiftProtobufTests.xctest' passed at 2026-12-24 14:06:29.496.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-24 14:06:29.496.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'Selected tests' started at 2026-12-24 14:06:29.639.
+Test Suite 'SwiftProtobufPluginLibraryTests.xctest' started at 2026-12-24 14:06:29.640.
+Test Suite 'SwiftProtobufPluginLibraryTests.xctest' passed at 2026-12-24 14:06:29.640.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-24 14:06:29.640.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'Selected tests' started at 2026-12-24 14:06:29.757.
+Test Suite 'SwiftProtobuf Fork Tests.xctest' started at 2026-12-24 14:06:29.758.
+Test Suite 'SwiftProtobuf Fork Tests.xctest' passed at 2026-12-24 14:06:29.758.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-24 14:06:29.758.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
