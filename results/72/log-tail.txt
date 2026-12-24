@@ -1,0 +1,399 @@
+56 hello
+894 hello
+138 hello
+107 hello
+935 hello
+210 hello
+5 hello
+213 hello
+832 hello
+37 hello
+311 hello
+390 hello
+247 hello
+661 hello
+183 hello
+285 hello
+240 hello
+655 hello
+582 hello
+245 hello
+353 hello
+751 hello
+81 hello
+677 hello
+407 hello
+904 hello
+370 hello
+199 hello
+576 hello
+271 hello
+119 hello
+514 hello
+623 hello
+841 hello
+965 hello
+859 hello
+639 hello
+573 hello
+416 hello
+879 hello
+452 hello
+231 hello
+766 hello
+850 hello
+496 hello
+338 hello
+61 hello
+958 hello
+499 hello
+664 hello
+800 hello
+678 hello
+405 hello
+519 hello
+939 hello
+967 hello
+255 hello
+15 hello
+60 hello
+629 hello
+303 hello
+612 hello
+378 hello
+710 hello
+973 hello
+38 hello
+731 hello
+588 hello
+492 hello
+695 hello
+434 hello
+599 hello
+458 hello
+68 hello
+805 hello
+963 hello
+160 hello
+413 hello
+564 hello
+154 hello
+208 hello
+317 hello
+426 hello
+559 hello
+593 hello
+688 hello
+690 hello
+69 hello
+983 hello
+269 hello
+418 hello
+908 hello
+853 hello
+477 hello
+27 hello
+144 hello
+548 hello
+203 hello
+788 hello
+931 hello
+627 hello
+720 hello
+408 hello
+793 hello
+440 hello
+666 hello
+989 hello
+174 hello
+722 hello
+878 hello
+276 hello
+347 hello
+509 hello
+934 hello
+165 hello
+396 hello
+581 hello
+382 hello
+899 hello
+483 hello
+300 hello
+41 hello
+324 hello
+451 hello
+392 hello
+813 hello
+322 hello
+328 hello
+831 hello
+229 hello
+735 hello
+63 hello
+558 hello
+669 hello
+273 hello
+150 hello
+18 hello
+444 hello
+754 hello
+258 hello
+563 hello
+11 hello
+4 hello
+375 hello
+914 hello
+951 hello
+12 hello
+21 hello
+195 hello
+72 hello
+654 hello
+529 hello
+985 hello
+260 hello
+206 hello
+159 hello
+155 hello
+114 hello
+298 hello
+355 hello
+691 hello
+583 hello
+100 hello
+47 hello
+645 hello
+846 hello
+/Users/runner/work/_temp/w/src/swiftyjson-swiftyjson/Tests/SwiftJSONTests/SequenceTypeTests.swift:234: Test Case '-[SwiftJSONTests.SequenceTypeTests testDictionaryIteratingPerformance]' measured [Time, seconds] average: 0.003, relative standard deviation: 30.847%, values: [0.004797, 0.002775, 0.002733, 0.002726, 0.002678, 0.002660, 0.005868, 0.002812, 0.003178, 0.003449], performanceMetricID:com.apple.XCTPerformanceMetric_WallClockTime, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.100, maxStandardDeviation: 0.100
+Test Case '-[SwiftJSONTests.SequenceTypeTests testDictionaryIteratingPerformance]' passed (0.310 seconds).
+Test Case '-[SwiftJSONTests.SequenceTypeTests testDictionaryWithNull]' started.
+Test Case '-[SwiftJSONTests.SequenceTypeTests testDictionaryWithNull]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.SequenceTypeTests testJSONFile]' started.
+Test Case '-[SwiftJSONTests.SequenceTypeTests testJSONFile]' passed (0.004 seconds).
+Test Suite 'SequenceTypeTests' passed at 2026-12-24 10:27:19.925.
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.317 (0.319) seconds
+Test Suite 'StringTests' started at 2026-12-24 10:27:19.925.
+Test Case '-[SwiftJSONTests.StringTests testBool]' started.
+Test Case '-[SwiftJSONTests.StringTests testBool]' passed (0.001 seconds).
+Test Case '-[SwiftJSONTests.StringTests testBoolWith1]' started.
+Test Case '-[SwiftJSONTests.StringTests testBoolWith1]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.StringTests testBoolWithT]' started.
+Test Case '-[SwiftJSONTests.StringTests testBoolWithT]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.StringTests testBoolWithY]' started.
+Test Case '-[SwiftJSONTests.StringTests testBoolWithY]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.StringTests testBoolWithYes]' started.
+Test Case '-[SwiftJSONTests.StringTests testBoolWithYes]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.StringTests testString]' started.
+Test Case '-[SwiftJSONTests.StringTests testString]' passed (0.001 seconds).
+Test Case '-[SwiftJSONTests.StringTests testUrl]' started.
+Test Case '-[SwiftJSONTests.StringTests testUrl]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.StringTests testUrlPercentEscapes]' started.
+Test Case '-[SwiftJSONTests.StringTests testUrlPercentEscapes]' passed (0.000 seconds).
+Test Suite 'StringTests' passed at 2026-12-24 10:27:19.930.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.004 (0.005) seconds
+Test Suite 'SubscriptTests' started at 2026-12-24 10:27:19.930.
+Test Case '-[SwiftJSONTests.SubscriptTests testArrayAllBool]' started.
+Test Case '-[SwiftJSONTests.SubscriptTests testArrayAllBool]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.SubscriptTests testArrayAllDictionary]' started.
+Test Case '-[SwiftJSONTests.SubscriptTests testArrayAllDictionary]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.SubscriptTests testArrayAllNumber]' started.
+Test Case '-[SwiftJSONTests.SubscriptTests testArrayAllNumber]' passed (0.001 seconds).
+Test Case '-[SwiftJSONTests.SubscriptTests testArrayAllString]' started.
+Test Case '-[SwiftJSONTests.SubscriptTests testArrayAllString]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.SubscriptTests testArrayWithNull]' started.
+Test Case '-[SwiftJSONTests.SubscriptTests testArrayWithNull]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.SubscriptTests testDictionaryAllArray]' started.
+Test Case '-[SwiftJSONTests.SubscriptTests testDictionaryAllArray]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.SubscriptTests testDictionaryAllBool]' started.
+Test Case '-[SwiftJSONTests.SubscriptTests testDictionaryAllBool]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.SubscriptTests testDictionaryAllNumber]' started.
+Test Case '-[SwiftJSONTests.SubscriptTests testDictionaryAllNumber]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.SubscriptTests testDictionaryAllString]' started.
+Test Case '-[SwiftJSONTests.SubscriptTests testDictionaryAllString]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.SubscriptTests testDictionaryWithNull]' started.
+Test Case '-[SwiftJSONTests.SubscriptTests testDictionaryWithNull]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.SubscriptTests testErrorNotExist]' started.
+Test Case '-[SwiftJSONTests.SubscriptTests testErrorNotExist]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.SubscriptTests testErrorWrongType]' started.
+Test Case '-[SwiftJSONTests.SubscriptTests testErrorWrongType]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.SubscriptTests testMultilevelGetter]' started.
+Test Case '-[SwiftJSONTests.SubscriptTests testMultilevelGetter]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.SubscriptTests testMultilevelSetter1]' started.
+Test Case '-[SwiftJSONTests.SubscriptTests testMultilevelSetter1]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.SubscriptTests testMultilevelSetter2]' started.
+Test Case '-[SwiftJSONTests.SubscriptTests testMultilevelSetter2]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.SubscriptTests testOutOfBounds]' started.
+Test Case '-[SwiftJSONTests.SubscriptTests testOutOfBounds]' passed (0.000 seconds).
+Test Suite 'SubscriptTests' passed at 2026-12-24 10:27:19.938.
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.005 (0.008) seconds
+Test Suite 'SwiftJSONTests.xctest' passed at 2026-12-24 10:27:19.938.
+	 Executed 146 tests, with 0 failures (0 unexpected) in 10.291 (10.319) seconds
+Test Suite 'All tests' passed at 2026-12-24 10:27:19.938.
+	 Executed 146 tests, with 0 failures (0 unexpected) in 10.291 (10.322) seconds
+866 hello
+510 hello
+373 hello
+650 hello
+542 hello
+653 hello
+387 hello
+568 hello
+724 hello
+230 hello
+632 hello
+569 hello
+870 hello
+345 hello
+384 hello
+560 hello
+842 hello
+756 hello
+979 hello
+307 hello
+334 hello
+933 hello
+202 hello
+274 hello
+223 hello
+767 hello
+113 hello
+854 hello
+698 hello
+603 hello
+156 hello
+31 hello
+911 hello
+902 hello
+937 hello
+485 hello
+315 hello
+575 hello
+237 hello
+386 hello
+980 hello
+36 hello
+570 hello
+51 hello
+442 hello
+797 hello
+232 hello
+791 hello
+310 hello
+380 hello
+872 hello
+919 hello
+795 hello
+956 hello
+158 hello
+261 hello
+584 hello
+538 hello
+83 hello
+625 hello
+439 hello
+152 hello
+709 hello
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "JSON Reading" started.
+◇ Test "a number is the one Foundation reads" started.
+◇ Test "a text reads as Foundation reads it" started.
+◇ Test "an option reads the text by that option" started.
+◇ Test "nesting ends where Foundation ends it" started.
+◇ Test "another encoding reads as Foundation reads it" started.
+◇ Test "octets that are no UTF-8 fail as in Foundation" started.
+◇ Test case passing 1 argument number → "0" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument number → "-0.0" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument number → "-0" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument number → "1" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument number → "1.0" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument number → "1.5" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument number → "0.1" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument number → "1.10" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument number → "1e2" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument number → "1e22" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument number → "1e23" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument text → "" to "a text reads as Foundation reads it" started.
+◇ Test case passing 1 argument number → "1E400" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument number → "-1e400" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument text → " " to "a text reads as Foundation reads it" started.
+◇ Test case passing 1 argument number → "1e-400" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument number → "5e-324" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument text → "{}" to "a text reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → "[]" to "a text reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → ""x"" to "a text reads as Foundation reads it" started.
+◇ Test case passing 1 argument number → "2.2250738585072011e-308" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument text → "1" to "a text reads as Foundation reads it" started.
+◇ Test case passing 1 argument number → "1234567890123456" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument text → "null" to "a text reads as Foundation reads it" started.
+◇ Test case passing 1 argument number → "12345678901234567" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument text → "[true,false,null]" to "a text reads as Foundation reads it" started.
+◇ Test case passing 1 argument number → "123456789012345678" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument number → "0.12345678901234" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument text → "{"a":1,"a":2}" to "a text reads as Foundation reads it" started.
+◇ Test case passing 1 argument number → "0.123456789012345" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument text → "[1,]" to "a text reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → "{"a":1,}" to "a text reads as Foundation reads it" started.
+◇ Test case passing 1 argument number → "0.1234567890123456" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument text → "[1 2]" to "a text reads as Foundation reads it" started.
+◇ Test case passing 1 argument number → "9007199254740993" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument number → "9223372036854775807" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument number → "9223372036854775808" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument text → "[1]x" to "a text reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → "[1] 
+" to "a text reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → "[tru]" to "a text reads as Foundation reads it" started.
+◇ Test case passing 1 argument number → "18446744073709551615" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument text → "{a:1}" to "a text reads as Foundation reads it" started.
+◇ Test case passing 1 argument number → "18446744073709551616" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument number → "-9223372036854775808" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument number → "-9223372036854775809" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument text → "['a']" to "a text reads as Foundation reads it" started.
+◇ Test case passing 1 argument number → "123456789012345678901234567890" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument number → "3.14159265358979323846" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument number → "01" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument text → "//c
+[1]" to "a text reads as Foundation reads it" started.
+◇ Test case passing 1 argument number → "+1" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument number → ".5" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument text → "[1]◇ Test case passing 1 argument number → "1." to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument text → "﻿[1]" to "a text reads as Foundation reads it" started.
+◇ Test case passing 1 argument number → "1e" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument text → "[1]" to "a text reads as Foundation reads it" started.
+◇ Test case passing 1 argument number → "-" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument text → "["\ud800"]" to "a text reads as Foundation reads it" started.
+◇ Test case passing 1 argument number → "0x10" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument number → "NaN" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument text → "["\ud83d\ude00"]" to "a text reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → "["\udc00\ud800"]" to "a text reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → "["\u0000"]" to "a text reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → "["\x"]" to "a text reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → "["\/"]" to "a text reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → "["a	b"]" to "a text reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → "[""]" to "a text reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → "["é́"]" to "a text reads as Foundation reads it" started.
+◇ Test case passing 1 argument depth → 511 to "nesting ends where Foundation ends it" started.
+◇ Test case passing 1 argument text → "{"é":1,"é":2}" to "a text reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → "{"a":{"b":[1,{"c":"d"}]}}" to "a text reads as Foundation reads it" started.
+◇ Test case passing 1 argument depth → 512 to "nesting ends where Foundation ends it" started.
+◇ Test case passing 1 argument encoding → Unicode (UTF-16) to "another encoding reads as Foundation reads it" started.
+◇ Test case passing 1 argument encoding → Unicode (UTF-16BE) to "another encoding reads as Foundation reads it" started.
+◇ Test case passing 1 argument encoding → Unicode (UTF-16LE) to "another encoding reads as Foundation reads it" started.
+◇ Test case passing 1 argument depth → 513 to "nesting ends where Foundation ends it" started.
+◇ Test case passing 1 argument encoding → Unicode (UTF-32) to "another encoding reads as Foundation reads it" started.
+◇ Test case passing 1 argument octets → [255] to "octets that are no UTF-8 fail as in Foundation" started.
+◇ Test case passing 1 argument octets → [192, 128] to "octets that are no UTF-8 fail as in Foundation" started.
+◇ Test case passing 1 argument octets → [237, 160, 128] to "octets that are no UTF-8 fail as in Foundation" started.
+✔ Test "a number is the one Foundation reads" with 39 test cases passed after 0.050 seconds.
+✔ Test "an option reads the text by that option" passed after 0.050 seconds.
+✔ Test "another encoding reads as Foundation reads it" with 4 test cases passed after 0.050 seconds.
+✔ Test "octets that are no UTF-8 fail as in Foundation" with 3 test cases passed after 0.050 seconds.
+✔ Test "a text reads as Foundation reads it" with 32 test cases passed after 0.050 seconds.
+✔ Test "nesting ends where Foundation ends it" with 3 test cases passed after 0.053 seconds.
+✔ Suite "JSON Reading" passed after 0.054 seconds.
+✔ Test run with 6 tests in 1 suite passed after 0.054 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
