@@ -1,0 +1,399 @@
+[568/876] Testing SwiftSoupTests.DocumentNormalizeForeignContentTest/testNormalizationCreatesHtmlStructureWithoutConsumingForeignNamesakes
+[569/876] Testing SwiftSoupTests.DocumentCloneStateTest/testDeepCopiesPreserveDocumentStateAndIndependentOutputSettings
+[570/876] Testing SwiftSoupTests.DocumentNormalizeForeignContentTest/testNormalizationRetainsNameBasedMergingForXmlDocuments
+[571/876] Testing SwiftSoupTests.DocumentNormalizeForeignContentTest/testNormalizationKeepsForeignHeadElementsInsideSvg
+[572/876] Testing SwiftSoupTests.DocumentQuirksModeTest/testEmptySystemIdentifierIsPresentForDocumentMode
+[573/876] Testing SwiftSoupTests.DocumentQuirksModeTest/testMissingDoctypeEstablishesQuirksMode
+[574/876] Testing SwiftSoupTests.DocumentQuirksModeTest/testLegacyDoctypeModesFollowPublicAndSystemIdentifiers
+[575/876] Testing SwiftSoupTests.DocumentQuirksModeTest/testPublicIdentifierModeMatchingFoldsOnlyASCIICase
+[576/876] Testing SwiftSoupTests.DocumentQuirksModeTest/testTableStartRespectsQuirksParagraphBoundary
+[577/876] Testing SwiftSoupTests.DocumentStructureNamespaceTest/testForeignNamesakeDoesNotPruneNestedHtmlStructure
+[578/876] Testing SwiftSoupTests.DocumentStructureNamespaceTest/testHeadAndBodyAccessorsPreferHTMLStructureOverForeignNamesakes
+[579/876] Testing SwiftSoupTests.DocumentStructureNamespaceTest/testXmlDocumentAccessorsRetainNameBasedLookup
+[580/876] Testing SwiftSoupTests.DocumentTest/testClone
+[581/876] Testing SwiftSoupTests.DocumentTest/testClonesDeclarations
+[582/876] Testing SwiftSoupTests.DocumentTest/testDocumentsWithSameContentAreEqual
+[583/876] Testing SwiftSoupTests.DocumentTest/testDocumentsWithSameContentAreVerifialbe
+[584/876] Testing SwiftSoupTests.DocumentTest/testHtmlAppendable
+[585/876] Testing SwiftSoupTests.DocumentTest/testHtmlAndXmlSyntax
+[586/876] Testing SwiftSoupTests.DocumentTest/testHtmlParseDefaultsToHtmlOutputSyntax
+[587/876] Testing SwiftSoupTests.DocumentTest/testMetaCharsetUpdatedDisabledPerDefault
+[588/876] Testing SwiftSoupTests.DocumentTest/testMetaCharsetUpdateCleanup
+[589/876] Testing SwiftSoupTests.DocumentTest/testMetaCharsetUpdateDisabled
+[590/876] Testing SwiftSoupTests.DocumentTest/testMetaCharsetUpdateDisabledNoChanges
+[591/876] Testing SwiftSoupTests.DocumentTest/testMetaCharsetUpdateEnabledAfterCharsetChange
+[592/876] Testing SwiftSoupTests.DocumentTest/testMetaCharsetUpdateIsoLatin2
+[593/876] Testing SwiftSoupTests.DocumentTest/testMetaCharsetUpdateNoCharset
+[594/876] Testing SwiftSoupTests.DocumentTest/testMetaCharsetUpdateUtf8
+[595/876] Testing SwiftSoupTests.DocumentTest/testMetaCharsetUpdateXmlDisabled
+[596/876] Testing SwiftSoupTests.DocumentTest/testMetaCharsetUpdateXmlIso2022JP
+[597/876] Testing SwiftSoupTests.DocumentTest/testMetaCharsetUpdateXmlDisabledNoChanges
+[598/876] Testing SwiftSoupTests.DocumentTest/testMetaCharsetUpdateXmlNoCharset
+[599/876] Testing SwiftSoupTests.DocumentTest/testMetaCharsetUpdateXmlUtf8
+[600/876] Testing SwiftSoupTests.DocumentTest/testNewLine
+[601/876] Testing SwiftSoupTests.DocumentTest/testNormalisesStructure
+[602/876] Testing SwiftSoupTests.DocumentTest/testRawSourceDisabledForHtmlParsedXmlOutput
+[603/876] Testing SwiftSoupTests.DocumentTest/testOutputEncoding
+[604/876] Testing SwiftSoupTests.DocumentTest/testRawSourceSerializationFastPath
+[605/876] Testing SwiftSoupTests.DocumentTest/testRawSourceSerializationRegistersAlreadyDirtyAncestorAfterSerialization
+[606/876] Testing SwiftSoupTests.DocumentTest/testRawSourceSerializationRegistersAlreadyDirtyElementMutation
+[607/876] Testing SwiftSoupTests.DocumentTest/testRawSourceSerializationRegistersAlreadyDirtyParentMutation
+[608/876] Testing SwiftSoupTests.DocumentTest/testRawSourceXmlParsedDocument
+[609/876] Testing SwiftSoupTests.DocumentTest/testSetTextPreservesDocumentStructure
+[610/876] Testing SwiftSoupTests.DocumentTest/testRawSourceSurvivesMoveAcrossDocuments
+[611/876] Testing SwiftSoupTests.DocumentTest/testTitles
+[612/876] Testing SwiftSoupTests.DocumentTest/testThai
+[613/876] Testing SwiftSoupTests.DocumentTest/testXhtmlReferences
+[614/876] Testing SwiftSoupTests.DocumentTitleNamespaceTest/testHtmlTitleOutsideHeadIsUsedAfterForeignTitle
+[615/876] Testing SwiftSoupTests.DocumentTitleNamespaceTest/testSvgTitleIsNotUsedAsTheHtmlDocumentTitle
+[616/876] Testing SwiftSoupTests.DocumentTypeRoundTripTest/testEmptyPublicIdentifierDoesNotBecomeTheSystemIdentifier
+[617/876] Testing SwiftSoupTests.DocumentTypeRoundTripTest/testIdentifiersContainingSingleQuotesKeepDoubleQuotedDelimiters
+[618/876] Testing SwiftSoupTests.DocumentTypeRoundTripTest/testExplicitWhitespaceIdentifiersArePreserved
+[619/876] Testing SwiftSoupTests.DocumentTypeRoundTripTest/testIdentifiersContainingDoubleQuotesRoundTrip
+[620/876] Testing SwiftSoupTests.DocumentTypeRoundTripTest/testMutatedIdentifiersChooseSafeDelimiters
+[621/876] Testing SwiftSoupTests.DocumentTypeRoundTripTest/testRequiredEmptyIdentifiersAreWritten
+[622/876] Testing SwiftSoupTests.DocumentTypeRoundTripTest/testXmlPublicDoctypeIncludesAnEmptySystemLiteral
+[623/876] Testing SwiftSoupTests.DocumentTypeSystemIdentifierTest/testClonesAndDocumentSerializationRetainSystemKeyword
+[624/876] Testing SwiftSoupTests.DocumentTypeSystemIdentifierTest/testPublicIdentifierKeepsPrecedenceAndBlankIdentifiersStayHtml5
+[625/876] Testing SwiftSoupTests.DocumentTypeSystemIdentifierTest/testStringAndByteConstructorsInferSystemKeyword
+[626/876] Testing SwiftSoupTests.DocumentTypeSystemIdentifierTest/testSystemIdentifierSurvivesHtmlAndXmlRoundTrips
+[627/876] Testing SwiftSoupTests.DocumentTypeTest/testConstructorValidationOkWithBlankName
+[628/876] Testing SwiftSoupTests.DocumentTypeTest/testConstructorValidationOkWithBlankPublicAndSystemIds
+[629/876] Testing SwiftSoupTests.DocumentTypeTest/testConstructorValidationThrowsExceptionOnNulls
+[630/876] Testing SwiftSoupTests.DocumentTypeTest/testOuterHtmlGeneration
+[631/876] Testing SwiftSoupTests.DomMutationAndSerializationComplexityTest/testBodyHeadCacheInvalidatesOnTagRenameXmlBeforeAfterAndNestedUnwrap
+[632/876] Testing SwiftSoupTests.DomMutationAndSerializationComplexityTest/testCleanerAndWhitelistOnDeepAndStyledDocumentsAreLinear
+[633/876] Testing SwiftSoupTests.DomMutationAndSerializationComplexityTest/testBatchAddChildrenPrependAndMoveAreLinear
+[634/876] Testing SwiftSoupTests.DomMutationAndSerializationComplexityTest/testDocumentNormaliseManyTextNodesAndDuplicateBodiesIsLinear
+[635/876] Testing SwiftSoupTests.DomMutationAndSerializationComplexityTest/testCssSelectorOnDeepChainIsLinearAndDoesNotBuildAncestorQueryIndexes
+[636/876] Testing SwiftSoupTests.DomMutationAndSerializationComplexityTest/testOrderedSetContainsSubsetRemoveAndInsertAreLinear
+[637/876] Testing SwiftSoupTests.DomMutationAndSerializationComplexityTest/testOuterHtmlAndOwnTextOnDeepTreeAreLinear
+[638/876] Testing SwiftSoupTests.DuplicateIdSelectorPathTest/testDetachedTreeUsesItsOwnIdScope
+[639/876] Testing SwiftSoupTests.DuplicateIdSelectorPathTest/testLateTopLevelXmlSiblingUsesBoundedUniquePathAcrossComments
+[640/876] Testing SwiftSoupTests.DomMutationAndSerializationComplexityTest/testWrapRemainderDeepHtmlAndCachedDocumentBodyAndMaxPaddingAreLinear
+[641/876] Testing SwiftSoupTests.DuplicateIdSelectorPathTest/testRepeatedIdsOnTargetsAndAncestors
+[642/876] Testing SwiftSoupTests.DuplicateIdSelectorPathTest/testRootTagCanAlsoAppearFurtherDownTheTree
+[643/876] Testing SwiftSoupTests.ElementIdentityHashTest/testElementAndNodeCollectionsKeepRenamedKeys
+[644/876] Testing SwiftSoupTests.DomMutationAndSerializationComplexityTest/testElementsUnwrapBeforeAfterAndParentsAreLinear
+[645/876] Testing SwiftSoupTests.ElementIdentityHashTest/testHashDoesNotSerializeOrDependOnAttributeAndTextChanges
+[646/876] Testing SwiftSoupTests.ElementIdentityHashTest/testHashRemainsStableWhenTagChanges
+[647/876] Testing SwiftSoupTests.ElementQueryTest/testAttrReturnsEmptyStringWhenMissing
+[648/876] Testing SwiftSoupTests.ElementQueryTest/testAttrThroughProtocol
+[649/876] Testing SwiftSoupTests.ElementQueryTest/testElementConformsToElementQuery
+[650/876] Testing SwiftSoupTests.ElementQueryTest/testElementsConformsToElementQuery
+[651/876] Testing SwiftSoupTests.ElementQueryTest/testEmptyElementsReturnsDefaults
+[652/876] Testing SwiftSoupTests.ElementQueryTest/testGenericFunctionWithElement
+[653/876] Testing SwiftSoupTests.ElementQueryTest/testHasAttrThroughProtocol
+[654/876] Testing SwiftSoupTests.ElementQueryTest/testGenericFunctionWithElements
+[655/876] Testing SwiftSoupTests.ElementQueryTest/testHasClassFalseOnElements
+[656/876] Testing SwiftSoupTests.ElementQueryTest/testHasClassThroughProtocol
+[657/876] Testing SwiftSoupTests.ElementQueryTest/testHasTextThroughProtocol
+[658/876] Testing SwiftSoupTests.ElementQueryTest/testHtmlThroughProtocol
+[659/876] Testing SwiftSoupTests.ElementQueryTest/testSelectThroughProtocol
+[660/876] Testing SwiftSoupTests.ElementQueryTest/testOuterHtmlThroughProtocol
+[661/876] Testing SwiftSoupTests.ElementQueryTest/testTextThroughProtocol
+[662/876] Testing SwiftSoupTests.ElementQueryTest/testSelectWithEvaluatorThroughProtocol
+[663/876] Testing SwiftSoupTests.ElementQueryTest/testTextWithExplicitNormalizationParameter
+[664/876] Testing SwiftSoupTests.ElementSiblingPositionTest/testCustomChildrenAndArrayProjectionAreRespected
+[665/876] Testing SwiftSoupTests.ElementQueryTest/testValThroughProtocol
+[666/876] Testing SwiftSoupTests.ElementSiblingPositionTest/testDetachedAndMissingMembershipKeepZero
+[667/876] Testing SwiftSoupTests.ElementSiblingPositionTest/testMixedNodePositionsAcrossWidths
+[668/876] Testing SwiftSoupTests.ElementSiblingPositionTest/testDocumentAndFormParents
+[669/876] Testing SwiftSoupTests.ElementSiblingPositionTest/testMutationAndDeepCopyPositions
+[670/876] Testing SwiftSoupTests.ElementSiblingPositionTest/testParentOverrideCanRedirectSecondRead
+[671/876] Testing SwiftSoupTests.ElementSiblingPositionTest/testParentOverrideCallCountAndNilSecondResult
+[672/876] Testing SwiftSoupTests.ElementSiblingPositionTest/testPositionalSelectorsBeforeAndAfterMutation
+[673/876] Testing SwiftSoupTests.ElementSiblingTraversalTest/testAdjacentGeneralAndLastChildSelectorsSkipNonElements
+[674/876] Testing SwiftSoupTests.ElementSiblingPositionTest/testStalePublicSiblingIndexDoesNotChangePosition
+[675/876] Testing SwiftSoupTests.ElementSiblingTraversalTest/testCustomChildrenAndParentOverridesPreserveSiblingView
+[676/876] Testing SwiftSoupTests.ElementSiblingTraversalTest/testInvalidParentOrMissingMembershipStillThrows
+[677/876] Testing SwiftSoupTests.ElementSiblingTraversalTest/testMixedNodesBothDirectionsAndDetachedElement
+[678/876] Testing SwiftSoupTests.ElementSiblingTraversalTest/testPubliclyChangedSiblingIndexFallsBackToIdentitySearch
+[679/876] Testing SwiftSoupTests.ElementTest/testAddBooleanAttribute
+[680/876] Testing SwiftSoupTests.ElementSiblingTraversalTest/testReorderingInsertionReplacementAndCrossParentMove
+[681/876] Testing SwiftSoupTests.ElementTest/testAddNewElement
+[682/876] Testing SwiftSoupTests.ElementTest/testAddNewText
+[683/876] Testing SwiftSoupTests.ElementTest/testAddNewHtml
+[684/876] Testing SwiftSoupTests.ElementTest/testAfter
+[685/876] Testing SwiftSoupTests.ElementTest/testAppendRowToTable
+[686/876] Testing SwiftSoupTests.ElementTest/testAppendMustCorrectlyMoveChildrenInsideOneParentElement
+[687/876] Testing SwiftSoupTests.ElementTest/testAttributeIndexesInvalidateOnMutation
+[688/876] Testing SwiftSoupTests.ElementTest/testAttributeIndexesInvalidateOnRemoveAttr
+[689/876] Testing SwiftSoupTests.ElementTest/testAttributeNameIndexOrderPreserved
+[690/876] Testing SwiftSoupTests.ElementTest/testAttributeValueIndexCaseInsensitive
+[691/876] Testing SwiftSoupTests.ElementTest/testBrHasSpace
+[692/876] Testing SwiftSoupTests.ElementTest/testAttributeValueIndexInvalidatesOnValueChange
+[693/876] Testing SwiftSoupTests.ElementTest/testBefore
+[694/876] Testing SwiftSoupTests.ElementTest/testChainedRemoveAttributes
+[695/876] Testing SwiftSoupTests.ElementTest/testClassDomMethods
+[696/876] Testing SwiftSoupTests.ElementTest/testChildThrowsIndexOutOfBoundsOnMissing
+[697/876] Testing SwiftSoupTests.ElementTest/testClassIndexInvalidatesOnClassMutation
+[698/876] Testing SwiftSoupTests.ElementTest/testClassUpdates
+[699/876] Testing SwiftSoupTests.ElementTest/testClassNames
+[700/876] Testing SwiftSoupTests.ElementTest/testClonesClassnames
+[701/876] Testing SwiftSoupTests.ElementTest/testCloneDoesNotDirtyQueryIndexes
+[702/876] Testing SwiftSoupTests.ElementTest/testClone
+[703/876] Testing SwiftSoupTests.ElementTest/testContainerOutput
+[704/876] Testing SwiftSoupTests.ElementTest/testCssPath
+[705/876] Testing SwiftSoupTests.ElementTest/testCssPathEscapesSpecialCharactersInClassNames
+[706/876] Testing SwiftSoupTests.ElementTest/testCssPathEscapesSpecialCharactersInId
+[707/876] Testing SwiftSoupTests.ElementTest/testCssPathRoundTripsIdWithEscapedCharacters
+[708/876] Testing SwiftSoupTests.ElementTest/testCssPathRoundTripsIdContainingBackslash
+[709/876] Testing SwiftSoupTests.ElementTest/testDataNodeAttributesLazyMaterialize
+[710/876] Testing SwiftSoupTests.ElementTest/testDataset
+[711/876] Testing SwiftSoupTests.ElementTest/testElementIsNotASiblingOfItself
+[712/876] Testing SwiftSoupTests.ElementTest/testElementSiblingIndex
+[713/876] Testing SwiftSoupTests.ElementTest/testElementSiblingIndexSameContent
+[714/876] Testing SwiftSoupTests.ElementTest/testEmptyElementFormatHtml
+[715/876] Testing SwiftSoupTests.ElementTest/testFormatHtml
+[716/876] Testing SwiftSoupTests.ElementTest/testGetChildText
+[717/876] Testing SwiftSoupTests.ElementTest/testFormatOutline
+[718/876] Testing SwiftSoupTests.ElementTest/testGetDataNodes
+[719/876] Testing SwiftSoupTests.ElementTest/testGetElementById
+[720/876] Testing SwiftSoupTests.ElementTest/testGetElementsByClassNormalizationRegression
+[721/876] Testing SwiftSoupTests.ElementTest/testGetElementsByTagIndexDuplicatesRegression
+[722/876] Testing SwiftSoupTests.ElementTest/testGetElementsByTagIndexRegression
+[723/876] Testing SwiftSoupTests.ElementTest/testGetElementsByTagName
+[724/876] Testing SwiftSoupTests.ElementTest/testGetElementsWithAttribute
+[725/876] Testing SwiftSoupTests.ElementTest/testGetElementsWithAttributeDash
+[726/876] Testing SwiftSoupTests.ElementTest/testGetElementsWithAttributeValue
+[727/876] Testing SwiftSoupTests.ElementTest/testGetElementsWithClass
+[728/876] Testing SwiftSoupTests.ElementTest/testGetNamespacedElementsByTag
+[729/876] Testing SwiftSoupTests.ElementTest/testGetParents
+[730/876] Testing SwiftSoupTests.ElementTest/testGetSiblings
+[731/876] Testing SwiftSoupTests.ElementTest/testGetSiblingsWithDuplicateContent
+[732/876] Testing SwiftSoupTests.ElementTest/testGetText
+[733/876] Testing SwiftSoupTests.ElementTest/testGetTextNodes
+[734/876] Testing SwiftSoupTests.ElementTest/testHasClassDomMethods
+[735/876] Testing SwiftSoupTests.ElementTest/testHashAndEqualsAndValue
+[736/876] Testing SwiftSoupTests.ElementTest/testHashcodeIsStableWithContentChanges
+[737/876] Testing SwiftSoupTests.ElementTest/testHasText
+[738/876] Testing SwiftSoupTests.ElementTest/testHtmlContainsOuter
+[739/876] Testing SwiftSoupTests.ElementTest/testIdIndexInvalidatesOnMutation
+[740/876] Testing SwiftSoupTests.ElementTest/testIdIndexInvalidatesOnRemoveChild
+[741/876] Testing SwiftSoupTests.ElementTest/testIndexesStayCorrectAfterDeterministicMutations
+[742/876] Testing SwiftSoupTests.ElementTest/testIndexesStayCorrectAfterMutationSequence
+[743/876] Testing SwiftSoupTests.ElementTest/testIndexesStayCorrectAfterUnwrapAndReplace
+[744/876] Testing SwiftSoupTests.ElementTest/testInnerHtml
+[745/876] Testing SwiftSoupTests.ElementTest/testInsertChildrenArgumentValidation
+[746/876] Testing SwiftSoupTests.ElementTest/testInsertChildrenAtPosition
+[747/876] Testing SwiftSoupTests.ElementTest/testInsertChildrenAsCopy
+[748/876] Testing SwiftSoupTests.ElementTest/testIs
+[749/876] Testing SwiftSoupTests.ElementTest/testManipulateTextNodes
+[750/876] Testing SwiftSoupTests.ElementTest/testKeepsPreText
+[751/876] Testing SwiftSoupTests.ElementTest/testKeepsPreTextInCode
+[752/876] Testing SwiftSoupTests.ElementTest/testNamespacedElements
+[753/876] Testing SwiftSoupTests.ElementTest/testMoveByAppend
+[754/876] Testing SwiftSoupTests.ElementTest/testNoIndentOnScriptAndStyle
+[755/876] Testing SwiftSoupTests.ElementTest/testNormalisesNBSPText
+[756/876] Testing SwiftSoupTests.ElementTest/testNormalisesText
+[757/876] Testing SwiftSoupTests.ElementTest/testNotPretty
+[758/876] Testing SwiftSoupTests.ElementTest/testOuterHtml
+[759/876] Testing SwiftSoupTests.ElementTest/testOwnTextExcludesChildTextWithNBSP
+[760/876] Testing SwiftSoupTests.ElementTest/testpParentlessToString
+[761/876] Testing SwiftSoupTests.ElementTest/testPrependElement
+[762/876] Testing SwiftSoupTests.ElementTest/testPrependNewHtml
+[763/876] Testing SwiftSoupTests.ElementTest/testPrependRowToTable
+[764/876] Testing SwiftSoupTests.ElementTest/testPrependText
+[765/876] Testing SwiftSoupTests.ElementTest/testRelativeUrls
+[766/876] Testing SwiftSoupTests.ElementTest/testSetHtml
+[767/876] Testing SwiftSoupTests.ElementTest/testSetIndent
+[768/876] Testing SwiftSoupTests.ElementTest/testSetHtmlTitle
+[769/876] Testing SwiftSoupTests.ElementTest/testSetText
+[770/876] Testing SwiftSoupTests.ElementTest/testTagIndexInvalidatesOnRemoveChild
+[771/876] Testing SwiftSoupTests.ElementTest/testTagIndexInvalidatesOnReparent
+[772/876] Testing SwiftSoupTests.ElementTest/testTagIndexUpdatesAfterTagNameChange
+[773/876] Testing SwiftSoupTests.ElementTest/testTextCacheInvalidatesOnBeforeAfter
+[774/876] Testing SwiftSoupTests.ElementTest/testTagNameSet
+[775/876] Testing SwiftSoupTests.ElementTest/testTextCacheInvalidatesOnRemove
+[776/876] Testing SwiftSoupTests.ElementTest/testTextCacheInvalidatesOnReplaceWith
+[777/876] Testing SwiftSoupTests.ElementTest/testTextCacheInvalidatesOnReplaceChild
+[778/876] Testing SwiftSoupTests.ElementTest/testTextCacheInvalidatesOnStructuralChange
+[779/876] Testing SwiftSoupTests.ElementTest/testTextCacheInvalidatesOnTextMutation
+[780/876] Testing SwiftSoupTests.ElementTest/testTextCacheInvalidatesOnTagNameChange
+[781/876] Testing SwiftSoupTests.ElementTest/testTextCacheInvalidatesOnTextNodeSplit
+[782/876] Testing SwiftSoupTests.ElementTest/testTextCacheInvalidatesOnUnwrap
+[783/876] Testing SwiftSoupTests.ElementTest/testTextTrimsTrailingNBSP
+[784/876] Testing SwiftSoupTests.ElementTest/testWrap
+[785/876] Testing SwiftSoupTests.ElementTest/testWrapWithRemainder
+[786/876] Testing SwiftSoupTests.ElementWrapNoOpTest/testNonElementWrappersLeaveTheElementAndTreeUnchanged
+[787/876] Testing SwiftSoupTests.ElementWrapNoOpTest/testValidWrapperAndEmptyInputKeepTheirBehavior
+[788/876] Testing SwiftSoupTests.ElementsEqBoundaryTest/testInvalidIndexesDoNotCallGet
+[789/876] Testing SwiftSoupTests.ElementsEqBoundaryTest/testUpperBoundsAndEmptyListsReturnEmptyResults
+[790/876] Testing SwiftSoupTests.ElementsEqBoundaryTest/testNegativeIndexesAreEmptyForOrdinaryLists
+[791/876] Testing SwiftSoupTests.ElementsEqBoundaryTest/testValidIndexesRetainIdentityAndVirtualLookup
+[792/876] Testing SwiftSoupTests.ElementsRemoveBatchTest/testCustomRemovalKeepsSelectionOrderAndDuplicateCalls
+[793/876] Testing SwiftSoupTests.ElementsRemoveBatchTest/testBulkRemovalInvalidatesStoredResultsAndExternalTextVersion
+[794/876] Testing SwiftSoupTests.ElementsRemoveBatchTest/testCustomRemovalPropagatesErrorsBeforeLaterElements
+[795/876] Testing SwiftSoupTests.ElementsRemoveBatchTest/testElementsRemoveProfile
+[796/876] Testing SwiftSoupTests.ElementsRemoveBatchTest/testDuplicateAndDetachedEntriesAreHarmless
+[797/876] Testing SwiftSoupTests.ElementsRemoveBatchTest/testEmptySelectionIsANoOp
+[798/876] Testing SwiftSoupTests.ElementsRemoveBatchTest/testFirstRemovalCallbackKeepsTheOriginalSelectionSnapshot
+[799/876] Testing SwiftSoupTests.ElementsRemoveBatchTest/testRemovingAcrossParentsAndNestedSelections
+[800/876] Testing SwiftSoupTests.ElementsRemoveBatchTest/testRemovingInterleavedSiblingsKeepsOrderAndIndexes
+[801/876] Testing SwiftSoupTests.ElementsRemoveBatchTest/testRemovingTrailingSiblingsAndDuplicatesKeepsPrefix
+[802/876] Testing SwiftSoupTests.ElementsRemoveBatchTest/testSingleRemovalInvalidatesCachedState
+[803/876] Testing SwiftSoupTests.ElementsTest/testAbsAttr
+[804/876] Testing SwiftSoupTests.ElementsTest/testAttr
+[805/876] Testing SwiftSoupTests.ElementsTest/testAfter
+[806/876] Testing SwiftSoupTests.ElementsTest/testAttributes
+[807/876] Testing SwiftSoupTests.ElementsTest/testBefore
+[808/876] Testing SwiftSoupTests.ElementsTest/testClasses
+[809/876] Testing SwiftSoupTests.ElementsTest/testClassWithHyphen
+[810/876] Testing SwiftSoupTests.ElementsTest/testEachText
+[811/876] Testing SwiftSoupTests.ElementsTest/testEmpty
+[812/876] Testing SwiftSoupTests.ElementsTest/testEq
+[813/876] Testing SwiftSoupTests.ElementsTest/testFilter
+[814/876] Testing SwiftSoupTests.ElementsRemoveBatchTest/testOrderedBulkSelectionsMatchSequentialPublicRemoval
+[815/876] Testing SwiftSoupTests.ElementsTest/testHasAbsAttr
+[816/876] Testing SwiftSoupTests.ElementsTest/testForms
+[817/876] Testing SwiftSoupTests.ElementsTest/testHasAttr
+[818/876] Testing SwiftSoupTests.ElementsTest/testHasText
+[819/876] Testing SwiftSoupTests.ElementsTest/testHtml
+[820/876] Testing SwiftSoupTests.ElementsTest/testIs
+[821/876] Testing SwiftSoupTests.ElementsTest/testParents
+[822/876] Testing SwiftSoupTests.ElementsTest/testNot
+[823/876] Testing SwiftSoupTests.ElementsTest/testOuterHtml
+[824/876] Testing SwiftSoupTests.ElementsTest/testRandomAccessCollection
+[825/876] Testing SwiftSoupTests.ElementsTest/testRemove
+[826/876] Testing SwiftSoupTests.ElementsTest/testSetHtml
+[827/876] Testing SwiftSoupTests.ElementsTest/testTagNameSet
+[828/876] Testing SwiftSoupTests.ElementsTest/testTraverse
+[829/876] Testing SwiftSoupTests.ElementsTest/testText
+[830/876] Testing SwiftSoupTests.ElementsTest/testUnwrapKeepsSpace
+[831/876] Testing SwiftSoupTests.ElementsTest/testUnwrapP
+[832/876] Testing SwiftSoupTests.ElementsTest/testUnwrap
+[833/876] Testing SwiftSoupTests.ElementsTest/testWrapDiv
+[834/876] Testing SwiftSoupTests.ElementsTest/testVal
+[835/876] Testing SwiftSoupTests.ElementsTest/testWrap
+[836/876] Testing SwiftSoupTests.EmptyCharacterNodesTest/testClearingTextRestoresEmptySelectorAcrossCacheAndTrackingModes
+[837/876] Testing SwiftSoupTests.EmptyCharacterNodesTest/testEmptyDataNodesAndCommentsDoNotPreventEmptyMatching
+[838/876] Testing SwiftSoupTests.EmptyCharacterNodesTest/testEmptyMatchingHonorsCharacterNodeGetterOverrides
+[839/876] Testing SwiftSoupTests.EmptyDocumentRootTest/testElementScopedRootStillMatchesTheScopeElement
+[840/876] Testing SwiftSoupTests.EmptyDocumentRootTest/testEmptyDocumentHasNoRootElement
+[841/876] Testing SwiftSoupTests.EmptyDocumentRootTest/testNonElementChildrenDoNotStandInForADocumentElement
+[842/876] Testing SwiftSoupTests.EmptyDocumentRootTest/testWarmRootSelectionTracksInsertionRemovalAndReplacement
+[843/876] Testing SwiftSoupTests.EntitiesTest/testCaseSensitive
+[844/876] Testing SwiftSoupTests.EntitiesTest/testEscape
+[845/876] Testing SwiftSoupTests.EntitiesTest/testEscapeExtendedDoesNotUseMultiCodepointNames
+[846/876] Testing SwiftSoupTests.EntitiesTest/testGetByName
+[847/876] Testing SwiftSoupTests.EntitiesTest/testEscapeSupplementaryCharacter
+[848/876] Testing SwiftSoupTests.EntitiesTest/testExtendedNameForCodepointDecodesToThatCodepoint
+[849/876] Testing SwiftSoupTests.EntitiesTest/testLetterDigitEntities
+[850/876] Testing SwiftSoupTests.EntitiesTest/testNbspEscapedWhenOnlySpecialChar
+[851/876] Testing SwiftSoupTests.EntitiesTest/testMultipleNbspEscaped
+[852/876] Testing SwiftSoupTests.EntitiesTest/testNbspPreservedThroughParseAndSerialize
+[853/876] Testing SwiftSoupTests.EntitiesTest/testNoSpuriousDecodes
+[854/876] Testing SwiftSoupTests.EntitiesTest/testNotMissingMultis
+[855/876] Testing SwiftSoupTests.EntitiesTest/testnotMissingSupplementals
+[856/876] Testing SwiftSoupTests.EntitiesTest/testQuoteReplacements
+[857/876] Testing SwiftSoupTests.EntitiesTest/testStrictUnescape
+[858/876] Testing SwiftSoupTests.EntitiesTest/testUnescape
+[859/876] Testing SwiftSoupTests.EntitiesTest/testUscapesGtInXmlAttributesButNotInHtml
+[860/876] Testing SwiftSoupTests.EntitiesTest/testXhtml
+[861/876] Testing SwiftSoupTests.EntityEscapeRunTest/testASCIIAndUnchangedPaths
+[862/876] Testing SwiftSoupTests.EntityEscapeRunTest/testEveryLeadByteAtBoundaries
+[863/876] Testing SwiftSoupTests.EntityEscapeRunTest/testRegeneratedTextAndAttributes
+[864/876] Testing SwiftSoupTests.EntityEscapeRunTest/testReplacementCallbacksAndSnapshots
+[865/876] Testing SwiftSoupTests.EntityEscapeRunTest/testUnicodeRunsAcrossSettingsAndStorage
+[866/876] Testing SwiftSoupTests.EntityLookupStorageTest/testBaseAdmissionAcrossStorage
+[867/876] Testing SwiftSoupTests.EntityLookupStorageTest/testEveryNamedEntityAcrossStorage
+[868/876] Testing SwiftSoupTests.EntityLookupStorageTest/testPublicStringDataAndBufferParsing
+[869/876] Testing SwiftSoupTests.EntityEscapeRunTest/testMalformedAndTruncatedRuns
+[870/876] Testing SwiftSoupTests.EntityLookupStorageTest/testPublicUnescapeAdmissionRules
+[871/876] Testing SwiftSoupTests.EntityLookupStorageTest/testRetainedStorageAndRepeatedLookups
+[872/876] Testing SwiftSoupTests.EntityNamedProfileTest/testEntityNamedProfile
+[873/876] Testing SwiftSoupTests.EvaluatorCompatibilityAuditTest/testHasSkipsIndividualFailuresButKeepsOtherMatches
+[874/876] Testing SwiftSoupTests.EntityLookupStorageTest/testUnknownCaseAndBoundaryNames
+[875/876] Testing SwiftSoupTests.EvaluatorCompatibilityAuditTest/testSameModuleEvaluatorOverridesAreNotReplacedByIndexes
+[876/876] Testing SwiftSoupTests.EvaluatorCompatibilityAuditTest/testThrowingAndPredicatesKeepEstablishedCompositeSemantics
+Test Suite 'Selected tests' started at 2026-12-24 18:05:48.069.
+Test Suite 'SwiftSoupTests.xctest' started at 2026-12-24 18:05:48.070.
+Test Suite 'AttributeParseTest' started at 2026-12-24 18:05:48.071.
+Test Case '-[SwiftSoupTests.AttributeParseTest testhandlesNewLinesAndReturns]' started.
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/AttributeParseTest.swift:35: error: -[SwiftSoupTests.AttributeParseTest testhandlesNewLinesAndReturns] : XCTAssertEqual failed: ("bar
+qux") is not equal to ("bar
+qux")
+Test Case '-[SwiftSoupTests.AttributeParseTest testhandlesNewLinesAndReturns]' failed (5.042 seconds).
+Test Suite 'AttributeParseTest' failed at 2026-12-24 18:05:53.113.
+	 Executed 1 test, with 1 failure (0 unexpected) in 5.042 (5.043) seconds
+Test Suite 'SwiftSoupTests.xctest' failed at 2026-12-24 18:05:53.114.
+	 Executed 1 test, with 1 failure (0 unexpected) in 5.042 (5.043) seconds
+Test Suite 'Selected tests' failed at 2026-12-24 18:05:53.114.
+	 Executed 1 test, with 1 failure (0 unexpected) in 5.042 (5.044) seconds
+
+Test Suite 'Selected tests' started at 2026-12-24 18:05:55.577.
+Test Suite 'SwiftSoupTests.xctest' started at 2026-12-24 18:05:55.579.
+Test Suite 'BrowserParityTest' started at 2026-12-24 18:05:55.579.
+Test Case '-[SwiftSoupTests.BrowserParityTest testCasePreservingHTMLAndXMLKeepDistinctNames]' started.
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/BrowserParityTest.swift:122: error: -[SwiftSoupTests.BrowserParityTest testCasePreservingHTMLAndXMLKeepDistinctNames] : XCTAssertEqual failed: ("") is not equal to ("lower")
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/BrowserParityTest.swift:123: error: -[SwiftSoupTests.BrowserParityTest testCasePreservingHTMLAndXMLKeepDistinctNames] : XCTAssertEqual failed: ("1") is not equal to ("2")
+Test Case '-[SwiftSoupTests.BrowserParityTest testCasePreservingHTMLAndXMLKeepDistinctNames]' failed (0.100 seconds).
+Test Suite 'BrowserParityTest' failed at 2026-12-24 18:05:55.680.
+	 Executed 1 test, with 2 failures (0 unexpected) in 0.100 (0.101) seconds
+Test Suite 'SwiftSoupTests.xctest' failed at 2026-12-24 18:05:55.680.
+	 Executed 1 test, with 2 failures (0 unexpected) in 0.100 (0.101) seconds
+Test Suite 'Selected tests' failed at 2026-12-24 18:05:55.680.
+	 Executed 1 test, with 2 failures (0 unexpected) in 0.100 (0.103) seconds
+
+Test Suite 'Selected tests' started at 2026-12-24 18:06:22.999.
+Test Suite 'SwiftSoupTests.xctest' started at 2026-12-24 18:06:23.000.
+Test Suite 'DocumentTest' started at 2026-12-24 18:06:23.000.
+Test Case '-[SwiftSoupTests.DocumentTest testHtmlAndXmlSyntax]' started.
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/DocumentTest.swift:158: error: -[SwiftSoupTests.DocumentTest testHtmlAndXmlSyntax] : XCTAssertEqual failed: ("<!doctype html>
+<html>
+ <head></head>
+ <body>
+  <img async checked="checked" src="&amp;<>&quot;" />&lt;&gt;&amp;"
+  <foo />bar
+ </body>
+</html>") is not equal to ("<!doctype html>
+<html>
+ <head></head>
+ <body>
+  <img async checked="checked" src="&amp;<>&quot;" />&lt;&gt;&amp;"
+  <foo>
+   bar
+  </foo>
+ </body>
+</html>")
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/DocumentTest.swift:168: error: -[SwiftSoupTests.DocumentTest testHtmlAndXmlSyntax] : XCTAssertEqual failed: ("<!DOCTYPE html>
+<html>
+ <head></head>
+ <body>
+  <img async="" checked="checked" src="&amp;&lt;>&quot;" />&lt;&gt;&amp;"
+  <foo />bar
+ </body>
+</html>") is not equal to ("<!DOCTYPE html>
+<html>
+ <head></head>
+ <body>
+  <img async="" checked="checked" src="&amp;&lt;>&quot;" />&lt;&gt;&amp;"
+  <foo>
+   bar
+  </foo>
+ </body>
+</html>")
+Test Case '-[SwiftSoupTests.DocumentTest testHtmlAndXmlSyntax]' failed (0.134 seconds).
+Test Suite 'DocumentTest' failed at 2026-12-24 18:06:23.135.
+	 Executed 1 test, with 2 failures (0 unexpected) in 0.134 (0.134) seconds
+Test Suite 'SwiftSoupTests.xctest' failed at 2026-12-24 18:06:23.135.
+	 Executed 1 test, with 2 failures (0 unexpected) in 0.134 (0.134) seconds
+Test Suite 'Selected tests' failed at 2026-12-24 18:06:23.135.
+	 Executed 1 test, with 2 failures (0 unexpected) in 0.134 (0.136) seconds
+
+Test Suite 'Selected tests' started at 2026-12-24 18:06:23.963.
+Test Suite 'SwiftSoupTests.xctest' started at 2026-12-24 18:06:23.964.
+Test Suite 'DocumentTest' started at 2026-12-24 18:06:23.964.
+Test Case '-[SwiftSoupTests.DocumentTest testNormalisesStructure]' started.
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/DocumentTest.swift:114: error: -[SwiftSoupTests.DocumentTest testNormalisesStructure] : XCTAssertEqual failed: ("<html><head><script>one</script><noscript>&lt;p&gt;two</noscript></head><body><p>three</p><p>four</p></body></html>") is not equal to ("<html><head><script>one</script><noscript></noscript></head><body><p>two</p><p>three</p><p>four</p></body></html>")
+Test Case '-[SwiftSoupTests.DocumentTest testNormalisesStructure]' failed (0.117 seconds).
+Test Suite 'DocumentTest' failed at 2026-12-24 18:06:24.082.
+	 Executed 1 test, with 1 failure (0 unexpected) in 0.117 (0.118) seconds
+Test Suite 'SwiftSoupTests.xctest' failed at 2026-12-24 18:06:24.082.
+	 Executed 1 test, with 1 failure (0 unexpected) in 0.117 (0.118) seconds
+Test Suite 'Selected tests' failed at 2026-12-24 18:06:24.082.
+	 Executed 1 test, with 1 failure (0 unexpected) in 0.117 (0.119) seconds
+
+Note: Some test targets reported failures:
+  - SwiftSoupTests (XCTest)

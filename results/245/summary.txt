@@ -1,0 +1,10 @@
+===== SUMMARY (pkg rule-forks/scinfu-swiftsoup@47dfd018a5c4ab85b6c582fa56bea5d9f00bba32 --parallel --filter SwiftSoupTests.[A-E], exit 1) =====
+rule-forks/scinfu-swiftsoup 47dfd01
+----- failed expectations -----
+----- error lines -----
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/AttributeParseTest.swift:35: error: -[SwiftSoupTests.AttributeParseTest testhandlesNewLinesAndReturns] : XCTAssertEqual failed: ("bar
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/BrowserParityTest.swift:122: error: -[SwiftSoupTests.BrowserParityTest testCasePreservingHTMLAndXMLKeepDistinctNames] : XCTAssertEqual failed: ("") is not equal to ("lower")
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/BrowserParityTest.swift:123: error: -[SwiftSoupTests.BrowserParityTest testCasePreservingHTMLAndXMLKeepDistinctNames] : XCTAssertEqual failed: ("1") is not equal to ("2")
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/DocumentTest.swift:114: error: -[SwiftSoupTests.DocumentTest testNormalisesStructure] : XCTAssertEqual failed: ("<html><head><script>one</script><noscript>&lt;p&gt;two</noscript></head><body><p>three</p><p>four</p></body></html>") 
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/DocumentTest.swift:158: error: -[SwiftSoupTests.DocumentTest testHtmlAndXmlSyntax] : XCTAssertEqual failed: ("<!doctype html>
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/DocumentTest.swift:168: error: -[SwiftSoupTests.DocumentTest testHtmlAndXmlSyntax] : XCTAssertEqual failed: ("<!DOCTYPE html>
