@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/weichsel-zipfoundation@7d5832fa718ac1c36a6b8197870a29342bc3cf0f, exit 0) =====
+lint --fix on rule-forks/weichsel-zipfoundation@7d5832fa718ac1c36a6b8197870a29342bc3cf0f: exit 0, 0 files changed
+rule codes fork surface exit 0
+rule-forks/weichsel-zipfoundation 7d5832f
+----- failed expectations -----
+----- error lines -----

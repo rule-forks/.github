@@ -1,0 +1,6 @@
+rule-forks/weichsel-zipfoundation 7d5832f
+lint --fix on rule-forks/weichsel-zipfoundation@7d5832fa718ac1c36a6b8197870a29342bc3cf0f: exit 0, 0 files changed
+rule codes fork surface: rule-forks/weichsel-zipfoundation@7d5832fa718a against https://github.com/weichsel/ZIPFoundation 0.9.21: 97 upstream symbols, 0 missing, 0 different, 0 relationships missing, 0 added, 0 SPI
+rule codes fork surface: rule-forks/weichsel-zipfoundation: 0 gaps not listed in the README, 0 listed without a gap, 0 README differences not checked
+rule codes fork surface: the gaps are in /Users/runner/work/_temp/w/out/surface.jsonl
+rule codes fork surface exit 0
