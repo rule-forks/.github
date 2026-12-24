@@ -1,0 +1,11 @@
+===== SUMMARY (pkg rule-forks/apple-swift-protobuf@9c75888b9adf23bc229ebffa8d73f44a14f7e686, exit 1) =====
+rule-forks/apple-swift-protobuf 9c75888b
+----- failed expectations -----
+----- error lines -----
+   |                 `- error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+   |             `- error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+/Users/runner/work/_temp/w/src/apple-swift-protobuf/Sources/protoc-gen-swift/BytecodeWriter.swift:51:17: error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+/Users/runner/work/_temp/w/src/apple-swift-protobuf/Sources/protoc-gen-swift/BytecodeWriter.swift:83:13: error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+error: Build failed
+error: SwiftCompile normal arm64 /Users/runner/work/_temp/w/src/apple-swift-protobuf/Sources/protoc-gen-swift/BytecodeWriter.swift failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+error: fatalError
