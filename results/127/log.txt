@@ -1,0 +1,6 @@
+rule-forks/apple-swift-numerics c7ad670
+lint --fix on rule-forks/apple-swift-numerics@c7ad67033d1fe6c58bf2175111715ddeaee0d6af: exit 1, 18 files changed
+rule codes fork surface: rule-forks/apple-swift-numerics@c7ad67033d1f against https://github.com/apple/swift-numerics 1.1.1: 349 upstream symbols, 0 missing, 0 different, 0 relationships missing, 0 added, 0 SPI
+rule codes fork surface: rule-forks/apple-swift-numerics: 0 gaps not listed in the README, 0 listed without a gap, 0 README differences not checked
+rule codes fork surface: the gaps are in /Users/runner/work/_temp/w/out/surface.jsonl
+rule codes fork surface exit 0

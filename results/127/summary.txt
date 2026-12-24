@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/apple-swift-numerics@c7ad67033d1fe6c58bf2175111715ddeaee0d6af, exit 0) =====
+lint --fix on rule-forks/apple-swift-numerics@c7ad67033d1fe6c58bf2175111715ddeaee0d6af: exit 1, 18 files changed
+rule codes fork surface exit 0
+rule-forks/apple-swift-numerics c7ad670
+----- failed expectations -----
+----- error lines -----
