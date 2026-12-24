@@ -1,0 +1,198 @@
+rule-forks/apple-swift-algorithms 925c5c3
+$ swift package update
+Fetching https://github.com/rule-codes/cardinal
+[1/477] Fetching cardinal
+Fetched https://github.com/rule-codes/cardinal (0.78s)
+Fetching https://github.com/rule-codes/collection
+[1/330] Fetching collection
+Fetched https://github.com/rule-codes/collection (0.89s)
+Fetching https://github.com/rule-codes/exponential
+[1/116] Fetching exponential
+Fetched https://github.com/rule-codes/exponential (0.62s)
+Fetching https://github.com/rule-codes/sequence
+[1/419] Fetching sequence
+Fetched https://github.com/rule-codes/sequence (0.68s)
+Fetching https://github.com/rule-codes/standard-library-extensions
+[1/805] Fetching standard-library-extensions
+Fetched https://github.com/rule-codes/standard-library-extensions (0.76s)
+Fetching https://github.com/rule-codes/magnitude
+[1/149] Fetching magnitude
+Fetched https://github.com/rule-codes/magnitude (0.65s)
+Fetching https://github.com/rule-codes/addition
+[1/119] Fetching addition
+Fetched https://github.com/rule-codes/addition (0.84s)
+Fetching https://github.com/rule-codes/subtraction
+[1/118] Fetching subtraction
+Fetched https://github.com/rule-codes/subtraction (0.68s)
+Fetching https://github.com/rule-codes/tagged
+[1/180] Fetching tagged
+Fetched https://github.com/rule-codes/tagged (0.67s)
+Fetching https://github.com/rule-codes/carrier
+[1/226] Fetching carrier
+Fetched https://github.com/rule-codes/carrier (0.66s)
+Fetching https://github.com/rule-codes/property
+[1/270] Fetching property
+Fetched https://github.com/rule-codes/property (0.64s)
+Fetching https://github.com/rule-codes/repetition
+[1/78] Fetching repetition
+Fetched https://github.com/rule-codes/repetition (0.60s)
+Fetching https://github.com/rule-codes/predicate
+[1/121] Fetching predicate
+Fetched https://github.com/rule-codes/predicate (0.66s)
+Fetching https://github.com/rule-codes/search
+[1/107] Fetching search
+Fetched https://github.com/rule-codes/search (0.58s)
+Fetching https://github.com/rule-codes/index
+[1/56] Fetching index
+Fetched https://github.com/rule-codes/index (0.70s)
+Fetching https://github.com/rule-codes/ordinal
+[1/268] Fetching ordinal
+Fetched https://github.com/rule-codes/ordinal (0.64s)
+Fetching https://github.com/rule-codes/order
+[1/140] Fetching order
+Fetched https://github.com/rule-codes/order (0.66s)
+Fetching https://github.com/rule-codes/iterator
+[1/237] Fetching iterator
+Fetched https://github.com/rule-codes/iterator (0.79s)
+Fetching https://github.com/rule-codes/either
+[1/106] Fetching either
+Fetched https://github.com/rule-codes/either (0.98s)
+Fetching https://github.com/rule-codes/polarity
+[1/71] Fetching polarity
+Fetched https://github.com/rule-codes/polarity (0.62s)
+Fetching https://github.com/rule-codes/ownership
+[1/287] Fetching ownership
+Fetched https://github.com/rule-codes/ownership (0.65s)
+Fetching https://github.com/rule-codes/logic
+[1/113] Fetching logic
+Fetched https://github.com/rule-codes/logic (0.88s)
+Fetching https://github.com/rule-codes/contramap
+[1/56] Fetching contramap
+Fetched https://github.com/rule-codes/contramap (0.97s)
+Fetching https://github.com/rule-codes/always
+[1/67] Fetching always
+Fetched https://github.com/rule-codes/always (0.58s)
+Fetching https://github.com/rule-codes/optic
+[1/650] Fetching optic
+Fetched https://github.com/rule-codes/optic (0.76s)
+Fetching https://github.com/rule-codes/difference
+[1/182] Fetching difference
+Fetched https://github.com/rule-codes/difference (0.67s)
+Fetching https://github.com/rule-codes/finite
+[1/379] Fetching finite
+Fetched https://github.com/rule-codes/finite (0.70s)
+Fetching https://github.com/rule-codes/pair
+[1/91] Fetching pair
+Fetched https://github.com/rule-codes/pair (0.62s)
+Fetching https://github.com/rule-codes/empty
+[1/71] Fetching empty
+Fetched https://github.com/rule-codes/empty (0.60s)
+Fetching https://github.com/rule-codes/single
+[1/63] Fetching single
+Fetched https://github.com/rule-codes/single (0.61s)
+Fetching https://github.com/rule-codes/algebra
+[1/932] Fetching algebra
+Fetched https://github.com/rule-codes/algebra (1.04s)
+Fetching https://github.com/swiftlang/swift-syntax.git
+[1/82848] Fetching swift-syntax
+Fetched https://github.com/swiftlang/swift-syntax.git (4.46s)
+Computing version for https://github.com/swiftlang/swift-syntax.git
+Computed https://github.com/swiftlang/swift-syntax.git at 604.0.0 (7.32s)
+Creating working copy for https://github.com/rule-codes/addition
+Working copy of https://github.com/rule-codes/addition resolved at main (a69ba08)
+Creating working copy for https://github.com/rule-codes/ordinal
+Working copy of https://github.com/rule-codes/ordinal resolved at main (27b2d67)
+Creating working copy for https://github.com/rule-codes/sequence
+Working copy of https://github.com/rule-codes/sequence resolved at main (7f92606)
+Creating working copy for https://github.com/rule-codes/algebra
+Working copy of https://github.com/rule-codes/algebra resolved at main (f4a0aa5)
+Creating working copy for https://github.com/rule-codes/optic
+Working copy of https://github.com/rule-codes/optic resolved at main (56b594d)
+Creating working copy for https://github.com/rule-codes/search
+Working copy of https://github.com/rule-codes/search resolved at main (996cf6b)
+Creating working copy for https://github.com/rule-codes/standard-library-extensions
+Working copy of https://github.com/rule-codes/standard-library-extensions resolved at main (507f967)
+Creating working copy for https://github.com/rule-codes/predicate
+Working copy of https://github.com/rule-codes/predicate resolved at main (9d30b9e)
+Creating working copy for https://github.com/rule-codes/iterator
+Working copy of https://github.com/rule-codes/iterator resolved at main (44e199e)
+Creating working copy for https://github.com/rule-codes/magnitude
+Working copy of https://github.com/rule-codes/magnitude resolved at main (8b50419)
+Creating working copy for https://github.com/rule-codes/always
+Working copy of https://github.com/rule-codes/always resolved at main (ae30251)
+Creating working copy for https://github.com/rule-codes/empty
+Working copy of https://github.com/rule-codes/empty resolved at main (7a5204d)
+Creating working copy for https://github.com/rule-codes/collection
+Working copy of https://github.com/rule-codes/collection resolved at main (c50c30c)
+Creating working copy for https://github.com/rule-codes/exponential
+Working copy of https://github.com/rule-codes/exponential resolved at main (06c60b6)
+Creating working copy for https://github.com/rule-codes/property
+Working copy of https://github.com/rule-codes/property resolved at main (71581c3)
+Creating working copy for https://github.com/rule-codes/carrier
+Working copy of https://github.com/rule-codes/carrier resolved at main (2f3ae34)
+Creating working copy for https://github.com/rule-codes/single
+Working copy of https://github.com/rule-codes/single resolved at main (f28c217)
+Creating working copy for https://github.com/rule-codes/contramap
+Working copy of https://github.com/rule-codes/contramap resolved at main (0296407)
+Creating working copy for https://github.com/rule-codes/difference
+Working copy of https://github.com/rule-codes/difference resolved at main (f3936aa)
+Creating working copy for https://github.com/rule-codes/repetition
+Working copy of https://github.com/rule-codes/repetition resolved at main (c68ddbc)
+Creating working copy for https://github.com/rule-codes/cardinal
+Working copy of https://github.com/rule-codes/cardinal resolved at main (b3ce48c)
+Creating working copy for https://github.com/rule-codes/either
+Working copy of https://github.com/rule-codes/either resolved at main (0818555)
+Creating working copy for https://github.com/rule-codes/order
+Working copy of https://github.com/rule-codes/order resolved at main (beb3e0a)
+Creating working copy for https://github.com/rule-codes/subtraction
+Working copy of https://github.com/rule-codes/subtraction resolved at main (52e12ad)
+Creating working copy for https://github.com/rule-codes/ownership
+Working copy of https://github.com/rule-codes/ownership resolved at main (220be1a)
+Creating working copy for https://github.com/rule-codes/polarity
+Working copy of https://github.com/rule-codes/polarity resolved at main (b3c976c)
+Creating working copy for https://github.com/rule-codes/tagged
+Working copy of https://github.com/rule-codes/tagged resolved at main (95e1cf6)
+Creating working copy for https://github.com/swiftlang/swift-syntax.git
+Working copy of https://github.com/swiftlang/swift-syntax.git resolved at 604.0.0
+Creating working copy for https://github.com/rule-codes/index
+Working copy of https://github.com/rule-codes/index resolved at main (1de8fac)
+Creating working copy for https://github.com/rule-codes/pair
+Working copy of https://github.com/rule-codes/pair resolved at main (15a7e0a)
+Creating working copy for https://github.com/rule-codes/logic
+Working copy of https://github.com/rule-codes/logic resolved at main (192730c)
+Creating working copy for https://github.com/rule-codes/finite
+Working copy of https://github.com/rule-codes/finite resolved at main (099b9f2)
+reused: results/162 measured exactly these inputs (commit, arguments, resolved packages, toolchain); --repeat 1 measures again
+===== SUMMARY (pkg rule-forks/apple-swift-algorithms@925c5c32b394910ff4d445f2cc919a224e85e938, exit 0) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.029 (0.033) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.030 (0.033) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.112 (0.114) seconds
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.028 (0.030) seconds
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.029 (0.031) seconds
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.453 (0.455) seconds
+	 Executed 13 tests, with 0 failures (0 unexpected) in 0.026 (0.030) seconds
+	 Executed 15 tests, with 0 failures (0 unexpected) in 0.003 (0.006) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+	 Executed 212 tests, with 0 failures (0 unexpected) in 3.268 (3.316) seconds
+	 Executed 212 tests, with 0 failures (0 unexpected) in 3.268 (3.317) seconds
+	 Executed 28 tests, with 0 failures (0 unexpected) in 0.068 (0.074) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.129 (0.130) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.010 (0.011) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.005 (0.005) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.007 (0.007) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 2.226 (2.228) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.006 (0.008) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.076 (0.080) seconds
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.015 (0.016) seconds
+rule-forks/apple-swift-algorithms 925c5c3
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+----- failed expectations -----
+----- error lines -----
