@@ -1,0 +1,9 @@
+===== SUMMARY (pkg rule-forks/tadija-aexml@8e74cb17c656b9b8f3a4864c6579ce4bcd699c97, exit 1) =====
+rule-forks/tadija-aexml 8e74cb1
+----- failed expectations -----
+----- error lines -----
+    |         `- error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+/Users/runner/work/_temp/w/src/tadija-aexml/Sources/AEXML/AEXMLParser.swift:49:9: error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+error: Build failed
+error: SwiftCompile normal arm64 /Users/runner/work/_temp/w/src/tadija-aexml/Sources/AEXML/AEXMLParser.swift failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+error: fatalError

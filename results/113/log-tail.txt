@@ -1,0 +1,399 @@
+Creating working copy for https://github.com/rule-codes/store
+Working copy of https://github.com/rule-codes/store resolved at main (163232e)
+Creating working copy for https://github.com/rule-codes/fixed
+Working copy of https://github.com/rule-codes/fixed resolved at main (8a54c85)
+Creating working copy for https://github.com/rule-codes/multiplication
+Working copy of https://github.com/rule-codes/multiplication resolved at main (f50e499)
+Creating working copy for https://github.com/rule-codes/scale
+Working copy of https://github.com/rule-codes/scale resolved at main (effe905)
+Creating working copy for https://github.com/rule-codes/product
+Working copy of https://github.com/rule-codes/product resolved at main (09cdd31)
+Creating working copy for https://github.com/rule-codes/iterator
+Working copy of https://github.com/rule-codes/iterator resolved at main (44e199e)
+Creating working copy for https://github.com/rule-codes/integer
+Working copy of https://github.com/rule-codes/integer resolved at main (e63afe9)
+Creating working copy for https://github.com/rule-codes/ietf-rfc-3987
+Working copy of https://github.com/rule-codes/ietf-rfc-3987 resolved at main (3ec261e)
+Creating working copy for https://github.com/rule-codes/stack
+Working copy of https://github.com/rule-codes/stack resolved at main (4dd9c38)
+Creating working copy for https://github.com/rule-codes/index
+Working copy of https://github.com/rule-codes/index resolved at main (1de8fac)
+$ env -u MACOS_READ_RULE_CODES -u MACOS_READ_RULE_WORKS swift test --enable-all-traits
+Building for debugging...
+[Computing dependencies]
+[Provisioning 2 / 200]
+[Constructing description]
+[Pre-planning 1 / 3195]
+[Planning 1 / 3195]
+[Planning 1018 / 3195]
+[Planning 1424 / 3195]
+[Planning 2135 / 3195]
+[Planning 2629 / 3195]
+[Planning 3029 / 3195]
+[Planning 3106 / 3195]
+[Planning 3192 / 3195]
+[Creating build graph]
+[Constructing 1 / 7581]
+[Constructing 1530 / 7581]
+[Constructing 5354 / 7581]
+[Starting]
+[7 / 1463]
+[16 / 1463] W3C
+[36 / 1463] Token
+[100 / 1463] Shear
+[149 / 1463] Repetition
+[164 / 1463] Ratio
+[246 / 1463] Operation
+[337 / 1463] Index
+[368 / 1463] Hash
+[418 / 1463] Empty
+[530 / 1463] Buffer Linear
+[611 / 1463] AEXMLTests-product
+[637 / 1463] tadija-AEXML_AEXMLTests
+[639 / 1463]
+[643 / 1487] Single
+[648 / 1502] Map
+[653 / 1519] FlatMap
+[656 / 1527] Either
+[661 / 1539] Append
+[665 / 1553]
+[665 / 1559]
+[669 / 1559] Single
+[684 / 1559] Single
+[692 / 1559] Single
+[712 / 1559] Map
+[732 / 1559] IETF
+[736 / 1559] Logic
+[755 / 1559] FlatMap
+[781 / 1559] Carrier
+[797 / 1559] Checkpoint
+[822 / 1559] Always
+[824 / 1559] Always
+[836 / 1559] Standard Library Extensions Span-product
+[840 / 1559] Skip-product
+[847 / 1559] Serializer-product
+[851 / 1559] Serializer
+[856 / 1559] Map
+[860 / 1559] Logic-product
+[866 / 1559] Integer-product
+[868 / 1559] Lazy
+[869 / 1559] IETF
+[874 / 1559] Error
+[875 / 1559] Error-product
+[881 / 1559] Checkpoint
+[882 / 1559] Contramap
+[888 / 1559] Carrier
+[890 / 1559] Checkpoint
+[891 / 1559] Carrier-product
+[895 / 1559] Append
+[900 / 1559] Algebra-product
+[902 / 1559]
+[904 / 1560]
+[908 / 1560] Serializer
+[909 / 1560]
+[911 / 1561]
+[917 / 1564] Polarity
+[918 / 1564] Polarity
+[928 / 1564] FlatMap
+[931 / 1564] Either
+[935 / 1564] Bit
+[941 / 1565]
+[945 / 1592] Multiplication
+[950 / 1592] Multiplication
+[958 / 1592] Optic
+[962 / 1592] Optic
+[967 / 1592]
+[970 / 1592]
+[971 / 1592] Optic-product
+[976 / 1592] Multiplication-product
+[981 / 1594] Multiplication
+[985 / 1601] Predicate
+[999 / 1601] Predicate-product
+[1003 / 1601] Tagged
+[1011 / 1601] Hash
+[1013 / 1602] Logic
+[1014 / 1603]
+[1016 / 1607] Ownership
+[1019 / 1611] Magnitude
+[1032 / 1611] Ownership-product
+[1036 / 1611] Ownership
+[1039 / 1613]
+[1042 / 1618] IETF RFC
+[1053 / 1626] Property
+[1066 / 1626] Property-product
+[1069 / 1626] Hash-product
+[1074 / 1627] Subtraction
+[1080 / 1631] Subtraction
+[1087 / 1632] Optic
+[1093 / 1633] Ownership
+[1097 / 1637] Rational
+[1100 / 1641] Rational
+[1106 / 1641] Rational-product
+[1108 / 1641] Cardinal
+[1115 / 1641] Cardinal-product
+[1116 / 1642]
+[1117 / 1643] Bit
+[1120 / 1651] Repetition
+[1123 / 1651] Search
+[1135 / 1651] Search-product
+[1137 / 1651] Search-product
+[1144 / 1653] Property
+[1145 / 1653]
+[1147 / 1653]
+[1152 / 1658] Iterator
+[1153 / 1661] Iterator
+[1155 / 1661] Difference
+[1168 / 1661] Iterator-product
+[1171 / 1662]
+[1173 / 1663] Iterator
+[1176 / 1671] Cursor
+[1177 / 1671] Ordinal
+[1178 / 1671] Cursor
+[1180 / 1671] Ordinal
+[1188 / 1671] Ordinal
+[1193 / 1671] Ordinal
+[1195 / 1671] Ordinal-product
+[1196 / 1672]
+[1198 / 1673]
+[1200 / 1674]
+[1202 / 1678] Scale
+[1204 / 1688] Sequence
+[1210 / 1688] Scale
+[1219 / 1688] Sequence
+[1220 / 1688] Sequence
+[1222 / 1688] Sequence
+[1223 / 1688] Sequence
+[1228 / 1688] Sequence-product
+[1229 / 1688] Sequence-product
+[1231 / 1688] Sequence
+[1234 / 1688] Radix-product
+[1236 / 1689] Index
+[1238 / 1689] Scale
+[1239 / 1689]
+[1241 / 1689] Radix
+[1241 / 1689] Index
+[1244 / 1692] Index
+[1254 / 1694]
+[1255 / 1695]
+[1257 / 1699] Span
+[1258 / 1703] Span
+[1259 / 1707] Indexed
+[1260 / 1707] Span
+[1269 / 1707] Store
+[1282 / 1707] Span
+[1285 / 1707] Indexed-product
+[1287 / 1707]
+[1288 / 1708]
+[1290 / 1712] Link
+[1294 / 1712] Link
+[1300 / 1713]
+[1301 / 1714]
+[1304 / 1719] Index-product
+[1305 / 1723] Index-product
+[1307 / 1727] Bit Pattern
+[1314 / 1727] Finite
+[1322 / 1727] Indexed
+[1325 / 1727] Cyclic
+[1332 / 1727] Cyclic-product
+[1335 / 1727] Finite
+[1336 / 1727] Bit Pattern
+[1337 / 1727] Bit Pattern-product
+[1338 / 1727] Store
+[1340 / 1729]
+[1345 / 1733] Finite
+[1347 / 1733] Parity
+[1351 / 1738] Parity
+[1356 / 1738] Parity
+[1359 / 1738] Order
+[1368 / 1742] Order-product
+[1375 / 1742] Interval
+[1378 / 1743]
+[1379 / 1744]
+[1381 / 1748] Axis
+[1382 / 1752] Rounding
+[1384 / 1752] Axis
+[1396 / 1752] Rounding-product
+[1397 / 1752] Rounding-product
+[1398 / 1752] Rounding-product
+[1399 / 1752] Division
+[1401 / 1753] Shear
+[1405 / 1754]
+[1409 / 1754] Axis
+[1414 / 1762] Shear
+[1415 / 1762] Shear
+[1418 / 1762] Shear
+[1429 / 1762] Shear
+[1430 / 1762] Shear-product
+[1433 / 1764]
+[1436 / 1772] Division
+[1437 / 1772] Vector
+[1438 / 1772] Vector
+[1451 / 1772] Vector-product
+[1456 / 1772] Interval-product
+[1458 / 1774]
+[1461 / 1775] Division
+[1466 / 1786] Byte
+[1469 / 1786] Affine
+[1481 / 1786] Ratio-product
+[1489 / 1786] Byte-product
+[1494 / 1787] Shear
+[1495 / 1788]
+[1498 / 1788]
+[1502 / 1792] Text
+[1503 / 1797] Memory
+[1505 / 1797] Text
+[1513 / 1797] Text-product
+[1515 / 1797] Memory
+[1517 / 1797] Memory
+[1523 / 1798] Affine
+[1523 / 1798]
+[1524 / 1799]
+[1526 / 1800]
+[1528 / 1804] Token
+[1530 / 1812] Memory Inline
+[1532 / 1812] Token
+[1532 / 1812] Memory Inline
+[1546 / 1812] Storage
+[1550 / 1812] Storage
+[1556 / 1812] Storage-product
+[1559 / 1813] Storage
+[1560 / 1814] Text
+[1561 / 1814] Memory
+[1564 / 1814] Memory-product
+[1569 / 1818] Memory Small
+[1570 / 1822] Bit Vector
+[1571 / 1822] Memory Small
+[1573 / 1822] Memory Small
+[1575 / 1822] Memory Small
+[1587 / 1822]
+[1588 / 1823]
+[1590 / 1827] Buffer
+[1592 / 1827] Buffer
+[1599 / 1827] Buffer-product
+[1600 / 1828]
+[1602 / 1829]
+[1604 / 1832] Buffer Storage
+[1606 / 1836] Buffer Storage
+[1607 / 1836] Buffer Storage
+[1608 / 1836] Buffer Storage
+[1615 / 1836] Buffer Slots
+[1617 / 1836] Buffer Slots
+[1623 / 1836] Bit Vector
+[1625 / 1837] Buffer Slots
+[1626 / 1838] Buffer Slots-product
+[1628 / 1838]
+[1632 / 1842] Buffer Ring
+[1632 / 1842] Buffer Slots
+[1634 / 1846] Buffer Linear
+[1635 / 1846] Buffer Ring
+[1636 / 1846] Buffer Ring
+[1638 / 1846] Buffer Ring
+[1651 / 1846] Buffer Linear-product
+[1652 / 1846] Stack
+[1653 / 1847] Buffer Storage
+[1657 / 1849] Buffer Slots
+[1659 / 1853] Stack
+[1661 / 1861] Hash Table
+[1662 / 1861] Stack
+[1671 / 1861] Heap
+[1682 / 1861] Hash Table
+[1686 / 1861] Heap-product
+[1688 / 1861] Hash Table-product
+[1691 / 1863] Buffer Storage
+[1694 / 1871] Buffer Sharing
+[1703 / 1871] Hash Table
+[1703 / 1871] Fixed
+[1705 / 1871] Fixed-product
+[1713 / 1871] Buffer Sharing-product
+[1715 / 1873] Buffer Ring
+[1717 / 1873] Buffer Linear-product
+[1718 / 1873] Heap
+[1721 / 1873] Hash Table
+[1725 / 1882] Hash Table Indexed
+[1728 / 1886] Queue
+[1729 / 1886] Queue
+[1736 / 1886] Array
+[1739 / 1886] Array
+[1751 / 1886] Hash Table Indexed-product
+[1752 / 1886] Set
+[1753 / 1886] Hash Table Indexed
+[1757 / 1887] Array
+[1763 / 1891] Set
+[1764 / 1891] Set
+[1770 / 1892] Set
+[1772 / 1892] Set Ordered
+[1776 / 1896] Set Ordered
+[1783 / 1897] Set Ordered
+[1785 / 1897] Graph
+[1789 / 1901] Graph
+[1793 / 1901] Graph
+[1796 / 1902] Graph
+[1798 / 1902] Machine
+[1802 / 1906] Machine
+[1803 / 1906] Machine
+[1809 / 1907] Parser
+[1813 / 1913] Parser
+[1815 / 1913] Parser
+[1817 / 1913] Parser
+[1824 / 1914]
+[1824 / 1914] Parser
+[1826 / 1914] Binary
+[1830 / 1918] Binary
+[1837 / 1919] Binary
+[1837 / 1919] Coder
+[1840 / 1923] Coder
+[1842 / 1923] Coder
+[1849 / 1923] Coder
+[1850 / 1924] Binary
+[1850 / 1924] ASCII
+[1853 / 1930] ASCII
+[1854 / 1930] Coder
+[1856 / 1930] Coder
+[1857 / 1930] Coder
+[1859 / 1930] ASCII
+[1866 / 1932]
+[1869 / 1940] IETF RFC 3987
+[1870 / 1940] Lexer
+[1871 / 1940] Lexer
+[1884 / 1940] Lexer
+[1885 / 1940] Lexer-product
+[1888 / 1940] Lexer
+[1890 / 1941] ASCII
+[1891 / 1941] IETF RFC 3987
+[1891 / 1941] W3C XML
+[1894 / 1945] W3C XML
+[1895 / 1945] W3C XML
+[1896 / 1945] W3C XML
+[1897 / 1945] IETF RFC 3987
+[1903 / 1945] W3C XML
+[1904 / 1946] W3C XML
+[1906 / 1946] W3C XML
+[1906 / 1946] AEXML
+[1910 / 1968]
+[1913 / 1968]
+[1915 / 1968]
+[1916 / 1968]
+[1918 / 1968]
+[1921 / 1968]
+[1922 / 1968]
+[1923 / 1968]
+[1924 / 1968]
+[1928 / 1968] AEXML
+[1929 / 1968] AEXML
+[1938 / 1968] AEXML Fork Tests-product
+error: SwiftCompile normal arm64 /Users/runner/work/_temp/w/src/tadija-aexml/Sources/AEXML/AEXMLParser.swift failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+    builtin-SwiftPerFileCompile AEXMLParser.swift
+/Users/runner/work/_temp/w/src/tadija-aexml/Sources/AEXML/AEXMLParser.swift:49:9: error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+ 47 | 
+ 48 |         let parser = XMLParser(data: data)
+ 49 |         parser.delegate = self
+    |         |      `- note: reference to unowned(unsafe) property 'delegate' is unsafe
+    |         `- error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+ 50 | 
+ 51 |         parser.shouldProcessNamespaces = parserSettings.shouldProcessNamespaces
+
+[#StrictMemorySafety]: <https://docs.swift.org/compiler/documentation/diagnostics/strict-memory-safety>
+Failed frontend command:
+/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -c /Users/runner/work/_temp/w/src/tadija-aexml/Sources/AEXML/AEXMLDocument.swift /Users/runner/work/_temp/w/src/tadija-aexml/Sources/AEXML/AEXMLDocumentBuilder.swift /Users/runner/work/_temp/w/src/tadija-aexml/Sources/AEXML/AEXMLElement.swift /Users/runner/work/_temp/w/src/tadija-aexml/Sources/AEXML/AEXMLElementBuilder.swift /Users/runner/work/_temp/w/src/tadija-aexml/Sources/AEXML/AEXMLError.swift /Users/runner/work/_temp/w/src/tadija-aexml/Sources/AEXML/AEXMLOptions.swift -primary-file /Users/runner/work/_temp/w/src/tadija-aexml/Sources/AEXML/AEXMLParser.swift -primary-file /Users/runner/work/_temp/w/src/tadija-aexml/Sources/AEXML/W3C.XML.Element.swift -emit-dependencies-path /Users/runner/work/_temp/w/src/tadija-aexml/.build/out/Intermediates.noindex/tadija-AEXML.build/Debug/AEXML-t.build/Objects-normal/arm64/AEXMLParser.d -emit-const-values-path /Users/runner/work/_temp/w/src/tadija-aexml/.build/out/Intermediates.noindex/tadija-AEXML.build/Debug/AEXML-t.build/Objects-normal/arm64/AEXMLParser.swiftconstvalues -emit-reference-dependencies-path /Users/runner/work/_temp/w/src/tadija-aexml/.build/out/Intermediates.noindex/tadija-AEXML.build/Debug/AEXML-t.build/Objects-normal/arm64/AEXMLParser.swiftdeps -serialize-diagnostics-path /Users/runner/work/_temp/w/src/tadija-aexml/.build/out/Intermediates.noindex/tadija-AEXML.build/Debug/AEXML-t.build/Objects-normal/arm64/AEXMLParser.dia -emit-dependencies-path /Users/runner/work/_temp/w/src/tadija-aexml/.build/out/Intermediates.noindex/tadija-AEXML.build/Debug/AEXML-t.build/Objects-normal/arm64/W3C.XML.Element.d -emit-const-values-path /Users/runner/work/_temp/w/src/tadija-aexml/.build/out/Intermediates.noindex/tadija-AEXML.build/Debug/AEXML-t.build/Objects-normal/arm64/W3C.XML.Element.swiftconstvalues -emit-reference-dependencies-path /Users/runner/work/_temp/w/src/tadija-aexml/.build/out/Intermediates.noindex/tadija-AEXML.build/Debug/AEXML-t.build/Objects-normal/arm64/W3C.XML.Element.swiftdeps -serialize-diagnostics-path /Users/runner/work/_temp/w/src/tadija-aexml/.build/out/Intermediates.noindex/tadija-AEXML.build/Debug/AEXML-t.build/Objects-normal/arm64/W3C.XML.Element.dia -target arm64-apple-macos27.0 -disable-cross-import-overlay-search -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libFoundationMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#FoundationMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libObservationMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#ObservationMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libSwiftMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#SwiftMacros -disable-implicit-swift-modules -Xcc -fno-implicit-modules -Xcc -fno-implicit-module-maps -explicit-swift-module-map-file /Users/runner/work/_temp/w/src/tadija-aexml/.build/out/Intermediates.noindex/tadija-AEXML.build/Debug/AEXML-t.build/Objects-normal/arm64/AEXML-dependencies-1.json -Xllvm -aarch64-use-tbi -enable-objc-interop -stack-check -sdk /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -I /Users/runner/work/_temp/w/src/tadija-aexml/.build/out/Products/Debug -Isystem /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /Users/runner/work/_temp/w/src/tadija-aexml/.build/out/Products/Debug/PackageFrameworks -F /Users/runner/work/_temp/w/src/tadija-aexml/.build/out/Products/Debug -F /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -module-cache-path /Users/runner/work/_temp/w/src/tadija-aexml/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -color-diagnostics -Xcc -fcolor-diagnostics -enable-testing -g -debug-info-format\=dwarf -dwarf-version\=5 -warnings-as-errors -warnings-as-errors -swift-version 6 -Onone -D SWIFT_PACKAGE -D DEBUG -D SWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -D Xcode -serialize-debugging-options -enable-upcoming-feature ExistentialAny -enable-upcoming-feature InternalImportsByDefault -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-upcoming-feature InferIsolatedConformances -enable-experimental-feature Lifetimes -enable-experimental-feature DebugDescriptionMacro -strict-memory-safety -empty-abi-descriptor -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/w/src/tadija-aexml/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -working-directory -Xcc /Users/runner/work/_temp/w/src -enable-anonymous-context-mangled-names -file-compilation-dir /Users/runner/work/_temp/w/src -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/w/src/tadija-aexml/.build/out/SDKStatCaches.noindex/macosx27.3-26C57-a0facfad118c1a7a18f0aad9463f6549008fdbce4333eae4a4cf0161b16a1204.sdkstatcache -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -Xcc -I/Users/runner/work/_temp/w/src/tadija-aexml/.build/out/Products/Debug/include -Xcc -I/Users/runner/work/_temp/w/src/tadija-aexml/.build/out/Intermediates.noindex/tadija-AEXML.build/Debug/AEXML-t.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/w/src/tadija-aexml/.build/out/Intermediates.noindex/tadija-AEXML.build/Debug/AEXML-t.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/w/src/tadija-aexml/.build/out/Intermediates.noindex/tadija-AEXML.build/Debug/AEXML-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -no-auto-bridging-header-chaining -module-name AEXML -package-name tadija_aexml -const-gather-protocols-file /Users/runner/work/_temp/w/src/tadija-aexml/.build/out/Intermediates.noindex/tadija-AEXML.build/Debug/AEXML-t.build/Objects-normal/arm64/AEXML_const_extract_protocols.json -disable-clang-spi -clang-target arm64-apple-macos27.3 -target-sdk-version 27.3 -target-sdk-name macosx27.3 -in-process-plugin-server-path /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -parse-as-library -o /Users/runner/work/_temp/w/src/tadija-aexml/.build/out/Intermediates.noindex/tadija-AEXML.build/Debug/AEXML-t.build/Objects-normal/arm64/AEXMLParser.o -o /Users/runner/work/_temp/w/src/tadija-aexml/.build/out/Intermediates.noindex/tadija-AEXML.build/Debug/AEXML-t.build/Objects-normal/arm64/W3C.XML.Element.o -debug-module-path /Users/runner/work/_temp/w/src/tadija-aexml/.build/out/Intermediates.noindex/tadija-AEXML.build/Debug/AEXML-t.build/Objects-normal/arm64/AEXML.swiftmodule -index-unit-output-path /tadija-AEXML.build/Debug/AEXML-t.build/Objects-normal/arm64/AEXMLParser.o -index-unit-output-path /tadija-AEXML.build/Debug/AEXML-t.build/Objects-normal/arm64/W3C.XML.Element.o -index-store-path /Users/runner/work/_temp/w/src/tadija-aexml/.build/out -index-system-modules
+error: Build failed
+error: fatalError
