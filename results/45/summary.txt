@@ -1,0 +1,13 @@
+===== SUMMARY (pkg rule-forks/pointfreeco-swift-snapshot-testing@d16805fd654ec0480479dd889ad7119f23dbfbb8 --triple arm64-apple-ios27.0-simulator -Xswiftc -continue-building-after-errors, exit 1) =====
+rule-forks/pointfreeco-swift-snapshot-testing d16805f
+----- failed expectations -----
+----- error lines -----
+   |                                                         `- error: conformance of 'Value' to protocol 'View' may be isolated and cannot be passed to main actor-isolated context [#IsolatedConformances]
+   |                                                 `- error: conformance of 'Value' to protocol 'View' may be isolated and cannot be passed to main actor-isolated context [#IsolatedConformances]
+   |                                      `- error: conformance of 'Value' to protocol 'View' may be isolated and cannot be passed to main actor-isolated context [#IsolatedConformances]
+/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/Sources/SnapshotTesting/Snapshotting/SwiftUISnapshotLayout.swift:58:38: error: conformance of 'Value' to protocol 'View' may be isolated and cannot be passed to main actor-isolated context [#IsolatedConformances]
+/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/Sources/SnapshotTesting/Snapshotting/SwiftUISnapshotLayout.swift:62:49: error: conformance of 'Value' to protocol 'View' may be isolated and cannot be passed to main actor-isolated context [#IsolatedConformances]
+/Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/Sources/SnapshotTesting/Snapshotting/SwiftUISnapshotLayout.swift:73:57: error: conformance of 'Value' to protocol 'View' may be isolated and cannot be passed to main actor-isolated context [#IsolatedConformances]
+error: Build failed
+error: SwiftCompile normal arm64 /Users/runner/work/_temp/w/src/pointfreeco-swift-snapshot-testing/Sources/SnapshotTesting/Snapshotting/SwiftUISnapshotLayout.swift failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+error: fatalError
