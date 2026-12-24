@@ -1,0 +1,17 @@
+===== SUMMARY (pkg rule-forks/pointfreeco-swift-case-paths@0f0939ed6b41ac1d71ea69ba11310f549bdf94bb --disable-default-traits, exit 0) =====
+	 Executed 102 tests, with 21 tests skipped and 0 failures (0 unexpected) in 0.294 (0.311) seconds
+	 Executed 102 tests, with 21 tests skipped and 0 failures (0 unexpected) in 0.294 (0.313) seconds
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.006 (0.008) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
+	 Executed 21 tests, with 0 failures (0 unexpected) in 0.969 (0.974) seconds
+	 Executed 21 tests, with 0 failures (0 unexpected) in 0.969 (0.975) seconds
+	 Executed 3 tests, with 3 tests skipped and 0 failures (0 unexpected) in 0.001 (0.001) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+	 Executed 61 tests, with 0 failures (0 unexpected) in 0.273 (0.283) seconds
+	 Executed 9 tests, with 9 tests skipped and 0 failures (0 unexpected) in 0.003 (0.004) seconds
+	 Executed 9 tests, with 9 tests skipped and 0 failures (0 unexpected) in 0.007 (0.009) seconds
+rule-forks/pointfreeco-swift-case-paths 0f0939e
+✔ Test run with 2 tests in 1 suite passed after 0.003 seconds.
+✔ Test run with 5 tests in 1 suite passed after 0.129 seconds.
+----- failed expectations -----
+----- error lines -----
