@@ -1,0 +1,399 @@
+[1367 / 1742]
+[1370 / 1742] Index
+[1374 / 1746] Rounding
+[1376 / 1746] Rounding
+[1384 / 1748] Sequence-product
+[1387 / 1756] Collection
+[1388 / 1756] Rounding
+[1392 / 1756] Axis
+[1404 / 1756] Collection
+[1405 / 1756] Collection-product
+[1407 / 1757]
+[1408 / 1758] Shear
+[1410 / 1762] Shear
+[1412 / 1766] Shear
+[1419 / 1766] Shear
+[1428 / 1766] Store
+[1431 / 1766] Store
+[1438 / 1768] Span-product
+[1441 / 1768] Parity
+[1446 / 1776] Vector
+[1458 / 1776] Vector
+[1460 / 1776] Vector-product
+[1462 / 1776] Ratio-product
+[1467 / 1776]
+[1470 / 1778]
+[1475 / 1783] Byte
+[1477 / 1790] Bit Vector
+[1480 / 1790] Byte
+[1487 / 1790] Byte
+[1492 / 1790] Byte
+[1493 / 1790] Bit Vector
+[1501 / 1790] Bit Vector-product
+[1503 / 1790] Bit Vector-product
+[1507 / 1792] Shear
+[1509 / 1796] Shear
+[1511 / 1801] Text
+[1512 / 1801] Text
+[1514 / 1801] Text
+[1525 / 1801] Text-product
+[1527 / 1801] Token
+[1529 / 1801] Text
+[1530 / 1801] Memory-product
+[1533 / 1802] Storage
+[1536 / 1806] Buffer
+[1539 / 1806] Buffer
+[1544 / 1807]
+[1547 / 1809] Memory Inline
+[1549 / 1813] Token
+[1551 / 1821] Memory Inline
+[1553 / 1821] Token
+[1566 / 1821] Token-product
+[1575 / 1821] Storage
+[1577 / 1821] Storage-product
+[1578 / 1821] Storage-product
+[1579 / 1821] Byte-product
+[1583 / 1821]
+[1589 / 1823] Bit Vector-product
+[1591 / 1823] Buffer
+[1591 / 1823] Memory Small
+[1595 / 1830] Buffer Storage
+[1597 / 1830] Memory Small
+[1610 / 1830] Memory Small
+[1616 / 1832]
+[1617 / 1833]
+[1620 / 1841] Buffer Ring
+[1623 / 1845] Buffer Slots
+[1624 / 1845] Buffer Slots
+[1629 / 1845] Buffer Slots
+[1630 / 1845] Buffer Slots-product
+[1645 / 1845] Buffer Ring-product
+[1646 / 1845] Buffer Ring-product
+[1648 / 1845] Buffer Sharing
+[1651 / 1845] Stack
+[1652 / 1846]
+[1654 / 1850] Heap
+[1656 / 1854] Fixed
+[1659 / 1866] Hash Table
+[1674 / 1870] Stack
+[1687 / 1870] Stack-product
+[1689 / 1870] Stack-product
+[1698 / 1870] Heap-product
+[1700 / 1870] Hash Table-product
+[1704 / 1870] Fixed
+[1705 / 1870] Fixed-product
+[1709 / 1870] Hash Table
+[1712 / 1870] Buffer Linear
+[1714 / 1872]
+[1716 / 1873]
+[1719 / 1881] Hash Table Indexed
+[1721 / 1885] Queue
+[1723 / 1885] Queue
+[1743 / 1885] Hash Table Indexed
+[1745 / 1885] Queue
+[1746 / 1885] Array-product
+[1748 / 1885]
+[1750 / 1885] Heap
+[1754 / 1886]
+[1757 / 1886] Array
+[1758 / 1886] Set
+[1762 / 1890] Set
+[1763 / 1890] Set
+[1771 / 1891] Set Ordered
+[1775 / 1895] Set Ordered
+[1782 / 1896] Set Ordered
+[1784 / 1896] Graph
+[1788 / 1900] Graph
+[1789 / 1900] Graph
+[1795 / 1901] Graph
+[1795 / 1901] Machine
+[1799 / 1905] Machine
+[1801 / 1905] Graph
+[1807 / 1905] Machine
+[1808 / 1906]
+[1808 / 1906] Machine
+[1810 / 1906] Parser
+[1814 / 1912] Parser
+[1817 / 1912] Parser
+[1822 / 1912] Parser
+[1823 / 1913]
+[1823 / 1913] Parser
+[1828 / 1917] Parser
+[1829 / 1917]
+[1836 / 1918] Coder
+[1839 / 1922] Coder
+[1842 / 1922] Coder
+[1850 / 1923] Binary
+[1851 / 1923] ASCII
+[1855 / 1929] ASCII
+[1856 / 1929] ASCII
+[1857 / 1929] ASCII
+[1858 / 1929] ASCII
+[1864 / 1930]
+[1867 / 1934] Lexer
+[1868 / 1934] Lexer
+[1869 / 1934] Lexer
+[1876 / 1935] IETF RFC 3987
+[1879 / 1939] IETF RFC 3987
+[1880 / 1939] IETF RFC 3987
+[1881 / 1939] IETF RFC 3987
+[1887 / 1939] IETF RFC 3987
+[1890 / 1940] Lexer
+[1890 / 1940] IETF RFC 3987
+[1892 / 1940] W3C XML
+[1896 / 1944] W3C XML
+[1897 / 1944] W3C XML
+[1902 / 1944] W3C XML
+[1903 / 1945]
+[1905 / 1945] W3C XML
+[1905 / 1945] AEXML
+[1909 / 1967]
+[1911 / 1967]
+[1912 / 1967]
+[1914 / 1967]
+[1915 / 1967]
+[1917 / 1967]
+[1920 / 1967]
+[1921 / 1967]
+[1922 / 1967]
+[1923 / 1967]
+[1927 / 1967] AEXML
+[1928 / 1967] AEXML
+[1937 / 1967] AEXML
+[1945 / 1969] AEXML Fork Tests-product
+[1946 / 1969] AEXMLTests-product
+[1947 / 1969] AEXML Fork Tests-product
+[1948 / 1974]
+[1949 / 1974]
+[1952 / 1974] AEXML Fork Tests-product
+[1953 / 2010]
+[1954 / 2010]
+[1963 / 2010]
+[1965 / 2010]
+[1967 / 2010]
+[1969 / 2010]
+[1973 / 2010]
+[1974 / 2010]
+[1976 / 2010]
+[1978 / 2010]
+[1981 / 2010] AEXML Fork Tests-product
+[1984 / 2010]
+[1985 / 2010]
+[1986 / 2010]
+[1987 / 2010]
+[1988 / 2010]
+[1990 / 2010]
+[1991 / 2010]
+[1994 / 2010] AEXMLTests-product
+[1995 / 2010] AEXMLTests-product
+[1996 / 2010] AEXMLTests-product
+[2000 / 2010] AEXML Fork Tests-product
+[2001 / 2010] AEXML Fork Tests-product
+[2003 / 2010] AEXML Fork Tests-product
+[2004 / 2010] AEXMLTests-product
+[2006 / 2010] AEXMLTests-product
+[2009 / 2010]
+Build complete! (126.46 sec)
+Test Suite 'All tests' started at 2026-12-24 15:14:50.280.
+Test Suite 'AEXMLTests.xctest' started at 2026-12-24 15:14:50.282.
+Test Suite 'PerformanceTests' started at 2026-12-24 15:14:50.282.
+Test Case '-[AEXMLTests.PerformanceTests testReadXMLPerformance]' started.
+/Users/runner/work/_temp/w/src/tadija-aexml/Tests/AEXMLTests/PerformanceTests.swift:17: Test Case '-[AEXMLTests.PerformanceTests testReadXMLPerformance]' measured [Time, seconds] average: 0.014, relative standard deviation: 19.934%, values: [0.017315, 0.013986, 0.020192, 0.017559, 0.013295, 0.015237, 0.011376, 0.012829, 0.011251, 0.011646], performanceMetricID:com.apple.XCTPerformanceMetric_WallClockTime, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.100, maxStandardDeviation: 0.100
+Test Case '-[AEXMLTests.PerformanceTests testReadXMLPerformance]' passed (3.098 seconds).
+Test Case '-[AEXMLTests.PerformanceTests testWriteXMLPerformance]' started.
+/Users/runner/work/_temp/w/src/tadija-aexml/Tests/AEXMLTests/PerformanceTests.swift:28: Test Case '-[AEXMLTests.PerformanceTests testWriteXMLPerformance]' measured [Time, seconds] average: 0.002, relative standard deviation: 26.401%, values: [0.001869, 0.002659, 0.002841, 0.003340, 0.002180, 0.001711, 0.001547, 0.002196, 0.001380, 0.002275], performanceMetricID:com.apple.XCTPerformanceMetric_WallClockTime, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.100, maxStandardDeviation: 0.100
+Test Case '-[AEXMLTests.PerformanceTests testWriteXMLPerformance]' passed (0.435 seconds).
+Test Suite 'PerformanceTests' passed at 2026-12-24 15:14:53.817.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 3.533 (3.535) seconds
+Test Suite 'AEXMLTests.xctest' passed at 2026-12-24 15:14:53.817.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 3.533 (3.535) seconds
+Test Suite 'All tests' passed at 2026-12-24 15:14:53.817.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 3.533 (3.537) seconds
+Test Suite 'All tests' started at 2026-12-24 15:14:54.025.
+Test Suite 'All tests' passed at 2026-12-24 15:14:54.027.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite AEXMLTests started.
+◇ Test testHasDescendantWherePredicate() started.
+◇ Test testIntValue() started.
+◇ Test testCountElements() started.
+◇ Test testAllDescendantsWherePredicate() started.
+◇ Test testXMLDocumentInitFromString() started.
+◇ Test testAddChildren() started.
+◇ Test testAllWithValue() started.
+◇ Test testXMLParserTrimsWhitespace() started.
+◇ Test testFirstElement() started.
+◇ Test testAddChild() started.
+◇ Test testAllElements() started.
+◇ Test testBoolValue() started.
+◇ Test testAttributes() started.
+◇ Test testAddChildWithAttributes() started.
+◇ Test testXMLString() started.
+◇ Test testNotExistingElement() started.
+◇ Test testLastElement() started.
+◇ Test testParentElement() started.
+◇ Test testXMLStringKeepsTabsAndCarriageReturns() started.
+◇ Test testXMLParserError() started.
+◇ Test testXMLParser() started.
+◇ Test testXMLDocumentManualDataLoading() started.
+◇ Test testRootElement() started.
+◇ Test testXMLParserTrimsWhitespaceOfElementsWithChildren() started.
+◇ Test testSpecialCharacterTrimRead() started.
+◇ Test testAllContainingAttributes() started.
+◇ Test testStringValue() started.
+◇ Test testXMLParserPreservesWhitespaceBeforeChildWhenTrimmingIsDisabled() started.
+◇ Test testFirstDescendantWherePredicate() started.
+◇ Test testValue() started.
+◇ Test testAddAttributes() started.
+◇ Test testXMLParserWithoutTrimmingWhitespace() started.
+◇ Test testXMLEscapedString() started.
+◇ Test testAllWithAttributes() started.
+◇ Test testName() started.
+◇ Test testDoubleValue() started.
+◇ Test testChildrenElements() started.
+◇ Test testRemoveChild() started.
+◇ Test testXMLOptions() started.
+✔ Test testHasDescendantWherePredicate() passed after 0.375 seconds.
+✔ Test testCountElements() passed after 0.375 seconds.
+✔ Test testIntValue() passed after 0.375 seconds.
+✔ Test testAllDescendantsWherePredicate() passed after 0.375 seconds.
+✔ Test testAddChildren() passed after 0.375 seconds.
+✔ Test testXMLDocumentInitFromString() passed after 0.375 seconds.
+✔ Test testAllWithValue() passed after 0.375 seconds.
+✔ Test testXMLParserTrimsWhitespace() passed after 0.375 seconds.
+✔ Test testFirstElement() passed after 0.375 seconds.
+✔ Test testAddChild() passed after 0.375 seconds.
+✔ Test testAllElements() passed after 0.375 seconds.
+✔ Test testAttributes() passed after 0.375 seconds.
+✔ Test testAddChildWithAttributes() passed after 0.375 seconds.
+✔ Test testXMLString() passed after 0.375 seconds.
+✔ Test testNotExistingElement() passed after 0.375 seconds.
+✔ Test testParentElement() passed after 0.375 seconds.
+✔ Test testLastElement() passed after 0.375 seconds.
+✔ Test testXMLStringKeepsTabsAndCarriageReturns() passed after 0.375 seconds.
+✔ Test testXMLParserError() passed after 0.375 seconds.
+✔ Test testXMLParser() passed after 0.375 seconds.
+✔ Test testXMLDocumentManualDataLoading() passed after 0.375 seconds.
+✔ Test testRootElement() passed after 0.375 seconds.
+✔ Test testXMLParserTrimsWhitespaceOfElementsWithChildren() passed after 0.375 seconds.
+✔ Test testBoolValue() passed after 0.376 seconds.
+✔ Test testAllContainingAttributes() passed after 0.376 seconds.
+✔ Test testSpecialCharacterTrimRead() passed after 0.376 seconds.
+✔ Test testStringValue() passed after 0.376 seconds.
+✔ Test testValue() passed after 0.376 seconds.
+✔ Test testXMLParserPreservesWhitespaceBeforeChildWhenTrimmingIsDisabled() passed after 0.376 seconds.
+✔ Test testFirstDescendantWherePredicate() passed after 0.376 seconds.
+✔ Test testAddAttributes() passed after 0.376 seconds.
+✔ Test testXMLParserWithoutTrimmingWhitespace() passed after 0.376 seconds.
+✔ Test testXMLEscapedString() passed after 0.376 seconds.
+✔ Test testAllWithAttributes() passed after 0.376 seconds.
+✔ Test testName() passed after 0.376 seconds.
+✔ Test testDoubleValue() passed after 0.376 seconds.
+✔ Test testChildrenElements() passed after 0.376 seconds.
+✔ Test testRemoveChild() passed after 0.378 seconds.
+✔ Test testXMLOptions() passed after 0.383 seconds.
+✔ Suite AEXMLTests passed after 0.385 seconds.
+✔ Test run with 39 tests in 1 suite passed after 0.386 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Document Reading" started.
+◇ Test "a document type reads as Foundation reads it" started.
+◇ Test "a document reads as Foundation reads it" started.
+◇ Test "a fault is the one Foundation reports" started.
+◇ Test "an attribute takes its declared type and default" started.
+◇ Test "an instruction may have no data" started.
+◇ Test "an encoding is read as Foundation reads it" started.
+◇ Test "names keep their prefixes as Foundation keeps them" started.
+◇ Test "nesting is as deep as Foundation's" started.
+◇ Test case passing 1 argument text → "<!DOCTYPE a [<!ENTITY e 'v&#65;'>]><a b='&e;'>1&e;2</a>" to "a document type reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → "<!DOCTYPE a [<!ENTITY e '<b>q</b>'>]><a>1&e;2</a>" to "a document type reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → "<!DOCTYPE a [<!ENTITY e SYSTEM 'f.txt'>]><a>1&e;2</a>" to "a document type reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → "<!DOCTYPE a SYSTEM 'f.dtd'><a>1&u;2</a>" to "a document type reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → "<!DOCTYPE a SYSTEM 'f.dtd'><a>1</a>" to "a document type reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → "<!DOCTYPE a [<!ELEMENT a ANY>]><a> <b/> </a>" to "a document type reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → "<!DOCTYPE a PUBLIC '-//W3C//DTD XHTML 1.0 Strict//EN' 'f.dtd'><a>1</a>" to "a document type reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → "<a/>" to "a document reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → "<a></a>" to "a document reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → "<a>  </a>" to "a document reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → "<a>x<!--c-->z</a>" to "a document reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → "<a>x<?p q?>z</a>" to "a document reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → " <a>1<b>2</b>3<c>4</c>5</a>" to "a document reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → "<a b='&lt;&#65;&#10;'>&amp;&#x41;&lt;</a>" to "a document reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → "<a b='1
+2	3'>x
+yz</a>" to "a document reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → "<a> x ​</a>" to "a document reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → "<a>é😀</a>" to "a document reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → "<a xml:space='preserve' xml:lang='en'> x </a>" to "a document reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → "﻿<a>x</a>" to "a document reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → "<?xml version='1.0' encoding='utf-8' standalone='yes'?>
+<a/>
+<!--x-->
+" to "a document reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → "<a>x<![CDATA[<y>]]>z</a>" to "a document reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → "<a><![CDATA[ y ]]></a>" to "a document reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → "<é ü='ß'/>" to "a document reads as Foundation reads it" started.
+◇ Test case passing 1 argument text → " " to "a fault is the one Foundation reports" started.
+◇ Test case passing 1 argument text → "x" to "a fault is the one Foundation reports" started.
+◇ Test case passing 1 argument text → "<a>&u;</a>" to "a fault is the one Foundation reports" started.
+◇ Test case passing 1 argument text → "<a/>junk" to "a fault is the one Foundation reports" started.
+◇ Test case passing 1 argument text → "<a/><b/>" to "a fault is the one Foundation reports" started.
+◇ Test case passing 1 argument text → "<a><b></a>" to "a fault is the one Foundation reports" started.
+◇ Test case passing 1 argument text → "<a>" to "a fault is the one Foundation reports" started.
+◇ Test case passing 1 argument text → "<a></a>" to "a fault is the one Foundation reports" started.
+◇ Test case passing 1 argument text → "<a>￾</a>" to "a fault is the one Foundation reports" started.
+◇ Test case passing 1 argument text → "<a>]]></a>" to "a fault is the one Foundation reports" started.
+◇ Test case passing 1 argument text → " <?xml version='1.0'?><a/>" to "a fault is the one Foundation reports" started.
+◇ Test case passing 1 argument text → "<?xml version='1.1'?><a/>" to "a fault is the one Foundation reports" started.
+◇ Test case passing 1 argument text → "<?xml version='2.0'?><a/>" to "a fault is the one Foundation reports" started.
+◇ Test case passing 1 argument text → "<?xml version='1.0' standalone='maybe'?><a/>" to "a fault is the one Foundation reports" started.
+◇ Test case passing 1 argument text → "<a b='1' b='2'/>" to "a fault is the one Foundation reports" started.
+◇ Test case passing 1 argument text → "<a xmlns='' xmlns=''/>" to "a fault is the one Foundation reports" started.
+◇ Test case passing 1 argument text → "<a b='<'/>" to "a fault is the one Foundation reports" started.
+◇ Test case passing 1 argument text → "<a b=1/>" to "a fault is the one Foundation reports" started.
+◇ Test case passing 1 argument text → "<a b='1'c='2'/>" to "a fault is the one Foundation reports" started.
+◇ Test case passing 1 argument text → "<a><?XML x?></a>" to "a fault is the one Foundation reports" started.
+◇ Test case passing 1 argument text → "<1/>" to "a fault is the one Foundation reports" started.
+◇ Test case passing 1 argument text → "<a>&#0;</a>" to "a fault is the one Foundation reports" started.
+◇ Test case passing 1 argument text → "<a><!-- -- --></a>" to "a fault is the one Foundation reports" started.
+◇ Test case passing 1 argument text → "<a/>◇ Test case passing 2 arguments name → "UTF-16", encoding → Unicode (UTF-16) to "an encoding is read as Foundation reads it" started.
+◇ Test case passing 2 arguments name → "utf-8", encoding → Unicode (UTF-8) to "an encoding is read as Foundation reads it" started.
+◇ Test case passing 2 arguments name → "utf-16", encoding → Unicode (UTF-16LE) to "an encoding is read as Foundation reads it" started.
+◇ Test case passing 2 arguments name → "utf-16", encoding → Unicode (UTF-16BE) to "an encoding is read as Foundation reads it" started.
+◇ Test case passing 2 arguments name → "iso-8859-1", encoding → Western (ISO Latin 1) to "an encoding is read as Foundation reads it" started.
+◇ Test case passing 2 arguments name → "us-ascii", encoding → Unicode (UTF-8) to "an encoding is read as Foundation reads it" started.
+◇ Test case passing 2 arguments name → "windows-1252", encoding → Western (Windows Latin 1) to "an encoding is read as Foundation reads it" started.
+◇ Test case passing 1 argument text → "<p:a xmlns:p='u:x' xmlns='d' p:z='1' q='2'><b/></p:a>" to "names keep their prefixes as Foundation keeps them" started.
+◇ Test case passing 2 arguments name → "foo", encoding → Unicode (UTF-8) to "an encoding is read as Foundation reads it" started.
+◇ Test case passing 2 arguments name → "utf-16", encoding → Unicode (UTF-8) to "an encoding is read as Foundation reads it" started.
+◇ Test case passing 1 argument text → "<p:a q:z='1'/>" to "names keep their prefixes as Foundation keeps them" started.
+◇ Test case passing 2 arguments name → "utf-8", encoding → Western (ISO Latin 1) to "an encoding is read as Foundation reads it" started.
+◇ Test case passing 1 argument text → "<a xmlns='a b'/>" to "names keep their prefixes as Foundation keeps them" started.
+◇ Test case passing 1 argument depth → 255 to "nesting is as deep as Foundation's" started.
+◇ Test case passing 1 argument text → "<a xmlns=''/>" to "names keep their prefixes as Foundation keeps them" started.
+◇ Test case passing 1 argument depth → 256 to "nesting is as deep as Foundation's" started.
+◇ Test case passing 1 argument depth → 257 to "nesting is as deep as Foundation's" started.
+◇ Test case passing 1 argument depth → 300 to "nesting is as deep as Foundation's" started.
+◇ Test case passing 1 argument text → "<a xmlns:p='u' xmlns:q='u' p:x='1' q:x='2'/>" to "names keep their prefixes as Foundation keeps them" started.
+◇ Test case passing 1 argument text → "<a:b:c/>" to "names keep their prefixes as Foundation keeps them" started.
+◇ Test case passing 1 argument text → "<:a/>" to "names keep their prefixes as Foundation keeps them" started.
+◇ Test case passing 1 argument text → "<a xmlns:p=''/>" to "names keep their prefixes as Foundation keeps them" started.
+◇ Test case passing 1 argument text → "<a xmlns:xml='foo'/>" to "names keep their prefixes as Foundation keeps them" started.
+◇ Test case passing 1 argument text → "<a xmlns:xml='http://www.w3.org/XML/1998/namespace'/>" to "names keep their prefixes as Foundation keeps them" started.
+◇ Test case passing 1 argument text → "<a xmlns='http://é/%7e?q#f'/>" to "names keep their prefixes as Foundation keeps them" started.
+◇ Test case passing 1 argument text → "<a xmlns:xmlns='u'/>" to "names keep their prefixes as Foundation keeps them" started.
+◇ Test case passing 1 argument text → "<xmlns:a/>" to "names keep their prefixes as Foundation keeps them" started.
+◇ Test case passing 1 argument text → "<a b:c:d='1'/>" to "names keep their prefixes as Foundation keeps them" started.
+✔ Test "a document type reads as Foundation reads it" with 7 test cases passed after 0.048 seconds.
+✔ Test "a document reads as Foundation reads it" with 16 test cases passed after 0.048 seconds.
+✔ Test "a fault is the one Foundation reports" with 24 test cases passed after 0.048 seconds.
+✔ Test "an attribute takes its declared type and default" passed after 0.049 seconds.
+✔ Test "an instruction may have no data" passed after 0.048 seconds.
+✔ Test "names keep their prefixes as Foundation keeps them" with 14 test cases passed after 0.048 seconds.
+✔ Test "nesting is as deep as Foundation's" with 4 test cases passed after 0.048 seconds.
+✔ Test "an encoding is read as Foundation reads it" with 10 test cases passed after 0.051 seconds.
+✔ Suite "Document Reading" passed after 0.051 seconds.
+✔ Test run with 8 tests in 1 suite passed after 0.052 seconds.

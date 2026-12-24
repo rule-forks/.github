@@ -1,0 +1,9 @@
+===== SUMMARY (pkg rule-forks/tadija-aexml, exit 0) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 3.533 (3.535) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 3.533 (3.537) seconds
+rule-forks/tadija-aexml 17e4698
+✔ Test run with 39 tests in 1 suite passed after 0.386 seconds.
+✔ Test run with 8 tests in 1 suite passed after 0.052 seconds.
+----- failed expectations -----
+----- error lines -----
