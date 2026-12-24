@@ -1,0 +1,7 @@
+===== SUMMARY (fork-surface rule-forks/pointfreeco-swift-issue-reporting@2243ca33cbb97b3e7e4e3c46b825b92eea565110, exit 2) =====
+lint --fix on rule-forks/pointfreeco-swift-issue-reporting@2243ca33cbb97b3e7e4e3c46b825b92eea565110: exit 0, 0 files changed
+rule codes fork surface exit 2
+rule-forks/pointfreeco-swift-issue-reporting 2243ca3
+----- failed expectations -----
+----- error lines -----
+rule codes fork surface: /Users/runner/work/_temp/w/src/pointfreeco-swift-issue-reporting: not compared: the compiler wrote no SPI symbol graph of the upstream's IssueReporting (<unknown>:0: error: missing required modules: 'Swift', 'SwiftOnoneSupport', '_Concurrency', '_StringProcessing', '_SwiftCo
