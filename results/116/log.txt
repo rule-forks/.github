@@ -1,0 +1,6 @@
+rule-forks/apple-swift-http-structured-headers 232a551
+lint --fix on rule-forks/apple-swift-http-structured-headers@232a5510d0ff24e87e1f8d9f93900c6c612eaa6b: exit 1, 0 files changed
+rule codes fork surface: rule-forks/apple-swift-http-structured-headers@232a5510d0ff against https://github.com/apple/swift-http-structured-headers 1.7.1: 139 upstream symbols, 0 missing, 0 different, 0 relationships missing, 0 added, 0 SPI
+rule codes fork surface: rule-forks/apple-swift-http-structured-headers: 0 gaps not listed in the README, 0 listed without a gap, 0 README differences not checked
+rule codes fork surface: the gaps are in /Users/runner/work/_temp/w/out/surface.jsonl
+rule codes fork surface exit 0
