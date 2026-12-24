@@ -3,11 +3,12 @@ import PackageDescription
 
 let package = Package(
     name: "App",
+    platforms: [.macOS("27.0"), .iOS("27.0")],
     dependencies: [
-        .package(url: "https://github.com/square/Valet", from: "5.1.1")
+        .package(url: "https://github.com/rule-forks/square-Valet", branch: "main")
     ],
     targets: [
-        .target(name: "App", dependencies: [.product(name: "Valet", package: "Valet")]),
-        .testTarget(name: "AppTests", dependencies: ["App", .product(name: "Valet", package: "Valet")]),
+        .target(name: "App", dependencies: [.product(name: "Valet", package: "square-Valet")]),
+        .testTarget(name: "AppTests", dependencies: ["App", .product(name: "Valet", package: "square-Valet")]),
     ]
 )
