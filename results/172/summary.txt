@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/coreoffice-xmlcoder@09f8102e077d1051cd171134a08f353695b2d9b2, exit 1) =====
+lint --fix on rule-forks/coreoffice-xmlcoder@09f8102e077d1051cd171134a08f353695b2d9b2: exit 1, 26 files changed
+rule codes fork surface exit 1
+rule-forks/coreoffice-xmlcoder 09f8102
+----- failed expectations -----
+----- error lines -----
