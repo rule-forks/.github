@@ -1,0 +1,6 @@
+rule-forks/swift-server-swift-service-lifecycle fac8b3f
+lint --fix on rule-forks/swift-server-swift-service-lifecycle@fac8b3f9307d3c601d25706e21c3abd1bb83eedd: exit 0, 0 files changed
+rule codes fork surface: rule-forks/swift-server-swift-service-lifecycle@fac8b3f9307d against https://github.com/swift-server/swift-service-lifecycle 2.9.1: 113 upstream symbols, 9 missing, 0 different, 0 relationships missing, 0 added, 0 SPI
+rule codes fork surface: rule-forks/swift-server-swift-service-lifecycle: 0 gaps not listed in the README, 0 listed without a gap, 0 README differences not checked
+rule codes fork surface: the gaps are in /Users/runner/work/_temp/w/out/surface.jsonl
+rule codes fork surface exit 0

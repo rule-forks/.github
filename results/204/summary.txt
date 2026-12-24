@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/swift-server-swift-service-lifecycle@fac8b3f9307d3c601d25706e21c3abd1bb83eedd, exit 0) =====
+lint --fix on rule-forks/swift-server-swift-service-lifecycle@fac8b3f9307d3c601d25706e21c3abd1bb83eedd: exit 0, 0 files changed
+rule codes fork surface exit 0
+rule-forks/swift-server-swift-service-lifecycle fac8b3f
+----- failed expectations -----
+----- error lines -----
