@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/apple-swift-log@ffc924310eee043e9c130468bead4198a085050b, exit 0) =====
+lint --fix on rule-forks/apple-swift-log@ffc924310eee043e9c130468bead4198a085050b: exit 0, 0 files changed
+rule codes fork surface exit 0
+rule-forks/apple-swift-log ffc9243
+----- failed expectations -----
+----- error lines -----
