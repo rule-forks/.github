@@ -1,0 +1,8 @@
+===== SUMMARY (pkg rule-forks/apple-swift-protobuf@db3df96d0dafdefd0e8769166feb410ef8262c94 --package-path PluginExamples, exit 0) =====
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.004 (0.006) seconds
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.007 (0.011) seconds
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.007 (0.013) seconds
+rule-forks/apple-swift-protobuf db3df96d
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+----- failed expectations -----
+----- error lines -----

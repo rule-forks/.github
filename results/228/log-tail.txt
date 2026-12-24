@@ -1,0 +1,399 @@
+[1321 / 2125] Algebra
+[1325 / 2125] Single
+[1328 / 2125] Pair
+[1332 / 2125] Logic
+[1337 / 2125] Error
+[1343 / 2125] Bit
+[1349 / 2126] Always
+[1350 / 2127] Standard Library Extensions Span
+[1353 / 2129] Optic
+[1354 / 2132] Polarity
+[1355 / 2136] Optic
+[1356 / 2136] Polarity
+[1368 / 2136] Polarity-product
+[1372 / 2158]
+[1375 / 2158]
+[1379 / 2158] Optic-product
+[1381 / 2158] Optic-product
+[1384 / 2158]
+[1384 / 2158] Predicate
+[1386 / 2159]
+[1390 / 2163]
+[1398 / 2163] Predicate
+[1402 / 2167] IETF RFC
+[1411 / 2167] IETF RFC-product
+[1417 / 2172] Multiplication
+[1420 / 2172] Multiplication
+[1428 / 2172] Tagged
+[1431 / 2172] Tagged
+[1436 / 2172] Tagged
+[1440 / 2172] Standard Library Extensions
+[1447 / 2172]
+[1449 / 2173]
+[1451 / 2174] Standard Library Extensions
+[1454 / 2178] Standard Library Extensions
+[1457 / 2182] Ownership
+[1465 / 2182] Addition
+[1466 / 2182] Ownership
+[1467 / 2182] Ownership
+[1471 / 2184] Ownership
+[1475 / 2184] Ownership
+[1476 / 2188] Ownership-product
+[1486 / 2192] Magnitude
+[1494 / 2192] Hash
+[1500 / 2193]
+[1507 / 2197] Subtraction
+[1508 / 2197] Subtraction
+[1516 / 2198]
+[1518 / 2198] Subtraction
+[1522 / 2202] Property
+[1529 / 2203]
+[1530 / 2204]
+[1533 / 2208] Rational
+[1534 / 2212] Cardinal
+[1538 / 2212] Rational
+[1551 / 2212] Cardinal-product
+[1552 / 2212] Cardinal-product
+[1554 / 2213]
+[1557 / 2217] Search
+[1558 / 2217] Search
+[1566 / 2218] Search
+[1569 / 2223] Repetition
+[1572 / 2223] Difference
+[1579 / 2227] Repetition-product
+[1582 / 2227] Iterator
+[1584 / 2227] Difference
+[1591 / 2227] Rational
+[1594 / 2229]
+[1596 / 2229] Search
+[1597 / 2229] Iterator
+[1601 / 2237] Ordinal
+[1603 / 2237] Iterator
+[1605 / 2237] Iterator
+[1617 / 2237] Ordinal
+[1619 / 2239] Scale
+[1620 / 2244] Sequence
+[1621 / 2244] Sequence
+[1622 / 2248] Scale
+[1623 / 2248] Sequence
+[1624 / 2248] Scale
+[1636 / 2248] Sequence-product
+[1637 / 2248] Sequence-product
+[1638 / 2248] Sequence-product
+[1640 / 2248] Scale
+[1644 / 2248] Scale-product
+[1647 / 2249] Radix
+[1648 / 2250]
+[1651 / 2257] Index
+[1655 / 2257] Sequence
+[1665 / 2257] Index
+[1669 / 2257] Cyclic
+[1675 / 2259]
+[1676 / 2260]
+[1679 / 2268] Span
+[1680 / 2272] Indexed
+[1684 / 2272] Store
+[1697 / 2272] Indexed
+[1705 / 2272] Indexed
+[1706 / 2272] Span-product
+[1708 / 2272] Span
+[1710 / 2274]
+[1714 / 2280] Cyclic
+[1715 / 2284] Finite
+[1718 / 2288] Link
+[1724 / 2292] Link
+[1740 / 2292] Cyclic
+[1746 / 2292] Index-product
+[1747 / 2292] Store
+[1752 / 2292] Store
+[1755 / 2292] Indexed
+[1756 / 2292] Cyclic-product
+[1760 / 2293]
+[1764 / 2297] Parity
+[1774 / 2297] Cursor
+[1778 / 2300] Indexed-product
+[1782 / 2312] Link
+[1797 / 2312] Order-product
+[1803 / 2312] Bit Pattern
+[1806 / 2312] Interval-product
+[1809 / 2312] Bit Pattern
+[1813 / 2312] Order
+[1816 / 2314] Axis
+[1817 / 2315] Rounding
+[1822 / 2323] Rounding
+[1823 / 2327] Collection
+[1836 / 2327] Rounding-product
+[1838 / 2327] Division
+[1840 / 2327] Rounding
+[1843 / 2327] Collection
+[1848 / 2327] Collection
+[1849 / 2327] Collection-product
+[1851 / 2327]
+[1854 / 2329]
+[1856 / 2333] Shear
+[1857 / 2337] Shear
+[1860 / 2337] Shear
+[1873 / 2337] Shear-product
+[1877 / 2337]
+[1881 / 2339]
+[1883 / 2340] Bit Pattern
+[1886 / 2348] Vector
+[1887 / 2352] Byte
+[1890 / 2352] Ratio
+[1903 / 2352] Byte
+[1905 / 2352] Byte
+[1910 / 2352] Ratio-product
+[1911 / 2352] Coordinate
+[1914 / 2352] Byte-product
+[1919 / 2357] Memory
+[1922 / 2365] Bit Vector
+[1923 / 2365] Coordinate
+[1930 / 2377] Coordinate
+[1933 / 2377] Text
+[1945 / 2377] Text-product
+[1948 / 2377] Memory
+[1956 / 2377] Text
+[1959 / 2377] Bit Vector
+[1964 / 2377] Memory Inline
+[1966 / 2377] Coordinate
+[1967 / 2377] Coordinate
+[1973 / 2377] Bit Vector-product
+[1974 / 2377] Affine
+[1976 / 2377] Affine
+[1982 / 2380]
+[1986 / 2392] Time
+[1989 / 2392] Token
+[1994 / 2392] Token
+[2010 / 2392] Time-product
+[2011 / 2392] Time-product
+[2012 / 2392] Time-product
+[2014 / 2392] Time
+[2016 / 2393]
+[2020 / 2394] Affine
+[2024 / 2398] Memory Inline
+[2028 / 2402] Memory Inline
+[2033 / 2402] Memory Inline
+[2042 / 2402] Calendar-product
+[2043 / 2403] Calendar-product
+[2044 / 2404]
+[2048 / 2409] Buffer
+[2050 / 2413] Buffer
+[2058 / 2417] Memory Small
+[2060 / 2417] Memory Small
+[2070 / 2417] Calendar Gregorian
+[2076 / 2417] Memory Small-product
+[2077 / 2417] Buffer Storage
+[2082 / 2418] Memory
+[2085 / 2419] Storage
+[2089 / 2422] Memory Small
+[2094 / 2426] Buffer Storage
+[2101 / 2426] Affine
+[2109 / 2428] Memory Small
+[2114 / 2436] Buffer Linear
+[2115 / 2436] Buffer Ring
+[2116 / 2436] Buffer Ring
+[2118 / 2436] Buffer Ring
+[2125 / 2436] Buffer Linear
+[2131 / 2436] Buffer Linear
+[2132 / 2437] Memory Small
+[2133 / 2438]
+[2136 / 2446] Heap
+[2138 / 2446] Stack
+[2145 / 2446] Stack
+[2148 / 2446] Heap
+[2158 / 2449] Fixed
+[2159 / 2449] Buffer Sharing
+[2161 / 2457] Fixed
+[2161 / 2457] Buffer Sharing
+[2164 / 2461] Hash Table
+[2178 / 2461] Hash Table
+[2179 / 2461] Hash Table
+[2182 / 2461] Hash Table
+[2187 / 2461] Hash Table
+[2188 / 2461] Hash Table-product
+[2192 / 2461] Queue
+[2194 / 2462] Time
+[2196 / 2464] Array
+[2196 / 2464] Time-product
+[2200 / 2472] Queue
+[2201 / 2476] Array
+[2203 / 2476] Hash Table Indexed
+[2215 / 2476] Queue-product
+[2219 / 2476] Array
+[2222 / 2476] Array
+[2229 / 2476] Array-product
+[2231 / 2477]
+[2236 / 2477] Buffer Linear
+[2239 / 2481] Set
+[2240 / 2481] Set
+[2241 / 2481] Set
+[2248 / 2482]
+[2252 / 2482] Heap
+[2257 / 2482] Array
+[2258 / 2482] Set Ordered
+[2262 / 2486] Set Ordered
+[2267 / 2486] Set Ordered
+[2269 / 2487] Set Ordered
+[2275 / 2491] Graph
+[2276 / 2491] Graph
+[2282 / 2492] Graph
+[2288 / 2496] Machine
+[2290 / 2496] Machine
+[2295 / 2497] Parser
+[2299 / 2503] Parser
+[2301 / 2503] Parser
+[2302 / 2503] Parser
+[2307 / 2503] Parser
+[2310 / 2504]
+[2310 / 2504] Parser
+[2312 / 2504] Binary
+[2316 / 2508] Binary
+[2323 / 2509]
+[2324 / 2510]
+[2326 / 2514] Google Protocol Buffers
+[2328 / 2518] Google Protocol Buffers
+[2329 / 2518] Coder
+[2341 / 2518] Google Protocol Buffers-product
+[2342 / 2518] Google Protocol Buffers
+[2344 / 2518] Google Protocol Buffers-product
+[2347 / 2518] ASCII
+[2348 / 2519]
+[2349 / 2519]
+[2351 / 2519] ASCII
+[2355 / 2525] ASCII
+[2356 / 2525] ASCII
+[2357 / 2525] ASCII
+[2365 / 2527]
+[2368 / 2528] ASCII
+[2371 / 2536] Lexer
+[2372 / 2540] IETF RFC 3339
+[2373 / 2540] Lexer
+[2375 / 2540] Lexer
+[2381 / 2540] Lexer
+[2387 / 2540] Lexer-product
+[2388 / 2540] Lexer-product
+[2396 / 2540] IETF RFC 4648-product
+[2398 / 2540] IETF RFC 3339-product
+[2400 / 2540] IETF RFC 4648
+[2401 / 2541]
+[2403 / 2545] IETF RFC 8259
+[2404 / 2545] IETF RFC 8259
+[2405 / 2545] IETF RFC 8259
+[2406 / 2545] IETF RFC 8259
+[2412 / 2545] IETF RFC 8259
+[2414 / 2545] IETF RFC 3339
+[2416 / 2546] Google Protocol Buffers JSON
+[2420 / 2550] IETF RFC 8259
+[2428 / 2550] Google Protocol Buffers JSON-product
+[2428 / 2550] Google Protocol Buffers JSON
+[2429 / 2551] Google Protocol Buffers JSON
+[2431 / 2551] SwiftProtobuf
+[2435 / 2575]
+[2438 / 2575]
+[2439 / 2575]
+[2441 / 2575]
+[2443 / 2575]
+[2446 / 2575]
+[2447 / 2575]
+[2448 / 2575]
+[2449 / 2575]
+[2452 / 2575] SwiftProtobuf
+[2454 / 2575] SwiftProtobuf
+[2456 / 2575] SwiftProtobuf
+[2457 / 2575] SwiftProtobuf
+[2462 / 2576]
+[2464 / 2580] SwiftProtobufPluginLibrary
+[2465 / 2580] SwiftProtobufPluginLibrary
+[2466 / 2580] SwiftProtobufPluginLibrary
+[2467 / 2580] SwiftProtobufPluginLibrary
+[2468 / 2580] SwiftProtobufPluginLibrary
+[2474 / 2580] protoc-gen-swift-product
+[2477 / 2581] protoc-gen-swift-product
+[2479 / 2585] protoc-gen-swift-product
+[2480 / 2585] protoc-gen-swift-product
+[2482 / 2585] protoc-gen-swift-product
+[2483 / 2585] SwiftProtobufPluginLibrary
+[2484 / 2585] protoc-gen-swift-product
+[2486 / 2585] protoc-gen-swift-product
+[2487 / 2585] protoc-gen-swift-product
+[2491 / 2585]
+[2495 / 2588] Simple
+[2496 / 2589] PathToUnderscores
+[2499 / 2598] UsesWKTs
+[2501 / 2598] SpacesInPath
+[2519 / 2602] UsesWKTs
+[2522 / 2602] SpacesInPath
+[2525 / 2602] UsesWKTs
+[2528 / 2602] PathToUnderscores
+[2530 / 2602]
+[2531 / 2602] SpacesInPath
+[2543 / 2603] UsesWKTs
+[2546 / 2604]
+[2547 / 2605]
+[2550 / 2611] Nonexhaustive
+[2551 / 2611] Import
+[2555 / 2615] Nested
+[2556 / 2615] Import
+[2557 / 2615] Nonexhaustive
+[2576 / 2615] Nonexhaustive-product
+[2577 / 2615] Import
+[2583 / 2615]
+[2585 / 2617] CustomProtoPath
+[2589 / 2625] CustomProtoPath
+[2593 / 2625] AccessLevelOnImport
+[2594 / 2625] CustomProtoPath
+[2606 / 2625] AccessLevelOnImport
+[2611 / 2625] AccessLevelOnImport
+[2615 / 2626] ExampleTests-product
+[2620 / 2663]
+[2624 / 2663]
+[2627 / 2663]
+[2630 / 2663]
+[2633 / 2663]
+[2637 / 2663]
+[2639 / 2663]
+[2642 / 2663]
+[2644 / 2663]
+[2645 / 2663]
+[2647 / 2663]
+[2648 / 2663]
+[2652 / 2663] ExampleTests-product
+[2653 / 2663] ExampleTests-product
+[2657 / 2663] ExampleTests-product
+[2659 / 2663] ExampleTests-product
+[2661 / 2663] ExampleTests-product
+Build complete! (282.97 sec)
+Test Suite 'All tests' started at 2026-12-24 16:24:13.017.
+Test Suite 'ExampleTests.xctest' started at 2026-12-24 16:24:13.019.
+Test Suite 'AccessLevelOnImportTests' started at 2026-12-24 16:24:13.019.
+Test Case '-[ExampleTests.AccessLevelOnImportTests testAccessLevelOnImport]' started.
+Test Case '-[ExampleTests.AccessLevelOnImportTests testAccessLevelOnImport]' passed (0.003 seconds).
+Test Suite 'AccessLevelOnImportTests' passed at 2026-12-24 16:24:13.023.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
+Test Suite 'ExampleTests' started at 2026-12-24 16:24:13.023.
+Test Case '-[ExampleTests.ExampleTests testCustomProtoPath]' started.
+Test Case '-[ExampleTests.ExampleTests testCustomProtoPath]' passed (0.001 seconds).
+Test Case '-[ExampleTests.ExampleTests testImport]' started.
+Test Case '-[ExampleTests.ExampleTests testImport]' passed (0.001 seconds).
+Test Case '-[ExampleTests.ExampleTests testNested]' started.
+Test Case '-[ExampleTests.ExampleTests testNested]' passed (0.000 seconds).
+Test Case '-[ExampleTests.ExampleTests testNonexhaustive]' started.
+Test Case '-[ExampleTests.ExampleTests testNonexhaustive]' passed (0.000 seconds).
+Test Case '-[ExampleTests.ExampleTests testPathToUnderscores]' started.
+Test Case '-[ExampleTests.ExampleTests testPathToUnderscores]' passed (0.000 seconds).
+Test Case '-[ExampleTests.ExampleTests testSimple]' started.
+Test Case '-[ExampleTests.ExampleTests testSimple]' passed (0.000 seconds).
+Test Case '-[ExampleTests.ExampleTests testSpacesInPath]' started.
+Test Case '-[ExampleTests.ExampleTests testSpacesInPath]' passed (0.000 seconds).
+Test Case '-[ExampleTests.ExampleTests testUsesWKTs]' started.
+Test Case '-[ExampleTests.ExampleTests testUsesWKTs]' passed (0.001 seconds).
+Test Suite 'ExampleTests' passed at 2026-12-24 16:24:13.030.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.004 (0.006) seconds
+Test Suite 'ExampleTests.xctest' passed at 2026-12-24 16:24:13.030.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.007 (0.011) seconds
+Test Suite 'All tests' passed at 2026-12-24 16:24:13.030.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.007 (0.013) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
