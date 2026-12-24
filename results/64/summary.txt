@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/nicklockwood-LRUCache@b0f9a7e703e127e247d45a5937878ae41e8aefdc, exit 0) =====
+lint --fix on rule-forks/nicklockwood-LRUCache@b0f9a7e703e127e247d45a5937878ae41e8aefdc: exit 0, 0 files changed
+rule codes fork surface exit 0
+rule-forks/nicklockwood-LRUCache b0f9a7e
+----- failed expectations -----
+----- error lines -----

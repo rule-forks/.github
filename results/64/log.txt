@@ -1,0 +1,6 @@
+rule-forks/nicklockwood-LRUCache b0f9a7e
+lint --fix on rule-forks/nicklockwood-LRUCache@b0f9a7e703e127e247d45a5937878ae41e8aefdc: exit 0, 0 files changed
+rule codes fork surface: rule-forks/nicklockwood-LRUCache@b0f9a7e703e1 against https://github.com/nicklockwood/LRUCache 1.3.0: 16 upstream symbols, 0 missing, 0 different, 0 relationships missing, 0 added, 0 SPI
+rule codes fork surface: rule-forks/nicklockwood-LRUCache: 0 gaps not listed in the README, 0 listed without a gap, 0 README differences not checked
+rule codes fork surface: the gaps are in /Users/runner/work/_temp/w/out/surface.jsonl
+rule codes fork surface exit 0
