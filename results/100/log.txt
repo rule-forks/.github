@@ -1,0 +1,4 @@
+rule-forks/apple-swift-numerics 0d6d0e8
+lint --fix on rule-forks/apple-swift-numerics@0d6d0e82695a77e79c9c4c37275136b5fcca7140: exit 1, 18 files changed
+rule codes fork surface: /Users/runner/work/_temp/w/src/apple-swift-numerics: not compared: the compiler wrote no symbol graphs of the fork (/Users/runner/work/_temp/w/src/apple-swift-numerics/Sources/RealModule/Float80+Real.swift:14:8: error: public import of 'Numeric' was not used in public declarations or inlinable code [#UnusedImportAccess]); see /Users/runner/work/_temp/w/surface/rule-forks-apple-swift-numerics/logs/fork.log
+rule codes fork surface exit 2
