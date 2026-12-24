@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/scinfu-SwiftSoup@c8e939644704b0e01bcbee855b48c1a87e16752b, exit 1) =====
+lint --fix on rule-forks/scinfu-SwiftSoup@c8e939644704b0e01bcbee855b48c1a87e16752b: exit 1, 65 files changed
+rule codes fork surface exit 1
+rule-forks/scinfu-SwiftSoup c8e9396
+----- failed expectations -----
+----- error lines -----
