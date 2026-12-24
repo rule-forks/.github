@@ -1,0 +1,399 @@
+Updating https://github.com/apple/swift-collections
+Updated https://github.com/pointfreeco/swift-dependencies (0.31s)
+Updating https://github.com/pointfreeco/combine-schedulers
+Updated https://github.com/apple/swift-collections (0.36s)
+Updating https://github.com/pointfreeco/swift-clocks
+Updated https://github.com/pointfreeco/combine-schedulers (0.52s)
+Updating https://github.com/swiftlang/swift-syntax
+Updated https://github.com/pointfreeco/swift-clocks (0.31s)
+Updating https://github.com/pointfreeco/swift-concurrency-extras
+Updated https://github.com/pointfreeco/swift-concurrency-extras (0.33s)
+Updating https://github.com/pointfreeco/swift-identified-collections
+Updated https://github.com/pointfreeco/swift-identified-collections (0.43s)
+Fetching https://github.com/pointfreeco/swift-case-paths
+Updated https://github.com/swiftlang/swift-syntax (1.05s)
+[1/5538] Fetching swift-case-paths
+Fetched https://github.com/pointfreeco/swift-case-paths (0.93s)
+Computing version for https://github.com/swiftlang/swift-docc-plugin
+Computed https://github.com/swiftlang/swift-docc-plugin at 1.5.0 (5.60s)
+Computing version for https://github.com/pointfreeco/swift-perception
+Computed https://github.com/pointfreeco/swift-perception at 2.0.12 (0.70s)
+Computing version for https://github.com/pointfreeco/swift-issue-reporting
+Computed https://github.com/pointfreeco/swift-issue-reporting at 2.1.2 (1.31s)
+Computing version for https://github.com/pointfreeco/swift-identified-collections
+Computed https://github.com/pointfreeco/swift-identified-collections at 1.1.1 (0.49s)
+Computing version for https://github.com/pointfreeco/swift-dependencies
+Computed https://github.com/pointfreeco/swift-dependencies at 1.17.2 (0.52s)
+Computing version for https://github.com/pointfreeco/swift-custom-dump
+Computed https://github.com/pointfreeco/swift-custom-dump at 1.7.3 (0.71s)
+Computing version for https://github.com/pointfreeco/swift-concurrency-extras
+Computed https://github.com/pointfreeco/swift-concurrency-extras at 1.4.3 (0.42s)
+Computing version for https://github.com/pointfreeco/combine-schedulers
+Computed https://github.com/pointfreeco/combine-schedulers at 1.2.2 (0.47s)
+Computing version for https://github.com/swiftlang/swift-docc-symbolkit
+Computed https://github.com/swiftlang/swift-docc-symbolkit at 1.0.0 (0.54s)
+Computing version for https://github.com/swiftlang/swift-syntax
+Computed https://github.com/swiftlang/swift-syntax at 604.0.0 (0.63s)
+Computing version for https://github.com/apple/swift-collections
+Computed https://github.com/apple/swift-collections at 1.7.8 (0.48s)
+Computing version for https://github.com/pointfreeco/swift-clocks
+Computed https://github.com/pointfreeco/swift-clocks at 1.1.2 (0.39s)
+Computing version for https://github.com/pointfreeco/swift-case-paths
+Computed https://github.com/pointfreeco/swift-case-paths at 1.11.1 (0.55s)
+Creating working copy for https://github.com/pointfreeco/swift-case-paths
+Working copy of https://github.com/pointfreeco/swift-case-paths resolved at 1.11.1
+Building for debugging...
+[Computing dependencies]
+[Provisioning 1 / 62]
+[Constructing description]
+[Pre-planning 1 / 1346]
+[Planning 594 / 1346]
+[Planning deferred tasks]
+[Starting]
+[163 / 608] Sharing
+[217 / 608] Dependencies
+[266 / 608] swift-sharing_Sharing
+[268 / 608]
+[272 / 622] SwiftSyntax602
+[276 / 632] SwiftSyntax509
+[280 / 642] IssueReportingTestSupport
+[281 / 644] IssueReporting
+[282 / 662] InternalCollectionsUtilities
+[283 / 662] _SwiftSyntaxCShims
+[285 / 666]
+[286 / 704]
+[288 / 704]
+[292 / 708]
+[294 / 708]
+[298 / 708]
+[301 / 708] Sharing1
+[305 / 743] SwiftSyntax601
+[314 / 743] SwiftSyntax604
+[359 / 743]
+[368 / 743]
+[371 / 743] SwiftSyntax604
+[373 / 743]
+[374 / 743]
+[375 / 743]
+[379 / 743] InternalCollectionsUtilities
+[385 / 743]
+[389 / 743] SwiftSyntax604
+[393 / 743]
+[395 / 743]
+[396 / 743] SwiftSyntax603
+[399 / 743] SwiftSyntax602
+[401 / 743] SwiftSyntax602
+[404 / 743]
+[405 / 743] SwiftSyntax602
+[410 / 743]
+[415 / 743] SwiftSyntax510
+[422 / 743] Lock
+[428 / 743]
+[431 / 743] Lock
+[436 / 743]
+[437 / 743]
+[438 / 743] Lock-product
+[440 / 743] InternalCollectionsUtilities
+[443 / 743]
+[445 / 743]
+[448 / 743]
+[451 / 743]
+[455 / 743]
+[457 / 744] SwiftSyntax
+[458 / 749]
+[460 / 749] SwiftSyntax
+[461 / 749] IssueReporting
+[462 / 749] ConcurrencyExtras
+[463 / 749] IssueReporting
+[476 / 749]
+[477 / 749]
+[478 / 749]
+[479 / 749]
+[480 / 749]
+[481 / 749]
+[482 / 749]
+[483 / 749]
+[485 / 749]
+[486 / 749]
+[487 / 749]
+[488 / 749]
+[489 / 749]
+[490 / 749]
+[491 / 749] SwiftSyntax
+[492 / 749]
+[493 / 749] SwiftSyntax
+[495 / 749] SwiftSyntax
+[500 / 749] SwiftSyntax
+[501 / 749] SwiftSyntax-product
+[502 / 749] SwiftSyntax-product
+[503 / 749] SwiftSyntax-product
+[505 / 749] IssueReportingTestSupport
+[507 / 749] IssueReportingTestSupport
+[512 / 749] IssueReportingTestSupport
+[513 / 749] IssueReportingTestSupport-product
+[515 / 749] IssueReporting-product
+[516 / 749] IssueReporting
+[518 / 749] PerceptionCore
+[520 / 749] CustomDump
+[521 / 749] ConcurrencyExtras-product
+[524 / 749] Sharing1
+[525 / 749] Lock
+[528 / 749] InternalCollectionsUtilities
+[529 / 749] Sharing2
+[532 / 751] SwiftParser
+[534 / 755] SwiftParser
+[535 / 759] SwiftDiagnostics
+[536 / 759] SwiftParser
+[549 / 759] SwiftParser
+[551 / 759] SwiftDiagnostics
+[553 / 759] SwiftDiagnostics
+[554 / 759] SwiftOperators
+[556 / 760]
+[558 / 764] SwiftOperators
+[559 / 764] SwiftOperators
+[561 / 764] SwiftOperators
+[566 / 764] SwiftOperators
+[570 / 768] OrderedCollections
+[571 / 772] SwiftBasicFormat
+[572 / 776] OrderedCollections
+[573 / 776] SwiftBasicFormat
+[575 / 846] SwiftBasicFormat
+[582 / 846] OrderedCollections
+[588 / 846]
+[590 / 875]
+[591 / 875]
+[593 / 875]
+[595 / 875]
+[597 / 875]
+[598 / 875]
+[599 / 875]
+[600 / 875]
+[602 / 875]
+[605 / 875]
+[606 / 875]
+[608 / 875]
+[611 / 875]
+[612 / 875]
+[614 / 875]
+[615 / 875]
+[616 / 875]
+[618 / 875]
+[620 / 875]
+[622 / 875]
+[623 / 875]
+[626 / 875]
+[627 / 875]
+[628 / 875]
+[630 / 875]
+[631 / 875] SwiftParserDiagnostics
+[634 / 875]
+[635 / 875]
+[636 / 875]
+[637 / 875]
+[639 / 875]
+[640 / 875] SwiftParserDiagnostics
+[643 / 875]
+[644 / 875]
+[646 / 875]
+[650 / 875] CustomDump
+[653 / 875] CustomDump
+[657 / 875]
+[659 / 875]
+[659 / 875] OrderedCollections-product
+[663 / 875]
+[664 / 875]
+[665 / 875]
+[666 / 875]
+[667 / 875]
+[668 / 875]
+[669 / 875]
+[670 / 875]
+[671 / 875]
+[672 / 875]
+[673 / 875]
+[673 / 875] CustomDump
+[674 / 875]
+[679 / 878] Clocks
+[680 / 878] CasePathsCore
+[681 / 882] CombineSchedulers
+[682 / 882]
+[684 / 886] CombineSchedulers
+[686 / 886] CombineSchedulers
+[694 / 890] Clocks
+[703 / 890]
+[708 / 890] Clocks
+[713 / 890]
+[716 / 890] CustomDump
+[718 / 890]
+[720 / 890]
+[721 / 890] CombineSchedulers-product
+[722 / 890] CombineSchedulers-product
+[724 / 890] Clocks
+[726 / 890] CombineSchedulers
+[728 / 890] Clocks-product
+[730 / 890] PerceptionCore
+[732 / 890] PerceptionCore
+[733 / 890] PerceptionCore
+[736 / 890] PerceptionCore
+[742 / 890] PerceptionCore-product
+[743 / 891] Sharing2
+[745 / 891] SwiftDiagnostics
+[747 / 891]
+[750 / 896] SwiftParserDiagnostics
+[752 / 896] SwiftParserDiagnostics
+[754 / 900] SwiftParserDiagnostics
+[759 / 900] SwiftParserDiagnostics
+[767 / 900] IssueReporting-product
+[768 / 900] PerceptionCore
+[770 / 900] PerceptionCore
+[772 / 900] SwiftParserDiagnostics
+[775 / 900] CasePathsCore
+[776 / 901]
+[778 / 905] SwiftSyntaxBuilder
+[779 / 905] SwiftSyntaxBuilder
+[780 / 905] SwiftSyntaxBuilder
+[781 / 905] SwiftSyntaxBuilder
+[787 / 905] IdentifiedCollections
+[788 / 906] SwiftDiagnostics
+[790 / 910] SwiftIfConfig
+[791 / 910] SwiftSyntaxBuilder
+[794 / 910] SwiftIfConfig
+[799 / 910] SwiftIfConfig
+[800 / 911] SwiftSyntaxMacros
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/.build/checkouts/swift-issue-reporting/Package.swift: IssueReportingTestSupport-product: ld: warning: building for macOS-12.0, but linking with dylib '@rpath/Testing.framework/Versions/A/Testing' which was built for newer version 14.0
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/.build/checkouts/swift-issue-reporting/Package.swift: IssueReportingTestSupport-product: ld: warning: building for macOS-12.0, but linking with dylib '@rpath/libXCTestSwiftSupport.dylib' which was built for newer version 14.0
+[803 / 912]
+[808 / 916] SwiftSyntaxMacros
+[811 / 916] SwiftSyntaxMacros
+[818 / 920] SwiftSyntaxMacros-product
+[826 / 920] SwiftSyntaxMacroExpansion
+[827 / 921]
+[829 / 921] SwiftParserDiagnostics
+[832 / 925] SwiftSyntaxMacroExpansion
+[833 / 925] SwiftSyntaxMacroExpansion
+[837 / 925] SwiftSyntaxMacroExpansion
+[844 / 927] DependenciesTestSupport
+[846 / 931] SwiftSyntaxBuilder
+[851 / 931] SwiftCompilerPluginMessageHandling
+[856 / 934] SwiftCompilerPluginMessageHandling
+[857 / 934] SwiftCompilerPlugin
+[859 / 934] DependenciesTestSupport
+[861 / 934] DependenciesTestSupport
+[867 / 935]
+[869 / 935] SwiftIfConfig
+[871 / 935] Dependencies-product
+[872 / 935] SwiftCompilerPlugin
+[874 / 937] SwiftCompilerPlugin
+[881 / 938]
+[882 / 938] CasePathsMacrosSupport
+[884 / 940] SwiftCompilerPluginMessageHandling
+[887 / 940] SwiftCompilerPlugin
+[893 / 940] CasePathsMacrosSupport
+[895 / 940] CasePathsMacrosSupport
+[903 / 941] CasePathsMacros
+[906 / 944] CasePathsMacros
+[909 / 944] CasePathsMacros
+[910 / 944] CasePathsMacros
+[912 / 945] CasePaths
+[916 / 949] CasePaths
+[923 / 950]
+[923 / 950] CasePaths
+[925 / 950] Sharing
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Internal/Reference.swift:15:3: warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+ 13 |   CustomStringConvertible,
+ 14 |   Sendable,
+ 15 |   Perceptible
+    |   |- warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+    |   `- note: use 'Observable' instead
+ 16 | {
+ 17 |   associatedtype Value
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Internal/Reference.swift:46:39: warning: 'PerceptionRegistrar' was deprecated in macOS 26: renamed to 'ObservationRegistrar' [#DeprecatedDeclaration]
+ 44 | 
+ 45 | final class _BoxReference<Value>: MutableReference, Observable, Perceptible, @unchecked Sendable {
+ 46 |   private let _$perceptionRegistrar = PerceptionRegistrar(isPerceptionCheckingEnabled: false)
+    |                                       |- warning: 'PerceptionRegistrar' was deprecated in macOS 26: renamed to 'ObservationRegistrar' [#DeprecatedDeclaration]
+    |                                       `- note: use 'ObservationRegistrar' instead
+ 47 |   private let lock = NSRecursiveLock()
+ 48 | 
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Internal/Reference.swift:45:65: warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+ 43 | }
+ 44 | 
+ 45 | final class _BoxReference<Value>: MutableReference, Observable, Perceptible, @unchecked Sendable {
+    |                                                                 |- warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+    |                                                                 `- note: use 'Observable' instead
+ 46 |   private let _$perceptionRegistrar = PerceptionRegistrar(isPerceptionCheckingEnabled: false)
+ 47 |   private let lock = NSRecursiveLock()
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Internal/Reference.swift:174:39: warning: 'PerceptionRegistrar' was deprecated in macOS 26: renamed to 'ObservationRegistrar' [#DeprecatedDeclaration]
+172 |   Reference, Observable, Perceptible, @unchecked Sendable
+173 | {
+174 |   private let _$perceptionRegistrar = PerceptionRegistrar(isPerceptionCheckingEnabled: false)
+    |                                       |- warning: 'PerceptionRegistrar' was deprecated in macOS 26: renamed to 'ObservationRegistrar' [#DeprecatedDeclaration]
+    |                                       `- note: use 'ObservationRegistrar' instead
+175 |   private let key: Key
+176 |   private let lock = NSRecursiveLock()
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Internal/Reference.swift:172:26: warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+170 | 
+171 | final class _PersistentReference<Key: SharedReaderKey>:
+172 |   Reference, Observable, Perceptible, @unchecked Sendable
+    |                          |- warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+    |                          `- note: use 'Observable' instead
+173 | {
+174 |   private let _$perceptionRegistrar = PerceptionRegistrar(isPerceptionCheckingEnabled: false)
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Shared.swift:474:19: warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+472 | #endif
+473 | 
+474 | extension Shared: Perceptible {}
+    |                   |- warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+    |                   `- note: use 'Observable' instead
+475 | 
+476 | #if canImport(SwiftUI)
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/SharedReader.swift:345:25: warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+343 | #endif
+344 | 
+345 | extension SharedReader: Perceptible {}
+    |                         |- warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+    |                         `- note: use 'Observable' instead
+346 | 
+347 | #if canImport(SwiftUI)
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[929 / 954] Sharing
+error: SwiftCompile normal arm64 /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/SharedBinding.swift failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+    builtin-SwiftPerFileCompile SharedBinding.swift
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Shared.swift:474:19: warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+472 | #endif
+473 | 
+474 | extension Shared: Perceptible {}
+    |                   |- warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+    |                   `- note: use 'Observable' instead
+475 | 
+476 | #if canImport(SwiftUI)
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/SharedBinding.swift:29:29: error: 'Bindable' is unavailable in macOS: Use @Bindable without the 'Perception.' prefix.
+27 |         #else
+28 |           func open(_ reference: some MutableReference<Value>) -> Binding<Value> {
+29 |             @PerceptionCore.Bindable var reference = reference
+   |                             `- error: 'Bindable' is unavailable in macOS: Use @Bindable without the 'Perception.' prefix.
+30 |             return $reference._wrappedValue
+31 |           }
+
+PerceptionCore.Bindable:6:64: note: 'Bindable' was obsoleted in macOS 14
+ 4 | @available(watchOS, introduced: 6, obsoleted: 10, message: "Use @Bindable without the 'Perception.' prefix.")
+ 5 | @available(visionOS, unavailable)
+ 6 | @MainActor @dynamicMemberLookup @propertyWrapper public struct Bindable<Value> {
+   |                                                                `- note: 'Bindable' was obsoleted in macOS 14
+ 7 |     @MainActor public var wrappedValue: Value { get set }
+ 8 |     @MainActor public var projectedValue: PerceptionCore.Bindable<Value> { get }
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+Failed frontend command:
+/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -c /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/.build/out/Intermediates.noindex/swift-sharing.build/Debug/Sharing-t.build/DerivedSources/resource_bundle_accessor.swift /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Internal/Deprecations.swift /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Internal/KeyPath+Sendable.swift /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Internal/Mutex.swift /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Internal/PassthroughRelay.swift /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Internal/PersistentReferences.swift /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Internal/Reference.swift /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Internal/SharedChangeTracker.swift -primary-file /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Internal/TypeName.swift -primary-file /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Shared.swift -primary-file /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/SharedBinding.swift -primary-file /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/SharedContinuations.swift -primary-file /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/SharedKey.swift -primary-file /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/SharedKeys/AppStorageKey.swift -primary-file /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/SharedKeys/DefaultKey.swift -primary-file /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/SharedKeys/FileStorageKey.swift /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/SharedKeys/InMemoryKey.swift /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/SharedPublisher.swift /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/SharedReader.swift /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/SharedReaderKey.swift /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/SwiftUIStateSharing.swift /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Traits/CasePaths.swift /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Traits/CustomDump.swift /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Traits/IdentifiedCollections.swift -supplementary-output-file-map /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/.build/out/Intermediates.noindex/swift-sharing.build/Debug/Sharing-t.build/Objects-normal/arm64/supplementaryOutputs-64 -target arm64-apple-macos27.0 -module-can-import-version AppKit 2775.30.113 2775.30.113 -module-can-import-version Combine 3023 0 -module-can-import-version Foundation 5027.2.9 5027.2.9 -module-can-import-version SwiftUI 8.2.11.1 8.2.11 -disable-cross-import-overlay-search -load-resolved-plugin \#/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/.build/out/Products/Debug/CasePathsMacros\#CasePathsMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libFoundationMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#FoundationMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libObservationMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#ObservationMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libPreviewsMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#PreviewsMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libSwiftMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#SwiftMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libSwiftUIMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#SwiftUIMacros -disable-implicit-swift-modules -Xcc -fno-implicit-modules -Xcc -fno-implicit-module-maps -explicit-swift-module-map-file /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/.build/out/Intermediates.noindex/swift-sharing.build/Debug/Sharing-t.build/Objects-normal/arm64/Sharing-dependencies-1.json -Xllvm -aarch64-use-tbi -enable-objc-interop -stack-check -sdk /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -I /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/.build/out/Products/Debug -Isystem /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/.build/out/Products/Debug/PackageFrameworks -F /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/.build/out/Products/Debug -F /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -module-cache-path /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -color-diagnostics -Xcc -fcolor-diagnostics -enable-testing -g -debug-info-format\=dwarf -dwarf-version\=5 -swift-version 6 -Onone -D SWIFT_PACKAGE -D DEBUG -D SWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE -D CasePaths -D CustomDump -D IdentifiedCollections -D Xcode -serialize-debugging-options -load-plugin-executable /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/.build/out/Products/Debug/CasePathsMacros\#CasePathsMacros -enable-upcoming-feature ExistentialAny -enable-upcoming-feature ImmutableWeakCaptures -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature InternalImportsByDefault -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -empty-abi-descriptor -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -working-directory -Xcc /Users/runner/work/_temp/w/src -enable-anonymous-context-mangled-names -file-compilation-dir /Users/runner/work/_temp/w/src -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/.build/out/SDKStatCaches.noindex/macosx27.3-26C57-a0facfad118c1a7a18f0aad9463f6549008fdbce4333eae4a4cf0161b16a1204.sdkstatcache -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -Xcc -I/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/.build/out/Products/Debug/include -Xcc -I/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/.build/out/Intermediates.noindex/swift-sharing.build/Debug/Sharing-t.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/.build/out/Intermediates.noindex/swift-sharing.build/Debug/Sharing-t.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/.build/out/Intermediates.noindex/swift-sharing.build/Debug/Sharing-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -no-auto-bridging-header-chaining -module-name Sharing -package-name pointfreeco_swift_sharing -const-gather-protocols-file /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/.build/out/Intermediates.noindex/swift-sharing.build/Debug/Sharing-t.build/Objects-normal/arm64/Sharing_const_extract_protocols.json -disable-clang-spi -clang-target arm64-apple-macos27.3 -target-sdk-version 27.3 -target-sdk-name macosx27.3 -in-process-plugin-server-path /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -parse-as-library -o /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/.build/out/Intermediates.noindex/swift-sharing.build/Debug/Sharing-t.build/Objects-normal/arm64/TypeName.o -o /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/.build/out/Intermediates.noindex/swift-sharing.build/Debug/Sharing-t.build/Objects-normal/arm64/Shared.o -o /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/.build/out/Intermediates.noindex/swift-sharing.build/Debug/Sharing-t.build/Objects-normal/arm64/SharedBinding.o -o /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/.build/out/Intermediates.noindex/swift-sharing.build/Debug/Sharing-t.build/Objects-normal/arm64/SharedContinuations.o -o /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/.build/out/Intermediates.noindex/swift-sharing.build/Debug/Sharing-t.build/Objects-normal/arm64/SharedKey.o -o /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/.build/out/Intermediates.noindex/swift-sharing.build/Debug/Sharing-t.build/Objects-normal/arm64/AppStorageKey.o -o /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/.build/out/Intermediates.noindex/swift-sharing.build/Debug/Sharing-t.build/Objects-normal/arm64/DefaultKey.o -o /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/.build/out/Intermediates.noindex/swift-sharing.build/Debug/Sharing-t.build/Objects-normal/arm64/FileStorageKey.o -debug-module-path /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/.build/out/Intermediates.noindex/swift-sharing.build/Debug/Sharing-t.build/Objects-normal/arm64/Sharing.swiftmodule -index-unit-output-path /swift-sharing.build/Debug/Sharing-t.build/Objects-normal/arm64/TypeName.o -index-unit-output-path /swift-sharing.build/Debug/Sharing-t.build/Objects-normal/arm64/Shared.o -index-unit-output-path /swift-sharing.build/Debug/Sharing-t.build/Objects-normal/arm64/SharedBinding.o -index-unit-output-path /swift-sharing.build/Debug/Sharing-t.build/Objects-normal/arm64/SharedContinuations.o -index-unit-output-path /swift-sharing.build/Debug/Sharing-t.build/Objects-normal/arm64/SharedKey.o -index-unit-output-path /swift-sharing.build/Debug/Sharing-t.build/Objects-normal/arm64/AppStorageKey.o -index-unit-output-path /swift-sharing.build/Debug/Sharing-t.build/Objects-normal/arm64/DefaultKey.o -index-unit-output-path /swift-sharing.build/Debug/Sharing-t.build/Objects-normal/arm64/FileStorageKey.o -index-store-path /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/.build/out -index-system-modules
+[930 / 954] Sharing
+error: Build failed
+error: fatalError

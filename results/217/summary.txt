@@ -1,0 +1,9 @@
+===== SUMMARY (pkg rule-forks/pointfreeco-swift-sharing, exit 1) =====
+rule-forks/pointfreeco-swift-sharing d096356
+----- failed expectations -----
+----- error lines -----
+   |                             `- error: 'Bindable' is unavailable in macOS: Use @Bindable without the 'Perception.' prefix.
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/SharedBinding.swift:29:29: error: 'Bindable' is unavailable in macOS: Use @Bindable without the 'Perception.' prefix.
+error: Build failed
+error: SwiftCompile normal arm64 /Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/SharedBinding.swift failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+error: fatalError

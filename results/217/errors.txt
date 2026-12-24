@@ -1,0 +1,1 @@
+pointfreeco-swift-sharing/Sources/Sharing/SharedBinding.swift:29:29: error: 'Bindable' is unavailable in macOS: Use @Bindable without the 'Perception.' prefix.
