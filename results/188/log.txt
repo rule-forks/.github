@@ -1,0 +1,10 @@
+rule-forks/1024jp-GzipSwift 81a4253
+lint --fix on rule-forks/1024jp-GzipSwift@81a4253052cf7c2e80c7679ba00cdc2a60678aff: exit 0, 0 files changed
+rule codes fork surface: rule-forks/1024jp-GzipSwift@81a4253052cf against https://github.com/1024jp/GzipSwift 7.0.0: 26 upstream symbols, 0 missing, 0 different, 0 relationships missing, 0 added, 0 SPI
+README line 55: not checked: - behaviour `Data.gzipped(level:wBits:)`: the compressed bytes are not zlib's, and the ten levels give four results. RFC 1951 leaves the choice of bytes to the compressor, and zlib reads them all.
+README line 56: not checked: - behaviour `GzipError.kind`: a stream that is damaged and cut short is `data` as soon as the bytes read prove the damage, where zlib can still answer `buffer`. More input could not repair it.
+README line 57: not checked: - behaviour `GzipError.message`: a damaged stream can get another of zlib's messages than zlib gives it.
+README line 58: not checked: - behaviour `Data.gunzipped(wBits:)`: a raw or gzip stream that reaches back further than the window in `wBits` is read, since neither format states a window. A block that states 31 or 32 distance codes is read too, since RFC 1951, 3.2.7 allows 1 to 32. zlib refuses the second always, and the first for some streams.
+rule codes fork surface: rule-forks/1024jp-GzipSwift: 0 gaps not listed in the README, 0 listed without a gap, 4 README differences not checked
+rule codes fork surface: the gaps are in /Users/runner/work/_temp/w/out/surface.jsonl
+rule codes fork surface exit 0
