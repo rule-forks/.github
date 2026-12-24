@@ -1,0 +1,19 @@
+===== SUMMARY (pkg rule-forks/apple-swift-system, exit 0) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.018 (0.020) seconds
+	 Executed 14 tests, with 0 failures (0 unexpected) in 0.002 (0.004) seconds
+	 Executed 18 tests, with 0 failures (0 unexpected) in 0.011 (0.012) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.004 (0.004) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 1.081 (1.082) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.005 (0.006) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.007 (0.008) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 1.272 (1.273) seconds
+	 Executed 73 tests, with 0 failures (0 unexpected) in 2.405 (2.414) seconds
+	 Executed 73 tests, with 0 failures (0 unexpected) in 2.405 (2.415) seconds
+rule-forks/apple-swift-system 2c0c1cc
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+✔ Test run with 24 tests in 3 suites passed after 0.301 seconds.
+----- failed expectations -----
+----- error lines -----

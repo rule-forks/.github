@@ -1,0 +1,316 @@
+rule-forks/apple-swift-system 2c0c1cc
+$ swift package update
+Everything is already up-to-date
+$ env -u MACOS_READ_RULE_CODES -u MACOS_READ_RULE_WORKS swift test --enable-all-traits
+Building for debugging...
+[Provisioning 2 / 6]
+[Planning deferred tasks]
+[39 / 80]
+[41 / 81] CSystem
+[42 / 81] SystemPackage
+[46 / 102]
+[50 / 102]
+[52 / 102]
+[54 / 102]
+[57 / 102]
+[59 / 102]
+[63 / 102] SystemPackage
+[64 / 102] SystemPackage
+[73 / 102] SystemPackage
+[81 / 104] SystemPackage-product
+[82 / 104] MemberImportVisibility-product
+[83 / 110]
+[84 / 110]
+[85 / 110]
+[88 / 110] MemberImportVisibility-product
+[89 / 110] MemberImportVisibility-product
+[93 / 110] MemberImportVisibility-product
+[95 / 110] SystemTests-product
+[97 / 163]
+[99 / 163]
+[102 / 163]
+[106 / 163]
+[108 / 163]
+[109 / 163]
+[113 / 163]
+[115 / 163]
+[117 / 163]
+[119 / 163]
+[122 / 163]
+[123 / 163]
+[127 / 163]
+[130 / 163]
+[135 / 163]
+[136 / 163]
+[140 / 163]
+[142 / 163]
+[144 / 163]
+[147 / 163]
+[148 / 163]
+[152 / 163] SystemTests-product
+[153 / 163] SystemTests-product
+[157 / 163] SystemTests-product
+[159 / 163] SystemTests-product
+Build complete! (33.24 sec)
+Test Suite 'All tests' started at 2026-12-24 15:39:28.428.
+Test Suite 'SystemTests.xctest' started at 2026-12-24 15:39:28.429.
+Test Suite 'ErrnoTest' started at 2026-12-24 15:39:28.429.
+Test Case '-[SystemTests.ErrnoTest testConstants]' started.
+Test Case '-[SystemTests.ErrnoTest testConstants]' passed (0.001 seconds).
+Test Case '-[SystemTests.ErrnoTest testDescription]' started.
+Test Case '-[SystemTests.ErrnoTest testDescription]' passed (0.000 seconds).
+Test Case '-[SystemTests.ErrnoTest testDescriptionIsThreadSafe]' started.
+Test Case '-[SystemTests.ErrnoTest testDescriptionIsThreadSafe]' passed (0.004 seconds).
+Test Case '-[SystemTests.ErrnoTest testPatternMatching]' started.
+Test Case '-[SystemTests.ErrnoTest testPatternMatching]' passed (0.000 seconds).
+Test Case '-[SystemTests.ErrnoTest testStrerrorShim]' started.
+Test Case '-[SystemTests.ErrnoTest testStrerrorShim]' passed (0.000 seconds).
+Test Suite 'ErrnoTest' passed at 2026-12-24 15:39:28.437.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.007 (0.008) seconds
+Test Suite 'FileDescriptorTest' started at 2026-12-24 15:39:28.437.
+Test Case '-[SystemTests.FileDescriptorTest testConstants]' started.
+Test Case '-[SystemTests.FileDescriptorTest testConstants]' passed (0.000 seconds).
+Test Case '-[SystemTests.FileDescriptorTest testStandardDescriptors]' started.
+Test Case '-[SystemTests.FileDescriptorTest testStandardDescriptors]' passed (0.000 seconds).
+Test Suite 'FileDescriptorTest' passed at 2026-12-24 15:39:28.438.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'FileOperationsTest' started at 2026-12-24 15:39:28.438.
+Test Case '-[SystemTests.FileOperationsTest testAdHocDuplicate2]' started.
+Test Case '-[SystemTests.FileOperationsTest testAdHocDuplicate2]' passed (0.005 seconds).
+Test Case '-[SystemTests.FileOperationsTest testAdHocDuplicate3]' started.
+Test Case '-[SystemTests.FileOperationsTest testAdHocDuplicate3]' passed (0.002 seconds).
+Test Case '-[SystemTests.FileOperationsTest testAdHocOpen]' started.
+Test Case '-[SystemTests.FileOperationsTest testAdHocOpen]' passed (0.002 seconds).
+Test Case '-[SystemTests.FileOperationsTest testAdHocPipe]' started.
+Test Case '-[SystemTests.FileOperationsTest testAdHocPipe]' passed (0.000 seconds).
+Test Case '-[SystemTests.FileOperationsTest testAdHocPipeCloseOnFork]' started.
+Test Case '-[SystemTests.FileOperationsTest testAdHocPipeCloseOnFork]' passed (0.000 seconds).
+Test Case '-[SystemTests.FileOperationsTest testAdHocPipeWithOptions]' started.
+Test Case '-[SystemTests.FileOperationsTest testAdHocPipeWithOptions]' passed (0.000 seconds).
+Test Case '-[SystemTests.FileOperationsTest testGithubIssues]' started.
+Test Case '-[SystemTests.FileOperationsTest testGithubIssues]' passed (0.001 seconds).
+Test Case '-[SystemTests.FileOperationsTest testHelpers]' started.
+Test Case '-[SystemTests.FileOperationsTest testHelpers]' passed (0.000 seconds).
+Test Case '-[SystemTests.FileOperationsTest testReadToEmptyBuffer]' started.
+Test Case '-[SystemTests.FileOperationsTest testReadToEmptyBuffer]' passed (0.003 seconds).
+Test Case '-[SystemTests.FileOperationsTest testResizeFile]' started.
+Test Case '-[SystemTests.FileOperationsTest testResizeFile]' passed (0.003 seconds).
+Test Case '-[SystemTests.FileOperationsTest testSyscalls]' started.
+Test Case '-[SystemTests.FileOperationsTest testSyscalls]' passed (0.001 seconds).
+Test Case '-[SystemTests.FileOperationsTest testWriteFromEmptyBuffer]' started.
+Test Case '-[SystemTests.FileOperationsTest testWriteFromEmptyBuffer]' passed (0.000 seconds).
+Test Suite 'FileOperationsTest' passed at 2026-12-24 15:39:28.457.
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.018 (0.020) seconds
+Test Suite 'FilePathComponentsTest' started at 2026-12-24 15:39:28.457.
+Test Case '-[SystemTests.FilePathComponentsTest testAdHocRRC]' started.
+Test Case '-[SystemTests.FilePathComponentsTest testAdHocRRC]' passed (0.025 seconds).
+Test Case '-[SystemTests.FilePathComponentsTest testCases]' started.
+Test Case '-[SystemTests.FilePathComponentsTest testCases]' passed (1.055 seconds).
+Test Case '-[SystemTests.FilePathComponentsTest testSeparatorNormalization]' started.
+Test Case '-[SystemTests.FilePathComponentsTest testSeparatorNormalization]' passed (0.001 seconds).
+Test Suite 'FilePathComponentsTest' passed at 2026-12-24 15:39:29.539.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 1.081 (1.082) seconds
+Test Suite 'FilePathDecodableTest' started at 2026-12-24 15:39:29.539.
+Test Case '-[SystemTests.FilePathDecodableTest testEmptyString]' started.
+Test Case '-[SystemTests.FilePathDecodableTest testEmptyString]' passed (0.000 seconds).
+Test Case '-[SystemTests.FilePathDecodableTest testInvalidExample]' started.
+Test Case '-[SystemTests.FilePathDecodableTest testInvalidExample]' passed (0.000 seconds).
+Test Case '-[SystemTests.FilePathDecodableTest testInvalidFilePath]' started.
+Test Case '-[SystemTests.FilePathDecodableTest testInvalidFilePath]' passed (0.005 seconds).
+Test Case '-[SystemTests.FilePathDecodableTest testInvalidSystemString]' started.
+Test Case '-[SystemTests.FilePathDecodableTest testInvalidSystemString]' passed (0.000 seconds).
+Test Suite 'FilePathDecodableTest' passed at 2026-12-24 15:39:29.545.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.005 (0.006) seconds
+Test Suite 'FilePathParsingTest' started at 2026-12-24 15:39:29.545.
+Test Case '-[SystemTests.FilePathParsingTest testNormalization]' started.
+Test Case '-[SystemTests.FilePathParsingTest testNormalization]' passed (0.001 seconds).
+Test Suite 'FilePathParsingTest' passed at 2026-12-24 15:39:29.547.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+Test Suite 'FilePathSyntaxTest' started at 2026-12-24 15:39:29.547.
+Test Case '-[SystemTests.FilePathSyntaxTest testAdHocMutations]' started.
+Test Case '-[SystemTests.FilePathSyntaxTest testAdHocMutations]' passed (0.028 seconds).
+Test Case '-[SystemTests.FilePathSyntaxTest testFailableStringInitializers]' started.
+Test Case '-[SystemTests.FilePathSyntaxTest testFailableStringInitializers]' passed (0.000 seconds).
+Test Case '-[SystemTests.FilePathSyntaxTest testLexicallyRelative]' started.
+Test Case '-[SystemTests.FilePathSyntaxTest testLexicallyRelative]' passed (0.004 seconds).
+Test Case '-[SystemTests.FilePathSyntaxTest testPartialWindowsRoots]' started.
+Test Case '-[SystemTests.FilePathSyntaxTest testPartialWindowsRoots]' passed (0.016 seconds).
+Test Case '-[SystemTests.FilePathSyntaxTest testPathSyntax]' started.
+Test Case '-[SystemTests.FilePathSyntaxTest testPathSyntax]' passed (1.221 seconds).
+Test Case '-[SystemTests.FilePathSyntaxTest testPrefixSuffix]' started.
+Test Case '-[SystemTests.FilePathSyntaxTest testPrefixSuffix]' passed (0.004 seconds).
+Test Suite 'FilePathSyntaxTest' passed at 2026-12-24 15:39:30.820.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 1.272 (1.273) seconds
+Test Suite 'FilePathTest' started at 2026-12-24 15:39:30.820.
+Test Case '-[SystemTests.FilePathTest testFilePath]' started.
+Test Case '-[SystemTests.FilePathTest testFilePath]' passed (0.000 seconds).
+Test Suite 'FilePathTest' passed at 2026-12-24 15:39:30.821.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'FilePermissionsTest' started at 2026-12-24 15:39:30.821.
+Test Case '-[SystemTests.FilePermissionsTest testPermissions]' started.
+Test Case '-[SystemTests.FilePermissionsTest testPermissions]' passed (0.000 seconds).
+Test Suite 'FilePermissionsTest' passed at 2026-12-24 15:39:30.821.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'MachPortTests' started at 2026-12-24 15:39:30.821.
+Test Case '-[SystemTests.MachPortTests testCopyDeadName2]' started.
+Test Case '-[SystemTests.MachPortTests testCopyDeadName2]' passed (0.000 seconds).
+Test Case '-[SystemTests.MachPortTests testCopyDeadName]' started.
+Test Case '-[SystemTests.MachPortTests testCopyDeadName]' passed (0.000 seconds).
+Test Case '-[SystemTests.MachPortTests testCopySend]' started.
+Test Case '-[SystemTests.MachPortTests testCopySend]' passed (0.000 seconds).
+Test Case '-[SystemTests.MachPortTests testDeinitDeadSendRights]' started.
+Test Case '-[SystemTests.MachPortTests testDeinitDeadSendRights]' passed (0.000 seconds).
+Test Case '-[SystemTests.MachPortTests testMakeReceiveRightFromExistingName]' started.
+Test Case '-[SystemTests.MachPortTests testMakeReceiveRightFromExistingName]' passed (0.000 seconds).
+Test Case '-[SystemTests.MachPortTests testMakeSendCountIncrement]' started.
+Test Case '-[SystemTests.MachPortTests testMakeSendCountIncrement]' passed (0.000 seconds).
+Test Case '-[SystemTests.MachPortTests testMakeSendCountSettable]' started.
+Test Case '-[SystemTests.MachPortTests testMakeSendCountSettable]' passed (0.000 seconds).
+Test Case '-[SystemTests.MachPortTests testMakeSendOnceDoesntIncrementMakeSendCount]' started.
+Test Case '-[SystemTests.MachPortTests testMakeSendOnceDoesntIncrementMakeSendCount]' passed (0.000 seconds).
+Test Case '-[SystemTests.MachPortTests testMakeSendOnceIsUnique]' started.
+Test Case '-[SystemTests.MachPortTests testMakeSendOnceIsUnique]' passed (0.000 seconds).
+Test Case '-[SystemTests.MachPortTests testReceiveRightDeallocation]' started.
+Test Case '-[SystemTests.MachPortTests testReceiveRightDeallocation]' passed (0.000 seconds).
+Test Case '-[SystemTests.MachPortTests testReceiveRightRelinquishment]' started.
+Test Case '-[SystemTests.MachPortTests testReceiveRightRelinquishment]' passed (0.000 seconds).
+Test Case '-[SystemTests.MachPortTests testSendOnceRightRelinquishment]' started.
+Test Case '-[SystemTests.MachPortTests testSendOnceRightRelinquishment]' passed (0.000 seconds).
+Test Case '-[SystemTests.MachPortTests testSendRightDeallocation]' started.
+Test Case '-[SystemTests.MachPortTests testSendRightDeallocation]' passed (0.000 seconds).
+Test Case '-[SystemTests.MachPortTests testSendRightRelinquishment]' started.
+Test Case '-[SystemTests.MachPortTests testSendRightRelinquishment]' passed (0.000 seconds).
+Test Suite 'MachPortTests' passed at 2026-12-24 15:39:30.825.
+	 Executed 14 tests, with 0 failures (0 unexpected) in 0.002 (0.004) seconds
+Test Suite 'MockingTest' started at 2026-12-24 15:39:30.825.
+Test Case '-[SystemTests.MockingTest testMocking]' started.
+Test Case '-[SystemTests.MockingTest testMocking]' passed (0.000 seconds).
+Test Suite 'MockingTest' passed at 2026-12-24 15:39:30.825.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'SystemCharTest' started at 2026-12-24 15:39:30.825.
+Test Case '-[SystemTests.SystemCharTest testIsLetter]' started.
+Test Case '-[SystemTests.SystemCharTest testIsLetter]' passed (0.000 seconds).
+Test Suite 'SystemCharTest' passed at 2026-12-24 15:39:30.826.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'SystemStringTest' started at 2026-12-24 15:39:30.826.
+Test Case '-[SystemTests.SystemStringTest test_FilePath_initWithArrayConversion]' started.
+Test Case '-[SystemTests.SystemStringTest test_FilePath_initWithArrayConversion]' passed (0.000 seconds).
+Test Case '-[SystemTests.SystemStringTest test_FilePath_initWithInoutConversion]' started.
+Test Case '-[SystemTests.SystemStringTest test_FilePath_initWithInoutConversion]' passed (0.000 seconds).
+Test Case '-[SystemTests.SystemStringTest test_FilePath_initWithStringConversion]' started.
+Test Case '-[SystemTests.SystemStringTest test_FilePath_initWithStringConversion]' passed (0.000 seconds).
+Test Case '-[SystemTests.SystemStringTest test_FilePathComponent_initWithArrayConversion]' started.
+Test Case '-[SystemTests.SystemStringTest test_FilePathComponent_initWithArrayConversion]' passed (0.001 seconds).
+Test Case '-[SystemTests.SystemStringTest test_FilePathComponent_initWithInoutConversion]' started.
+Test Case '-[SystemTests.SystemStringTest test_FilePathComponent_initWithInoutConversion]' passed (0.000 seconds).
+Test Case '-[SystemTests.SystemStringTest test_FilePathComponent_initWithStringConversion]' started.
+Test Case '-[SystemTests.SystemStringTest test_FilePathComponent_initWithStringConversion]' passed (0.000 seconds).
+Test Case '-[SystemTests.SystemStringTest test_FilePathRoot_initWithArrayConversion]' started.
+Test Case '-[SystemTests.SystemStringTest test_FilePathRoot_initWithArrayConversion]' passed (0.000 seconds).
+Test Case '-[SystemTests.SystemStringTest test_FilePathRoot_initWithInoutConversion]' started.
+Test Case '-[SystemTests.SystemStringTest test_FilePathRoot_initWithInoutConversion]' passed (0.000 seconds).
+Test Case '-[SystemTests.SystemStringTest test_FilePathRoot_initWithStringConversion]' started.
+Test Case '-[SystemTests.SystemStringTest test_FilePathRoot_initWithStringConversion]' passed (0.000 seconds).
+Test Case '-[SystemTests.SystemStringTest test_String_initWithArrayConversion]' started.
+Test Case '-[SystemTests.SystemStringTest test_String_initWithArrayConversion]' passed (0.000 seconds).
+Test Case '-[SystemTests.SystemStringTest test_String_initWithInoutConversion]' started.
+Test Case '-[SystemTests.SystemStringTest test_String_initWithInoutConversion]' passed (0.000 seconds).
+Test Case '-[SystemTests.SystemStringTest test_String_initWithStringConversion]' started.
+Test Case '-[SystemTests.SystemStringTest test_String_initWithStringConversion]' passed (0.000 seconds).
+Test Case '-[SystemTests.SystemStringTest test_String_validatingPlatformStringWithArrayConversion]' started.
+Test Case '-[SystemTests.SystemStringTest test_String_validatingPlatformStringWithArrayConversion]' passed (0.000 seconds).
+Test Case '-[SystemTests.SystemStringTest test_String_validatingPlatformStringWithInoutConversion]' started.
+Test Case '-[SystemTests.SystemStringTest test_String_validatingPlatformStringWithInoutConversion]' passed (0.000 seconds).
+Test Case '-[SystemTests.SystemStringTest test_String_validatingPlatformStringWithStringConversion]' started.
+Test Case '-[SystemTests.SystemStringTest test_String_validatingPlatformStringWithStringConversion]' passed (0.000 seconds).
+Test Case '-[SystemTests.SystemStringTest testAdHoc]' started.
+Test Case '-[SystemTests.SystemStringTest testAdHoc]' passed (0.000 seconds).
+Test Case '-[SystemTests.SystemStringTest testPlatformString]' started.
+Test Case '-[SystemTests.SystemStringTest testPlatformString]' passed (0.007 seconds).
+Test Case '-[SystemTests.SystemStringTest testStringProperty]' started.
+Test Case '-[SystemTests.SystemStringTest testStringProperty]' passed (0.000 seconds).
+Test Suite 'SystemStringTest' passed at 2026-12-24 15:39:30.838.
+	 Executed 18 tests, with 0 failures (0 unexpected) in 0.011 (0.012) seconds
+Test Suite 'TemporaryPathTest' started at 2026-12-24 15:39:30.838.
+Test Case '-[SystemTests.TemporaryPathTest testCleanup]' started.
+Test Case '-[SystemTests.TemporaryPathTest testCleanup]' passed (0.002 seconds).
+Test Case '-[SystemTests.TemporaryPathTest testUnique]' started.
+Test Case '-[SystemTests.TemporaryPathTest testUnique]' passed (0.002 seconds).
+Test Suite 'TemporaryPathTest' passed at 2026-12-24 15:39:30.842.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.004 (0.004) seconds
+Test Suite 'UtilTests' started at 2026-12-24 15:39:30.842.
+Test Case '-[SystemTests.UtilTests testCStringArray]' started.
+Test Case '-[SystemTests.UtilTests testCStringArray]' passed (0.001 seconds).
+Test Case '-[SystemTests.UtilTests testStackBuffer]' started.
+Test Case '-[SystemTests.UtilTests testStackBuffer]' passed (0.000 seconds).
+Test Suite 'UtilTests' passed at 2026-12-24 15:39:30.843.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'SystemTests.xctest' passed at 2026-12-24 15:39:30.843.
+	 Executed 73 tests, with 0 failures (0 unexpected) in 2.405 (2.414) seconds
+Test Suite 'All tests' passed at 2026-12-24 15:39:30.843.
+	 Executed 73 tests, with 0 failures (0 unexpected) in 2.405 (2.415) seconds
+Test Suite 'All tests' started at 2026-12-24 15:39:30.952.
+Test Suite 'All tests' passed at 2026-12-24 15:39:30.953.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "FileMode" started.
+◇ Suite "Stat" started.
+◇ Suite "StatFS" started.
+◇ Test times() started.
+◇ Test basics() started.
+◇ Test followSymlinkInits() started.
+◇ Test flags() started.
+◇ Test equalityAndHashing() started.
+◇ Test permissions() started.
+◇ Test spaceSaturatesOnOverflow() started.
+◇ Test settersWriteRawFields() started.
+◇ Test fileSystemTypeNameConformances() started.
+◇ Test fileSystemTypeNameConstants() started.
+◇ Test craftedStructComputesSpace() started.
+◇ Test readOnlyFlagReflectsWritableFileSystem() started.
+◇ Test equalityAndHashing() started.
+◇ Test descriptions() started.
+◇ Test propertiesMatchRawFields() started.
+◇ Test initializersAgree() started.
+◇ Test fileSystemIDConformances() started.
+◇ Test nonexistentPathThrows() started.
+◇ Test spaceAndBlocks() started.
+◇ Test darwinAndBSDFields() started.
+◇ Test basics() started.
+◇ Test unterminatedNameBuffers() started.
+◇ Test invalidInput() started.
+◇ Test badFileDescriptorThrows() started.
+✔ Test basics() passed after 0.006 seconds.
+✔ Test followSymlinkInits() passed after 0.008 seconds.
+✔ Test flags() passed after 0.011 seconds.
+✔ Test equalityAndHashing() passed after 0.016 seconds.
+✔ Test spaceSaturatesOnOverflow() passed after 0.016 seconds.
+✔ Test settersWriteRawFields() passed after 0.016 seconds.
+✔ Test fileSystemTypeNameConformances() passed after 0.012 seconds.
+✔ Test fileSystemTypeNameConstants() passed after 0.012 seconds.
+✔ Test craftedStructComputesSpace() passed after 0.012 seconds.
+✔ Test permissions() passed after 0.016 seconds.
+✔ Test readOnlyFlagReflectsWritableFileSystem() passed after 0.012 seconds.
+✔ Test descriptions() passed after 0.012 seconds.
+✔ Test propertiesMatchRawFields() passed after 0.012 seconds.
+✔ Test equalityAndHashing() passed after 0.012 seconds.
+✔ Test fileSystemIDConformances() passed after 0.012 seconds.
+✔ Test nonexistentPathThrows() passed after 0.010 seconds.
+✔ Test initializersAgree() passed after 0.012 seconds.
+✔ Test spaceAndBlocks() passed after 0.010 seconds.
+✔ Test basics() passed after 0.010 seconds.
+✔ Test unterminatedNameBuffers() passed after 0.010 seconds.
+✔ Test darwinAndBSDFields() passed after 0.010 seconds.
+✔ Test invalidInput() passed after 0.010 seconds.
+✔ Test badFileDescriptorThrows() passed after 0.010 seconds.
+✔ Suite "FileMode" passed after 0.016 seconds.
+✔ Suite "StatFS" passed after 0.016 seconds.
+✔ Test times() passed after 0.300 seconds.
+✔ Suite "Stat" passed after 0.301 seconds.
+✔ Test run with 24 tests in 3 suites passed after 0.301 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
