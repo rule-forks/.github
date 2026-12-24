@@ -1,0 +1,399 @@
+◇ Test requestURLAuthorityParsing() started.
+◇ Test nilRequestURL() started.
+◇ Test requestURLParsing() started.
+◇ Test responseCoding() started.
+◇ Test contains() started.
+◇ Test comparison() started.
+◇ Test hashMatchesEqualityForDifferentOrder() started.
+◇ Test typeLayoutSize() started.
+◇ Test errorCodes() started.
+◇ Test requestParsing() started.
+◇ Test request() started.
+◇ Test equalityWhenSameNamedFieldsAreDisplaced() started.
+◇ Test equalityWhenOneSideBrieflyHoldsMoreSetAsideFields() started.
+◇ Test hashMatchesEqualityForSameOrder() started.
+◇ Test requestCoding() started.
+◇ Test equalByNameIndexAgreesWithEquality() started.
+◇ Test fieldValue() started.
+◇ Test trailerFieldsParsing() started.
+◇ Test equalityOfLongHeavilyReorderedLists() started.
+◇ Test httpVersions() started.
+◇ Test responseParsing() started.
+◇ Test sendable() started.
+◇ Test fields() started.
+◇ Test response() started.
+◇ Test pureAsciiAsBytes() started.
+◇ Test nonUTF8WithControlBytesLegalized() started.
+◇ Test empty() started.
+◇ Test inequalityOfBytes() started.
+◇ Test pureAscii() started.
+◇ Test inequalityOfStringAndBytes() started.
+◇ Test asciiWithControlBytesLenient() started.
+◇ Test nonUTF8WithControlBytesLenient() started.
+◇ Test asciiWithControlBytesLegalized() started.
+◇ Test equalityOfBytes() started.
+◇ Test inequalityOfStrings() started.
+◇ Test emoji() started.
+◇ Test pureAsciiWithLeadingAndTrailingSpacesAndTabs() started.
+◇ Test zeroWidthJoiner() started.
+◇ Test equalityOfString() started.
+◇ Test pureAsciiLenient() started.
+✔ Test parsedRejectsInvalidCharacters() passed after 0.002 seconds.
+✔ Test parsedRejectsUppercasedNames() passed after 0.002 seconds.
+✔ Test initCanonicalisesMixedCase() passed after 0.003 seconds.
+✔ Test parsedAcceptsPseudoHeaderFields() passed after 0.003 seconds.
+✔ Test parsedAcceptsLowercasedNames() passed after 0.003 seconds.
+✔ Test initRejectsInvalidCharacters() passed after 0.003 seconds.
+✔ Test requestURLParsing() passed after 0.004 seconds.
+✔ Test nilRequestURL() passed after 0.005 seconds.
+✔ Test requestURLAuthorityParsing() passed after 0.005 seconds.
+✔ Test comparison() passed after 0.004 seconds.
+✔ Test hashMatchesEqualityForDifferentOrder() passed after 0.004 seconds.
+✔ Test typeLayoutSize() passed after 0.004 seconds.
+✔ Test errorCodes() passed after 0.004 seconds.
+✔ Test contains() passed after 0.005 seconds.
+✔ Test request() passed after 0.004 seconds.
+✔ Test requestParsing() passed after 0.004 seconds.
+✔ Test hashMatchesEqualityForSameOrder() passed after 0.004 seconds.
+✔ Test equalityWhenSameNamedFieldsAreDisplaced() passed after 0.004 seconds.
+✔ Test equalityWhenOneSideBrieflyHoldsMoreSetAsideFields() passed after 0.004 seconds.
+✔ Test requestCoding() passed after 0.004 seconds.
+✔ Test fieldValue() passed after 0.004 seconds.
+✔ Test equalByNameIndexAgreesWithEquality() passed after 0.004 seconds.
+✔ Test trailerFieldsParsing() passed after 0.004 seconds.
+✔ Test responseCoding() passed after 0.006 seconds.
+✔ Test httpVersions() passed after 0.004 seconds.
+✔ Test sendable() passed after 0.004 seconds.
+✔ Test responseParsing() passed after 0.004 seconds.
+✔ Test response() passed after 0.004 seconds.
+✔ Test pureAsciiAsBytes() passed after 0.004 seconds.
+✔ Test empty() passed after 0.004 seconds.
+✔ Test inequalityOfBytes() passed after 0.004 seconds.
+✔ Test nonUTF8WithControlBytesLegalized() passed after 0.004 seconds.
+✔ Test pureAscii() passed after 0.004 seconds.
+✔ Test inequalityOfStringAndBytes() passed after 0.004 seconds.
+✔ Test asciiWithControlBytesLenient() passed after 0.004 seconds.
+✔ Test nonUTF8WithControlBytesLenient() passed after 0.004 seconds.
+✔ Test asciiWithControlBytesLegalized() passed after 0.004 seconds.
+✔ Test emoji() passed after 0.004 seconds.
+✔ Test equalityOfBytes() passed after 0.004 seconds.
+✔ Test fields() passed after 0.004 seconds.
+✔ Test inequalityOfStrings() passed after 0.004 seconds.
+✔ Test zeroWidthJoiner() passed after 0.004 seconds.
+✔ Test equalityOfString() passed after 0.004 seconds.
+✔ Test pureAsciiWithLeadingAndTrailingSpacesAndTabs() passed after 0.004 seconds.
+✔ Suite HTTPFieldNameTests passed after 0.007 seconds.
+✔ Test pureAsciiLenient() passed after 0.004 seconds.
+✔ Suite HTTPTypesURLTests passed after 0.007 seconds.
+✔ Suite HTTPFieldValueTests passed after 0.007 seconds.
+✔ Test equalityOfLongHeavilyReorderedLists() passed after 0.009 seconds.
+✔ Suite HTTPTypesTests passed after 0.011 seconds.
+✔ Test run with 46 tests in 4 suites passed after 0.011 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite HTTPTypesFoundationTests started.
+◇ Test requestToFoundation() started.
+◇ Test webSocketRequest() started.
+◇ Test requestFromFoundation() started.
+◇ Test responseToFoundation() started.
+◇ Test responseFromFoundation() started.
+✔ Test webSocketRequest() passed after 0.006 seconds.
+✔ Test requestFromFoundation() passed after 0.006 seconds.
+✔ Test responseToFoundation() passed after 0.006 seconds.
+✔ Test responseFromFoundation() passed after 0.006 seconds.
+✔ Test requestToFoundation() passed after 0.007 seconds.
+✔ Suite HTTPTypesFoundationTests passed after 0.007 seconds.
+✔ Test run with 5 tests in 1 suite passed after 0.007 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "HTTPTypes Tests" started.
+◇ Test "error codes print as upstream prints them" started.
+◇ Test "names in coded form follow the rules of their kind" started.
+◇ Test "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test "a malformed request is refused" started.
+◇ Test "text values are equal as strings, other values by their octets" started.
+◇ Test "a value is coded as ISO Latin 1 text" started.
+◇ Test "a header value that is not UTF-8 crosses Foundation as ISO Latin 1" started.
+◇ Test "a malformed response or trailer section is refused" started.
+◇ Test "a request is read as leniently as upstream reads it" started.
+◇ Test "a status keeps its three digits, its kind and its phrase" started.
+◇ Test "setting values by name keeps places and removes what is left over" started.
+◇ Test case passing 1 argument pairs → [":method": "GET", ":method": "GET"] to "a malformed request is refused" started.
+◇ Test case passing 1 argument pairs → [":method": "G T"] to "a malformed request is refused" started.
+◇ Test case passing 1 argument octet → 0 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument pairs → [":path": "/"] to "a malformed request is refused" started.
+◇ Test case passing 1 argument octet → 1 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument pairs → [":method": "GET", ":status": "200"] to "a malformed request is refused" started.
+◇ Test case passing 1 argument pairs → [":other": "1", ":method": "GET"] to "a malformed request is refused" started.
+◇ Test case passing 1 argument octet → 2 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument pairs → ["accept": "a", ":method": "GET"] to "a malformed request is refused" started.
+◇ Test case passing 1 argument octet → 3 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument pairs → [":method": "GET", "content-length": "1", "content-length": "2"] to "a malformed request is refused" started.
+◇ Test case passing 1 argument octet → 4 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument pairs → [":method": "GET", "location": "1", "location": "2"] to "a malformed request is refused" started.
+◇ Test case passing 1 argument octet → 5 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 6 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 7 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 8 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 9 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 10 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 11 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 12 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 13 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 14 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 15 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 16 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 17 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 18 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 19 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 20 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 21 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 22 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 23 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 24 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 25 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 26 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 27 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 28 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 29 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 30 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 31 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 32 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 33 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+✔ Test "error codes print as upstream prints them" passed after 0.012 seconds.
+◇ Test case passing 1 argument octet → 34 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 35 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 36 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 37 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 38 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 39 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 40 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 41 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 42 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 43 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 44 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 45 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 46 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 47 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 48 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 49 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 50 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 51 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 52 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 53 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 54 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 55 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 56 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 57 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 58 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 59 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 60 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 61 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 62 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 63 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 64 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 66 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 67 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 68 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 65 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 69 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 70 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 71 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 72 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 73 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 74 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 75 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 76 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 77 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 78 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 80 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 79 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 81 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 82 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 83 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 84 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 85 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 86 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 87 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 88 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 89 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 90 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 91 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 92 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 93 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 94 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 95 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 96 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 97 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 98 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 99 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 100 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 101 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 102 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 103 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 104 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 105 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 106 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 107 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 108 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 109 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 110 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 111 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 112 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 113 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 114 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 115 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 116 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 117 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 118 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 119 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 120 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 121 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 122 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 123 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 124 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 125 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 126 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 127 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 128 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 129 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 130 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 131 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 132 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 133 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 134 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 135 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 136 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 137 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 138 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 139 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 140 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 141 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 142 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 143 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 144 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 145 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 146 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 148 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 149 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 150 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 151 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 152 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 153 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+✔ Test "a malformed request is refused" with 8 test cases passed after 0.017 seconds.
+◇ Test case passing 1 argument octet → 154 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 147 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 155 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 156 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 158 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 157 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 159 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 161 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 162 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 163 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 160 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 164 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 166 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 165 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 167 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 168 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 170 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 169 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 171 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 172 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+✔ Test "text values are equal as strings, other values by their octets" passed after 0.018 seconds.
+◇ Test case passing 1 argument octet → 173 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 174 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 175 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 176 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 177 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 178 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 179 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 180 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 181 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 182 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 183 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 184 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 185 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 186 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 187 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 188 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 190 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 189 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 191 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 193 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 194 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 196 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 195 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 192 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 197 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 198 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 199 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 200 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 201 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 204 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 202 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 205 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 206 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 207 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 203 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 209 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 210 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 211 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 212 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 213 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 214 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 215 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 216 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 217 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 218 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 219 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 220 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 221 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 222 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 223 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 224 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 225 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 226 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 227 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 228 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 229 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 208 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 230 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 231 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 232 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 233 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 234 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 235 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 236 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 237 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 238 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 239 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 240 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 241 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 242 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 243 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 244 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 245 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 246 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 247 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 248 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 249 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 250 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 251 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 252 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 253 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 254 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+◇ Test case passing 1 argument octet → 255 to "each octet alone, in the middle and at the ends is legalized as upstream does" started.
+✔ Test "a header value that is not UTF-8 crosses Foundation as ISO Latin 1" passed after 0.022 seconds.
+✔ Test "a malformed response or trailer section is refused" passed after 0.023 seconds.
+✔ Test "a request is read as leniently as upstream reads it" passed after 0.023 seconds.
+✔ Test "a status keeps its three digits, its kind and its phrase" passed after 0.023 seconds.
+✔ Test "setting values by name keeps places and removes what is left over" passed after 0.023 seconds.
+✔ Test "names in coded form follow the rules of their kind" passed after 0.023 seconds.
+✔ Test "a value is coded as ISO Latin 1 text" passed after 0.023 seconds.
+✔ Test "each octet alone, in the middle and at the ends is legalized as upstream does" with 256 test cases passed after 0.023 seconds.
+✔ Suite "HTTPTypes Tests" passed after 0.023 seconds.
+✔ Test run with 11 tests in 1 suite passed after 0.024 seconds.

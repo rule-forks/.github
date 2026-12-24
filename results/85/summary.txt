@@ -1,0 +1,8 @@
+===== SUMMARY (pkg rule-forks/apple-swift-http-types, exit 0) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+rule-forks/apple-swift-http-types 6233363
+✔ Test run with 11 tests in 1 suite passed after 0.024 seconds.
+✔ Test run with 46 tests in 4 suites passed after 0.011 seconds.
+✔ Test run with 5 tests in 1 suite passed after 0.007 seconds.
+----- failed expectations -----
+----- error lines -----
