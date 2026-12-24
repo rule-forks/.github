@@ -1,0 +1,1 @@
+coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/XMLStackParser.swift:177:9: error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]

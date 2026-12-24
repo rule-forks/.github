@@ -1,0 +1,9 @@
+===== SUMMARY (pkg rule-forks/coreoffice-xmlcoder@2945d1d131c7c7eea4dcd08d6d4c0e2337f8d380, exit 1) =====
+rule-forks/coreoffice-xmlcoder 2945d1d
+----- failed expectations -----
+----- error lines -----
+    |         `- error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+/Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/XMLStackParser.swift:177:9: error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+error: Build failed
+error: SwiftCompile normal arm64 /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/XMLStackParser.swift failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+error: fatalError

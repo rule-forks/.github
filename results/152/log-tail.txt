@@ -1,0 +1,399 @@
+Creating working copy for https://github.com/rule-codes/checkpoint
+Working copy of https://github.com/rule-codes/checkpoint resolved at main (e341806)
+Creating working copy for https://github.com/rule-codes/division
+Working copy of https://github.com/rule-codes/division resolved at main (43212d1)
+Creating working copy for https://github.com/rule-codes/ietf-rfc-3987
+Working copy of https://github.com/rule-codes/ietf-rfc-3987 resolved at main (3ec261e)
+Creating working copy for https://github.com/rule-codes/difference
+Working copy of https://github.com/rule-codes/difference resolved at main (f3936aa)
+Creating working copy for https://github.com/rule-codes/flatmap
+Working copy of https://github.com/rule-codes/flatmap resolved at main (360097d)
+Creating working copy for https://github.com/rule-codes/stack
+Working copy of https://github.com/rule-codes/stack resolved at main (4dd9c38)
+Creating working copy for https://github.com/rule-codes/memory
+Working copy of https://github.com/rule-codes/memory resolved at main (e18cd07)
+Creating working copy for https://github.com/rule-codes/ietf-rfc
+Working copy of https://github.com/rule-codes/ietf-rfc resolved at main (ae4ba74)
+Creating working copy for https://github.com/rule-codes/w3c-xml
+Working copy of https://github.com/rule-codes/w3c-xml resolved at main (c617401)
+Creating working copy for https://github.com/rule-codes/polarity
+Working copy of https://github.com/rule-codes/polarity resolved at main (b3c976c)
+Creating working copy for https://github.com/rule-codes/logic
+Working copy of https://github.com/rule-codes/logic resolved at main (192730c)
+Creating working copy for https://github.com/rule-codes/binary
+Working copy of https://github.com/rule-codes/binary resolved at main (31fa127)
+Creating working copy for https://github.com/rule-codes/append
+Working copy of https://github.com/rule-codes/append resolved at main (73c72b9)
+Creating working copy for https://github.com/rule-codes/scale
+Working copy of https://github.com/rule-codes/scale resolved at main (effe905)
+Creating working copy for https://github.com/rule-codes/tagged
+Working copy of https://github.com/rule-codes/tagged resolved at main (95e1cf6)
+Creating working copy for https://github.com/rule-codes/vector
+Working copy of https://github.com/rule-codes/vector resolved at main (400208d)
+Creating working copy for https://github.com/swiftlang/swift-syntax.git
+Working copy of https://github.com/swiftlang/swift-syntax.git resolved at 604.0.0
+Creating working copy for https://github.com/rule-codes/sequence
+Working copy of https://github.com/rule-codes/sequence resolved at main (7f92606)
+Creating working copy for https://github.com/rule-codes/lexer
+Working copy of https://github.com/rule-codes/lexer resolved at main (cf95e03)
+Creating working copy for https://github.com/rule-codes/property
+Working copy of https://github.com/rule-codes/property resolved at main (71581c3)
+Creating working copy for https://github.com/rule-codes/error
+Working copy of https://github.com/rule-codes/error resolved at main (637e3de)
+Creating working copy for https://github.com/rule-codes/cursor
+Working copy of https://github.com/rule-codes/cursor resolved at main (5ac0a72)
+Creating working copy for https://github.com/rule-codes/token
+Working copy of https://github.com/rule-codes/token resolved at main (f7c4e42)
+Creating working copy for https://github.com/rule-codes/subtraction
+Working copy of https://github.com/rule-codes/subtraction resolved at main (52e12ad)
+Creating working copy for https://github.com/rule-codes/ietf
+Working copy of https://github.com/rule-codes/ietf resolved at main (681ff52)
+Creating working copy for https://github.com/rule-codes/serializer
+Working copy of https://github.com/rule-codes/serializer resolved at main (3b6edaf)
+Creating working copy for https://github.com/rule-codes/magnitude
+Working copy of https://github.com/rule-codes/magnitude resolved at main (8b50419)
+Creating working copy for https://github.com/rule-codes/algebra
+Working copy of https://github.com/rule-codes/algebra resolved at main (f4a0aa5)
+Creating working copy for https://github.com/rule-codes/cardinal
+Working copy of https://github.com/rule-codes/cardinal resolved at main (b3ce48c)
+Creating working copy for https://github.com/rule-codes/contramap
+Working copy of https://github.com/rule-codes/contramap resolved at main (0296407)
+Creating working copy for https://github.com/rule-codes/ordinal
+Working copy of https://github.com/rule-codes/ordinal resolved at main (27b2d67)
+Creating working copy for https://github.com/rule-codes/parity
+Working copy of https://github.com/rule-codes/parity resolved at main (320471f)
+Creating working copy for https://github.com/rule-codes/graph
+Working copy of https://github.com/rule-codes/graph resolved at main (15c0862)
+Creating working copy for https://github.com/rule-codes/integer
+Working copy of https://github.com/rule-codes/integer resolved at main (e63afe9)
+Creating working copy for https://github.com/rule-codes/interval
+Working copy of https://github.com/rule-codes/interval resolved at main (3b7db4e)
+Creating working copy for https://github.com/rule-codes/fixed
+Working copy of https://github.com/rule-codes/fixed resolved at main (8a54c85)
+Creating working copy for https://github.com/rule-codes/hash
+Working copy of https://github.com/rule-codes/hash resolved at main (9413259)
+Creating working copy for https://github.com/rule-codes/heap
+Working copy of https://github.com/rule-codes/heap resolved at main (a1d9395)
+Creating working copy for https://github.com/rule-codes/set
+Working copy of https://github.com/rule-codes/set resolved at main (38f2e4b)
+Creating working copy for https://github.com/rule-codes/array
+Working copy of https://github.com/rule-codes/array resolved at main (d1c3799)
+Creating working copy for https://github.com/rule-codes/buffer
+Working copy of https://github.com/rule-codes/buffer resolved at main (3145db7)
+Creating working copy for https://github.com/rule-codes/affine
+Working copy of https://github.com/rule-codes/affine resolved at main (24ed282)
+Creating working copy for https://github.com/rule-codes/byte
+Working copy of https://github.com/rule-codes/byte resolved at main (1216d4f)
+Creating working copy for https://github.com/rule-codes/map
+Working copy of https://github.com/rule-codes/map resolved at main (1031060)
+Creating working copy for https://github.com/rule-codes/machine
+Working copy of https://github.com/rule-codes/machine resolved at main (7f1d3a4)
+Creating working copy for https://github.com/rule-codes/store
+Working copy of https://github.com/rule-codes/store resolved at main (163232e)
+Creating working copy for https://github.com/rule-codes/empty
+Working copy of https://github.com/rule-codes/empty resolved at main (7a5204d)
+$ env -u MACOS_READ_RULE_CODES -u MACOS_READ_RULE_WORKS swift test --enable-all-traits
+Building for debugging...
+[Computing dependencies]
+[Provisioning 197 / 199]
+[Constructing description]
+[Pre-planning 1 / 3164]
+[Planning 1 / 3164]
+[Planning 1293 / 3164]
+[Planning 2291 / 3164]
+[Planning 3008 / 3164]
+[Planning 3076 / 3164]
+[Creating build graph]
+[Constructing 1686 / 7519]
+[Starting]
+[20 / 1448] XMLCoder
+[193 / 1448] Queue
+[388 / 1448] Heap
+[567 / 1448] Bit Pattern
+[625 / 1448]
+[629 / 1472] Single
+[636 / 1493] Lazy
+[643 / 1514] Contramap
+[648 / 1528] Always
+[651 / 1544]
+[661 / 1544] W3C
+[685 / 1544] Serializer
+[713 / 1544] Map
+[732 / 1544] FlatMap
+[750 / 1544] Integer
+[781 / 1544] Append
+[808 / 1544] W3C-product
+[816 / 1544] Standard Library Extensions Span
+[817 / 1544] Algebra
+[827 / 1544] Skip-product
+[833 / 1544] Product-product
+[837 / 1544] Operation-product
+[842 / 1544] Product
+[846 / 1544] Map
+[850 / 1544] Lazy-product
+[854 / 1544] IETF
+[856 / 1544] FlatMap
+[860 / 1544] Error-product
+[864 / 1544] Error
+[867 / 1544] Either-product
+[874 / 1544] Carrier
+[876 / 1544] Checkpoint
+[881 / 1544] Append
+[888 / 1544] Algebra-product
+[891 / 1545] Standard Library Extensions Span
+[897 / 1545] Pair
+[905 / 1545] Error
+[913 / 1545] Always
+[917 / 1550] Product-product
+[920 / 1554] Polarity
+[928 / 1572]
+[939 / 1572] Polarity
+[942 / 1572] Optic
+[944 / 1572]
+[947 / 1572] Optic-product
+[949 / 1572] Operation
+[950 / 1572] Multiplication
+[952 / 1573] Predicate
+[954 / 1577] Predicate
+[957 / 1577] Predicate
+[962 / 1577] Predicate
+[967 / 1577] Tagged
+[972 / 1578] Tagged
+[976 / 1581] Tagged-product
+[985 / 1582]
+[987 / 1583] Operation-product
+[989 / 1587] Multiplication
+[993 / 1591] Multiplication
+[995 / 1591] Multiplication
+[1007 / 1591] Ownership-product
+[1011 / 1593] Logic-product
+[1015 / 1594]
+[1019 / 1606] Hash
+[1033 / 1606] Property-product
+[1041 / 1606] Magnitude
+[1044 / 1606] Property
+[1046 / 1606] Optic
+[1052 / 1607] Tagged
+[1059 / 1611] Addition
+[1070 / 1616] Subtraction
+[1072 / 1616] Subtraction
+[1081 / 1618]
+[1083 / 1618] Rational
+[1087 / 1626] Cardinal
+[1089 / 1626] Rational
+[1095 / 1626] Rational
+[1099 / 1626] Cardinal
+[1106 / 1627]
+[1107 / 1628]
+[1112 / 1636] Repetition
+[1113 / 1636] Search
+[1126 / 1636] Search-product
+[1129 / 1636] Repetition
+[1132 / 1638] Rational-product
+[1135 / 1638] Difference
+[1139 / 1646] Iterator
+[1141 / 1646] Difference
+[1155 / 1646] Iterator-product
+[1161 / 1648] Cursor
+[1161 / 1648] Ordinal
+[1165 / 1656] Cursor
+[1168 / 1656] Ordinal
+[1174 / 1656] Cursor
+[1182 / 1657]
+[1185 / 1660] Radix
+[1186 / 1660] Index
+[1188 / 1669] Scale
+[1190 / 1676] Index
+[1194 / 1676] Scale
+[1212 / 1676] Sequence
+[1215 / 1676] Sequence
+[1220 / 1676] Sequence
+[1221 / 1676] Sequence-product
+[1223 / 1676] Sequence-product
+[1228 / 1676] Radix
+[1232 / 1677]
+[1236 / 1679] Cursor
+[1240 / 1691] Span
+[1248 / 1691] Indexed
+[1256 / 1691] Span
+[1258 / 1691] Span
+[1265 / 1691] Store
+[1268 / 1691] Span
+[1269 / 1692] Ordinal-product
+[1271 / 1694] Bit Pattern
+[1272 / 1698] Finite
+[1274 / 1702] Sequence
+[1275 / 1706] Sequence
+[1286 / 1706] Index
+[1294 / 1706] Finite
+[1297 / 1706] Bit Pattern
+[1304 / 1706] Cyclic
+[1306 / 1706] Cyclic-product
+[1310 / 1708] Link
+[1311 / 1712] Parity
+[1314 / 1716] Parity
+[1317 / 1716] Parity
+[1331 / 1716] Link-product
+[1336 / 1719] Index-product
+[1342 / 1731] Interval
+[1353 / 1731] Axis
+[1362 / 1731] Interval
+[1369 / 1731] Interval
+[1370 / 1731] Finite
+[1372 / 1731] Axis-product
+[1376 / 1733] Span-product
+[1383 / 1737] Shear
+[1387 / 1741] Shear
+[1393 / 1741] Rounding
+[1404 / 1742]
+[1408 / 1747] Vector
+[1412 / 1751] Vector
+[1418 / 1751] Vector-product
+[1421 / 1751] Collection
+[1422 / 1751] Collection
+[1429 / 1752] Cyclic
+[1432 / 1756] Division
+[1441 / 1756] Division-product
+[1445 / 1758]
+[1447 / 1762] Shear
+[1451 / 1770] Ratio
+[1464 / 1770] Ratio-product
+[1470 / 1770] Byte
+[1475 / 1770] Byte-product
+[1477 / 1770] Affine
+[1485 / 1772]
+[1486 / 1774] Text
+[1489 / 1782] Memory
+[1491 / 1786] Text
+[1493 / 1786] Text
+[1506 / 1786] Memory
+[1507 / 1786] Text
+[1515 / 1786] Memory Inline
+[1516 / 1786] Memory Inline
+[1517 / 1786] Bit Vector-product
+[1519 / 1786] Memory
+[1521 / 1788] Storage
+[1521 / 1788]
+[1523 / 1792] Token
+[1525 / 1796] Token
+[1528 / 1796] Token
+[1535 / 1796] Token
+[1537 / 1796] Storage
+[1548 / 1797]
+[1550 / 1798]
+[1551 / 1798] Memory Inline
+[1555 / 1806] Buffer
+[1559 / 1806] Memory Inline
+[1573 / 1806] Buffer Storage
+[1577 / 1808]
+[1577 / 1808] Memory Small
+[1581 / 1815] Buffer Storage
+[1583 / 1815] Memory Small
+[1592 / 1815] Buffer Storage
+[1598 / 1818] Buffer Ring
+[1599 / 1818] Buffer Linear
+[1603 / 1822] Memory Small
+[1606 / 1830] Memory Small
+[1608 / 1830] Buffer Slots
+[1610 / 1830] Buffer Slots
+[1615 / 1830] Buffer Slots
+[1625 / 1830] Buffer Ring
+[1626 / 1830] Buffer Ring
+[1628 / 1830] Buffer Ring
+[1633 / 1830] Buffer Sharing
+[1635 / 1830] Buffer Ring
+[1636 / 1831]
+[1639 / 1835] Stack
+[1646 / 1835] Stack
+[1650 / 1839] Hash Table
+[1653 / 1847] Heap
+[1655 / 1855] Heap
+[1676 / 1855] Heap-product
+[1680 / 1855] Hash Table
+[1689 / 1855] Hash Table-product
+[1691 / 1855] Hash Table-product
+[1694 / 1855] Buffer Sharing
+[1699 / 1856] Buffer Ring
+[1700 / 1857]
+[1702 / 1858]
+[1705 / 1866] Hash Table Indexed
+[1708 / 1870] Queue
+[1709 / 1870] Queue
+[1728 / 1870] Hash Table Indexed
+[1731 / 1870] Hash Table Indexed-product
+[1733 / 1870] Set
+[1735 / 1871] Buffer Linear
+[1741 / 1871]
+[1748 / 1875] Set
+[1755 / 1876] Set
+[1757 / 1876] Set Ordered
+[1761 / 1880] Set Ordered
+[1770 / 1881] Set Ordered
+[1770 / 1881] Graph
+[1774 / 1885] Graph
+[1781 / 1886] Machine
+[1785 / 1890] Machine
+[1789 / 1890] Machine
+[1794 / 1891] Graph-product
+[1794 / 1891] Machine
+[1796 / 1891] Parser
+[1800 / 1897] Parser
+[1801 / 1897] Parser
+[1803 / 1897] Parser
+[1804 / 1897] Parser
+[1809 / 1898] Parser
+[1811 / 1898] Parser
+[1811 / 1898] Binary
+[1815 / 1902] Binary
+[1822 / 1903]
+[1824 / 1907] Coder
+[1826 / 1907] Coder
+[1834 / 1907]
+[1835 / 1908] Coder
+[1837 / 1908] ASCII
+[1841 / 1914] ASCII
+[1842 / 1914] ASCII
+[1845 / 1914] ASCII
+[1851 / 1916]
+[1853 / 1916] IETF RFC 3987
+[1857 / 1924] Lexer
+[1858 / 1924] IETF RFC 3987
+[1859 / 1924] IETF RFC 3987
+[1860 / 1924] IETF RFC 3987
+[1872 / 1924] Lexer-product
+[1874 / 1925]
+[1876 / 1925]
+[1876 / 1925] W3C XML
+[1879 / 1929] W3C XML
+[1880 / 1929] W3C XML
+[1881 / 1929] W3C XML
+[1883 / 1929] W3C XML
+[1889 / 1930]
+[1889 / 1930] W3C XML
+[1891 / 1930] XMLCoder
+[1895 / 1952]
+[1897 / 1952]
+[1898 / 1952]
+[1900 / 1952]
+[1903 / 1952]
+[1906 / 1952]
+[1907 / 1952]
+[1908 / 1952]
+[1909 / 1952]
+[1913 / 1952] XMLCoder
+error: SwiftCompile normal arm64 /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/XMLStackParser.swift failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+    builtin-SwiftPerFileCompile XMLStackParser.swift
+/Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/XMLStackParser.swift:177:9: error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+175 |         let xmlParser = XMLParser(data: data)
+176 |         xmlParser.shouldProcessNamespaces = shouldProcessNamespaces
+177 |         xmlParser.delegate = self
+    |         |         `- note: reference to unowned(unsafe) property 'delegate' is unsafe
+    |         `- error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+178 | 
+179 |         if xmlParser.parse(), let root {
+
+[#StrictMemorySafety]: <https://docs.swift.org/compiler/documentation/diagnostics/strict-memory-safety>
+Failed frontend command:
+/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -c /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/Attribute.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/Box/Array+Box.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/Box/BoolBox.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/Box/Box.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/Box/ChoiceBox.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/Box/DataBox.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/Box/DateBox.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/Box/DecimalBox.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/Box/DoubleBox.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/Box/FloatBox.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/Box/IntBox.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/Box/KeyedBox.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/Box/NullBox.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/Box/SharedBox.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/Box/SharedBoxProtocol.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/Box/SimpleBox.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/Box/SingleKeyedBox.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/Box/StringBox.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/Box/TypeErasedSharedBoxProtocol.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/Box/UIntBox.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/Box/URLBox.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/Box/ValueBox.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/Element.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/ElementAndAttribute.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/FoundationText.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/ISO8601DateFormatter.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/KeyedStorage.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/Metatypes.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/String+Extensions.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/Utils.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/XMLAttributeProtocol.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/XMLChoiceCodingKey.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/XMLCoderElement.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/XMLDocumentType.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/XMLElementAndAttributeProtocol.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/XMLElementProtocol.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/XMLHeader.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/XMLKey.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/XMLOptionalAttributeProtocol.swift /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/XMLStackParser.isBound.swift -primary-file /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Auxiliaries/XMLStackParser.swift -primary-file /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Decoder/DecodingError.typeMismatch.swift -primary-file /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Decoder/DynamicNodeDecoding.swift -primary-file /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Decoder/XMLChoiceDecodingContainer.swift -primary-file /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Decoder/XMLDecoder.swift -primary-file /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Decoder/XMLDecoderImplementation+SingleValueDecodingContainer.swift -primary-file /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Decoder/XMLDecoderImplementation.swift -primary-file /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Decoder/XMLDecodingStorage.swift -primary-file /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Decoder/XMLKeyedDecodingContainer.swift -primary-file /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Decoder/XMLUnkeyedDecodingContainer.swift -primary-file /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Encoder/DynamicNodeEncoding.swift -primary-file /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Encoder/EncodingError._invalidFloatingPointValue.swift -primary-file /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Encoder/SingleValueEncodingContainer.swift -primary-file /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Encoder/XMLChoiceEncodingContainer.swift -primary-file /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Encoder/XMLEncoder.swift -primary-file /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Encoder/XMLEncoderImplementation.swift -primary-file /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Encoder/XMLEncodingStorage.swift -primary-file /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Encoder/XMLKeyedEncodingContainer.swift -primary-file /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Encoder/XMLReferencingEncoder.swift -primary-file /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/Sources/XMLCoder/Encoder/XMLUnkeyedEncodingContainer.swift -supplementary-output-file-map /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/Intermediates.noindex/CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/supplementaryOutputs-148 -target arm64-apple-macos27.0 -module-can-import-version Combine 3023 0 -disable-cross-import-overlay-search -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libFoundationMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#FoundationMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libObservationMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#ObservationMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libSwiftMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#SwiftMacros -disable-implicit-swift-modules -Xcc -fno-implicit-modules -Xcc -fno-implicit-module-maps -explicit-swift-module-map-file /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/Intermediates.noindex/CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/XMLCoder-dependencies-1.json -Xllvm -aarch64-use-tbi -enable-objc-interop -stack-check -sdk /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -I /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/Products/Debug -Isystem /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/Products/Debug/PackageFrameworks -F /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/Products/Debug -F /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -module-cache-path /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -color-diagnostics -Xcc -fcolor-diagnostics -enable-testing -g -debug-info-format\=dwarf -dwarf-version\=5 -warnings-as-errors -warnings-as-errors -swift-version 6 -Onone -D SWIFT_PACKAGE -D DEBUG -D SWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -D Xcode -serialize-debugging-options -enable-upcoming-feature ExistentialAny -enable-upcoming-feature InternalImportsByDefault -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-upcoming-feature InferIsolatedConformances -enable-experimental-feature Lifetimes -enable-experimental-feature DebugDescriptionMacro -strict-memory-safety -empty-abi-descriptor -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -working-directory -Xcc /Users/runner/work/_temp/w/src -enable-anonymous-context-mangled-names -file-compilation-dir /Users/runner/work/_temp/w/src -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/SDKStatCaches.noindex/macosx27.3-26C57-a0facfad118c1a7a18f0aad9463f6549008fdbce4333eae4a4cf0161b16a1204.sdkstatcache -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -Xcc -I/Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/Products/Debug/include -Xcc -I/Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/Intermediates.noindex/CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/Intermediates.noindex/CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/Intermediates.noindex/CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -no-auto-bridging-header-chaining -module-name XMLCoder -package-name coreoffice_xmlcoder -const-gather-protocols-file /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/Intermediates.noindex/CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/XMLCoder_const_extract_protocols.json -disable-clang-spi -clang-target arm64-apple-macos27.3 -target-sdk-version 27.3 -target-sdk-name macosx27.3 -in-process-plugin-server-path /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -parse-as-library -o /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/Intermediates.noindex/CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/XMLStackParser.o -o /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/Intermediates.noindex/CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/DecodingError.typeMismatch.o -o /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/Intermediates.noindex/CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/DynamicNodeDecoding.o -o /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/Intermediates.noindex/CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/XMLChoiceDecodingContainer.o -o /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/Intermediates.noindex/CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/XMLDecoder.o -o /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/Intermediates.noindex/CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/XMLDecoderImplementation+SingleValueDecodingContainer.o -o /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/Intermediates.noindex/CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/XMLDecoderImplementation.o -o /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/Intermediates.noindex/CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/XMLDecodingStorage.o -o /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/Intermediates.noindex/CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/XMLKeyedDecodingContainer.o -o /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/Intermediates.noindex/CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/XMLUnkeyedDecodingContainer.o -o /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/Intermediates.noindex/CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/DynamicNodeEncoding.o -o /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/Intermediates.noindex/CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/EncodingError._invalidFloatingPointValue.o -o /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/Intermediates.noindex/CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/SingleValueEncodingContainer.o -o /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/Intermediates.noindex/CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/XMLChoiceEncodingContainer.o -o /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/Intermediates.noindex/CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/XMLEncoder.o -o /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/Intermediates.noindex/CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/XMLEncoderImplementation.o -o /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/Intermediates.noindex/CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/XMLEncodingStorage.o -o /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/Intermediates.noindex/CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/XMLKeyedEncodingContainer.o -o /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/Intermediates.noindex/CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/XMLReferencingEncoder.o -o /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/Intermediates.noindex/CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/XMLUnkeyedEncodingContainer.o -debug-module-path /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out/Intermediates.noindex/CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/XMLCoder.swiftmodule -index-unit-output-path /CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/XMLStackParser.o -index-unit-output-path /CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/DecodingError.typeMismatch.o -index-unit-output-path /CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/DynamicNodeDecoding.o -index-unit-output-path /CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/XMLChoiceDecodingContainer.o -index-unit-output-path /CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/XMLDecoder.o -index-unit-output-path /CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/XMLDecoderImplementation+SingleValueDecodingContainer.o -index-unit-output-path /CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/XMLDecoderImplementation.o -index-unit-output-path /CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/XMLDecodingStorage.o -index-unit-output-path /CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/XMLKeyedDecodingContainer.o -index-unit-output-path /CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/XMLUnkeyedDecodingContainer.o -index-unit-output-path /CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/DynamicNodeEncoding.o -index-unit-output-path /CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/EncodingError._invalidFloatingPointValue.o -index-unit-output-path /CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/SingleValueEncodingContainer.o -index-unit-output-path /CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/XMLChoiceEncodingContainer.o -index-unit-output-path /CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/XMLEncoder.o -index-unit-output-path /CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/XMLEncoderImplementation.o -index-unit-output-path /CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/XMLEncodingStorage.o -index-unit-output-path /CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/XMLKeyedEncodingContainer.o -index-unit-output-path /CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/XMLReferencingEncoder.o -index-unit-output-path /CoreOffice-XMLCoder.build/Debug/XMLCoder-t.build/Objects-normal/arm64/XMLUnkeyedEncodingContainer.o -index-store-path /Users/runner/work/_temp/w/src/coreoffice-xmlcoder/.build/out -index-system-modules
+error: Build failed
+error: fatalError
