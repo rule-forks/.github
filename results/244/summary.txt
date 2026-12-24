@@ -1,0 +1,15 @@
+===== SUMMARY (pkg rule-forks/scinfu-swiftsoup@47dfd018a5c4ab85b6c582fa56bea5d9f00bba32 --parallel --filter SwiftSoupTests.HtmlP, exit 1) =====
+rule-forks/scinfu-swiftsoup 47dfd01
+----- failed expectations -----
+----- error lines -----
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/HtmlParserTest.swift:110: error: -[SwiftSoupTests.HtmlParserTest testCommentStartDashDash] : XCTAssertEqual failed: ("x") is not equal to ("-x")
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/HtmlParserTest.swift:161: error: -[SwiftSoupTests.HtmlParserTest testParsesUnterminatedTextarea] : XCTAssertEqual failed: ("one") is not equal to ("one<p>two")
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/HtmlParserTest.swift:171: error: -[SwiftSoupTests.HtmlParserTest testParsesUnterminatedOption] : XCTAssertEqual failed: ("TwoThree") is not equal to ("Two Three")
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/HtmlParserTest.swift:446: error: -[SwiftSoupTests.HtmlParserTest testHandlesUnknownNamespaceTags] : XCTAssertEqual failed: ("<foo:bar id="1" /><abc:def id="2">Foo<p>Hello</p></abc:def><foo:bar>There</foo:bar>") is not equal to ("<f
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/HtmlParserTest.swift:453: error: -[SwiftSoupTests.HtmlParserTest testHandlesKnownEmptyBlocks] : XCTAssertEqual failed: ("<div id="1"></div><script src="/foo"></script><div id="2"><img /><img /></div><a id="3"></a><i></i><foo /><foo
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/HtmlParserTest.swift:459: error: -[SwiftSoupTests.HtmlParserTest testHandlesKnownEmptyNoFrames] : XCTAssertEqual failed: ("<html><head><noframes></noframes><meta name="foo" /></head><body>One</body></html>") is not equal to ("<html
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/HtmlParserTest.swift:465: error: -[SwiftSoupTests.HtmlParserTest testHandlesKnownEmptyStyle] : XCTAssertEqual failed: ("<html><head><style></style><meta name="foo" /></head><body>One</body></html>") is not equal to ("<html><head><s
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/HtmlParserTest.swift:471: error: -[SwiftSoupTests.HtmlParserTest testHandlesKnownEmptyTitle] : XCTAssertEqual failed: ("<html><head><title></title><meta name="foo" /></head><body>One</body></html>") is not equal to ("<html><head><t
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/HtmlParserTest.swift:598: error: -[SwiftSoupTests.HtmlParserTest testNoImagesInNoScriptInHead] : XCTAssertEqual failed: ("<html><head><noscript>&lt;img src="foo"&gt;</noscript></head><body><p>Hello</p></body></html>") is not equal 
+Swift/ContiguousArrayBuffer.swift:695: Fatal error: Index out of range
+error: Process '/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/usr/bin/xctest -XCTest SwiftSoupTests.HtmlParserTest/testParsesUnterminatedTextarea /Users/runner/work/_temp/w/src/scinfu-swiftsoup/.build/out/Products/Debug/SwiftSoupTests.xctest' exited with unexpected signal code 5

@@ -1,0 +1,399 @@
+    |                  `- warning: result of call to 'removeAttr' is unused [#NoUsage]
+157 |         XCTAssertEqual(text.getWholeText(), "")
+158 |         text.appendSlice(ByteSlice.fromArray(Array("after".utf8)))
+
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/NodeURLBoundaryTest.swift:207:18: warning: result of call to 'attr' is unused [#NoUsage]
+205 |     func testAbsentBaseURIResolvesAbsoluteAttributeWithoutCrashing() throws {
+206 |         let node = TextNode("text", nil)
+207 |         try node.attr("href", "https://example.test/path")
+    |                  `- warning: result of call to 'attr' is unused [#NoUsage]
+208 |         XCTAssertEqual(try node.absUrl("href"), "https://example.test/path")
+209 |         XCTAssertEqual(try node.attr("abs:href"), "https://example.test/path")
+
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/NodeURLBoundaryTest.swift:214:18: warning: result of call to 'attr' is unused [#NoUsage]
+212 |     func testAbsentBaseURIDoesNotInventRelativeResolution() throws {
+213 |         let node = TextNode("text", nil)
+214 |         try node.attr("href", "relative")
+    |                  `- warning: result of call to 'attr' is unused [#NoUsage]
+215 |         XCTAssertEqual(try node.absUrl("href"), "")
+216 |         XCTAssertEqual(try node.absUrl("missing"), "")
+
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/NodeURLBoundaryTest.swift:224:18: warning: result of call to 'attr' is unused [#NoUsage]
+222 |         }
+223 |         let node = ProjectedBase("text", "https://backing.invalid/")
+224 |         try node.attr("href", "target")
+    |                  `- warning: result of call to 'attr' is unused [#NoUsage]
+225 |         XCTAssertEqual(try node.absUrl("href"), "https://example.test/root/target")
+226 |     }
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[#NoUsage]: <https://docs.swift.org/compiler/documentation/diagnostics/no-usage>
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/ParsedEvaluatorMutationTest.swift:62:24: warning: no calls to throwing functions occur within 'try' expression [#UnnecessaryEffectMarker]
+60 |         let doc = try SwiftSoup.parse("<em>yes</em>")
+61 |         let em = try XCTUnwrap(doc.select("em").first())
+62 |         XCTAssertFalse(try parsed.matches(doc, em))
+   |                        `- warning: no calls to throwing functions occur within 'try' expression [#UnnecessaryEffectMarker]
+63 |         XCTAssertTrue(try QueryParser.parse(query).matches(doc, em))
+64 |     }
+
+[#UnnecessaryEffectMarker]: <https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker>
+[3463 / 3469] SwiftSoupTests-product
+[3463 / 3469] AllIncludingTests
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/AbsoluteAttributeRegressionTest.swift:59:18: warning: result of call to 'attr' is unused [#NoUsage]
+ 57 |         // Retain the existing nil-base URL fix while checking virtual presence.
+ 58 |         let node = TextNode("text", nil)
+ 59 |         try node.attr("href", "https://example.test/a")
+    |                  `- warning: result of call to 'attr' is unused [#NoUsage]
+ 60 |         XCTAssertEqual(try node.absUrl("href"), "https://example.test/a")
+ 61 |         XCTAssertEqual(try node.attr("abs:href"), "https://example.test/a")
+
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/AbsoluteAttributeRegressionTest.swift:68:22: warning: result of call to 'attr' is unused [#NoUsage]
+ 66 |         for value in ["relative", "", "#fragment"] {
+ 67 |             let node = TextNode("text", nil)
+ 68 |             try node.attr("href", value)
+    |                      `- warning: result of call to 'attr' is unused [#NoUsage]
+ 69 |             XCTAssertEqual(try node.absUrl("href"), "")
+ 70 |             XCTAssertEqual(try node.attr("ABS:HREF"), "")
+
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/AbsoluteAttributeRegressionTest.swift:85:18: warning: result of call to 'attr' is unused [#NoUsage]
+ 83 |     func testByteCollectionAbsURLOverloadsAgree() throws {
+ 84 |         let node = TextNode("text", nil)
+ 85 |         try node.attr("href", "https://example.test/%E6%97%A5%E6%9C%AC")
+    |                  `- warning: result of call to 'attr' is unused [#NoUsage]
+ 86 |         let padded = Array("xhrefy".utf8)
+ 87 |         let slice = padded.dropFirst().dropLast()
+
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/AbsoluteAttributeRegressionTest.swift:100:18: warning: result of call to 'attr' is unused [#NoUsage]
+ 98 |         let expected = StringUtil.resolve("", relUrl: raw)
+ 99 |         let node = TextNode("text", nil)
+100 |         try node.attr("href", raw)
+    |                  `- warning: result of call to 'attr' is unused [#NoUsage]
+101 |         XCTAssertEqual(try node.absUrl("href"), expected)
+102 |         XCTAssertEqual(try node.absUrl(Array("HREF".utf8)), Array(expected.utf8))
+
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/AbsoluteAttributeRegressionTest.swift:112:18: warning: result of call to 'attr' is unused [#NoUsage]
+110 |         let doc = try SwiftSoup.parse("<p>text</p>", "https://example.test/")
+111 |         let text = try XCTUnwrap(doc.select("p").first()?.textNodes().first)
+112 |         try text.attr("href", "relative")
+    |                  `- warning: result of call to 'attr' is unused [#NoUsage]
+113 |         let version = doc.textMutationVersionToken()
+114 |         let dirty = text.sourceRangeDirty
+
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/AbsoluteAttributeRegressionTest.swift:125:22: warning: result of call to 'attr' is unused [#NoUsage]
+123 |         for value in ["literal", ""] {
+124 |             let node = TextNode("text", nil)
+125 |             try node.attr("abs:", value)
+    |                      `- warning: result of call to 'attr' is unused [#NoUsage]
+126 |             for key in ["abs:", "ABS:", "aBs:"] { XCTAssertTrue(node.hasAttr(key)) }
+127 |             if !value.isEmpty { XCTAssertEqual(try node.attr("ABS:"), value) }
+
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/AbsoluteAttributeRegressionTest.swift:128:22: warning: result of call to 'removeAttr' is unused [#NoUsage]
+126 |             for key in ["abs:", "ABS:", "aBs:"] { XCTAssertTrue(node.hasAttr(key)) }
+127 |             if !value.isEmpty { XCTAssertEqual(try node.attr("ABS:"), value) }
+128 |             try node.removeAttr("ABS:")
+    |                      `- warning: result of call to 'removeAttr' is unused [#NoUsage]
+129 |             XCTAssertFalse(node.hasAttr("abs:"))
+130 |         }
+
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/AbsoluteAttributeRegressionTest.swift:139:18: warning: result of call to 'attr' is unused [#NoUsage]
+137 |     func testAbsoluteURLUsesPublicBaseURIProjection() throws {
+138 |         let node = ProjectedBaseURI("text", "https://stored.test/")
+139 |         try node.attr("href", "page")
+    |                  `- warning: result of call to 'attr' is unused [#NoUsage]
+140 |         XCTAssertEqual(try node.absUrl("href"), "https://projected.test/path/page")
+141 |         XCTAssertTrue(node.hasAttr("ABS:HREF"))
+
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/AttributeObservationReadTest.swift:30:18: warning: weak variable 'weakExpired' was never mutated; consider changing to 'let' constant [#VariableNeverMutated::WeakMutability]
+28 |         var expired: Attributes? = Attributes()
+29 |         expired?.put(attribute: shared)
+30 |         weak var weakExpired = expired
+   |                  `- warning: weak variable 'weakExpired' was never mutated; consider changing to 'let' constant [#VariableNeverMutated::WeakMutability]
+31 |         expired = nil
+32 |         XCTAssertNil(weakExpired)
+
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/AttributeOwnershipRefinementTest.swift:126:18: warning: weak variable 'expired' was never mutated; consider changing to 'let' constant [#VariableNeverMutated::WeakMutability]
+124 |         var first: Element? = Element(try Tag.valueOf("p"), "", attrs)
+125 |         let second = Element(try Tag.valueOf("p"), "", attrs)
+126 |         weak var expired = first
+    |                  `- warning: weak variable 'expired' was never mutated; consider changing to 'let' constant [#VariableNeverMutated::WeakMutability]
+127 |         first = nil
+128 |         XCTAssertNil(expired)
+
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/AttributeTest.swift:181:23: warning: no calls to throwing functions occur within 'try' expression [#UnnecessaryEffectMarker]
+179 |         let script = try doc.select("script").first()!
+180 | 
+181 |         XCTAssertTrue(try script.hasAttr("crossorigin"))
+    |                       `- warning: no calls to throwing functions occur within 'try' expression [#UnnecessaryEffectMarker]
+182 |         let output = try script.outerHtml()
+183 |         XCTAssertTrue(output.contains("crossorigin"))
+
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/BlankTextBytesTest.swift:117:18: warning: result of call to 'attr' is unused [#NoUsage]
+115 |         try attribute.setKey(key: "renamed")
+116 |         XCTAssertTrue(node.isBlank())
+117 |         try node.attr("text", "new")
+    |                  `- warning: result of call to 'attr' is unused [#NoUsage]
+118 |         XCTAssertFalse(node.isBlank())
+119 |         try node.removeAttr("text")
+
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/BlankTextBytesTest.swift:119:18: warning: result of call to 'removeAttr' is unused [#NoUsage]
+117 |         try node.attr("text", "new")
+118 |         XCTAssertFalse(node.isBlank())
+119 |         try node.removeAttr("text")
+    |                  `- warning: result of call to 'removeAttr' is unused [#NoUsage]
+120 |         XCTAssertTrue(node.isBlank())
+121 |     }
+
+[#NoUsage]: <https://docs.swift.org/compiler/documentation/diagnostics/no-usage>
+[#UnnecessaryEffectMarker]: <https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker>
+[#VariableNeverMutated]: <https://docs.swift.org/compiler/documentation/diagnostics/variable-never-mutated>
+[#WeakMutability]: <https://docs.swift.org/compiler/documentation/diagnostics/weak-mutability>
+[3463 / 3469] SwiftSoupTests-product
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/DeferredAttributeLegacyContractTest.swift:173:18: warning: result of call to 'removeAttr' is unused [#NoUsage]
+171 |         XCTAssertEqual(text.sourceRangeDirty, dirty)
+172 |         XCTAssertEqual(doc.textMutationVersion, version)
+173 |         try text.removeAttr(Array("text".utf8))
+    |                  `- warning: result of call to 'removeAttr' is unused [#NoUsage]
+174 |         XCTAssertFalse(text.hasAttr(Array("text".utf8)))
+175 |         XCTAssertEqual(text.getWholeText(), "")
+
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/DocumentNormalizeForeignContentTest.swift:52:24: warning: no calls to throwing functions occur within 'try' expression [#UnnecessaryEffectMarker]
+50 |         XCTAssertEqual(try doc.select("head").size(), 1)
+51 |         XCTAssertEqual(try doc.select("body").size(), 1)
+52 |         XCTAssertEqual(try doc.head()?.children().array().map { $0.tagName() }, ["a", "b"])
+   |                        `- warning: no calls to throwing functions occur within 'try' expression [#UnnecessaryEffectMarker]
+53 |         XCTAssertEqual(try doc.body()?.children().array().map { $0.tagName() }, ["c", "d"])
+54 |     }
+
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/DocumentNormalizeForeignContentTest.swift:53:24: warning: no calls to throwing functions occur within 'try' expression [#UnnecessaryEffectMarker]
+51 |         XCTAssertEqual(try doc.select("body").size(), 1)
+52 |         XCTAssertEqual(try doc.head()?.children().array().map { $0.tagName() }, ["a", "b"])
+53 |         XCTAssertEqual(try doc.body()?.children().array().map { $0.tagName() }, ["c", "d"])
+   |                        `- warning: no calls to throwing functions occur within 'try' expression [#UnnecessaryEffectMarker]
+54 |     }
+55 | }
+
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/ElementQueryTest.swift:28:23: warning: no calls to throwing functions occur within 'try' expression [#UnnecessaryEffectMarker]
+ 26 |         let doc = try SwiftSoup.parse(testHtml)
+ 27 |         let element: any ElementQuery = doc.body()!
+ 28 |         XCTAssertTrue(try element.hasText())
+    |                       `- warning: no calls to throwing functions occur within 'try' expression [#UnnecessaryEffectMarker]
+ 29 |     }
+ 30 | 
+
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/ElementQueryTest.swift:34:23: warning: no calls to throwing functions occur within 'try' expression [#UnnecessaryEffectMarker]
+ 32 |         let doc = try SwiftSoup.parse(testHtml)
+ 33 |         let elements: any ElementQuery = try doc.select("a")
+ 34 |         XCTAssertTrue(try elements.hasText())
+    |                       `- warning: no calls to throwing functions occur within 'try' expression [#UnnecessaryEffectMarker]
+ 35 |     }
+ 36 | 
+
+[#NoUsage]: <https://docs.swift.org/compiler/documentation/diagnostics/no-usage>
+[#UnnecessaryEffectMarker]: <https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker>
+[3465 / 3469] SwiftSoupTests-product
+[3466 / 3469] SwiftSoupTests-product
+[3467 / 3469] SwiftSoupTests-product
+Build complete! (210.97 sec)
+[1/89] Testing SwiftSoupTests.HtmlParserTest/testAdoptionAgencyMovesAreNotReplayedFromSource
+[2/89] Testing SwiftSoupTests.HtmlParserTest/testcommentBeforeHtml
+[3/89] Testing SwiftSoupTests.HtmlParserTest/testAFlowContents
+[4/89] Testing SwiftSoupTests.HtmlParserTest/testCommentEndBang
+[5/89] Testing SwiftSoupTests.HtmlParserTest/testCreatesDocumentStructure
+[6/89] Testing SwiftSoupTests.HtmlParserTest/testCreatesStructureFromBodySnippet
+[7/89] Testing SwiftSoupTests.HtmlParserTest/testDataStateWithMultibyteBeforeTag
+[8/89] Testing SwiftSoupTests.HtmlParserTest/testDiscardsNakedTds
+[9/89] Testing SwiftSoupTests.HtmlParserTest/testDoesNotCreateImplicitLists
+[10/89] Testing SwiftSoupTests.HtmlParserTest/testDropsUnterminatedAttribute
+[11/89] Testing SwiftSoupTests.HtmlParserTest/testDropsUnterminatedTag
+[12/89] Testing SwiftSoupTests.HtmlParserTest/testemptyTdTag
+[13/89] Testing SwiftSoupTests.HtmlParserTest/testfindsCharsetInMalformedMeta
+[14/89] Testing SwiftSoupTests.HtmlParserTest/testFontFlowContents
+[15/89] Testing SwiftSoupTests.HtmlParserTest/testFosterParentedNodesAreNotReplayedFromTableSource
+[16/89] Testing SwiftSoupTests.HtmlParserTest/testHandlesBaseTags
+[17/89] Testing SwiftSoupTests.HtmlParserTest/testHandlesBaseWithoutHref
+[18/89] Testing SwiftSoupTests.HtmlParserTest/testHandlesBlocksInDefinitions
+[19/89] Testing SwiftSoupTests.HtmlParserTest/testHandlesCdata
+[20/89] Testing SwiftSoupTests.HtmlParserTest/testHandlesDataOnlyTags
+[21/89] Testing SwiftSoupTests.HtmlParserTest/testHandlesEscapedData
+[22/89] Testing SwiftSoupTests.HtmlParserTest/testHandlesFrames
+[23/89] Testing SwiftSoupTests.HtmlParserTest/testHandlesImplicitCaptionClose
+[24/89] Testing SwiftSoupTests.HtmlParserTest/testHandlesInvalidStartTags
+[25/89] Testing SwiftSoupTests.HtmlParserTest/testHandlesJavadocFont
+[26/89] Testing SwiftSoupTests.HtmlParserTest/testCommentWithMultibyteAndHyphen
+[27/89] Testing SwiftSoupTests.HtmlParserTest/testCommentStartDashDash
+[28/89] Testing SwiftSoupTests.HtmlParserTest/testHandlesKnownEmptyNoFrames
+[29/89] Testing SwiftSoupTests.HtmlParserTest/testHandlesKnownEmptyStyle
+[30/89] Testing SwiftSoupTests.HtmlParserTest/testhandlesMisnestedTagsBI
+[31/89] Testing SwiftSoupTests.HtmlParserTest/testHandlesKnownEmptyTitle
+[32/89] Testing SwiftSoupTests.HtmlParserTest/testHandlesMultiClosingBody
+[33/89] Testing SwiftSoupTests.HtmlParserTest/testhandlesMisnestedTagsBP
+[34/89] Testing SwiftSoupTests.HtmlParserTest/testHandlesProtocolRelativeUrl
+[35/89] Testing SwiftSoupTests.HtmlParserTest/testHandlesNestedImplicitTable
+[36/89] Testing SwiftSoupTests.HtmlParserTest/testhandlesSolidusInA
+[37/89] Testing SwiftSoupTests.HtmlParserTest/testHandlesKnownEmptyBlocks
+[38/89] Testing SwiftSoupTests.HtmlParserTest/testHandlesSolidusAtAttributeEnd
+[39/89] Testing SwiftSoupTests.HtmlParserTest/testhandlesSpanInTbody
+[40/89] Testing SwiftSoupTests.HtmlParserTest/testHandlesTbodyTable
+[41/89] Testing SwiftSoupTests.HtmlParserTest/testHandlesTextAfterData
+[42/89] Testing SwiftSoupTests.HtmlParserTest/testHandlesTextArea
+[43/89] Testing SwiftSoupTests.HtmlParserTest/testHandlesUnclosedCdataAtEOF
+[44/89] Testing SwiftSoupTests.HtmlParserTest/testhandlesUnclosedAnchors
+[45/89] Testing SwiftSoupTests.HtmlParserTest/testHandlesUnclosedDefinitionLists
+[46/89] Testing SwiftSoupTests.HtmlParserTest/testHandlesUnclosedFormattingElements
+[47/89] Testing SwiftSoupTests.HtmlParserTest/testhandlesUnexpectedMarkupInTables
+[48/89] Testing SwiftSoupTests.HtmlParserTest/testHandlesUnknownInlineTags
+[49/89] Testing SwiftSoupTests.HtmlParserTest/testHandlesUnknownTags
+[50/89] Testing SwiftSoupTests.HtmlParserTest/testHandlesWhatWgExpensesTableExample
+[51/89] Testing SwiftSoupTests.HtmlParserTest/testHandlesUnknownNamespaceTags
+[52/89] Testing SwiftSoupTests.HtmlParserTest/testHeaderContents
+[53/89] Testing SwiftSoupTests.HtmlParserTest/testHgroup
+[54/89] Testing SwiftSoupTests.HtmlParserTest/testIgnoresContentAfterFrameset
+[55/89] Testing SwiftSoupTests.HtmlParserTest/testIgnoresDupeEndTrTag
+[56/89] Testing SwiftSoupTests.HtmlParserTest/testNormalisedBodyAfterContent
+[57/89] Testing SwiftSoupTests.HtmlParserTest/testNoImagesInNoScriptInHead
+[58/89] Testing SwiftSoupTests.HtmlParserTest/testNormalisesDocument
+[59/89] Testing SwiftSoupTests.HtmlParserTest/testNormalisesEmptyDocument
+[60/89] Testing SwiftSoupTests.HtmlParserTest/testNormalisesHeadlessBody
+[61/89] Testing SwiftSoupTests.HtmlParserTest/testNoTableDirectInTable
+[62/89] Testing SwiftSoupTests.HtmlParserTest/testParse_DoesNotCrashOnTruncatedHtml
+[63/89] Testing SwiftSoupTests.HtmlParserTest/testParse_DoesNotCrashOnTruncatedHtmlVariants
+[64/89] Testing SwiftSoupTests.HtmlParserTest/testParse_DoesNotCrashOnUnterminatedHtmlEntity
+[65/89] Testing SwiftSoupTests.HtmlParserTest/testParsesBodyFragment
+[66/89] Testing SwiftSoupTests.HtmlParserTest/testParsesComments
+[67/89] Testing SwiftSoupTests.HtmlParserTest/testParsesDocumentFromURLWhenStringEncodingDetectionFails
+[68/89] Testing SwiftSoupTests.HtmlParserTest/testParsesQuiteRoughAttributes2
+[69/89] Testing SwiftSoupTests.HtmlParserTest/testParsesMultibyteAttributes
+[70/89] Testing SwiftSoupTests.HtmlParserTest/testParsesQuiteRoughAttributes
+[71/89] Testing SwiftSoupTests.HtmlParserTest/testParsesRoughAttributes
+[72/89] Testing SwiftSoupTests.HtmlParserTest/testParsesSimpleDocument
+[73/89] Testing SwiftSoupTests.HtmlParserTest/testParsesSimpleDocumentFromData
+[74/89] Testing SwiftSoupTests.HtmlParserTest/testParsesUnterminatedComments
+[75/89] Testing SwiftSoupTests.HtmlParserTest/testParsesUnterminatedOption
+[76/89] Testing SwiftSoupTests.HtmlParserTest/testPlaintextStopsAtNull
+error: Process '/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/usr/bin/xctest -XCTest SwiftSoupTests.HtmlParserTest/testParsesUnterminatedTextarea /Users/runner/work/_temp/w/src/scinfu-swiftsoup/.build/out/Products/Debug/SwiftSoupTests.xctest' exited with unexpected signal code 5
+[77/89] Testing SwiftSoupTests.HtmlParserTest/testParsesUnterminatedTextarea
+[78/89] Testing SwiftSoupTests.HtmlParserTest/testPreservesSpaceInScript
+[79/89] Testing SwiftSoupTests.HtmlParserTest/testPreservesSpaceInTextArea
+[80/89] Testing SwiftSoupTests.HtmlParserTest/testRcdataStateWithMultibyteAndAmpersand
+[81/89] Testing SwiftSoupTests.HtmlParserTest/testreconstructFormattingElements
+[82/89] Testing SwiftSoupTests.HtmlParserTest/testreconstructFormattingElementsInTable
+[83/89] Testing SwiftSoupTests.HtmlParserTest/testRelaxedTags
+[84/89] Testing SwiftSoupTests.HtmlParserTest/testScriptDataEscapedEndTagCaseInsensitive
+[85/89] Testing SwiftSoupTests.HtmlParserTest/testScriptDataEscapedWithMultibyte
+[86/89] Testing SwiftSoupTests.HtmlParserTest/testSpaceAfterTag
+[87/89] Testing SwiftSoupTests.HtmlParserTest/testTagNameWithMultibyteAndAttributes
+[88/89] Testing SwiftSoupTests.HtmlParserTest/testSpanContents
+[89/89] Testing SwiftSoupTests.HtmlParserTest/testUnclosedChildMarksClosedContainerDirtyUnderSourceTracking
+Test Suite 'Selected tests' started at 2026-12-24 17:50:42.990.
+Test Suite 'SwiftSoupTests.xctest' started at 2026-12-24 17:50:42.991.
+Test Suite 'HtmlParserTest' started at 2026-12-24 17:50:42.991.
+Test Case '-[SwiftSoupTests.HtmlParserTest testCommentStartDashDash]' started.
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/HtmlParserTest.swift:110: error: -[SwiftSoupTests.HtmlParserTest testCommentStartDashDash] : XCTAssertEqual failed: ("x") is not equal to ("-x")
+Test Case '-[SwiftSoupTests.HtmlParserTest testCommentStartDashDash]' failed (3.161 seconds).
+Test Suite 'HtmlParserTest' failed at 2026-12-24 17:50:46.152.
+	 Executed 1 test, with 1 failure (0 unexpected) in 3.161 (3.161) seconds
+Test Suite 'SwiftSoupTests.xctest' failed at 2026-12-24 17:50:46.152.
+	 Executed 1 test, with 1 failure (0 unexpected) in 3.161 (3.161) seconds
+Test Suite 'Selected tests' failed at 2026-12-24 17:50:46.152.
+	 Executed 1 test, with 1 failure (0 unexpected) in 3.161 (3.162) seconds
+
+Test Suite 'Selected tests' started at 2026-12-24 17:50:46.280.
+Test Suite 'SwiftSoupTests.xctest' started at 2026-12-24 17:50:46.283.
+Test Suite 'HtmlParserTest' started at 2026-12-24 17:50:46.283.
+Test Case '-[SwiftSoupTests.HtmlParserTest testHandlesKnownEmptyNoFrames]' started.
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/HtmlParserTest.swift:459: error: -[SwiftSoupTests.HtmlParserTest testHandlesKnownEmptyNoFrames] : XCTAssertEqual failed: ("<html><head><noframes></noframes><meta name="foo" /></head><body>One</body></html>") is not equal to ("<html><head><noframes><meta name=foo></head><body>One</body></html></noframes></head><body></body></html>")
+Test Case '-[SwiftSoupTests.HtmlParserTest testHandlesKnownEmptyNoFrames]' failed (0.082 seconds).
+Test Suite 'HtmlParserTest' failed at 2026-12-24 17:50:46.366.
+	 Executed 1 test, with 1 failure (0 unexpected) in 0.082 (0.083) seconds
+Test Suite 'SwiftSoupTests.xctest' failed at 2026-12-24 17:50:46.366.
+	 Executed 1 test, with 1 failure (0 unexpected) in 0.082 (0.083) seconds
+Test Suite 'Selected tests' failed at 2026-12-24 17:50:46.366.
+	 Executed 1 test, with 1 failure (0 unexpected) in 0.082 (0.086) seconds
+
+Test Suite 'Selected tests' started at 2026-12-24 17:50:46.280.
+Test Suite 'SwiftSoupTests.xctest' started at 2026-12-24 17:50:46.283.
+Test Suite 'HtmlParserTest' started at 2026-12-24 17:50:46.283.
+Test Case '-[SwiftSoupTests.HtmlParserTest testHandlesKnownEmptyStyle]' started.
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/HtmlParserTest.swift:465: error: -[SwiftSoupTests.HtmlParserTest testHandlesKnownEmptyStyle] : XCTAssertEqual failed: ("<html><head><style></style><meta name="foo" /></head><body>One</body></html>") is not equal to ("<html><head><style><meta name=foo></head><body>One</body></html></style></head><body></body></html>")
+Test Case '-[SwiftSoupTests.HtmlParserTest testHandlesKnownEmptyStyle]' failed (0.083 seconds).
+Test Suite 'HtmlParserTest' failed at 2026-12-24 17:50:46.367.
+	 Executed 1 test, with 1 failure (0 unexpected) in 0.083 (0.084) seconds
+Test Suite 'SwiftSoupTests.xctest' failed at 2026-12-24 17:50:46.367.
+	 Executed 1 test, with 1 failure (0 unexpected) in 0.083 (0.084) seconds
+Test Suite 'Selected tests' failed at 2026-12-24 17:50:46.367.
+	 Executed 1 test, with 1 failure (0 unexpected) in 0.083 (0.087) seconds
+
+Test Suite 'Selected tests' started at 2026-12-24 17:50:46.467.
+Test Suite 'SwiftSoupTests.xctest' started at 2026-12-24 17:50:46.468.
+Test Suite 'HtmlParserTest' started at 2026-12-24 17:50:46.468.
+Test Case '-[SwiftSoupTests.HtmlParserTest testHandlesKnownEmptyTitle]' started.
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/HtmlParserTest.swift:471: error: -[SwiftSoupTests.HtmlParserTest testHandlesKnownEmptyTitle] : XCTAssertEqual failed: ("<html><head><title></title><meta name="foo" /></head><body>One</body></html>") is not equal to ("<html><head><title>&lt;meta name=foo&gt;&lt;/head&gt;&lt;body&gt;One&lt;/body&gt;&lt;/html&gt;</title></head><body></body></html>")
+Test Case '-[SwiftSoupTests.HtmlParserTest testHandlesKnownEmptyTitle]' failed (0.110 seconds).
+Test Suite 'HtmlParserTest' failed at 2026-12-24 17:50:46.578.
+	 Executed 1 test, with 1 failure (0 unexpected) in 0.110 (0.111) seconds
+Test Suite 'SwiftSoupTests.xctest' failed at 2026-12-24 17:50:46.578.
+	 Executed 1 test, with 1 failure (0 unexpected) in 0.110 (0.111) seconds
+Test Suite 'Selected tests' failed at 2026-12-24 17:50:46.578.
+	 Executed 1 test, with 1 failure (0 unexpected) in 0.110 (0.112) seconds
+
+Test Suite 'Selected tests' started at 2026-12-24 17:50:45.553.
+Test Suite 'SwiftSoupTests.xctest' started at 2026-12-24 17:50:45.554.
+Test Suite 'HtmlParserTest' started at 2026-12-24 17:50:45.554.
+Test Case '-[SwiftSoupTests.HtmlParserTest testHandlesKnownEmptyBlocks]' started.
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/HtmlParserTest.swift:453: error: -[SwiftSoupTests.HtmlParserTest testHandlesKnownEmptyBlocks] : XCTAssertEqual failed: ("<div id="1"></div><script src="/foo"></script><div id="2"><img /><img /></div><a id="3"></a><i></i><foo /><foo>One</foo> <hr /> hr text <hr /> hr text two") is not equal to ("<div id="1"><script src="/foo"><div id=2><img /><img></div><a id=3 /><i /><foo /><foo>One</foo> <hr /> hr text <hr> hr text two</script></div>")
+Test Case '-[SwiftSoupTests.HtmlParserTest testHandlesKnownEmptyBlocks]' failed (1.407 seconds).
+Test Suite 'HtmlParserTest' failed at 2026-12-24 17:50:46.962.
+	 Executed 1 test, with 1 failure (0 unexpected) in 1.407 (1.407) seconds
+Test Suite 'SwiftSoupTests.xctest' failed at 2026-12-24 17:50:46.962.
+	 Executed 1 test, with 1 failure (0 unexpected) in 1.407 (1.408) seconds
+Test Suite 'Selected tests' failed at 2026-12-24 17:50:46.962.
+	 Executed 1 test, with 1 failure (0 unexpected) in 1.407 (1.409) seconds
+
+Test Suite 'Selected tests' started at 2026-12-24 17:50:47.433.
+Test Suite 'SwiftSoupTests.xctest' started at 2026-12-24 17:50:47.434.
+Test Suite 'HtmlParserTest' started at 2026-12-24 17:50:47.434.
+Test Case '-[SwiftSoupTests.HtmlParserTest testHandlesUnknownNamespaceTags]' started.
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/HtmlParserTest.swift:446: error: -[SwiftSoupTests.HtmlParserTest testHandlesUnknownNamespaceTags] : XCTAssertEqual failed: ("<foo:bar id="1" /><abc:def id="2">Foo<p>Hello</p></abc:def><foo:bar>There</foo:bar>") is not equal to ("<foo:bar id="1"><abc:def id="2">Foo<p>Hello</p></abc:def><foo:bar>There</foo:bar></foo:bar>")
+Test Case '-[SwiftSoupTests.HtmlParserTest testHandlesUnknownNamespaceTags]' failed (0.092 seconds).
+Test Suite 'HtmlParserTest' failed at 2026-12-24 17:50:47.527.
+	 Executed 1 test, with 1 failure (0 unexpected) in 0.092 (0.093) seconds
+Test Suite 'SwiftSoupTests.xctest' failed at 2026-12-24 17:50:47.527.
+	 Executed 1 test, with 1 failure (0 unexpected) in 0.092 (0.093) seconds
+Test Suite 'Selected tests' failed at 2026-12-24 17:50:47.527.
+	 Executed 1 test, with 1 failure (0 unexpected) in 0.092 (0.094) seconds
+
+Test Suite 'Selected tests' started at 2026-12-24 17:50:47.714.
+Test Suite 'SwiftSoupTests.xctest' started at 2026-12-24 17:50:47.715.
+Test Suite 'HtmlParserTest' started at 2026-12-24 17:50:47.715.
+Test Case '-[SwiftSoupTests.HtmlParserTest testNoImagesInNoScriptInHead]' started.
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/HtmlParserTest.swift:598: error: -[SwiftSoupTests.HtmlParserTest testNoImagesInNoScriptInHead] : XCTAssertEqual failed: ("<html><head><noscript>&lt;img src="foo"&gt;</noscript></head><body><p>Hello</p></body></html>") is not equal to ("<html><head><noscript></noscript></head><body><img src="foo" /><p>Hello</p></body></html>")
+Test Case '-[SwiftSoupTests.HtmlParserTest testNoImagesInNoScriptInHead]' failed (0.090 seconds).
+Test Suite 'HtmlParserTest' failed at 2026-12-24 17:50:47.805.
+	 Executed 1 test, with 1 failure (0 unexpected) in 0.090 (0.090) seconds
+Test Suite 'SwiftSoupTests.xctest' failed at 2026-12-24 17:50:47.805.
+	 Executed 1 test, with 1 failure (0 unexpected) in 0.090 (0.090) seconds
+Test Suite 'Selected tests' failed at 2026-12-24 17:50:47.805.
+	 Executed 1 test, with 1 failure (0 unexpected) in 0.090 (0.092) seconds
+
+Test Suite 'Selected tests' started at 2026-12-24 17:50:48.454.
+Test Suite 'SwiftSoupTests.xctest' started at 2026-12-24 17:50:48.455.
+Test Suite 'HtmlParserTest' started at 2026-12-24 17:50:48.455.
+Test Case '-[SwiftSoupTests.HtmlParserTest testParsesUnterminatedOption]' started.
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/HtmlParserTest.swift:171: error: -[SwiftSoupTests.HtmlParserTest testParsesUnterminatedOption] : XCTAssertEqual failed: ("TwoThree") is not equal to ("Two Three")
+Test Case '-[SwiftSoupTests.HtmlParserTest testParsesUnterminatedOption]' failed (0.048 seconds).
+Test Suite 'HtmlParserTest' failed at 2026-12-24 17:50:48.504.
+	 Executed 1 test, with 1 failure (0 unexpected) in 0.048 (0.049) seconds
+Test Suite 'SwiftSoupTests.xctest' failed at 2026-12-24 17:50:48.504.
+	 Executed 1 test, with 1 failure (0 unexpected) in 0.048 (0.049) seconds
+Test Suite 'Selected tests' failed at 2026-12-24 17:50:48.504.
+	 Executed 1 test, with 1 failure (0 unexpected) in 0.048 (0.050) seconds
+
+Test Suite 'Selected tests' started at 2026-12-24 17:50:48.530.
+Test Suite 'SwiftSoupTests.xctest' started at 2026-12-24 17:50:48.531.
+Test Suite 'HtmlParserTest' started at 2026-12-24 17:50:48.531.
+Test Case '-[SwiftSoupTests.HtmlParserTest testParsesUnterminatedTextarea]' started.
+/Users/runner/work/_temp/w/src/scinfu-swiftsoup/Tests/SwiftSoupTests/HtmlParserTest.swift:161: error: -[SwiftSoupTests.HtmlParserTest testParsesUnterminatedTextarea] : XCTAssertEqual failed: ("one") is not equal to ("one<p>two")
+Swift/ContiguousArrayBuffer.swift:695: Fatal error: Index out of range
+
+Note: Some test targets reported failures:
+  - SwiftSoupTests (XCTest)
