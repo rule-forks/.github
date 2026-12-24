@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/apple-swift-http-types, exit 0) =====
+lint --fix on rule-forks/apple-swift-http-types: exit 0, 0 files changed
+rule codes fork surface exit 0
+rule-forks/apple-swift-http-types 6233363
+----- failed expectations -----
+----- error lines -----
