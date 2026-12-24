@@ -1,0 +1,12 @@
+===== SUMMARY (pkg rule-forks/pointfreeco-swift-custom-dump@2e514a4f4af799932a0e51c449615f3a9e52469a, exit 0) =====
+	 Executed 108 tests, with 0 failures (0 unexpected) in 0.866 (0.888) seconds
+	 Executed 108 tests, with 0 failures (0 unexpected) in 0.866 (0.890) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.021 (0.022) seconds
+	 Executed 31 tests, with 0 failures (0 unexpected) in 0.049 (0.053) seconds
+	 Executed 32 tests, with 0 failures (0 unexpected) in 0.189 (0.195) seconds
+	 Executed 34 tests, with 0 failures (0 unexpected) in 0.588 (0.596) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.011 (0.013) seconds
+rule-forks/pointfreeco-swift-custom-dump 2e514a4
+━ Test run with 4 tests in 2 suites passed after 0.019 seconds with 2 known issues.
+----- failed expectations -----
+----- error lines -----
