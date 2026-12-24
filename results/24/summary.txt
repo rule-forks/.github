@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/pointfreeco-swift-dependencies@a976aed1bdeb661ce59a5f01cc8ab086068f82b8, exit 0) =====
+lint --fix on rule-forks/pointfreeco-swift-dependencies@a976aed1bdeb661ce59a5f01cc8ab086068f82b8: exit 0, 0 files changed
+rule codes fork surface exit 0
+rule-forks/pointfreeco-swift-dependencies a976aed
+----- failed expectations -----
+----- error lines -----
