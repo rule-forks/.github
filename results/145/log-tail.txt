@@ -1,0 +1,399 @@
+[2082 / 2165] PhoneNumberKit Adapter Tests-product
+[2083 / 2165]
+[2083 / 2165] PhoneNumberKit Adapter Tests-product
+/Users/runner/work/_temp/w/src/phonenumberkit-phonenumberkit/Tests/PhoneNumberKit Adapter Tests/PhoneNumberKit Adapter Tests.swift:65:86: warning: type 'PhoneNumberDecodingStrategy' does not conform to the 'Sendable' protocol
+63 |         #expect(encoder.phoneNumberUtility() === utility)
+64 |         let decoder = JSONDecoder()
+65 |         decoder.userInfo[.phoneNumberDecodingStrategy] = PhoneNumberDecodingStrategy.e164
+   |                                                                                      `- warning: type 'PhoneNumberDecodingStrategy' does not conform to the 'Sendable' protocol
+66 |         let data = try encoder.encode([try utility.parse("0612345678", withRegion: "NL")])
+67 |         #expect(String(decoding: data, as: UTF8.self) == #"["+31612345678"]"#)
+
+PhoneNumberKit.PhoneNumberDecodingStrategy:1:13: note: enum 'PhoneNumberDecodingStrategy' does not conform to the 'Sendable' protocol
+1 | public enum PhoneNumberDecodingStrategy {
+  |             `- note: enum 'PhoneNumberDecodingStrategy' does not conform to the 'Sendable' protocol
+2 |     case properties
+3 |     case e164
+[2086 / 2165]
+[2091 / 2165]
+[2094 / 2165]
+[2099 / 2165] PhoneNumberKit Adapter Tests-product
+[2100 / 2165]
+[2101 / 2165]
+[2102 / 2165]
+[2104 / 2165]
+[2106 / 2165]
+[2108 / 2165]
+[2111 / 2165]
+[2114 / 2165]
+[2116 / 2165]
+[2117 / 2165]
+[2120 / 2165] PhoneNumberKit Adapter Tests-product
+[2123 / 2165]
+[2126 / 2165]
+[2128 / 2165]
+[2129 / 2165]
+[2133 / 2165]
+[2137 / 2165]
+[2141 / 2165]
+[2142 / 2165]
+[2144 / 2165]
+[2146 / 2165]
+[2149 / 2165]
+[2150 / 2165]
+[2154 / 2165] PhoneNumberKitTests-product
+[2155 / 2165] PhoneNumberKitTests-product
+[2159 / 2165] PhoneNumberKitTests-product
+[2161 / 2165] PhoneNumberKitTests-product
+[2165 / 2165] PhoneNumberKitTests-product
+Build complete! (78.35 sec)
+Test Suite 'All tests' started at 2026-12-24 12:51:00.006.
+Test Suite 'PhoneNumberKitTests.xctest' started at 2026-12-24 12:51:00.008.
+Test Suite 'PartialFormatterTests' started at 2026-12-24 12:51:00.008.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testAENumberWithEasternArabicNumerals]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testAENumberWithEasternArabicNumerals]' passed (0.020 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testAENumberWithHinduArabicNumerals]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testAENumberWithHinduArabicNumerals]' passed (0.020 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testAENumberWithMixedEasternArabicNumerals]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testAENumberWithMixedEasternArabicNumerals]' passed (0.031 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testAENumberWithMixedHinduArabicNumerals]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testAENumberWithMixedHinduArabicNumerals]' passed (0.015 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testAntiguaNumber]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testAntiguaNumber]' passed (0.014 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testARMobileNumberUsesInternationalFormat]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testARMobileNumberUsesInternationalFormat]' passed (0.014 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testARNumberMatchingNationalPrefixPatternAfterCountryCode]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testARNumberMatchingNationalPrefixPatternAfterCountryCode]' passed (0.024 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testARNumberMatchingNationalPrefixPatternAfterCountryCodeWithoutPrefix]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testARNumberMatchingNationalPrefixPatternAfterCountryCodeWithoutPrefix]' passed (0.036 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testAsteriskShouldNotBeRejectedInTheMiddle]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testAsteriskShouldNotBeRejectedInTheMiddle]' passed (0.028 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testBrazilianOperatorService]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testBrazilianOperatorService]' passed (0.021 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testCANumber]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testCANumber]' passed (0.014 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testCANumberWithNationalPrefix]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testCANumberWithNationalPrefix]' passed (0.014 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testConvenienceInitializerAllowsFormatting]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testConvenienceInitializerAllowsFormatting]' passed (0.037 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testFrenchNumberFromAmericanRegion]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testFrenchNumberFromAmericanRegion]' passed (0.026 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testFrenchNumberFromFrenchRegion]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testFrenchNumberFromFrenchRegion]' passed (0.019 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testFrenchNumberIDDFromAmericanRegion]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testFrenchNumberIDDFromAmericanRegion]' passed (0.015 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testFrenchNumberIDDFromFrenchRegion]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testFrenchNumberIDDFromFrenchRegion]' passed (0.013 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testFrenchNumberLocal]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testFrenchNumberLocal]' passed (0.012 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testImeiCodeRetrieval]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testImeiCodeRetrieval]' passed (0.012 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testInputOverMaxLengthIsReturnedUnchanged]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testInputOverMaxLengthIsReturnedUnchanged]' passed (0.018 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testInvalidNumberNotANumber]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testInvalidNumberNotANumber]' passed (0.013 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testItalianLeadingZeroFromUS]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testItalianLeadingZeroFromUS]' passed (0.014 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testJerseyPhoneNumberWithoutPrefix]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testJerseyPhoneNumberWithoutPrefix]' passed (0.014 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testMaxDigits]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testMaxDigits]' passed (0.016 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testMinimalFrenchNumber]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testMinimalFrenchNumber]' passed (0.014 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testMinimalRUNumberFromESRegion]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testMinimalRUNumberFromESRegion]' passed (0.022 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testMinimalRUNumberFromUSRegion]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testMinimalRUNumberFromUSRegion]' passed (0.020 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testMinimalUSNumberFromFrance]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testMinimalUSNumberFromFrance]' passed (0.013 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testNationalPrefixAfterCountryCodeIsLeftUnformatted]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testNationalPrefixAfterCountryCodeIsLeftUnformatted]' passed (0.014 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testNationalPrefixAfterCountryCodeWithMaxDigits]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testNationalPrefixAfterCountryCodeWithMaxDigits]' passed (0.013 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testNationalPrefixIsRemovedFromNationalNumbers]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testNationalPrefixIsRemovedFromNationalNumbers]' passed (0.015 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testPausedPhoneNumber]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testPausedPhoneNumber]' passed (0.014 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testPoundShouldNotBeRejectedInTheMiddle]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testPoundShouldNotBeRejectedInTheMiddle]' passed (0.012 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testRegionResetsWithEachCallToFormatPartial]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testRegionResetsWithEachCallToFormatPartial]' passed (0.012 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testRUNumberWithAreaCodeStartingWithNationalPrefix]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testRUNumberWithAreaCodeStartingWithNationalPrefix]' passed (0.012 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testRUNumberWithAreaCodeStartingWithNationalPrefixWithoutPrefix]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testRUNumberWithAreaCodeStartingWithNationalPrefixWithoutPrefix]' passed (0.014 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testUKMobileNumber]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testUKMobileNumber]' passed (0.016 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testUKMobileNumberWithDigitsPausesAndWaits]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testUKMobileNumberWithDigitsPausesAndWaits]' passed (0.014 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testUSNumberStartingWithThree]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testUSNumberStartingWithThree]' passed (0.013 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testUSNumberWithNationalPrefix]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testUSNumberWithNationalPrefix]' passed (0.012 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testUSNumberWithNationalPrefixAsYouType]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testUSNumberWithNationalPrefixAsYouType]' passed (0.013 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testUSNumberWithNationalPrefixWithoutPrefixAndMaxDigits]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testUSNumberWithNationalPrefixWithoutPrefixAndMaxDigits]' passed (0.017 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testUSNumberWithoutNationalPrefix]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testUSNumberWithoutNationalPrefix]' passed (0.013 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testUSTollFreeNumber]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testUSTollFreeNumber]' passed (0.014 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testWaitPhoneNumber]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testWaitPhoneNumber]' passed (0.015 seconds).
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testWithPrefixDisabled]' started.
+Test Case '-[PhoneNumberKitTests.PartialFormatterTests testWithPrefixDisabled]' passed (0.024 seconds).
+Test Suite 'PartialFormatterTests' passed at 2026-12-24 12:51:00.802.
+	 Executed 46 tests, with 0 failures (0 unexpected) in 0.785 (0.794) seconds
+Test Suite 'PhoneNumberCodableTests' started at 2026-12-24 12:51:00.802.
+Test Case '-[PhoneNumberKitTests.PhoneNumberCodableTests testDecode_defaultStrategy]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberCodableTests testDecode_defaultStrategy]' passed (0.020 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberCodableTests testDecode_e164Strategy]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberCodableTests testDecode_e164Strategy]' passed (0.083 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberCodableTests testDecode_propertiesStrategy]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberCodableTests testDecode_propertiesStrategy]' passed (0.013 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberCodableTests testEncode_defaultStrategy]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberCodableTests testEncode_defaultStrategy]' passed (0.014 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberCodableTests testEncode_e164Strategy]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberCodableTests testEncode_e164Strategy]' passed (0.121 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberCodableTests testEncode_propertiesStrategy]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberCodableTests testEncode_propertiesStrategy]' passed (0.014 seconds).
+Test Suite 'PhoneNumberCodableTests' passed at 2026-12-24 12:51:01.070.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.266 (0.267) seconds
+Test Suite 'PhoneNumberUtilityParsingTests' started at 2026-12-24 12:51:01.070.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testAENumberWithEasternArabicNumerals]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testAENumberWithEasternArabicNumerals]' passed (0.025 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testAENumberWithHinduArabicNumerals]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testAENumberWithHinduArabicNumerals]' passed (0.018 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testAENumberWithMixedEasternArabicNumerals]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testAENumberWithMixedEasternArabicNumerals]' passed (0.018 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testAENumberWithMixedHinduArabicNumerals]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testAENumberWithMixedHinduArabicNumerals]' passed (0.014 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testAllExampleNumbers]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testAllExampleNumbers]' passed (0.153 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testAntiguaPagerNumberType]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testAntiguaPagerNumberType]' passed (0.015 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testAUNumber]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testAUNumber]' passed (0.016 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testBelizeTollFreeType]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testBelizeTollFreeType]' passed (0.014 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testBSNumber]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testBSNumber]' passed (0.018 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testDENumber]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testDENumber]' passed (0.019 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testExtensionWithCommaParsing]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testExtensionWithCommaParsing]' passed (0.015 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testExtensionWithSemiColonParsing]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testExtensionWithSemiColonParsing]' passed (0.017 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testFailingNumber]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testFailingNumber]' passed (0.017 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testFranceMobileNumberType]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testFranceMobileNumberType]' passed (0.015 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testGBNumber]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testGBNumber]' passed (0.020 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testIsValidPhoneNumberCanIgnorePrefixValidation]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testIsValidPhoneNumberCanIgnorePrefixValidation]' passed (0.018 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testItalyFixedLineType]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testItalyFixedLineType]' passed (0.019 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testITNumber]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testITNumber]' passed (0.022 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testMaldivesMobileNumber]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testMaldivesMobileNumber]' passed (0.029 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testMultipleMutated]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testMultipleMutated]' passed (0.045 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testNonAmbiguousPhoneNumber]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testNonAmbiguousPhoneNumber]' passed (0.031 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testNSNWithLeadingCountryCodeDigits_AdditionalRegions]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testNSNWithLeadingCountryCodeDigits_AdditionalRegions]' passed (0.020 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testNSNWithLeadingCountryCodeDigitsNotStripped_IN]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testNSNWithLeadingCountryCodeDigitsNotStripped_IN]' passed (0.017 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testNSNWithLeadingCountryCodeDigitsNotStripped_SE]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testNSNWithLeadingCountryCodeDigitsNotStripped_SE]' passed (0.015 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testNSNWithLeadingCountryCodeDigitsNotStripped_VN]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testNSNWithLeadingCountryCodeDigitsNotStripped_VN]' passed (0.014 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testParseCanIgnorePrefixValidationForPossibleNumber]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testParseCanIgnorePrefixValidationForPossibleNumber]' passed (0.019 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testParseMultipleCanIgnorePrefixValidation]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testParseMultipleCanIgnorePrefixValidation]' passed (0.017 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testParseMultiplePerformance]' started.
+/Users/runner/work/_temp/w/src/phonenumberkit-phonenumberkit/Tests/PhoneNumberKitTests/PhoneNumberUtilityParsingTests.swift:393: Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testParseMultiplePerformance]' measured [Time, seconds] average: 0.049, relative standard deviation: 14.856%, values: [0.055618, 0.062917, 0.054536, 0.042550, 0.043423, 0.045142, 0.036891, 0.044974, 0.048849, 0.051074], performanceMetricID:com.apple.XCTPerformanceMetric_WallClockTime, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.100, maxStandardDeviation: 0.100
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testParseMultiplePerformance]' passed (3.086 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testParseMultipleWithDifferentRegions]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testParseMultipleWithDifferentRegions]' passed (0.013 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testParseMultipleWithEmptyArray]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testParseMultipleWithEmptyArray]' passed (0.014 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testParseMultipleWithInvalidNumbers]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testParseMultipleWithInvalidNumbers]' passed (0.013 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testParseMultipleWithMixedNumbers]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testParseMultipleWithMixedNumbers]' passed (0.014 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testParseMultipleWithReturnFailedNumbers]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testParseMultipleWithReturnFailedNumbers]' passed (0.014 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testParseMultipleWithValidNumbers]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testParseMultipleWithValidNumbers]' passed (0.012 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testParseRejectsInputOverMaxLength]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testParseRejectsInputOverMaxLength]' passed (0.014 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testPerformanceNonOptimizedParsingUsageWithoutDefaultRegion]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testPerformanceNonOptimizedParsingUsageWithoutDefaultRegion]' passed (0.110 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testPerformanceNonOptimizedSample]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testPerformanceNonOptimizedSample]' passed (0.093 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testPerformanceNormalization]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testPerformanceNormalization]' passed (0.038 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testPerformanceSimple]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testPerformanceSimple]' passed (0.069 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testPerformanceWithoutSupplyingDefaultRegion]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testPerformanceWithoutSupplyingDefaultRegion]' passed (0.118 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testRegexMatchesEntirely]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testRegexMatchesEntirely]' passed (0.020 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testRegionCountryCodeConflict]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testRegionCountryCodeConflict]' passed (0.030 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testUANumber]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testUANumber]' passed (0.020 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testUSNumber]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testUSNumber]' passed (0.023 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testUSNumberNoPrefix]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testUSNumberNoPrefix]' passed (0.016 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testUSTollFreeNumberType]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testUSTollFreeNumberType]' passed (0.017 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testValidUSNumberInOtherNANPRegion]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testValidUSNumberInOtherNANPRegion]' passed (0.015 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testZimbabweVoipType]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityParsingTests testZimbabweVoipType]' passed (0.014 seconds).
+Test Suite 'PhoneNumberUtilityParsingTests' passed at 2026-12-24 12:51:05.503.
+	 Executed 48 tests, with 0 failures (0 unexpected) in 4.423 (4.433) seconds
+Test Suite 'PhoneNumberUtilityTests' started at 2026-12-24 12:51:05.503.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testAllCountries]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testAllCountries]' passed (0.013 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testAlternativeNumberWithExtension]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testAlternativeNumberWithExtension]' passed (0.013 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testAmbiguousFixedOrMobileNumber]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testAmbiguousFixedOrMobileNumber]' passed (0.021 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testCodeForCountryInvalid]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testCodeForCountryInvalid]' passed (0.017 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testCodeForCountryValid]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testCodeForCountryValid]' passed (0.017 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testCountriesForCodeInvalid]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testCountriesForCodeInvalid]' passed (0.015 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testCountriesForCodeValid]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testCountriesForCodeValid]' passed (0.015 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testGetRegionCode]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testGetRegionCode]' passed (0.014 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testGetRegionCodeForTollFreeFromUS]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testGetRegionCodeForTollFreeFromUS]' passed (0.014 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testInvalidBENumbers]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testInvalidBENumbers]' passed (0.027 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testInvalidCNNumbers]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testInvalidCNNumbers]' passed (0.024 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testInvalidDZNumbers]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testInvalidDZNumbers]' passed (0.017 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testInvalidESNumbers]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testInvalidESNumbers]' passed (0.012 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testInvalidGBNumbers]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testInvalidGBNumbers]' passed (0.013 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testInvalidITNumbers]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testInvalidITNumbers]' passed (0.014 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testInvalidNumberE]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testInvalidNumberE]' passed (0.014 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testInvalidNumberNotANumber]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testInvalidNumberNotANumber]' passed (0.013 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testInvalidNumberNotANumberInvalidFormat]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testInvalidNumberNotANumberInvalidFormat]' passed (0.012 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testInvalidNumberTooLong]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testInvalidNumberTooLong]' passed (0.014 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testInvalidNumberTooShort]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testInvalidNumberTooShort]' passed (0.014 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testItalianLeadingZero]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testItalianLeadingZero]' passed (0.013 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testMetadataMainCountryFetch]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testMetadataMainCountryFetch]' passed (0.015 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testMetadataMainCountryFunction]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testMetadataMainCountryFunction]' passed (0.015 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testNumberWithExtension]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testNumberWithExtension]' passed (0.017 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidAENumberWithEasternArabicNumerals]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidAENumberWithEasternArabicNumerals]' passed (0.016 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidAENumberWithHinduArabicNumerals]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidAENumberWithHinduArabicNumerals]' passed (0.012 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidAENumberWithMixedEasternArabicNumerals]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidAENumberWithMixedEasternArabicNumerals]' passed (0.013 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidAENumberWithMixedHinduArabicNumerals]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidAENumberWithMixedHinduArabicNumerals]' passed (0.012 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidCZNumbers]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidCZNumbers]' passed (0.015 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidDENumbers]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidDENumbers]' passed (0.016 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidITNumbers]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidITNumbers]' passed (0.019 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidKZNumbersWithInternationalPrefix]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidKZNumbersWithInternationalPrefix]' passed (0.023 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidKZNumbersWithoutInternationalPrefix]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidKZNumbersWithoutInternationalPrefix]' passed (0.019 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidLocalNumberWithNoPrefixNoWhiteSpace]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidLocalNumberWithNoPrefixNoWhiteSpace]' passed (0.015 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidLocalNumberWithNoPrefixWhiteSpace]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidLocalNumberWithNoPrefixWhiteSpace]' passed (0.016 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidNumber6]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidNumber6]' passed (0.017 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidNumberBool]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidNumberBool]' passed (0.015 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidNumberWithAmericanIDDNoWhiteSpace]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidNumberWithAmericanIDDNoWhiteSpace]' passed (0.017 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidNumberWithAmericanIDDWhiteSpace]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidNumberWithAmericanIDDWhiteSpace]' passed (0.025 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidNumberWithPlusNoWhiteSpace]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidNumberWithPlusNoWhiteSpace]' passed (0.016 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidNumberWithPlusWhiteSpace]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidNumberWithPlusWhiteSpace]' passed (0.019 seconds).
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidRUNumberWithKZRegion]' started.
+Test Case '-[PhoneNumberKitTests.PhoneNumberUtilityTests testValidRUNumberWithKZRegion]' passed (0.014 seconds).
+Test Suite 'PhoneNumberUtilityTests' passed at 2026-12-24 12:51:06.183.
+	 Executed 42 tests, with 0 failures (0 unexpected) in 0.672 (0.680) seconds
+Test Suite 'PhoneNumberKitTests.xctest' passed at 2026-12-24 12:51:06.183.
+	 Executed 142 tests, with 0 failures (0 unexpected) in 6.146 (6.175) seconds
+Test Suite 'All tests' passed at 2026-12-24 12:51:06.183.
+	 Executed 142 tests, with 0 failures (0 unexpected) in 6.146 (6.177) seconds
+time to parse 500 phone numbers, 0.024905920028686523 seconds
+time to parse 2000 phone numbers, 0.09080100059509277 seconds
+time to parse 2000 phone numbers, 0.08039295673370361 seconds
+time to normalize 100000 characters, 0.02226698398590088 seconds
+time to parse 1000 phone numbers, 0.054743051528930664 seconds
+time to parse 2000 phone numbers, 0.10301399230957031 seconds
++16307792428
++916297062979
+Test Suite 'All tests' started at 2026-12-24 12:51:06.445.
+Test Suite 'All tests' passed at 2026-12-24 12:51:06.447.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "PhoneNumberKit Adapter Tests" started.
+◇ Suite "PhoneNumberFormatter Tests" started.
+◇ Test "invisible characters in a typed number are accepted" started.
+◇ Test "metadata that cannot be read leaves no territories" started.
+◇ Test "a pattern of a user's own metadata may use what only a full regular expression has" started.
+◇ Test "one utility parses on several threads at once" started.
+◇ Test "the national prefix pattern of the metadata keeps its doubled backslash" started.
+◇ Test "a format of a user's own metadata is applied" started.
+◇ Test "a space may be typed and deleted" started.
+◇ Test "a digit typed at the end keeps the cursor at the end" started.
+◇ Test "an object is a number only when asked for" started.
+◇ Test "a digit typed in the middle keeps the cursor before the digit that followed it" started.
+◇ Test "a text and a number are both written" started.
+◇ Test "a coder hands back the strategy and the utility it was given" started.
+✔ Test "metadata that cannot be read leaves no territories" passed after 0.114 seconds.
+✔ Test "a pattern of a user's own metadata may use what only a full regular expression has" passed after 0.114 seconds.
+✔ Test "a format of a user's own metadata is applied" passed after 0.240 seconds.
+✔ Test "invisible characters in a typed number are accepted" passed after 0.240 seconds.
+✔ Test "the national prefix pattern of the metadata keeps its doubled backslash" passed after 0.240 seconds.
+✔ Test "a space may be typed and deleted" passed after 0.240 seconds.
+✔ Test "an object is a number only when asked for" passed after 0.240 seconds.
+✔ Test "a digit typed in the middle keeps the cursor before the digit that followed it" passed after 0.240 seconds.
+✔ Test "a digit typed at the end keeps the cursor at the end" passed after 0.240 seconds.
+✔ Test "a text and a number are both written" passed after 0.240 seconds.
+✔ Test "a coder hands back the strategy and the utility it was given" passed after 0.240 seconds.
+✔ Suite "PhoneNumberFormatter Tests" passed after 0.240 seconds.
+✔ Test "one utility parses on several threads at once" passed after 0.258 seconds.
+✔ Suite "PhoneNumberKit Adapter Tests" passed after 0.259 seconds.
+✔ Test run with 12 tests in 2 suites passed after 0.259 seconds.
