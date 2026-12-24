@@ -1,0 +1,399 @@
+[Planning 1532 / 3040]
+[Planning 2053 / 3040]
+[Planning 2691 / 3040]
+[Planning 2926 / 3040]
+[Planning deferred tasks]
+[Constructing 1 / 7211]
+[Constructing 1705 / 7211]
+[Constructing 6104 / 7211]
+[Starting]
+[25 / 1393] Subtraction
+[156 / 1393] Property
+[281 / 1393] Iterator
+[419 / 1393] Empty
+[491 / 1393] Byte
+[565 / 1393] Array
+[607 / 1393] 1024jp-GzipSwift_GzipTests
+[609 / 1393]
+[613 / 1415] Serializer
+[618 / 1430] Lazy
+[623 / 1447] Empty
+[626 / 1455] Checkpoint
+[631 / 1469] Algebra
+[633 / 1481]
+[637 / 1481] Serializer
+[658 / 1481] Map
+[678 / 1481] Logic
+[687 / 1481] Lazy
+[702 / 1481] IETF
+[728 / 1481] Checkpoint
+[740 / 1481] Either
+[751 / 1481] Checkpoint
+[777 / 1481] Standard Library Extensions Span
+[777 / 1481] Algebra
+[790 / 1481] Standard Library Extensions
+[792 / 1481] Skip-product
+[798 / 1481] Serializer-product
+[800 / 1481] Product-product
+[803 / 1481] Serializer
+[810 / 1481] Lazy
+[812 / 1481] Lazy-product
+[816 / 1481] Lazy
+[819 / 1481] FlatMap-product
+[821 / 1481] Error
+[824 / 1481] Error-product
+[829 / 1481] Either-product
+[835 / 1481] Checkpoint-product
+[838 / 1481] Checkpoint
+[843 / 1481] Bit-product
+[848 / 1481] Algebra-product
+[850 / 1481] Always
+[851 / 1482]
+[854 / 1482] Single
+[857 / 1482] Pair
+[864 / 1482] Error
+[872 / 1482] Standard Library Extensions Span
+[878 / 1487] Polarity
+[887 / 1509]
+[893 / 1510]
+[899 / 1514]
+[908 / 1514] Optic-product
+[910 / 1514] Optic-product
+[912 / 1514] Predicate
+[916 / 1519] Predicate
+[922 / 1519] Predicate
+[930 / 1519] Tagged
+[935 / 1519] Tagged
+[937 / 1519] Standard Library Extensions
+[939 / 1519] Standard Library Extensions
+[949 / 1522] IETF RFC
+[951 / 1529] IETF RFC
+[966 / 1533] Ownership
+[967 / 1533] Ownership
+[976 / 1533] Standard Library Extensions
+[977 / 1533] Multiplication-product
+[979 / 1533] IETF RFC-product
+[982 / 1534] Multiplication
+[988 / 1541] Multiplication
+[990 / 1545] Addition
+[993 / 1553] Magnitude
+[1014 / 1553] Property
+[1021 / 1553] Magnitude
+[1024 / 1553] Lazy-product
+[1028 / 1553] Magnitude
+[1033 / 1553] Contramap-product
+[1044 / 1558] Subtraction
+[1053 / 1559]
+[1056 / 1560] Rational
+[1059 / 1564] Cardinal
+[1062 / 1568] Rational
+[1064 / 1568] Rational
+[1075 / 1568] Cardinal-product
+[1078 / 1568]
+[1079 / 1569]
+[1082 / 1574] Search
+[1086 / 1578] Search
+[1092 / 1578] Search-product
+[1104 / 1579]
+[1108 / 1580] Difference
+[1112 / 1588] Iterator
+[1116 / 1588] Difference
+[1128 / 1588] Iterator-product
+[1129 / 1589]
+[1132 / 1590] Iterator
+[1136 / 1598] Cursor
+[1142 / 1598] Ordinal
+[1153 / 1598] Sequence
+[1156 / 1600] Scale
+[1157 / 1600] Cursor
+[1161 / 1605] Scale
+[1163 / 1614] Index
+[1167 / 1614] Scale
+[1181 / 1614] Index
+[1186 / 1614] Sequence-product
+[1187 / 1614] Sequence-product
+[1193 / 1614]
+[1198 / 1620] Finite
+[1201 / 1632] Span
+[1209 / 1636] Store
+[1223 / 1636] Store
+[1226 / 1644] Cyclic
+[1239 / 1644] Store-product
+[1241 / 1644] Store
+[1250 / 1644] Store
+[1253 / 1644] Span
+[1255 / 1644] Indexed-product
+[1257 / 1644] Link
+[1261 / 1644] Cyclic
+[1264 / 1644] Bit Pattern
+[1269 / 1650] Parity
+[1270 / 1650] Parity
+[1282 / 1654] Order
+[1287 / 1654] Order
+[1291 / 1656]
+[1296 / 1665] Link
+[1300 / 1669] Rounding
+[1314 / 1669] Huffman
+[1322 / 1669] Huffman
+[1325 / 1669] Huffman-product
+[1327 / 1670] Ordinal
+[1329 / 1675] Cursor-product
+[1332 / 1679] Axis
+[1342 / 1679] Division
+[1350 / 1680]
+[1354 / 1686] Ordinal-product
+[1357 / 1694] Shear
+[1358 / 1694] Ratio
+[1371 / 1694] Shear-product
+[1372 / 1694] Shear-product
+[1375 / 1694] Scale
+[1384 / 1694] Ratio-product
+[1386 / 1694] Ratio-product
+[1387 / 1694] Collection-product
+[1390 / 1695]
+[1392 / 1699] Vector
+[1394 / 1699] Vector
+[1396 / 1699] Vector
+[1406 / 1701] Indexed
+[1409 / 1701] Bit Pattern
+[1412 / 1701] Order
+[1417 / 1709] Bit Vector
+[1420 / 1709] Bit Vector
+[1421 / 1709] Byte
+[1427 / 1709] Byte-product
+[1429 / 1709] Bit Vector
+[1435 / 1709] Memory
+[1437 / 1711] Affine
+[1438 / 1714] Link-product
+[1445 / 1719] Affine
+[1448 / 1719] Memory
+[1451 / 1719] Memory
+[1459 / 1720] Order
+[1463 / 1721]
+[1465 / 1725] Storage
+[1466 / 1729] Memory Inline
+[1469 / 1729] Storage
+[1481 / 1729] Memory Inline
+[1484 / 1729] Memory Small
+[1486 / 1730]
+[1491 / 1732]
+[1495 / 1744] Buffer
+[1498 / 1744] Memory Small
+[1519 / 1744] Memory Small-product
+[1521 / 1744] Buffer-product
+[1525 / 1746]
+[1530 / 1754] Buffer Storage
+[1533 / 1758] Buffer Slots
+[1546 / 1758] Buffer Slots-product
+[1550 / 1758] Buffer Ring
+[1553 / 1758] Buffer Ring
+[1561 / 1759] Byte
+[1569 / 1759] Memory Inline
+[1576 / 1763] Buffer Linear
+[1582 / 1763]
+[1584 / 1765] Memory Small
+[1587 / 1774] Heap
+[1596 / 1778] Stack
+[1599 / 1778] Heap
+[1608 / 1778] Hash Table
+[1617 / 1778] Hash Table-product
+[1620 / 1780]
+[1624 / 1788] Hash Table
+[1627 / 1788] Fixed
+[1640 / 1788] Fixed-product
+[1642 / 1788] Buffer Sharing-product
+[1644 / 1790] Buffer Storage
+[1647 / 1790] Buffer Linear
+[1649 / 1791]
+[1652 / 1799] Array
+[1653 / 1803] Array
+[1654 / 1803] Queue
+[1667 / 1803] Hash Table Indexed
+[1667 / 1803] Queue
+[1669 / 1803] Queue-product
+[1678 / 1803] Queue
+[1678 / 1803] Hash Table Indexed-product
+[1679 / 1803] Set
+[1680 / 1803] Set
+[1682 / 1804] Buffer Slots
+[1684 / 1808] Buffer Sharing
+[1694 / 1808] Set-product
+[1700 / 1809]
+[1705 / 1809] Set
+[1705 / 1809] Set Ordered
+[1709 / 1813] Set Ordered
+[1716 / 1814]
+[1718 / 1814] Graph
+[1722 / 1818] Graph
+[1723 / 1818] Graph
+[1729 / 1819] Graph
+[1731 / 1819] Machine
+[1735 / 1823] Machine
+[1742 / 1824] Parser
+[1746 / 1830] Parser
+[1747 / 1830] Parser
+[1750 / 1830] Parser
+[1754 / 1830] Parser
+[1757 / 1831] Parser
+[1759 / 1831] Binary
+[1763 / 1835] Binary
+[1770 / 1836]
+[1772 / 1836] Binary
+[1776 / 1840] IETF RFC 1951
+[1777 / 1840] IETF RFC 1951
+[1783 / 1841]
+[1784 / 1842]
+[1787 / 1850] IETF RFC 1950
+[1788 / 1850] IETF RFC 1952
+[1790 / 1850] IETF RFC 1952
+[1798 / 1850] IETF RFC 1950
+[1806 / 1850] IETF RFC 1950-product
+[1808 / 1851]
+[1809 / 1851] IETF RFC 1950
+[1811 / 1851] Gzip
+[1816 / 1873]
+[1818 / 1873]
+[1820 / 1873]
+[1823 / 1873]
+[1826 / 1873]
+[1827 / 1873]
+[1828 / 1873]
+[1829 / 1873]
+[1833 / 1873] Gzip
+[1835 / 1873] Gzip
+[1843 / 1873] Gzip
+[1853 / 1875] Gzip Adapter Tests-product
+[1854 / 1884]
+[1855 / 1884]
+[1859 / 1884] GzipTests-product
+[1868 / 1884] Gzip Adapter Tests-product
+[1872 / 1884] Gzip Adapter Tests-product
+[1874 / 1884] GzipTests-product
+[1876 / 1884] GzipTests-product
+[1878 / 1884] GzipTests-product
+Build complete! (77.96 sec)
+Test Suite 'All tests' started at 2026-12-24 12:32:41.122.
+Test Suite 'All tests' passed at 2026-12-24 12:32:41.123.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'All tests' started at 2026-12-24 12:32:41.243.
+Test Suite 'All tests' passed at 2026-12-24 12:32:41.245.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite GzipTests started.
+◇ Suite GzipFoundationTests started.
+◇ Test wrongUngzip() started.
+◇ Test moduleQualifiedCompressionLevel() started.
+◇ Test bufferErrorFallbackMessage() started.
+◇ Test fileDecompression() started.
+◇ Test compressionLevel() started.
+◇ Test comparableCompressionLevel() started.
+◇ Test zeroLength() started.
+◇ Test decompressionWithNoHeaderAndTrailer() started.
+◇ Test gzip(_:) started.
+◇ Test decompressionCompositedCompression() started.
+◇ Test localizedDescriptionWhenErasedAsError() started.
+◇ Test case passing 1 argument 0 to gzip(_:) started.
+◇ Test case passing 1 argument 1 to gzip(_:) started.
+◇ Test case passing 1 argument 2 to gzip(_:) started.
+◇ Test case passing 1 argument 3 to gzip(_:) started.
+◇ Test case passing 1 argument 4 to gzip(_:) started.
+◇ Test case passing 1 argument 5 to gzip(_:) started.
+◇ Test case passing 1 argument 6 to gzip(_:) started.
+◇ Test case passing 1 argument 7 to gzip(_:) started.
+◇ Test case passing 1 argument 8 to gzip(_:) started.
+◇ Test case passing 1 argument 9 to gzip(_:) started.
+✔ Test bufferErrorFallbackMessage() passed after 0.567 seconds.
+✔ Test wrongUngzip() passed after 0.567 seconds.
+✔ Test comparableCompressionLevel() passed after 0.567 seconds.
+✔ Test fileDecompression() passed after 0.567 seconds.
+✔ Test moduleQualifiedCompressionLevel() passed after 0.567 seconds.
+✔ Test decompressionWithNoHeaderAndTrailer() passed after 0.567 seconds.
+✔ Test decompressionCompositedCompression() passed after 0.567 seconds.
+✔ Test zeroLength() passed after 0.567 seconds.
+✔ Test compressionLevel() passed after 0.567 seconds.
+✔ Test localizedDescriptionWhenErasedAsError() passed after 0.565 seconds.
+✔ Suite GzipFoundationTests passed after 0.568 seconds.
+✔ Test gzip(_:) with 10 test cases passed after 0.675 seconds.
+✔ Suite GzipTests passed after 0.675 seconds.
+✔ Test run with 11 tests in 2 suites passed after 0.676 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Gzip Adapter Tests" started.
+◇ Test "a level zlib does not know is a stream error" started.
+◇ Test "a window zlib refuses to write is a stream error" started.
+◇ Test "a window zlib refuses to read is a stream error" started.
+◇ Test "each fault has zlib's kind and message" started.
+◇ Test "each window zlib accepts is written and read back" started.
+◇ Test "streams of both formats are read one after another" started.
+◇ Test case passing 1 argument bits → -16 to "a window zlib refuses to write is a stream error" started.
+◇ Test case passing 1 argument level → -2 to "a level zlib does not know is a stream error" started.
+◇ Test case passing 1 argument bits → -8 to "a window zlib refuses to write is a stream error" started.
+◇ Test case passing 1 argument level → 10 to "a level zlib does not know is a stream error" started.
+◇ Test case passing 1 argument bits → -1 to "a window zlib refuses to write is a stream error" started.
+◇ Test case passing 1 argument bits → -16 to "a window zlib refuses to read is a stream error" started.
+◇ Test case passing 1 argument bits → 0 to "a window zlib refuses to write is a stream error" started.
+◇ Test case passing 1 argument bits → 7 to "a window zlib refuses to write is a stream error" started.
+◇ Test case passing 1 argument bits → 16 to "a window zlib refuses to write is a stream error" started.
+◇ Test case passing 1 argument bits → -7 to "a window zlib refuses to read is a stream error" started.
+◇ Test case passing 1 argument bits → 24 to "a window zlib refuses to write is a stream error" started.
+◇ Test case passing 1 argument bits → 32 to "a window zlib refuses to write is a stream error" started.
+◇ Test case passing 1 argument bits → 47 to "a window zlib refuses to write is a stream error" started.
+◇ Test case passing 1 argument bits → 7 to "a window zlib refuses to read is a stream error" started.
+◇ Test case passing 2 arguments bits → -15, level → -1 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → -15, level → 0 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → -15, level → 1 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 1 argument bits → 17 to "a window zlib refuses to read is a stream error" started.
+◇ Test case passing 2 arguments bits → -15, level → 3 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 1 argument bits → 23 to "a window zlib refuses to read is a stream error" started.
+◇ Test case passing 2 arguments bits → -15, level → 6 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 1 argument bits → 33 to "a window zlib refuses to read is a stream error" started.
+◇ Test case passing 1 argument bits → 39 to "a window zlib refuses to read is a stream error" started.
+◇ Test case passing 1 argument bits → 48 to "a window zlib refuses to read is a stream error" started.
+◇ Test case passing 2 arguments bits → -15, level → 9 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → -9, level → -1 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → -9, level → 0 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → -9, level → 1 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → -9, level → 3 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → -9, level → 6 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → -9, level → 9 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → 8, level → -1 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → 8, level → 0 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → 8, level → 1 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → 8, level → 3 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → 8, level → 6 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → 8, level → 9 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → 9, level → -1 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → 9, level → 0 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → 9, level → 1 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → 9, level → 3 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → 9, level → 6 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → 9, level → 9 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → 15, level → -1 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → 15, level → 0 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → 15, level → 1 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → 15, level → 3 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → 15, level → 6 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → 15, level → 9 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → 25, level → -1 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → 25, level → 0 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → 25, level → 1 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → 25, level → 3 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → 25, level → 6 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → 25, level → 9 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → 31, level → -1 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → 31, level → 0 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → 31, level → 1 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → 31, level → 3 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → 31, level → 6 to "each window zlib accepts is written and read back" started.
+◇ Test case passing 2 arguments bits → 31, level → 9 to "each window zlib accepts is written and read back" started.
+✔ Test "a window zlib refuses to write is a stream error" with 9 test cases passed after 1.316 seconds.
+✔ Test "a level zlib does not know is a stream error" with 2 test cases passed after 1.316 seconds.
+✔ Test "a window zlib refuses to read is a stream error" with 8 test cases passed after 1.316 seconds.
+✔ Test "each fault has zlib's kind and message" passed after 1.316 seconds.
+✔ Test "streams of both formats are read one after another" passed after 1.315 seconds.
+✔ Test "each window zlib accepts is written and read back" with 42 test cases passed after 1.357 seconds.
+✔ Suite "Gzip Adapter Tests" passed after 1.357 seconds.
+✔ Test run with 6 tests in 1 suite passed after 1.358 seconds.
