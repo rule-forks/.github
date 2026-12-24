@@ -1,0 +1,3 @@
+rule codes fork surface: rule-forks/phonenumberkit-phonenumberkit@2447a6b523fb against https://github.com/PhoneNumberKit/PhoneNumberKit 5.1.1: 194 upstream symbols, 0 missing, 0 different, 0 relationships missing, 0 added, 0 SPI
+rule codes fork surface: rule-forks/phonenumberkit-phonenumberkit: 0 gaps not listed in the README, 0 listed without a gap, 0 README differences not checked
+rule codes fork surface: the gaps are in /Users/runner/work/_temp/w/out/surface.jsonl

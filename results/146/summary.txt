@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/phonenumberkit-phonenumberkit@2447a6b523fbee21ce03dd1c9b04fc23e882c9a8, exit 0) =====
+lint --fix on rule-forks/phonenumberkit-phonenumberkit@2447a6b523fbee21ce03dd1c9b04fc23e882c9a8: exit 1, 0 files changed
+rule codes fork surface exit 0
+rule-forks/phonenumberkit-phonenumberkit 2447a6b
+----- failed expectations -----
+----- error lines -----
