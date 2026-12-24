@@ -1,0 +1,399 @@
+Test Suite 'Test_OpenAPIMIMEType' started at 2026-12-24 12:36:48.820.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIMIMEType testEvaluate]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIMIMEType testEvaluate]' passed (0.000 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIMIMEType testParsing]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIMIMEType testParsing]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIMIMEType testRequiredBoundaryRejectsBoundaryOverRFC2046Limit]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIMIMEType testRequiredBoundaryRejectsBoundaryOverRFC2046Limit]' passed (0.000 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIMIMEType testScore]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIMIMEType testScore]' passed (0.000 seconds).
+Test Suite 'Test_OpenAPIMIMEType' passed at 2026-12-24 12:36:48.823.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+Test Suite 'Test_OpenAPIValue' started at 2026-12-24 12:36:48.823.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testDecoding_anyOfObjects_success]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testDecoding_anyOfObjects_success]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testDecoding_anyOfValues_success]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testDecoding_anyOfValues_success]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testDecoding_array_success]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testDecoding_array_success]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testDecoding_arrayOfObjects_success]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testDecoding_arrayOfObjects_success]' passed (0.000 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testDecoding_base64_success]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testDecoding_base64_success]' passed (0.000 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testDecoding_container_success]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testDecoding_container_success]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testDecoding_object_success]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testDecoding_object_success]' passed (0.000 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testDecoding_objectNested_success]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testDecoding_objectNested_success]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testEncoding_anyOfObjects_success]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testEncoding_anyOfObjects_success]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testEncoding_anyOfValues_success]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testEncoding_anyOfValues_success]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testEncoding_array_success]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testEncoding_array_success]' passed (0.000 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testEncoding_arrayOfObjects_success]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testEncoding_arrayOfObjects_success]' passed (0.000 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testEncoding_base64_success]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testEncoding_base64_success]' passed (0.000 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testEncoding_container_failure]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testEncoding_container_failure]' passed (0.000 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testEncoding_container_success]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testEncoding_container_success]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testEncoding_object_success]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testEncoding_object_success]' passed (0.000 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testEncoding_objectNested_success]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testEncoding_objectNested_success]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testEncodingDecodingRoundtrip_base64_success]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testEncodingDecodingRoundtrip_base64_success]' passed (0.000 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testEncodingNSNull]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testEncodingNSNull]' passed (0.000 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testEncodingNSNumber]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testEncodingNSNumber]' passed (0.002 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testHashing_containerOrderIndependence_success]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testHashing_containerOrderIndependence_success]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testHashing_objectOrderIndependence_success]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testHashing_objectOrderIndependence_success]' passed (0.000 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testSetValidatedValue_arrayContainer_acceptsSupportedValues]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testSetValidatedValue_arrayContainer_acceptsSupportedValues]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testSetValidatedValue_arrayContainer_rejectsUnsupportedValue]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testSetValidatedValue_arrayContainer_rejectsUnsupportedValue]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testSetValidatedValue_objectContainer_acceptsSupportedValues]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testSetValidatedValue_objectContainer_acceptsSupportedValues]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testSetValidatedValue_objectContainer_rejectsUnsupportedValue]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testSetValidatedValue_objectContainer_rejectsUnsupportedValue]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testSetValidatedValue_valueContainer_acceptsSupportedValues]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testSetValidatedValue_valueContainer_acceptsSupportedValues]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testSetValidatedValue_valueContainer_rejectsUnsupportedValue]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testSetValidatedValue_valueContainer_rejectsUnsupportedValue]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testValidationOnCreation]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_OpenAPIValue testValidationOnCreation]' passed (0.001 seconds).
+Test Suite 'Test_OpenAPIValue' passed at 2026-12-24 12:36:48.847.
+	 Executed 29 tests, with 0 failures (0 unexpected) in 0.019 (0.023) seconds
+Test Suite 'Test_QualityValue' started at 2026-12-24 12:36:48.847.
+Test Case '-[OpenAPIRuntimeTests.Test_QualityValue test]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_QualityValue test]' passed (0.000 seconds).
+Test Suite 'Test_QualityValue' passed at 2026-12-24 12:36:48.847.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'Test_QuerySpaceNormalizingMiddleware' started at 2026-12-24 12:36:48.847.
+Test Case '-[OpenAPIRuntimeTests.Test_QuerySpaceNormalizingMiddleware testEmptyQueryIsUntouched]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_QuerySpaceNormalizingMiddleware testEmptyQueryIsUntouched]' passed (0.000 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_QuerySpaceNormalizingMiddleware testLiteralPlusEncodedAsPercent2BIsUntouched]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_QuerySpaceNormalizingMiddleware testLiteralPlusEncodedAsPercent2BIsUntouched]' passed (0.000 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_QuerySpaceNormalizingMiddleware testMultiplePlusesAreReplaced]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_QuerySpaceNormalizingMiddleware testMultiplePlusesAreReplaced]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_QuerySpaceNormalizingMiddleware testPathWithoutQueryIsUntouched]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_QuerySpaceNormalizingMiddleware testPathWithoutQueryIsUntouched]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_QuerySpaceNormalizingMiddleware testPercent20InQueryIsUntouched]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_QuerySpaceNormalizingMiddleware testPercent20InQueryIsUntouched]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_QuerySpaceNormalizingMiddleware testPlusInFragmentIsNotReplaced]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_QuerySpaceNormalizingMiddleware testPlusInFragmentIsNotReplaced]' passed (0.000 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_QuerySpaceNormalizingMiddleware testPlusInPathIsNotReplaced]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_QuerySpaceNormalizingMiddleware testPlusInPathIsNotReplaced]' passed (0.000 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_QuerySpaceNormalizingMiddleware testPlusInQueryIsReplacedWithPercent20]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_QuerySpaceNormalizingMiddleware testPlusInQueryIsReplacedWithPercent20]' passed (0.000 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_QuerySpaceNormalizingMiddleware testQueryBeforeFragmentContainingQuestionMark]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_QuerySpaceNormalizingMiddleware testQueryBeforeFragmentContainingQuestionMark]' passed (0.000 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_QuerySpaceNormalizingMiddleware testQueryWithoutPlusIsUntouched]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_QuerySpaceNormalizingMiddleware testQueryWithoutPlusIsUntouched]' passed (0.000 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_QuerySpaceNormalizingMiddleware testQuestionMarkInsideFragmentDoesNotCrash]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_QuerySpaceNormalizingMiddleware testQuestionMarkInsideFragmentDoesNotCrash]' passed (0.000 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_QuerySpaceNormalizingMiddleware testResponseIsForwardedUnchanged]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_QuerySpaceNormalizingMiddleware testResponseIsForwardedUnchanged]' passed (0.000 seconds).
+Test Suite 'Test_QuerySpaceNormalizingMiddleware' passed at 2026-12-24 12:36:48.855.
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.006 (0.008) seconds
+Test Suite 'Test_RuntimeError' started at 2026-12-24 12:36:48.855.
+Test Case '-[OpenAPIRuntimeTests.Test_RuntimeError testDescriptions]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_RuntimeError testDescriptions]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_RuntimeError testRuntimeError_withResponseContentTypeNotAcceptable_returnsProblemDetails]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_RuntimeError testRuntimeError_withResponseContentTypeNotAcceptable_returnsProblemDetails]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_RuntimeError testRuntimeError_withUnderlyingErrorConforming_returnsCorrectStatusCode]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_RuntimeError testRuntimeError_withUnderlyingErrorConforming_returnsCorrectStatusCode]' passed (0.002 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_RuntimeError testRuntimeError_withUnderlyingErrorNotConforming_returns500]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_RuntimeError testRuntimeError_withUnderlyingErrorNotConforming_returns500]' passed (0.001 seconds).
+Test Suite 'Test_RuntimeError' passed at 2026-12-24 12:36:48.861.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.005 (0.007) seconds
+Test Suite 'Test_ServerConverterExtensions' started at 2026-12-24 12:36:48.861.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getOptionalQueryItemAsJSON_absent]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getOptionalQueryItemAsJSON_absent]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getOptionalQueryItemAsJSON_malformed]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getOptionalQueryItemAsJSON_malformed]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getOptionalQueryItemAsURI_arrayOfStrings]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getOptionalQueryItemAsURI_arrayOfStrings]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getOptionalQueryItemAsURI_date]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getOptionalQueryItemAsURI_date]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getOptionalQueryItemAsURI_deepObject_exploded_empty]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getOptionalQueryItemAsURI_deepObject_exploded_empty]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getOptionalQueryItemAsURI_deepObject_exploded]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getOptionalQueryItemAsURI_deepObject_exploded]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getOptionalQueryItemAsURI_string_empty]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getOptionalQueryItemAsURI_string_empty]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getOptionalQueryItemAsURI_string_nil]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getOptionalQueryItemAsURI_string_nil]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getOptionalQueryItemAsURI_string_notFound]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getOptionalQueryItemAsURI_string_notFound]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getOptionalQueryItemAsURI_string_plusAsSpace]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getOptionalQueryItemAsURI_string_plusAsSpace]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getOptionalQueryItemAsURI_string]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getOptionalQueryItemAsURI_string]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getOptionalRequestBodyAsBinary_data]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getOptionalRequestBodyAsBinary_data]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getOptionalRequestBodyAsJSON_codable_string]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getOptionalRequestBodyAsJSON_codable_string]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getOptionalRequestBodyAsJSON_codable]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getOptionalRequestBodyAsJSON_codable]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getOptionalRequestBodyAsURLEncodedForm_codable]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getOptionalRequestBodyAsURLEncodedForm_codable]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getOptionalRequestBodyAsXML_codable]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getOptionalRequestBodyAsXML_codable]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getPathParameterAsURI_various]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getPathParameterAsURI_various]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getRequiredQueryItemAsJSON_absent]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getRequiredQueryItemAsJSON_absent]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getRequiredQueryItemAsJSON_arrayOfObjects]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getRequiredQueryItemAsJSON_arrayOfObjects]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getRequiredQueryItemAsJSON_plusAsSpace]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getRequiredQueryItemAsJSON_plusAsSpace]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getRequiredQueryItemAsURI_arrayOfDates]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getRequiredQueryItemAsURI_arrayOfDates]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getRequiredQueryItemAsURI_arrayOfStrings_plusAsSpace]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getRequiredQueryItemAsURI_arrayOfStrings_plusAsSpace]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getRequiredQueryItemAsURI_arrayOfStrings_unexploded]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getRequiredQueryItemAsURI_arrayOfStrings_unexploded]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getRequiredQueryItemAsURI_arrayOfStrings]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getRequiredQueryItemAsURI_arrayOfStrings]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getRequiredQueryItemAsURI_deepObject_exploded]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getRequiredQueryItemAsURI_deepObject_exploded]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getRequiredQueryItemAsURI_string_plusAsSpace]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getRequiredQueryItemAsURI_string_plusAsSpace]' passed (0.000 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getRequiredQueryItemAsURI_string]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getRequiredQueryItemAsURI_string]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getRequiredRequestBodyAsBinary_data]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getRequiredRequestBodyAsBinary_data]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getRequiredRequestBodyAsJSON_codable]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getRequiredRequestBodyAsJSON_codable]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getRequiredRequestBodyAsMultipart]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getRequiredRequestBodyAsMultipart]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getRequiredRequestBodyAsURLEncodedForm_codable]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getRequiredRequestBodyAsURLEncodedForm_codable]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getRequiredRequestBodyAsXML_codable]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_getRequiredRequestBodyAsXML_codable]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_setResponseBodyAsBinary_data]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_setResponseBodyAsBinary_data]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_setResponseBodyAsJSON_codable]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_setResponseBodyAsJSON_codable]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_setResponseBodyAsMultipart]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_setResponseBodyAsMultipart]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_setResponseBodyAsXML_codable]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions test_setResponseBodyAsXML_codable]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions testExtractAccept_outOfRangeQuality]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions testExtractAccept_outOfRangeQuality]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions testExtractAccept]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions testExtractAccept]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions testValidateAccept_notAcceptable_reportsContentTypes]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions testValidateAccept_notAcceptable_reportsContentTypes]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions testValidateAccept]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerConverterExtensions testValidateAccept]' passed (0.005 seconds).
+Test Suite 'Test_ServerConverterExtensions' passed at 2026-12-24 12:36:48.905.
+	 Executed 40 tests, with 0 failures (0 unexpected) in 0.037 (0.043) seconds
+Test Suite 'Test_ServerError' started at 2026-12-24 12:36:48.905.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerError testPrinting]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerError testPrinting]' passed (0.000 seconds).
+Test Suite 'Test_ServerError' passed at 2026-12-24 12:36:48.905.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'Test_ServerSentEventsDecoding' started at 2026-12-24 12:36:48.905.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerSentEventsDecoding testJSONData]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerSentEventsDecoding testJSONData]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerSentEventsDecoding test]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerSentEventsDecoding test]' passed (0.001 seconds).
+Test Suite 'Test_ServerSentEventsDecoding' passed at 2026-12-24 12:36:48.908.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
+Test Suite 'Test_ServerSentEventsDecoding_Lines' started at 2026-12-24 12:36:48.908.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerSentEventsDecoding_Lines test]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerSentEventsDecoding_Lines test]' passed (0.001 seconds).
+Test Suite 'Test_ServerSentEventsDecoding_Lines' passed at 2026-12-24 12:36:48.909.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'Test_ServerSentEventsEncoding' started at 2026-12-24 12:36:48.909.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerSentEventsEncoding testIdAndEventStripNewlines]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerSentEventsEncoding testIdAndEventStripNewlines]' passed (0.000 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerSentEventsEncoding testJSONData]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerSentEventsEncoding testJSONData]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerSentEventsEncoding test]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerSentEventsEncoding test]' passed (0.000 seconds).
+Test Suite 'Test_ServerSentEventsEncoding' passed at 2026-12-24 12:36:48.911.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+Test Suite 'Test_ServerVariable' started at 2026-12-24 12:36:48.911.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerVariable testOnlyConstants]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerVariable testOnlyConstants]' passed (0.000 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_ServerVariable testVariables]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_ServerVariable testVariables]' passed (0.000 seconds).
+Test Suite 'Test_ServerVariable' passed at 2026-12-24 12:36:48.912.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'Test_URICodingRoundtrip' started at 2026-12-24 12:36:48.912.
+Test Case '-[OpenAPIRuntimeTests.Test_URICodingRoundtrip testRoundtrip]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_URICodingRoundtrip testRoundtrip]' passed (0.008 seconds).
+Test Suite 'Test_URICodingRoundtrip' passed at 2026-12-24 12:36:48.920.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.008 (0.008) seconds
+Test Suite 'Test_URIDecoder' started at 2026-12-24 12:36:48.920.
+Test Case '-[OpenAPIRuntimeTests.Test_URIDecoder testDecoding_array]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_URIDecoder testDecoding_array]' passed (0.000 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_URIDecoder testDecoding_dictionaryOfEnumsWithNumericKey]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_URIDecoder testDecoding_dictionaryOfEnumsWithNumericKey]' passed (0.000 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_URIDecoder testDecoding_freeformObject]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_URIDecoder testDecoding_freeformObject]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_URIDecoder testDecoding_freeformObjectWithNumericKey]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_URIDecoder testDecoding_freeformObjectWithNumericKey]' passed (0.000 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_URIDecoder testDecoding_maxNesting]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_URIDecoder testDecoding_maxNesting]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_URIDecoder testDecoding_nonPercentEncodedCommaToString]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_URIDecoder testDecoding_nonPercentEncodedCommaToString]' passed (0.000 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_URIDecoder testDecoding_percentEncodedCommaToString]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_URIDecoder testDecoding_percentEncodedCommaToString]' passed (0.000 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_URIDecoder testDecoding_rootValue]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_URIDecoder testDecoding_rootValue]' passed (0.000 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_URIDecoder testDecoding_string]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_URIDecoder testDecoding_string]' passed (0.000 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_URIDecoder testDecoding_struct]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_URIDecoder testDecoding_struct]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_URIDecoder testDecoding_structWithOptionalProperty]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_URIDecoder testDecoding_structWithOptionalProperty]' passed (0.000 seconds).
+Test Suite 'Test_URIDecoder' passed at 2026-12-24 12:36:48.927.
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.005 (0.006) seconds
+Test Suite 'Test_URIEncoder' started at 2026-12-24 12:36:48.927.
+Test Case '-[OpenAPIRuntimeTests.Test_URIEncoder testEncoding]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_URIEncoder testEncoding]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_URIEncoder testNestedEncoding]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_URIEncoder testNestedEncoding]' passed (0.000 seconds).
+Test Suite 'Test_URIEncoder' passed at 2026-12-24 12:36:48.928.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'Test_URIParser' started at 2026-12-24 12:36:48.928.
+Test Case '-[OpenAPIRuntimeTests.Test_URIParser testParsing]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_URIParser testParsing]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_URIParser testSpaceUnescaping]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_URIParser testSpaceUnescaping]' passed (0.000 seconds).
+Test Suite 'Test_URIParser' passed at 2026-12-24 12:36:48.930.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+Test Suite 'Test_URISerializer' started at 2026-12-24 12:36:48.930.
+Test Case '-[OpenAPIRuntimeTests.Test_URISerializer testSerializing]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_URISerializer testSerializing]' passed (0.001 seconds).
+Test Suite 'Test_URISerializer' passed at 2026-12-24 12:36:48.931.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'Test_URIValueFromNodeDecoder' started at 2026-12-24 12:36:48.931.
+Test Case '-[OpenAPIRuntimeTests.Test_URIValueFromNodeDecoder testDecoding]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_URIValueFromNodeDecoder testDecoding]' passed (0.003 seconds).
+Test Suite 'Test_URIValueFromNodeDecoder' passed at 2026-12-24 12:36:48.935.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
+Test Suite 'Test_URIValueToNodeEncoder' started at 2026-12-24 12:36:48.935.
+Test Case '-[OpenAPIRuntimeTests.Test_URIValueToNodeEncoder testEncoding]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_URIValueToNodeEncoder testEncoding]' passed (0.001 seconds).
+Test Suite 'Test_URIValueToNodeEncoder' passed at 2026-12-24 12:36:48.936.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'Test_UniversalClient' started at 2026-12-24 12:36:48.936.
+Test Case '-[OpenAPIRuntimeTests.Test_UniversalClient testErrorPropagation_deserializer]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_UniversalClient testErrorPropagation_deserializer]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_UniversalClient testErrorPropagation_middlewareOnRequest]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_UniversalClient testErrorPropagation_middlewareOnRequest]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_UniversalClient testErrorPropagation_middlewareOnResponse]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_UniversalClient testErrorPropagation_middlewareOnResponse]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_UniversalClient testErrorPropagation_serializer]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_UniversalClient testErrorPropagation_serializer]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_UniversalClient testErrorPropagation_transport]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_UniversalClient testErrorPropagation_transport]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_UniversalClient testSuccess]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_UniversalClient testSuccess]' passed (0.001 seconds).
+Test Suite 'Test_UniversalClient' passed at 2026-12-24 12:36:48.942.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.005 (0.006) seconds
+Test Suite 'Test_UniversalServer' started at 2026-12-24 12:36:48.942.
+Test Case '-[OpenAPIRuntimeTests.Test_UniversalServer testApiPathComponentsWithServerPrefix_noPrefix]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_UniversalServer testApiPathComponentsWithServerPrefix_noPrefix]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_UniversalServer testApiPathComponentsWithServerPrefix_withPrefix]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_UniversalServer testApiPathComponentsWithServerPrefix_withPrefix]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_UniversalServer testErrorPropagation_deserializer]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_UniversalServer testErrorPropagation_deserializer]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_UniversalServer testErrorPropagation_deserializerWithDecodingError]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_UniversalServer testErrorPropagation_deserializerWithDecodingError]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_UniversalServer testErrorPropagation_handler]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_UniversalServer testErrorPropagation_handler]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_UniversalServer testErrorPropagation_middlewareOnRequest]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_UniversalServer testErrorPropagation_middlewareOnRequest]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_UniversalServer testErrorPropagation_middlewareOnResponse]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_UniversalServer testErrorPropagation_middlewareOnResponse]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_UniversalServer testErrorPropagation_serializer]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_UniversalServer testErrorPropagation_serializer]' passed (0.001 seconds).
+Test Case '-[OpenAPIRuntimeTests.Test_UniversalServer testSuccess]' started.
+Test Case '-[OpenAPIRuntimeTests.Test_UniversalServer testSuccess]' passed (0.001 seconds).
+Test Suite 'Test_UniversalServer' passed at 2026-12-24 12:36:48.951.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.007 (0.008) seconds
+Test Suite 'OpenAPIRuntimeTests.xctest' passed at 2026-12-24 12:36:48.951.
+	 Executed 261 tests, with 0 failures (0 unexpected) in 0.738 (0.794) seconds
+Test Suite 'All tests' passed at 2026-12-24 12:36:48.951.
+	 Executed 261 tests, with 0 failures (0 unexpected) in 0.738 (0.796) seconds
+Test Suite 'All tests' started at 2026-12-24 12:36:49.107.
+Test Suite 'All tests' passed at 2026-12-24 12:36:49.108.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "JSON Records Tests" started.
+◇ Suite "Percent Encoding Tests" started.
+◇ Suite "Copy on Write Box Tests" started.
+◇ Test "After its end a sequence stays ended" started.
+◇ Test "A sequence without its first separator fails each time it is asked" started.
+◇ Test "Records are the same however the bytes are cut" started.
+◇ Test "Written values are read back" started.
+◇ Test "Lines are the same however the bytes are cut" started.
+◇ Test "Every ASCII character in a path is kept when unreserved and coded when not" started.
+◇ Test "A text in a path is read back" started.
+◇ Test "A malformed text is read as Apple reads it" started.
+◇ Test "A changed copy leaves the original as it was" started.
+◇ Test case passing 2 arguments text → "", expected → [] to "Records are the same however the bytes are cut" started.
+◇ Test case passing 2 arguments text → "", expected → [] to "Records are the same however the bytes are cut" started.
+◇ Test case passing 2 arguments text → "", expected → [] to "Lines are the same however the bytes are cut" started.
+◇ Test case passing 2 arguments text → "
+", expected → [""] to "Lines are the same however the bytes are cut" started.
+◇ Test case passing 2 arguments text → "a
+", expected → ["a\n"] to "Records are the same however the bytes are cut" started.
+◇ Test case passing 2 arguments text → "a
+b", expected → ["a\n", "b"] to "Records are the same however the bytes are cut" started.
+◇ Test case passing 2 arguments text → "a
+", expected → ["a"] to "Lines are the same however the bytes are cut" started.
+◇ Test case passing 2 arguments text → "a
+b
+
+", expected → ["a\nb\n", "\n"] to "Records are the same however the bytes are cut" started.
+◇ Test case passing 2 arguments text → "a
+b", expected → ["a", "b"] to "Lines are the same however the bytes are cut" started.
+◇ Test case passing 2 arguments text → "a
+
+
+b
+", expected → ["a\r", "", "", "b"] to "Lines are the same however the bytes are cut" started.
+◇ Test case passing 1 argument text → "é" to "A text in a path is read back" started.
+✔ Test "After its end a sequence stays ended" passed after 0.002 seconds.
+◇ Test case passing 1 argument text → "é" to "A text in a path is read back" started.
+◇ Test case passing 1 argument text → "日本" to "A text in a path is read back" started.
+◇ Test case passing 1 argument text → "👍🏽" to "A text in a path is read back" started.
+◇ Test case passing 1 argument text → "100% a+b" to "A text in a path is read back" started.
+◇ Test case passing 1 argument text → "" to "A text in a path is read back" started.
+◇ Test case passing 1 argument text → "%" to "A malformed text is read as Apple reads it" started.
+◇ Test case passing 1 argument text → "%4" to "A malformed text is read as Apple reads it" started.
+◇ Test case passing 1 argument text → "%GG" to "A malformed text is read as Apple reads it" started.
+◇ Test case passing 1 argument text → "%%41" to "A malformed text is read as Apple reads it" started.
+◇ Test case passing 1 argument text → "%4%1" to "A malformed text is read as Apple reads it" started.
+◇ Test case passing 1 argument text → "%FF" to "A malformed text is read as Apple reads it" started.
+✔ Test "Records are the same however the bytes are cut" with 5 test cases passed after 0.008 seconds.
+✔ Test "A sequence without its first separator fails each time it is asked" passed after 0.008 seconds.
+✔ Test "Written values are read back" passed after 0.008 seconds.
+✔ Test "Every ASCII character in a path is kept when unreserved and coded when not" passed after 0.008 seconds.
+✔ Test "Lines are the same however the bytes are cut" with 5 test cases passed after 0.008 seconds.
+✔ Test "A malformed text is read as Apple reads it" with 6 test cases passed after 0.007 seconds.
+✔ Test "A text in a path is read back" with 6 test cases passed after 0.007 seconds.
+✔ Suite "Percent Encoding Tests" passed after 0.009 seconds.
+✔ Suite "JSON Records Tests" passed after 0.009 seconds.
+✔ Test "A changed copy leaves the original as it was" passed after 0.007 seconds.
+✔ Suite "Copy on Write Box Tests" passed after 0.009 seconds.
+✔ Test run with 9 tests in 3 suites passed after 0.009 seconds.

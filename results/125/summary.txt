@@ -1,0 +1,33 @@
+===== SUMMARY (pkg rule-forks/apple-swift-openapi-runtime@92c16c03c9e8052bf63a3ac1d6687611c8541c8c, exit 0) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.005 (0.006) seconds
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.118 (0.121) seconds
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.006 (0.008) seconds
+	 Executed 18 tests, with 0 failures (0 unexpected) in 0.022 (0.025) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
+	 Executed 261 tests, with 0 failures (0 unexpected) in 0.738 (0.794) seconds
+	 Executed 261 tests, with 0 failures (0 unexpected) in 0.738 (0.796) seconds
+	 Executed 28 tests, with 0 failures (0 unexpected) in 0.044 (0.051) seconds
+	 Executed 29 tests, with 0 failures (0 unexpected) in 0.019 (0.023) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.244 (0.245) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.004 (0.004) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.004 (0.005) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.005 (0.007) seconds
+	 Executed 40 tests, with 0 failures (0 unexpected) in 0.037 (0.043) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.007 (0.008) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.009 (0.011) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.005 (0.006) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.013 (0.015) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.007 (0.009) seconds
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.007 (0.008) seconds
+rule-forks/apple-swift-openapi-runtime 92c16c0
+----- failed expectations -----
+----- error lines -----
