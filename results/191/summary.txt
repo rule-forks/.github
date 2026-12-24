@@ -1,0 +1,33 @@
+===== SUMMARY (pkg rule-forks/sideeffect-io-AsyncExtensions@5288e9a4d3dd75635fb4b71c0f774f138a7076b6 --enable-all-traits, exit 0) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.004) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 2.660 (2.663) seconds
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.011 (0.014) seconds
+	 Executed 12 tests, with 0 failures (0 unexpected) in 35.570 (35.576) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+	 Executed 204 tests, with 0 failures (0 unexpected) in 64.327 (64.384) seconds
+	 Executed 204 tests, with 0 failures (0 unexpected) in 64.327 (64.386) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.005 (0.007) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.232 (0.232) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.005 (0.006) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.008 (0.010) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 2.539 (2.540) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.005 (0.005) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.721 (0.722) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 1.756 (1.757) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.006 (0.007) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.013 (0.014) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.707 (0.708) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 8.797 (8.798) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.009 (0.011) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.014 (0.017) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.169 (0.171) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 2.110 (2.112) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 2.221 (2.223) seconds
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.035 (0.037) seconds
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.920 (0.922) seconds
+----- failed expectations -----
+----- error lines -----
