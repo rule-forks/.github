@@ -1,0 +1,1 @@
+groue-grdb.swift/GRDB/Core/WALSnapshotTransaction.swift:119:38: error: 'DatabaseAccess' is inaccessible due to 'private' protection level

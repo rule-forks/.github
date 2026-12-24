@@ -1,0 +1,9 @@
+===== SUMMARY (pkg rule-forks/groue-grdb.swift@040bdde608ff8c5cd249b457fcfd76d955b57c49, exit 1) =====
+rule-forks/groue-grdb.swift 040bdde6
+----- failed expectations -----
+----- error lines -----
+    |                                      `- error: 'DatabaseAccess' is inaccessible due to 'private' protection level
+/Users/runner/work/_temp/w/src/groue-grdb.swift/GRDB/Core/WALSnapshotTransaction.swift:119:38: error: 'DatabaseAccess' is inaccessible due to 'private' protection level
+error: Build failed
+error: SwiftCompile normal arm64 failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+error: fatalError
