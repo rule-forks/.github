@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/1024jp-GzipSwift@4c1d122589c544eeafc66b925a821feaa539981b, exit 0) =====
+lint --fix on rule-forks/1024jp-GzipSwift@4c1d122589c544eeafc66b925a821feaa539981b: exit 0, 0 files changed
+rule codes fork surface exit 0
+rule-forks/1024jp-GzipSwift 4c1d122
+----- failed expectations -----
+----- error lines -----
