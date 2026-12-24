@@ -1,0 +1,399 @@
+✔ Test encodeFrame0() passed after 0.867 seconds.
+✔ Test decodeLength() passed after 0.867 seconds.
+✔ Test encodeLength() passed after 0.868 seconds.
+✔ Test encodeFrame1() passed after 0.868 seconds.
+✔ Test decodeClientFrame_ThrowsWhenUnmasked() passed after 0.868 seconds.
+✔ Test decodeFrame_DecodesPayload_WhenAtMaxSize() passed after 0.868 seconds.
+✔ Test decodeInvalidPayload_ThrowsError() passed after 0.867 seconds.
+✔ Test decodeFrame0() passed after 0.867 seconds.
+✔ Test decoder_HonorsSuggestedBufferCount() passed after 0.867 seconds.
+✔ Test decoder_DoesNotConsumeBeyondTerminator() passed after 0.867 seconds.
+✔ Test decoder_RejectsChunkSizeExceedingIntMax() passed after 0.867 seconds.
+✔ Test decoder_AcceptsUppercaseHexChunkSize() passed after 0.867 seconds.
+✔ Test decodeInvalidLength_ThrowsError() passed after 0.868 seconds.
+✔ Test run_ThrowsBodyError() passed after 0.867 seconds.
+✔ Test cancel_AfterRun_DoesNotCancelTheTask() passed after 0.867 seconds.
+✔ Test run_Throws_WhenAlreadyCancelled() passed after 0.867 seconds.
+✔ Test localAddress_IP6() passed after 0.867 seconds.
+✔ Test run_ReturnsBodyResult() passed after 0.868 seconds.
+✔ Test localAddress_Unix() passed after 0.867 seconds.
+✔ Test pattern_MatchesJSONPath() passed after 0.869 seconds.
+✔ Test remoteAddress_IP4() passed after 0.867 seconds.
+✔ Test remoteAddress_Unix() passed after 0.867 seconds.
+✔ Test localAddress_IP4() passed after 0.867 seconds.
+✔ Test remoteAddress_IP6() passed after 0.867 seconds.
+✔ Test dataPayload_ReturnsCount() passed after 0.867 seconds.
+✔ Test sequencePayload_CanBeReturned() passed after 0.867 seconds.
+✔ Test dataPayload_CanBeIteratedMultipleTimes() passed after 0.867 seconds.
+✔ Test sequencePayloadA_IsFlushed() passed after 0.867 seconds.
+✔ Test filePayloadCanReplay() passed after 0.867 seconds.
+✔ Test sequencePayload_ReturnsCount() passed after 0.867 seconds.
+✔ Test emptyPayload_ReturnsEmptyData() passed after 0.867 seconds.
+✔ Test dataPayload_IsReturnedInOneIteration() passed after 0.867 seconds.
+✔ Test emptyPayload_ReturnNilBuffer() passed after 0.867 seconds.
+✔ Test sequencePayload_CanBeIterated() passed after 0.867 seconds.
+✔ Test remoteAddress_XForwardedFor() passed after 0.868 seconds.
+✔ Test forAwaitOnActor_ReadsOnTheActor() passed after 0.867 seconds.
+✔ Test directoryHandler_ReturnsSubDirectoryFile() passed after 0.868 seconds.
+✔ Test getETagValue_returnsNil_whenFileIsMissing() passed after 0.867 seconds.
+✔ Test getETagValue_isStable_forSameFile() passed after 0.867 seconds.
+✔ Test getETagValue_collides_whenMtimeAndSizeMatchButContentsDiffer() passed after 0.867 seconds.
+✔ Test getETagValue_isStrong_quoted_andHasNoWeakPrefix() passed after 0.867 seconds.
+✔ Test multipleQueryItems_MatchesRoute() passed after 0.867 seconds.
+✔ Test wildcard_MatchesPath() passed after 0.867 seconds.
+✔ Test routeParameterValuesA() passed after 0.867 seconds.
+✔ Test wildcardPathWithQueryItem_MatchesRoute() passed after 0.867 seconds.
+✔ Test routeParameterValues() passed after 0.867 seconds.
+✔ Test methods() passed after 0.867 seconds.
+✔ Test header_MatchesRoute() passed after 0.867 seconds.
+✔ Test description() passed after 0.867 seconds.
+✔ Test queryItemWildcard_MatchesRoute() passed after 0.867 seconds.
+✔ Test wildcardMethod_Matches() passed after 0.867 seconds.
+✔ Test percentEncodedPathComponents() passed after 0.867 seconds.
+✔ Test routeParameters() passed after 0.867 seconds.
+✔ Test pathParameters() passed after 0.867 seconds.
+✔ Test queryItem_MatchesRoute() passed after 0.867 seconds.
+✔ Test emptyWildcard_MatchesAllRoutes() passed after 0.867 seconds.
+✔ Test multipleHeaders_MatchesRoute() passed after 0.865 seconds.
+✔ Test methodAndPathWithQuery() passed after 0.865 seconds.
+✔ Test wildcardMethod_MatchesRoute() passed after 0.865 seconds.
+✔ Test headerWildcard_MatchesRoute() passed after 0.865 seconds.
+✔ Test pathComponents() passed after 0.865 seconds.
+✔ Test method_Matches() passed after 0.865 seconds.
+✔ Test percentEncodedQueryItems() passed after 0.865 seconds.
+✔ Test fileHandler_Returns200WithData() passed after 0.865 seconds.
+✔ Test routedHandler_CatchesUnhandledError() passed after 0.865 seconds.
+✔ Test fileHandler_init_namedInBundle() passed after 0.865 seconds.
+✔ Test proxyHandler_MakesRequestWithQuery() passed after 0.865 seconds.
+✔ Test getETagValue_differs_whenMtimeDiffers() passed after 0.868 seconds.
+✔ Test fileHandler_Returns404WhenPathDoesNotExist() passed after 0.865 seconds.
+✔ Test fileHandler_DetectsCorrectContentType() passed after 0.865 seconds.
+✔ Test proxyHandler_DoesNotFowardSomeHeaders() passed after 0.865 seconds.
+✔ Test redirectHandler_Returns301WithSuppliedLocation() passed after 0.865 seconds.
+✔ Test fileHandler_ReturnsHeaders_WhenMethodIsHEAD() passed after 0.866 seconds.
+✔ Test fileHandler_Returns416WhenRangeStartExceedsFileSize() passed after 0.866 seconds.
+✔ Test unhandledHandler_ThrowsError() passed after 0.866 seconds.
+✔ Test proxyHandler_ThrowsErrorWhenBaseIsInvalid() passed after 0.867 seconds.
+✔ Test fileHandler_ClampsRangeEndToFileSize() passed after 0.867 seconds.
+✔ Test fileHandler_Returns404WhenFileDoesNotExist() passed after 0.866 seconds.
+✔ Test proxyHandler_MakesRequestWithHeaders() passed after 0.866 seconds.
+✔ Test fileHandler_init_path() passed after 0.866 seconds.
+✔ Test fileHandler_ReturnsSuppliedContentType() passed after 0.865 seconds.
+✔ Test redirectHandler_ThrowsErrorWhenSuppliedLocationIsInvalid() passed after 0.867 seconds.
+✔ Test fileHandler_Returns206WhenPartialRangeRequested() passed after 0.864 seconds.
+✔ Test setValue() passed after 0.863 seconds.
+✔ Test booleanIsPreserved() passed after 0.863 seconds.
+✔ Test throwsError_For_InvalidPath() passed after 0.863 seconds.
+✔ Test getValue() passed after 0.863 seconds.
+✔ Test connectionHostName() passed after 0.862 seconds.
+✔ Test uIntConversion() passed after 0.860 seconds.
+✔ Test getETagValue_differs_whenSizeDiffers() passed after 0.871 seconds.
+✔ Test doubleConversion() passed after 0.857 seconds.
+✔ Test boolConversion() passed after 0.857 seconds.
+✔ Test enumConversion() passed after 0.857 seconds.
+✔ Test stringConversion() passed after 0.857 seconds.
+✔ Test floatConversion() passed after 0.857 seconds.
+✔ Test float32Conversion() passed after 0.857 seconds.
+✔ Test stringFromDate_roundTripsThroughIMFFixdateParser() passed after 0.857 seconds.
+✔ Test stringFromDate_isIMFFixdate() passed after 0.856 seconds.
+✔ Test stringFromDate_zeroPadsDayOfMonth() passed after 0.856 seconds.
+✔ Test parsesPath() passed after 0.864 seconds.
+✔ Test intConversion() passed after 0.860 seconds.
+✔ Test closeFrame() passed after 0.872 seconds.
+✔ Test continuationFrames_AreAppended() passed after 0.872 seconds.
+✔ Test singleFrames() passed after 0.872 seconds.
+✔ Test validation() passed after 0.872 seconds.
+✔ Test controlFrames_ThrowError_WhenNotFin() passed after 0.872 seconds.
+✔ Test closeFrames_ThrowError_WhenReasonIsNotUTF8() passed after 0.872 seconds.
+✔ Test controlFrames_areAccepted_whenPayloadIsAtMost125Bytes() passed after 0.872 seconds.
+✔ Test controlFrames_throwError_whenPayloadExceeds125Bytes() passed after 0.872 seconds.
+✔ Test closeFrames_ThrowError_WhenStatusCodeIsIncomplete() passed after 0.872 seconds.
+✔ Test closeFrames_ThrowError_WhenStatusCodeIsInvalid() passed after 0.872 seconds.
+✔ Test controlFrames_BetweenContinuations_AreHandled() passed after 0.872 seconds.
+✔ Test fieldValueControlCharacters() passed after 0.872 seconds.
+✔ Test controlCharacterInValue_Throws(byte:) with 6 test cases passed after 0.872 seconds.
+✔ Test response_Throws_WhenHeaderIsInvalid() passed after 0.871 seconds.
+✔ Test invalidName_Throws(line:) with 10 test cases passed after 0.870 seconds.
+✔ Test bytes_EqualsIgnoringCase(token:expected:) with 4 test cases passed after 0.870 seconds.
+✔ Test unreservedCharacters() passed after 0.870 seconds.
+✔ Test carriageReturnInValue_Throws(line:) with 3 test cases passed after 0.870 seconds.
+✔ Test missingColon_Throws(line:) with 4 test cases passed after 0.870 seconds.
+✔ Test bytes_TrimOptionalWhitespace(input:expected:) with 5 test cases passed after 0.869 seconds.
+✔ Test closeFrames_AreAccepted_WhenPayloadIsValid() passed after 0.873 seconds.
+✔ Test request_Throws_WhenHeaderIsInvalid(input:) with 7 test cases passed after 0.869 seconds.
+✔ Test deleteInValue_Throws() passed after 0.869 seconds.
+✔ Test whitespaceBeforeColon_Throws(line:) with 3 test cases passed after 0.869 seconds.
+✔ Test bytes_ReadElements(input:expected:) with 6 test cases passed after 0.868 seconds.
+✔ Test decodeClientFrame_ClearsMask() passed after 0.868 seconds.
+✔ Test tabInsideValue_IsKept() passed after 0.868 seconds.
+✔ Test fileHandler_DetectsPartialRange() passed after 0.886 seconds.
+✔ Test nulInValue_Throws() passed after 0.868 seconds.
+✔ Test bytes_RemoveLast() passed after 0.868 seconds.
+✔ Test whitespaceCharacters() passed after 0.868 seconds.
+✔ Test bytes_ReadLines() passed after 0.868 seconds.
+✔ Test bytes_MakeString() passed after 0.868 seconds.
+✔ Test replacementCharacterInValue_IsRead() passed after 0.868 seconds.
+✔ Test validHeader_IsRead(line:name:value:) with 11 test cases passed after 0.868 seconds.
+✔ Test tokenCharacters() passed after 0.868 seconds.
+✔ Test statusLine_IsTrimmed() passed after 0.868 seconds.
+✔ Test emptyName_Throws() passed after 0.868 seconds.
+✔ Test bytes_TrimWhitespace() passed after 0.868 seconds.
+✔ Test deadline_ThrowsError_WhenTestThrows() passed after 0.868 seconds.
+✔ Test bytes_ReadPrefix() passed after 0.870 seconds.
+✔ Test stringValue() passed after 0.867 seconds.
+✔ Test names_CompareIgnoringASCIICase() passed after 0.867 seconds.
+✔ Test names_FoldOnlyLetters() passed after 0.868 seconds.
+✔ Test stringValue() passed after 0.867 seconds.
+✔ Test lowercased_FoldsOnlyASCIILetters() passed after 0.868 seconds.
+✔ Test rawValue_IsKeptAsWritten() passed after 0.868 seconds.
+✔ Test values() passed after 0.868 seconds.
+✔ Test stringFromDate_matchesFormatter() passed after 0.877 seconds.
+✔ Test keepAlive_IsAddedToResponses() passed after 0.869 seconds.
+✔ Test invalidUTF8InValue_Throws() passed after 0.870 seconds.
+✔ Test unmatchedRequests_Return404() passed after 0.869 seconds.
+✔ Test run_Throws_WhenConfigureListeningSocketThrows() passed after 0.869 seconds.
+✔ Test handlerErrors_Return500() passed after 0.871 seconds.
+✔ Test throwsError_WhenSocketAlreadyListening() passed after 0.872 seconds.
+✔ Test defaultLoggerFallback_IsPrintLogger() passed after 0.873 seconds.
+✔ Test requests_AreMatchedToHandlers_ViaRoute() passed after 0.874 seconds.
+✔ Test webSocketBodyData() passed after 0.875 seconds.
+✔ Test unknownRouteParameter() passed after 0.875 seconds.
+✔ Test completeBodyData() passed after 0.875 seconds.
+✔ Test sequenceBodyData() passed after 0.875 seconds.
+✔ Test readsEntireFile() passed after 0.875 seconds.
+✔ Test clientSequence_RejectsUnmaskedFrames() passed after 0.875 seconds.
+✔ Test fileHandleRead() passed after 0.875 seconds.
+✔ Test readsPartialFile() passed after 0.875 seconds.
+✔ Test clientSequence_RejectsOversizedFrames() passed after 0.875 seconds.
+✔ Test sequenceDecodesFramesFromBytes() passed after 0.875 seconds.
+✔ Test protocolFrames_CloseStream_WithErrorsCloseCode() passed after 0.875 seconds.
+✔ Test defaultLogger_IsOSLog() passed after 0.875 seconds.
+✔ Test protocolFrames_CatchErrors_AndCloseStream() passed after 0.875 seconds.
+✔ Test statusCodes4xx() passed after 0.875 seconds.
+✔ Test protocolFrames_CallOnTermination_WhenReadToTheEnd() passed after 0.875 seconds.
+✔ Test statusCodes1xx() passed after 0.875 seconds.
+✔ Test clientSequence_DeliversMaskedFramesUnmasked() passed after 0.875 seconds.
+✔ Test protocolFrames_CallOnTermination_WhenReleasedBeforeTheEnd() passed after 0.875 seconds.
+✔ Test statusCodes2xx() passed after 0.875 seconds.
+✔ Test statusCodes3xx() passed after 0.875 seconds.
+✔ Test statusCodes5xx() passed after 0.875 seconds.
+✔ Test messages_CreateExpectedFrames() passed after 0.875 seconds.
+✔ Test frames_CreatesCloseMessage() passed after 0.875 seconds.
+✔ Test messages_ThrowError_WhenAttemptedToBeConvertedToResponseFrames() passed after 0.875 seconds.
+✔ Test emptyMessages_AreSentAsOneEmptyFrame() passed after 0.875 seconds.
+✔ Test messages_AreSplitIntoMultipleFrames() passed after 0.875 seconds.
+✔ Test frames_CreateExpectedMessages() passed after 0.875 seconds.
+◇ Test case passing 2 arguments value → "close", expected → true to connectionList_ContainsClose(value:expected:) started.
+◇ Test case passing 2 arguments value → "Close", expected → true to connectionList_ContainsClose(value:expected:) started.
+◇ Test case passing 2 arguments value → "CLOSE", expected → true to connectionList_ContainsClose(value:expected:) started.
+◇ Test case passing 2 arguments value → " close ", expected → true to connectionList_ContainsClose(value:expected:) started.
+◇ Test case passing 2 arguments value → "	close	", expected → true to connectionList_ContainsClose(value:expected:) started.
+◇ Test case passing 2 arguments value → "keep-alive, close", expected → true to connectionList_ContainsClose(value:expected:) started.
+◇ Test case passing 2 arguments value → "keep-alive,close", expected → true to connectionList_ContainsClose(value:expected:) started.
+◇ Test case passing 2 arguments value → "close,keep-alive", expected → true to connectionList_ContainsClose(value:expected:) started.
+◇ Test case passing 2 arguments value → "upgrade,,close", expected → true to connectionList_ContainsClose(value:expected:) started.
+◇ Test case passing 2 arguments value → ",close,", expected → true to connectionList_ContainsClose(value:expected:) started.
+◇ Test case passing 2 arguments value → "close, close", expected → true to connectionList_ContainsClose(value:expected:) started.
+◇ Test case passing 2 arguments value → "", expected → false to connectionList_ContainsClose(value:expected:) started.
+◇ Test case passing 2 arguments value → ",", expected → false to connectionList_ContainsClose(value:expected:) started.
+◇ Test case passing 2 arguments value → " , ", expected → false to connectionList_ContainsClose(value:expected:) started.
+◇ Test case passing 2 arguments value → "keep-alive", expected → false to connectionList_ContainsClose(value:expected:) started.
+◇ Test case passing 2 arguments value → "closed", expected → false to connectionList_ContainsClose(value:expected:) started.
+◇ Test case passing 2 arguments value → "clos", expected → false to connectionList_ContainsClose(value:expected:) started.
+◇ Test case passing 2 arguments value → "c lose", expected → false to connectionList_ContainsClose(value:expected:) started.
+◇ Test case passing 2 arguments value → "close;q=1", expected → false to connectionList_ContainsClose(value:expected:) started.
+◇ Test case passing 2 arguments value → "close", expected → false to connectionList_ContainsClose(value:expected:) started.
+◇ Test case passing 2 arguments value → "close ", expected → false to connectionList_ContainsClose(value:expected:) started.
+◇ Test case passing 2 arguments value → "Ünïcode", expected → false to connectionList_ContainsClose(value:expected:) started.
+◇ Test case passing 2 arguments value → "Ünïcode, close", expected → true to connectionList_ContainsClose(value:expected:) started.
+✔ Test count() passed after 0.881 seconds.
+✔ Test proxyHandler_DoesNotForwardConnectionAndFramingHeaders() passed after 0.903 seconds.
+✔ Test proxyHandler_ReturnsResponseForHTTPURLResponse() passed after 0.901 seconds.
+✔ Test proxyHandler_ForwardsContentLength_WhenResponseHasNoBody(method:statusCode:) with 2 test cases passed after 0.901 seconds.
+✔ Test proxyHandler_ThrowsErrorWhenResponseIsNotHTTPURLResponse() passed after 0.902 seconds.
+✔ Test fileSize() passed after 0.882 seconds.
+✔ Test http11_keepsAlive_withMultiTokenConnectionHeader() passed after 0.218 seconds.
+✔ Test requestBodyData_CanBeChanged() passed after 0.218 seconds.
+✔ Test connectionList_ContainsClose(value:expected:) with 23 test cases passed after 0.219 seconds.
+✔ Test targetIsCreated() passed after 0.218 seconds.
+✔ Test http11_closes_whenConnectionHeaderIsCloseMixedCase() passed after 0.218 seconds.
+✔ Test http10_closes_whenConnectionHeaderIsClose() passed after 0.218 seconds.
+✔ Test http11_keepsAliveByDefault_whenConnectionHeaderAbsent() passed after 0.218 seconds.
+✔ Test http10_keepsAlive_whenConnectionHeaderIsKeepAlive() passed after 0.218 seconds.
+✔ Suite JSONValueTests passed after 0.924 seconds.
+✔ Test http11_closes_whenConnectionHeaderIsClose() passed after 0.218 seconds.
+✔ Test http11_closes_whenCloseTokenAppearsAmongOthers() passed after 0.220 seconds.
+✔ Test http11_keepsAlive_whenConnectionHeaderIsKeepAlive() passed after 0.219 seconds.
+✔ Test connectionList_FoldsOnlyLetters() passed after 0.220 seconds.
+✔ Suite HTTPDecoderScanHeadTests passed after 0.926 seconds.
+✔ Suite RedirectHTTPHandlerTests passed after 0.926 seconds.
+✔ Suite HTTPLoggingTests passed after 0.925 seconds.
+✔ Suite RoutedHTTPHandlerTests passed after 0.925 seconds.
+✔ Suite HTTPEncoderTests passed after 0.924 seconds.
+✔ Suite AsyncSequenceExtensionTests passed after 0.925 seconds.
+✔ Suite DirectoryHTTPHandlerTests passed after 0.925 seconds.
+✔ Suite WebSocketHTTPHandlerTests passed after 0.925 seconds.
+✔ Suite JSONBodyPatternTests passed after 0.925 seconds.
+✔ Suite HTTPRequestQueryItemTests passed after 0.925 seconds.
+✔ Suite HTTPChunkedDecodedSequenceTests passed after 0.982 seconds.
+✔ Test http10_closesByDefault_whenConnectionHeaderAbsent() passed after 0.280 seconds.
+✔ Suite HTTPDecoderTests passed after 0.925 seconds.
+✔ Test sequencePayload_IsFlushed() passed after 0.971 seconds.
+✔ Suite HTTPCacheControlTests passed after 0.982 seconds.
+✔ Suite HTTPRouteTests passed after 0.982 seconds.
+✔ Test connectionResponse_IsSent() passed after 0.963 seconds.
+✔ Suite JSONPathTests passed after 0.982 seconds.
+✔ Suite HTTPRouteParameterValueTests passed after 0.982 seconds.
+✔ Suite HTTPDateTests passed after 0.983 seconds.
+✔ Suite WSFrameTests passed after 0.984 seconds.
+✔ Suite WSFrameValidatorTests passed after 0.984 seconds.
+✔ Suite HTTPDecoderHeaderTests passed after 0.984 seconds.
+✔ Suite HTTPMethodTests passed after 0.984 seconds.
+✔ Suite HTTPHeadersTests passed after 0.984 seconds.
+✔ Suite HTTPResponseTests passed after 0.990 seconds.
+✔ Suite AsyncBufferedFileSequenceTests passed after 0.991 seconds.
+✔ Suite WSFrameSequenceTests passed after 0.991 seconds.
+✔ Suite HTTPStatusCodeTests passed after 0.991 seconds.
+✔ Test pathIsCreated() passed after 0.290 seconds.
+✔ Test connectionResponse_IncludesGeneratedDateHeader() passed after 0.974 seconds.
+✔ Suite HTTPHandlerTests passed after 0.993 seconds.
+✔ Test deadline_Returns_WhenTestFinishesInTime() passed after 0.960 seconds.
+✔ Test throwsError_WhenAlreadyStarted() passed after 0.960 seconds.
+✔ Test session_CancelsRequest() passed after 0.988 seconds.
+✔ Test server_ListeningAddress_Loopback() passed after 0.960 seconds.
+✔ Test waitUntilListing_ThrowsBindError_WhenRunHasAlreadyFailed() passed after 0.960 seconds.
+✔ Test server_ListeningAddress_IP6() passed after 0.960 seconds.
+✔ Test server_ConfiguresListeningSocket() passed after 0.960 seconds.
+✔ Test responseFrames() passed after 0.959 seconds.
+✔ Test ping_IsAnswered_AfterMoreMessagesThanCapacity_WhenHandlerReleasesItsInput() passed after 0.959 seconds.
+✔ Test ping_IsAnswered_AfterManyMessages_WhenCapacityIsMax_AndHandlerKeepsItsInputUnread() passed after 0.959 seconds.
+✔ Test ping_IsAnswered_WhileHandlerIgnoresItsInput() passed after 0.959 seconds.
+✔ Test close_IsEchoed_WhileHandlerIgnoresItsInput() passed after 0.959 seconds.
+✔ Test messagesOut_YieldsFrames() passed after 0.959 seconds.
+✔ Test run_DoesNotPreparePool_WhenPortIsInUse() passed after 0.962 seconds.
+✔ Suite HTTPBodySequenceTests passed after 0.997 seconds.
+✔ Test cancel_CancelsTheRunningTask() passed after 0.987 seconds.
+✔ Test waitUntilListing_WaitsUntil_SocketIsListening() passed after 0.963 seconds.
+✔ Test messagesOut_Ends_WhenCloseMessageIsSent() passed after 0.961 seconds.
+✔ Test responseFramesEnds() passed after 0.961 seconds.
+✔ Test frames_End_WhenClientEnds_WhileHandlerIgnoresCancellation() passed after 0.961 seconds.
+✔ Suite HTTPRequestTests passed after 0.998 seconds.
+✔ Test closeFrame_IsEchoed_AndDeliveredAsFinalMessage() passed after 0.962 seconds.
+✔ Test connectionRequestsAreReceived_WhileConnectionIsKeptAlive() passed after 0.979 seconds.
+✔ Test waitUntilListing_ThrowsWhen_TaskIsCancelled() passed after 0.965 seconds.
+✔ Test waitsUntilListening() passed after 0.966 seconds.
+✔ Suite TaskCancellerTests passed after 1.006 seconds.
+✔ Test ping_IsAnswered_AfterMoreMessagesThanCapacity_WhenHandlerCancelsReadingItsInput() passed after 0.975 seconds.
+✔ Test connectionTunnel_SetsSocketOptions() passed after 1.000 seconds.
+✔ Test deadline_ThrowsTimeout_WhenTestTakesLonger() passed after 0.997 seconds.
+✔ Test stop_LeavesListeningSocketOpen_WhileTheListenerIsUsingIt() passed after 0.996 seconds.
+✔ Test taskCanBeCancelled() passed after 0.997 seconds.
+✔ Suite HTTPRequestAddressTests passed after 0.982 seconds.
+✔ Test taskCanBeCancelled_AfterServerIsStopped() passed after 0.996 seconds.
+✔ Test connectionResponse_SendsSmallBodyWithHead_InOneWrite() passed after 1.012 seconds.
+✔ Test taskCanBeCancelled_WithoutLoggingAnError() passed after 0.998 seconds.
+✔ Test connectionResponses_DoNotIncludeBytesOfEarlierResponses() passed after 1.014 seconds.
+✔ Suite DeadlineTraitTests passed after 1.033 seconds.
+✔ Test waitUntilListing_ThrowsBindError_WhenPortIsInUse() passed after 0.997 seconds.
+✔ Test stop_ReturnsBeforeTimeout_WhenServerIsIdle() passed after 0.999 seconds.
+✔ Test stop_ReturnsBeforeTimeout_WhenTheListenerIsNotWaiting() passed after 0.999 seconds.
+✔ Test connectionResponse_SendsStreamedBodyAfterHead() passed after 1.014 seconds.
+✔ Test handlerTimeout_Returns500() passed after 1.000 seconds.
+✔ Test waitUntilListing_ThrowsWhen_TimeoutExpires() passed after 1.000 seconds.
+✔ Test connectionDisconnects_WhenErrorIsReceived() passed after 1.015 seconds.
+✔ Test connection_ReceivesRequest() passed after 1.015 seconds.
+✔ Test complete_LetsTheCurrentRequestFinish() passed after 1.015 seconds.
+✔ Test client_makes_request_on_callers_actor() passed after 1.055 seconds.
+✔ Test webSocket_MaskedClientFrames_AreDeliveredToHandlerUnmasked() passed after 1.059 seconds.
+✔ Test webSocket_UnmaskedClientFrame_ClosesWithProtocolError() passed after 1.062 seconds.
+✔ Test webSocket_OversizedClientFrame_ClosesWithMessageTooBig() passed after 1.061 seconds.
+✔ Test connectionTunnel_ReceivesBytesSentWithTheRequest() passed after 1.066 seconds.
+✔ Test clientFrames_AreRead_OnlyAsMessagesAreReceived() passed after 1.055 seconds.
+✔ Test messagesOut_ArePulled_OnlyAsFramesAreRead() passed after 1.055 seconds.
+✔ Test session_ReturnsError() passed after 1.100 seconds.
+✔ Test connections_AreHandled_FallbackTaskGroup() passed after 1.074 seconds.
+✔ Test connections_AreHandled_DiscardingTaskGroup() passed after 1.073 seconds.
+✔ Suite WSHandlerTests passed after 1.110 seconds.
+✔ Test complete_EndsRequests_WhileWaitingForARequest() passed after 1.092 seconds.
+✔ Test restarts_AfterStopped() passed after 1.076 seconds.
+✔ Suite URLSessionAsyncTests passed after 1.114 seconds.
+✔ Test requests_larger_than_shared_buffer() passed after 1.079 seconds.
+✔ Test server_ReturnsWebSocketFramesToURLSession_16BitMessage() passed after 1.082 seconds.
+✔ Test server_ReturnsWebSocketFramesToURLSession() passed after 1.082 seconds.
+✔ Test client_receives_headers_and_body_larger_than_read_buffer() passed after 1.096 seconds.
+✔ Test proxyHandler_ReturnsWholeBody_WhenUpstreamResponseIsCompressed() passed after 1.088 seconds.
+✔ Test stop_ClosesListeningSocket() passed after 1.095 seconds.
+✔ Test client_makes_request_with_local_address_UnixSocket() passed after 1.107 seconds.
+✔ Test webSocket_ClientDisconnect_EndsConnectionWithoutError() passed after 1.113 seconds.
+✔ Test client_makes_request_with_local_address_IP6() passed after 1.107 seconds.
+✔ Test server_StartsOnUnixSocket() passed after 1.100 seconds.
+✔ Test requests_IncludeLocalAddress_UnixSocket() passed after 1.100 seconds.
+✔ Test client_throws_error_from_makeRequest() passed after 1.109 seconds.
+✔ Test client_sends_request() passed after 1.138 seconds.
+✔ Test handlerError_ResponseIncludesDateHeader() passed after 1.130 seconds.
+✔ Test requests_IncludeRemoteAddress() passed after 1.130 seconds.
+✔ Test unhandledRequest_ResponseIncludesDateHeader() passed after 1.130 seconds.
+✔ Test server_StartsOnIP4Socket() passed after 1.130 seconds.
+✔ Test tunnelHandlerReturns_ServerClosesConnection() passed after 1.130 seconds.
+✔ Test requests_IncludeLocalAddress() passed after 1.131 seconds.
+✔ Test client_makes_request_with_local_address_IP4() passed after 1.140 seconds.
+✔ Test server_ReturnsWebSocketFrames() passed after 1.133 seconds.
+✔ Test server_SetsTCPNoDelay_OnAcceptedConnections() passed after 1.133 seconds.
+✔ Suite HTTPClientTests passed after 1.169 seconds.
+✔ Test routes_To_ParamaterPackWithRequest() passed after 1.136 seconds.
+✔ Test server_DisconnectsWaitingRequests_WhenStopped() passed after 1.139 seconds.
+✔ Test server_ClosesWebSocket_WhenFrameExceedsConfiguredMaxSize() passed after 1.140 seconds.
+✔ Test stop_StopsAccepting_WhenConnectionsAreWaiting() passed after 1.140 seconds.
+✔ Test server_AllowsExistingConnectionsToDisconnect_WhenStopped() passed after 1.162 seconds.
+✔ Test taskCanBeCancelled_AsSoonAsListening() passed after 1.169 seconds.
+✔ Test stop_ThrowsDisconnected_WhenCalledAsSoonAsListening() passed after 1.171 seconds.
+✔ Test webSocketConnectionToVI() passed after 1.208 seconds.
+✔ Suite WSFrameEncoderTests passed after 1.219 seconds.
+✔ Test connectionResponse_SendsWholeBody(count:) with 5 test cases passed after 1.367 seconds.
+✔ Suite HTTPConnectionTests passed after 1.388 seconds.
+✔ Test handlerTimeout_ResponseIncludesDateHeader() passed after 1.368 seconds.
+✔ Test server_Returns500_WhenHandlerTimesout() passed after 1.651 seconds.
+✔ Suite HTTPServerTests passed after 1.685 seconds.
+✔ Test run with 437 tests in 39 suites passed after 1.691 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "WebSocketHTTPHandler.Accept Tests" started.
+◇ Suite "WSCloseCode Tests" started.
+◇ Test "a key that is not 16 bytes in base64 is refused" started.
+◇ Test "the example of RFC 6455 section 1.3 gets its accept value" started.
+◇ Test "a close code has the original's number and reason" started.
+◇ Suite "HTTPRequest.Path Tests" started.
+◇ Test case passing 1 argument key → "" to "a key that is not 16 bytes in base64 is refused" started.
+◇ Test case passing 1 argument key → "abc" to "a key that is not 16 bytes in base64 is refused" started.
+◇ Test case passing 1 argument key → "dGhlIHNhbXBsZSBub25jZQ" to "a key that is not 16 bytes in base64 is refused" started.
+◇ Test case passing 3 arguments value → WSCloseCode(code: 1000, reason: ""), code → 1000, reason → "" to "a close code has the original's number and reason" started.
+◇ Test case passing 3 arguments value → WSCloseCode(code: 1001, reason: "Going Away"), code → 1001, reason → "Going Away" to "a close code has the original's number and reason" started.
+◇ Test case passing 3 arguments value → WSCloseCode(code: 1003, reason: "Unsupported Data"), code → 1003, reason → "Unsupported Data" to "a close code has the original's number and reason" started.
+◇ Test case passing 3 arguments value → WSCloseCode(code: 1002, reason: "Protocol Error"), code → 1002, reason → "Protocol Error" to "a close code has the original's number and reason" started.
+◇ Test case passing 3 arguments value → WSCloseCode(code: 1005, reason: "No Status Received"), code → 1005, reason → "No Status Received" to "a close code has the original's number and reason" started.
+◇ Test case passing 3 arguments value → WSCloseCode(code: 1006, reason: "Abnormal Closure"), code → 1006, reason → "Abnormal Closure" to "a close code has the original's number and reason" started.
+◇ Test case passing 3 arguments value → WSCloseCode(code: 1008, reason: "Policy Violation"), code → 1008, reason → "Policy Violation" to "a close code has the original's number and reason" started.
+◇ Test case passing 3 arguments value → WSCloseCode(code: 1007, reason: "Invalid Frame Payload"), code → 1007, reason → "Invalid Frame Payload" to "a close code has the original's number and reason" started.
+◇ Test case passing 3 arguments value → WSCloseCode(code: 1009, reason: "Message Too Big"), code → 1009, reason → "Message Too Big" to "a close code has the original's number and reason" started.
+◇ Test case passing 3 arguments value → WSCloseCode(code: 1010, reason: "Mandatory Extension Missing"), code → 1010, reason → "Mandatory Extension Missing" to "a close code has the original's number and reason" started.
+◇ Test case passing 3 arguments value → WSCloseCode(code: 1012, reason: "Service Restart"), code → 1012, reason → "Service Restart" to "a close code has the original's number and reason" started.
+◇ Test case passing 3 arguments value → WSCloseCode(code: 1011, reason: "Internal Server Error"), code → 1011, reason → "Internal Server Error" to "a close code has the original's number and reason" started.
+◇ Test case passing 3 arguments value → WSCloseCode(code: 1013, reason: "Try Again Later"), code → 1013, reason → "Try Again Later" to "a close code has the original's number and reason" started.
+◇ Test case passing 3 arguments value → WSCloseCode(code: 1014, reason: "Bad Gateway"), code → 1014, reason → "Bad Gateway" to "a close code has the original's number and reason" started.
+◇ Test case passing 3 arguments value → WSCloseCode(code: 1015, reason: "TLS Handshake Failure"), code → 1015, reason → "TLS Handshake Failure" to "a close code has the original's number and reason" started.
+✔ Test "a close code has the original's number and reason" with 15 test cases passed after 0.227 seconds.
+✔ Test "a key that is not 16 bytes in base64 is refused" with 3 test cases passed after 0.227 seconds.
+◇ Test "a target's path loses its dot segments and its percent encoding" started.
+◇ Test case passing 2 arguments target → "/a/b/../c/./d", expected → "/a/c/d" to "a target's path loses its dot segments and its percent encoding" started.
+✔ Suite "WSCloseCode Tests" passed after 0.228 seconds.
+◇ Test case passing 2 arguments target → "/../a", expected → "/a" to "a target's path loses its dot segments and its percent encoding" started.
+◇ Test case passing 2 arguments target → "/a/..", expected → "/" to "a target's path loses its dot segments and its percent encoding" started.
+◇ Test case passing 2 arguments target → "/a/%2e%2e/b", expected → "/b" to "a target's path loses its dot segments and its percent encoding" started.
+◇ Test case passing 2 arguments target → "/a;b=1/../c", expected → "/c" to "a target's path loses its dot segments and its percent encoding" started.
+◇ Test case passing 2 arguments target → "/%E2%82%AC/x", expected → "/€/x" to "a target's path loses its dot segments and its percent encoding" started.
+✔ Test "the example of RFC 6455 section 1.3 gets its accept value" passed after 0.262 seconds.
+✔ Suite "WebSocketHTTPHandler.Accept Tests" passed after 0.262 seconds.
+✔ Test "a target's path loses its dot segments and its percent encoding" with 6 test cases passed after 0.052 seconds.
+✔ Suite "HTTPRequest.Path Tests" passed after 0.280 seconds.
+✔ Test run with 4 tests in 3 suites passed after 0.280 seconds.
