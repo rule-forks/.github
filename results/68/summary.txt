@@ -1,0 +1,11 @@
+===== SUMMARY (pkg rule-forks/apple-swift-http-types@be9131ee84d961ad19a37cc8f5dee2df3829218c, exit 1) =====
+rule-forks/apple-swift-http-types be9131e
+----- failed expectations -----
+----- error lines -----
+    |                                 `- error: no unsafe operations occur within 'unsafe' expression [#UnnecessaryEffectMarker::UnnecessaryUnsafe]
+    |                              `- error: no unsafe operations occur within 'unsafe' expression [#UnnecessaryEffectMarker::UnnecessaryUnsafe]
+/Users/runner/work/_temp/w/src/apple-swift-http-types/Sources/HTTPTypes/HTTPRequest+URL.swift:111:30: error: no unsafe operations occur within 'unsafe' expression [#UnnecessaryEffectMarker::UnnecessaryUnsafe]
+/Users/runner/work/_temp/w/src/apple-swift-http-types/Sources/HTTPTypes/HTTPRequest+URL.swift:117:33: error: no unsafe operations occur within 'unsafe' expression [#UnnecessaryEffectMarker::UnnecessaryUnsafe]
+error: Build failed
+error: SwiftCompile normal arm64 /Users/runner/work/_temp/w/src/apple-swift-http-types/Sources/HTTPTypes/HTTPRequest+URL.swift failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+error: fatalError
