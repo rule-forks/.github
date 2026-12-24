@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/apple-swift-atomics@1954c680853fc50f1ec150545ed60c02b713592e, exit 0) =====
+lint --fix on rule-forks/apple-swift-atomics@1954c680853fc50f1ec150545ed60c02b713592e: exit 1, 0 files changed
+rule codes fork surface exit 0
+rule-forks/apple-swift-atomics 1954c68
+----- failed expectations -----
+----- error lines -----
