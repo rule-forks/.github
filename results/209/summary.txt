@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/apple-swift-algorithms@925c5c32b394910ff4d445f2cc919a224e85e938, exit 0) =====
+lint --fix on rule-forks/apple-swift-algorithms@925c5c32b394910ff4d445f2cc919a224e85e938: exit 0, 0 files changed
+rule codes fork surface exit 0
+rule-forks/apple-swift-algorithms 925c5c3
+----- failed expectations -----
+----- error lines -----
