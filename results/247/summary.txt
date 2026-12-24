@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/nicklockwood-euclid@c33df06e7e71cd849eaee19dd0fc79c7ac3c8018, exit 1) =====
+lint --fix on rule-forks/nicklockwood-euclid@c33df06e7e71cd849eaee19dd0fc79c7ac3c8018: exit 1, 59 files changed in a copy
+rule codes fork surface exit 1
+rule-forks/nicklockwood-euclid c33df06
+----- failed expectations -----
+----- error lines -----
