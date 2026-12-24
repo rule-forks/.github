@@ -1,0 +1,66 @@
+rule-forks/square-Valet cf03a66
+$ swift package update
+Fetching https://github.com/rule-codes/keychain
+[1/178] Fetching keychain
+Fetched https://github.com/rule-codes/keychain (0.74s)
+Creating working copy for https://github.com/rule-codes/keychain
+Working copy of https://github.com/rule-codes/keychain resolved at job-6200 (774a653)
+$ env -u MACOS_READ_RULE_CODES -u MACOS_READ_RULE_WORKS swift test --enable-all-traits
+Building for debugging...
+[Computing dependencies]
+[Pre-planning 1 / 251]
+[Planning deferred tasks]
+[65 / 146]
+[66 / 147] Keychain
+[68 / 153]
+[72 / 153] Keychain
+[81 / 154] Keychain
+[81 / 154] Keychain Security
+[88 / 183]
+[89 / 183]
+[91 / 183]
+[95 / 183]
+[97 / 183]
+[99 / 183]
+[101 / 183]
+[103 / 183]
+[105 / 183]
+[106 / 183]
+[110 / 183] Keychain Security
+[111 / 183] Keychain Security
+[119 / 184] Keychain Security
+[119 / 184] Keychain Local Authentication
+[125 / 198]
+[127 / 198]
+[128 / 198]
+[130 / 198] Keychain Local Authentication
+[133 / 198] Keychain Local Authentication
+[140 / 199]
+[142 / 203] Valet
+[143 / 203] Valet
+error: SwiftCompile normal arm64 /Users/runner/work/_temp/w/src/square-Valet/Sources/Valet/Accessibility.swift failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+    builtin-SwiftPerFileCompile Accessibility.swift
+error: SwiftCompile normal arm64 /Users/runner/work/_temp/w/src/square-Valet/Sources/Valet/CloudAccessibility.swift failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+    builtin-SwiftPerFileCompile CloudAccessibility.swift
+/Users/runner/work/_temp/w/src/square-Valet/Sources/Valet/Accessibility.swift:19:8: error: public import of 'Foundation' was not used in public declarations or inlinable code [#UnusedImportAccess]
+17 | //
+18 | 
+19 | public import Foundation
+   |        `- error: public import of 'Foundation' was not used in public declarations or inlinable code [#UnusedImportAccess]
+20 | import Keychain
+21 | 
+
+/Users/runner/work/_temp/w/src/square-Valet/Sources/Valet/CloudAccessibility.swift:19:8: error: public import of 'Foundation' was not used in public declarations or inlinable code [#UnusedImportAccess]
+17 | //
+18 | 
+19 | public import Foundation
+   |        `- error: public import of 'Foundation' was not used in public declarations or inlinable code [#UnusedImportAccess]
+20 | 
+21 | @objc(VALCloudAccessibility)
+
+[#UnusedImportAccess]: <https://docs.swift.org/compiler/documentation/diagnostics/unused-import-access>
+Failed frontend command:
+/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -c -primary-file /Users/runner/work/_temp/w/src/square-Valet/Sources/Valet/Accessibility.swift -primary-file /Users/runner/work/_temp/w/src/square-Valet/Sources/Valet/CloudAccessibility.swift -primary-file /Users/runner/work/_temp/w/src/square-Valet/Sources/Valet/Identifier.swift -primary-file /Users/runner/work/_temp/w/src/square-Valet/Sources/Valet/Internal/Configuration.swift -primary-file /Users/runner/work/_temp/w/src/square-Valet/Sources/Valet/Internal/Keychain.swift -primary-file /Users/runner/work/_temp/w/src/square-Valet/Sources/Valet/Internal/SecItem.swift /Users/runner/work/_temp/w/src/square-Valet/Sources/Valet/Internal/Service.swift /Users/runner/work/_temp/w/src/square-Valet/Sources/Valet/Internal/Slice.swift /Users/runner/work/_temp/w/src/square-Valet/Sources/Valet/Internal/WeakStorage.swift /Users/runner/work/_temp/w/src/square-Valet/Sources/Valet/KeychainError.swift /Users/runner/work/_temp/w/src/square-Valet/Sources/Valet/MigratableKeyValuePair.swift /Users/runner/work/_temp/w/src/square-Valet/Sources/Valet/MigrationError.swift /Users/runner/work/_temp/w/src/square-Valet/Sources/Valet/SecureEnclave.swift /Users/runner/work/_temp/w/src/square-Valet/Sources/Valet/SecureEnclaveAccessControl.swift /Users/runner/work/_temp/w/src/square-Valet/Sources/Valet/SecureEnclaveValet.swift /Users/runner/work/_temp/w/src/square-Valet/Sources/Valet/SharedGroupIdentifier.swift /Users/runner/work/_temp/w/src/square-Valet/Sources/Valet/SinglePromptSecureEnclaveValet.swift /Users/runner/work/_temp/w/src/square-Valet/Sources/Valet/Valet.swift -supplementary-output-file-map /Users/runner/work/_temp/w/src/square-Valet/.build/out/Intermediates.noindex/square-Valet.build/Debug/Valet-t.build/Objects-normal/arm64/supplementaryOutputs-6 -target arm64-apple-macos27.0 -module-can-import-version LocalAuthentication 2319.60.22 2319.60.22 -disable-cross-import-overlay-search -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libFoundationMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#FoundationMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libObservationMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#ObservationMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libSwiftMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#SwiftMacros -disable-implicit-swift-modules -Xcc -fno-implicit-modules -Xcc -fno-implicit-module-maps -explicit-swift-module-map-file /Users/runner/work/_temp/w/src/square-Valet/.build/out/Intermediates.noindex/square-Valet.build/Debug/Valet-t.build/Objects-normal/arm64/Valet-dependencies-1.json -Xllvm -aarch64-use-tbi -enable-objc-interop -stack-check -sdk /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -I /Users/runner/work/_temp/w/src/square-Valet/.build/out/Products/Debug -Isystem /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /Users/runner/work/_temp/w/src/square-Valet/.build/out/Products/Debug/PackageFrameworks -F /Users/runner/work/_temp/w/src/square-Valet/.build/out/Products/Debug -F /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -module-cache-path /Users/runner/work/_temp/w/src/square-Valet/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -color-diagnostics -Xcc -fcolor-diagnostics -enable-testing -g -debug-info-format\=dwarf -dwarf-version\=5 -warnings-as-errors -warnings-as-errors -swift-version 6 -Onone -D SWIFT_PACKAGE -D DEBUG -D SWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -D Xcode -serialize-debugging-options -enable-upcoming-feature ExistentialAny -enable-upcoming-feature InternalImportsByDefault -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-upcoming-feature InferIsolatedConformances -enable-experimental-feature Lifetimes -enable-experimental-feature DebugDescriptionMacro -strict-memory-safety -empty-abi-descriptor -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/w/src/square-Valet/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -working-directory -Xcc /Users/runner/work/_temp/w/src -enable-anonymous-context-mangled-names -file-compilation-dir /Users/runner/work/_temp/w/src -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/w/src/square-Valet/.build/out/SDKStatCaches.noindex/macosx27.3-26C57-a0facfad118c1a7a18f0aad9463f6549008fdbce4333eae4a4cf0161b16a1204.sdkstatcache -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -Xcc -I/Users/runner/work/_temp/w/src/square-Valet/.build/out/Products/Debug/include -Xcc -I/Users/runner/work/_temp/w/src/square-Valet/.build/out/Intermediates.noindex/square-Valet.build/Debug/Valet-t.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/w/src/square-Valet/.build/out/Intermediates.noindex/square-Valet.build/Debug/Valet-t.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/w/src/square-Valet/.build/out/Intermediates.noindex/square-Valet.build/Debug/Valet-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -no-auto-bridging-header-chaining -module-name Valet -package-name square_valet -const-gather-protocols-file /Users/runner/work/_temp/w/src/square-Valet/.build/out/Intermediates.noindex/square-Valet.build/Debug/Valet-t.build/Objects-normal/arm64/Valet_const_extract_protocols.json -disable-clang-spi -clang-target arm64-apple-macos27.3 -target-sdk-version 27.3 -target-sdk-name macosx27.3 -in-process-plugin-server-path /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -parse-as-library -o /Users/runner/work/_temp/w/src/square-Valet/.build/out/Intermediates.noindex/square-Valet.build/Debug/Valet-t.build/Objects-normal/arm64/Accessibility.o -o /Users/runner/work/_temp/w/src/square-Valet/.build/out/Intermediates.noindex/square-Valet.build/Debug/Valet-t.build/Objects-normal/arm64/CloudAccessibility.o -o /Users/runner/work/_temp/w/src/square-Valet/.build/out/Intermediates.noindex/square-Valet.build/Debug/Valet-t.build/Objects-normal/arm64/Identifier.o -o /Users/runner/work/_temp/w/src/square-Valet/.build/out/Intermediates.noindex/square-Valet.build/Debug/Valet-t.build/Objects-normal/arm64/Configuration.o -o /Users/runner/work/_temp/w/src/square-Valet/.build/out/Intermediates.noindex/square-Valet.build/Debug/Valet-t.build/Objects-normal/arm64/Keychain.o -o /Users/runner/work/_temp/w/src/square-Valet/.build/out/Intermediates.noindex/square-Valet.build/Debug/Valet-t.build/Objects-normal/arm64/SecItem.o -debug-module-path /Users/runner/work/_temp/w/src/square-Valet/.build/out/Intermediates.noindex/square-Valet.build/Debug/Valet-t.build/Objects-normal/arm64/Valet.swiftmodule -index-unit-output-path /square-Valet.build/Debug/Valet-t.build/Objects-normal/arm64/Accessibility.o -index-unit-output-path /square-Valet.build/Debug/Valet-t.build/Objects-normal/arm64/CloudAccessibility.o -index-unit-output-path /square-Valet.build/Debug/Valet-t.build/Objects-normal/arm64/Identifier.o -index-unit-output-path /square-Valet.build/Debug/Valet-t.build/Objects-normal/arm64/Configuration.o -index-unit-output-path /square-Valet.build/Debug/Valet-t.build/Objects-normal/arm64/Keychain.o -index-unit-output-path /square-Valet.build/Debug/Valet-t.build/Objects-normal/arm64/SecItem.o -index-store-path /Users/runner/work/_temp/w/src/square-Valet/.build/out -index-system-modules
+[150 / 203] Valet
+error: Build failed
+error: fatalError

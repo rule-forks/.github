@@ -1,0 +1,11 @@
+===== SUMMARY (pkg rule-forks/square-Valet@cf03a66ff712ea32cf167402dfb5bc142535e8de, exit 1) =====
+rule-forks/square-Valet cf03a66
+----- failed expectations -----
+----- error lines -----
+   |        `- error: public import of 'Foundation' was not used in public declarations or inlinable code [#UnusedImportAccess]
+/Users/runner/work/_temp/w/src/square-Valet/Sources/Valet/Accessibility.swift:19:8: error: public import of 'Foundation' was not used in public declarations or inlinable code [#UnusedImportAccess]
+/Users/runner/work/_temp/w/src/square-Valet/Sources/Valet/CloudAccessibility.swift:19:8: error: public import of 'Foundation' was not used in public declarations or inlinable code [#UnusedImportAccess]
+error: Build failed
+error: SwiftCompile normal arm64 /Users/runner/work/_temp/w/src/square-Valet/Sources/Valet/Accessibility.swift failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+error: SwiftCompile normal arm64 /Users/runner/work/_temp/w/src/square-Valet/Sources/Valet/CloudAccessibility.swift failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+error: fatalError

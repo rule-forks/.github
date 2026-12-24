@@ -1,0 +1,2 @@
+square-Valet/Sources/Valet/Accessibility.swift:19:8: error: public import of 'Foundation' was not used in public declarations or inlinable code [#UnusedImportAccess]
+square-Valet/Sources/Valet/CloudAccessibility.swift:19:8: error: public import of 'Foundation' was not used in public declarations or inlinable code [#UnusedImportAccess]
