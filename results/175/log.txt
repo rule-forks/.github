@@ -1,0 +1,6 @@
+rule-forks/scinfu-SwiftSoup ddaddfc
+lint --fix on rule-forks/scinfu-SwiftSoup@ddaddfcaaf825d6a74d0f7badd1834f328569d3f: exit 1, 69 files changed
+rule codes fork surface: rule-forks/scinfu-SwiftSoup@ddaddfcaaf82 against https://github.com/scinfu/SwiftSoup 2.15.1: 1469 upstream symbols, 3 missing, 0 different, 0 relationships missing, 0 added, 0 SPI
+rule codes fork surface: rule-forks/scinfu-SwiftSoup: 3 gaps not listed in the README, 0 listed without a gap, 0 README differences not checked
+rule codes fork surface: the gaps are in /Users/runner/work/_temp/w/out/surface.jsonl
+rule codes fork surface exit 1
