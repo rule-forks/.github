@@ -1,0 +1,399 @@
+[1816 / 1879] Coder
+[1817 / 1879] Coder
+[1823 / 1880]
+[1825 / 1880] ASCII
+[1829 / 1886] ASCII
+[1831 / 1886] ASCII
+[1838 / 1887] IETF RFC 4648
+[1841 / 1891] IETF RFC 4648
+[1843 / 1891] ASCII
+[1851 / 1892]
+[1853 / 1896] SwiftASN1
+[1854 / 1896] SwiftASN1
+[1855 / 1896] SwiftASN1
+[1857 / 1896] SwiftASN1
+[1864 / 1896]
+[1867 / 1896] SwiftASN1
+[1869 / 1896] SwiftASN1
+[1874 / 1897]
+[1876 / 1898]
+[1876 / 1898] SwiftASN1 Fork Tests-product
+[1877 / 1904]
+[1878 / 1904]
+[1879 / 1904]
+[1882 / 1904] SwiftASN1 Fork Tests-product
+[1883 / 1904] SwiftASN1 Fork Tests-product
+[1890 / 1956]
+[1893 / 1956]
+[1895 / 1956]
+[1897 / 1956]
+[1898 / 1956]
+[1900 / 1956]
+[1901 / 1956]
+[1903 / 1956]
+[1904 / 1956]
+[1905 / 1956]
+[1907 / 1956]
+[1909 / 1956]
+[1910 / 1956] SwiftASN1 Fork Tests-product
+[1913 / 1956]
+[1915 / 1956]
+[1916 / 1956]
+[1917 / 1956]
+[1920 / 1956]
+[1923 / 1956]
+[1925 / 1956]
+[1926 / 1956]
+[1928 / 1956]
+[1929 / 1956]
+[1931 / 1956]
+[1933 / 1956]
+[1934 / 1956]
+[1936 / 1956]
+[1937 / 1956]
+[1940 / 1956] SwiftASN1Tests-product
+[1941 / 1956] SwiftASN1Tests-product
+[1942 / 1956] SwiftASN1 Fork Tests-product
+[1947 / 1956] SwiftASN1 Fork Tests-product
+[1948 / 1956] SwiftASN1 Fork Tests-product
+[1950 / 1956] SwiftASN1Tests-product
+[1952 / 1956] SwiftASN1Tests-product
+[1954 / 1956] SwiftASN1Tests-product
+Build complete! (97.44 sec)
+Test Suite 'All tests' started at 2026-12-24 14:27:56.508.
+Test Suite 'SwiftASN1Tests.xctest' started at 2026-12-24 14:27:56.511.
+Test Suite 'ASN1StringTests' started at 2026-12-24 14:27:56.511.
+Test Case '-[SwiftASN1Tests.ASN1StringTests testBMPStringContiguousBytes]' started.
+Test Case '-[SwiftASN1Tests.ASN1StringTests testBMPStringContiguousBytes]' passed (0.002 seconds).
+Test Case '-[SwiftASN1Tests.ASN1StringTests testBMPStringEncoding]' started.
+Test Case '-[SwiftASN1Tests.ASN1StringTests testBMPStringEncoding]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1StringTests testBMPStringRoundTrips]' started.
+Test Case '-[SwiftASN1Tests.ASN1StringTests testBMPStringRoundTrips]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1StringTests testBMPStringStringLiteral]' started.
+Test Case '-[SwiftASN1Tests.ASN1StringTests testBMPStringStringLiteral]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1StringTests testIA5StringCanCreateAString]' started.
+Test Case '-[SwiftASN1Tests.ASN1StringTests testIA5StringCanCreateAString]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1StringTests testIA5StringRejectsCharacters]' started.
+Test Case '-[SwiftASN1Tests.ASN1StringTests testIA5StringRejectsCharacters]' passed (0.007 seconds).
+Test Case '-[SwiftASN1Tests.ASN1StringTests testPrintableStringCanCreateAString]' started.
+Test Case '-[SwiftASN1Tests.ASN1StringTests testPrintableStringCanCreateAString]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1StringTests testPrintableStringContiguousBytes]' started.
+Test Case '-[SwiftASN1Tests.ASN1StringTests testPrintableStringContiguousBytes]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1StringTests testPrintableStringEncoding]' started.
+Test Case '-[SwiftASN1Tests.ASN1StringTests testPrintableStringEncoding]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1StringTests testPrintableStringRejectsCharacters]' started.
+Test Case '-[SwiftASN1Tests.ASN1StringTests testPrintableStringRejectsCharacters]' passed (0.010 seconds).
+Test Case '-[SwiftASN1Tests.ASN1StringTests testPrintableStringRoundTrips]' started.
+Test Case '-[SwiftASN1Tests.ASN1StringTests testPrintableStringRoundTrips]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1StringTests testTeletexStringContiguousBytes]' started.
+Test Case '-[SwiftASN1Tests.ASN1StringTests testTeletexStringContiguousBytes]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1StringTests testTeletexStringEncoding]' started.
+Test Case '-[SwiftASN1Tests.ASN1StringTests testTeletexStringEncoding]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1StringTests testTeletexStringRoundTrips]' started.
+Test Case '-[SwiftASN1Tests.ASN1StringTests testTeletexStringRoundTrips]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1StringTests testUniversalStringContiguousBytes]' started.
+Test Case '-[SwiftASN1Tests.ASN1StringTests testUniversalStringContiguousBytes]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1StringTests testUniversalStringEncoding]' started.
+Test Case '-[SwiftASN1Tests.ASN1StringTests testUniversalStringEncoding]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1StringTests testUniversalStringRoundTrips]' started.
+Test Case '-[SwiftASN1Tests.ASN1StringTests testUniversalStringRoundTrips]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1StringTests testUTF8StringCanCreateAString]' started.
+Test Case '-[SwiftASN1Tests.ASN1StringTests testUTF8StringCanCreateAString]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1StringTests testUTF8StringContiguousBytes]' started.
+Test Case '-[SwiftASN1Tests.ASN1StringTests testUTF8StringContiguousBytes]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1StringTests testUTF8StringEncoding]' started.
+Test Case '-[SwiftASN1Tests.ASN1StringTests testUTF8StringEncoding]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1StringTests testUTF8StringRoundTrips]' started.
+Test Case '-[SwiftASN1Tests.ASN1StringTests testUTF8StringRoundTrips]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1StringTests testVisibleStringCanCreateAString]' started.
+Test Case '-[SwiftASN1Tests.ASN1StringTests testVisibleStringCanCreateAString]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1StringTests testVisibleStringContiguousBytes]' started.
+Test Case '-[SwiftASN1Tests.ASN1StringTests testVisibleStringContiguousBytes]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1StringTests testVisibleStringEncoding]' started.
+Test Case '-[SwiftASN1Tests.ASN1StringTests testVisibleStringEncoding]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1StringTests testVisibleStringRejectsCharacters]' started.
+Test Case '-[SwiftASN1Tests.ASN1StringTests testVisibleStringRejectsCharacters]' passed (0.026 seconds).
+Test Case '-[SwiftASN1Tests.ASN1StringTests testVisibleStringRoundTrips]' started.
+Test Case '-[SwiftASN1Tests.ASN1StringTests testVisibleStringRoundTrips]' passed (0.000 seconds).
+Test Suite 'ASN1StringTests' passed at 2026-12-24 14:27:56.574.
+	 Executed 26 tests, with 0 failures (0 unexpected) in 0.056 (0.063) seconds
+Test Suite 'ASN1Tests' started at 2026-12-24 14:27:56.574.
+Test Case '-[SwiftASN1Tests.ASN1Tests testAllowNonOctetNumberOfBitsInBitstring]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testAllowNonOctetNumberOfBitsInBitstring]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testAllowSingleComponentOIDs]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testAllowSingleComponentOIDs]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testASN1PKCS8PrivateKeyP256]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testASN1PKCS8PrivateKeyP256]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testASN1PKCS8PrivateKeyP384]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testASN1PKCS8PrivateKeyP384]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testASN1PKCS8PrivateKeyP521]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testASN1PKCS8PrivateKeyP521]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testASN1SEC1PrivateKeyP256]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testASN1SEC1PrivateKeyP256]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testASN1SEC1PrivateKeyP384]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testASN1SEC1PrivateKeyP384]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testASN1SEC1PrivateKeyP521]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testASN1SEC1PrivateKeyP521]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testASN1SetOfOrder]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testASN1SetOfOrder]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testASN1TypesRequireAppropriateTypeIdentifierToDecode]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testASN1TypesRequireAppropriateTypeIdentifierToDecode]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testBitstringWithNoContent]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testBitstringWithNoContent]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testBitstringWithPaddingBitsSetTo1]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testBitstringWithPaddingBitsSetTo1]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testConstructedBitString]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testConstructedBitString]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testConstructedBoolean]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testConstructedBoolean]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testConstructedInteger]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testConstructedInteger]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testConstructedNull]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testConstructedNull]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testConstructedOctetString]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testConstructedOctetString]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testConstructedOID]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testConstructedOID]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testEarlyShortLinesAreForbidden]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testEarlyShortLinesAreForbidden]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testEmptyBitstring]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testEmptyBitstring]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testEmptyPEMDocument]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testEmptyPEMDocument]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testEmptyStringsDontDecode]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testEmptyStringsDontDecode]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testFullLengthFinalLineIsAllowed]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testFullLengthFinalLineIsAllowed]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testGracefullyTolerateExcessivelyLargeMultibyteTags]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testGracefullyTolerateExcessivelyLargeMultibyteTags]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testGracefullyTolerateLargeButRepresentableMultibyteTags]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testGracefullyTolerateLargeButRepresentableMultibyteTags]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testIntegerZeroRequiresAZeroByte]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testIntegerZeroRequiresAZeroByte]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testInvalidBase64IsForbidden]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testInvalidBase64IsForbidden]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testLeadingOnes]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testLeadingOnes]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testLeadingZero]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testLeadingZero]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testMismatchedDiscriminatorsAreRejected]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testMismatchedDiscriminatorsAreRejected]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testMultiPEMDocumentParsing]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testMultiPEMDocumentParsing]' passed (0.004 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testMultipleRootNodesAreForbidden]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testMultipleRootNodesAreForbidden]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testNodesErrorIfThereIsInsufficientData]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testNodesErrorIfThereIsInsufficientData]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testNodeSlices]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testNodeSlices]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testNonASCIICharacterIsForbidden]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testNonASCIICharacterIsForbidden]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testNotConsumingTaggedObject]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testNotConsumingTaggedObject]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testOIDArrayInitializer]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testOIDArrayInitializer]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testOIDArrayInitializerInvalid]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testOIDArrayInitializerInvalid]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testOIDStringInitializer]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testOIDStringInitializer]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testOIDStringInitializerInvalid]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testOIDStringInitializerInvalid]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testOptionalImplicitlyTaggedWithBuilder]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testOptionalImplicitlyTaggedWithBuilder]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testOptionalImplicitlyTaggedWithCustomTag]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testOptionalImplicitlyTaggedWithCustomTag]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testOverlongLinesAreForbidden]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testOverlongLinesAreForbidden]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testParseBEREncodedCMSContentInfo]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testParseBEREncodedCMSContentInfo]' passed (0.002 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testParseBEREncodedOctetString]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testParseBEREncodedOctetString]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testParseNestedBERIndefiniteLengthEncodings]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testParseNestedBERIndefiniteLengthEncodings]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testPEMDocumentWithOnlyCRLFNewLines]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testPEMDocumentWithOnlyCRLFNewLines]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testPEMDocumentWithOnlyLFNewLines]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testPEMDocumentWithOnlyLFNewLines]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testPEMInconsistentLineEndingParsing]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testPEMInconsistentLineEndingParsing]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testPKCS8KeyWithNonMatchingKeyOIDS]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testPKCS8KeyWithNonMatchingKeyOIDS]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testPrimitiveTaggedObject]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testPrimitiveTaggedObject]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testPrintingASN1Any]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testPrintingASN1Any]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testPrintingOIDs]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testPrintingOIDs]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testRejectDripFedASN1SPKIP256]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testRejectDripFedASN1SPKIP256]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testRejectExcessivelySmallMultibyteTags]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testRejectExcessivelySmallMultibyteTags]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testRejectMultibyteTagWithLeadingZeroByte]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testRejectMultibyteTagWithLeadingZeroByte]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testRejectsEndOfContentsOctetsInsideDefiniteLengthContents]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testRejectsEndOfContentsOctetsInsideDefiniteLengthContents]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testRejectsIndefiniteLengthForm]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testRejectsIndefiniteLengthForm]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testRejectsMassiveIntegers]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testRejectsMassiveIntegers]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testRejectsTruncatedBERIndefiniteLengthWithoutEndMarker]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testRejectsTruncatedBERIndefiniteLengthWithoutEndMarker]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testRejectsUniversalTagZero]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testRejectsUniversalTagZero]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testRejectsUnterminatedASN1OIDSubidentifiers]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testRejectsUnterminatedASN1OIDSubidentifiers]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testRejectZeroComponentOIDs]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testRejectZeroComponentOIDs]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testSEC1PrivateKeyUnsupportedKeyType]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testSEC1PrivateKeyUnsupportedKeyType]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testSEC1PrivateKeyWithUnknownVersion]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testSEC1PrivateKeyWithUnknownVersion]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testSequenceMustConsumeAllNodes]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testSequenceMustConsumeAllNodes]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testSerializingRawBytes]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testSerializingRawBytes]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testSetOfSingleElement]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testSetOfSingleElement]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testSetOfTwoElementNotInOrder]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testSetOfTwoElementNotInOrder]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testSetOfTwoElementsInOrder]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testSetOfTwoElementsInOrder]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testSetOfTwoElementsOrderedIncorrectly]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testSetOfTwoElementsOrderedIncorrectly]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testSetOfTwoEqualElements]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testSetOfTwoEqualElements]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testSignedIntegerEncoding]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testSignedIntegerEncoding]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testSignedIntegerRoundtrip]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testSignedIntegerRoundtrip]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testSimpleASN1P256SPKI]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testSimpleASN1P256SPKI]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testSimpleASN1P384SPKI]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testSimpleASN1P384SPKI]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testSimpleASN1P521SPKI]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testSimpleASN1P521SPKI]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testSPKIWithUnexpectedKeyTypeOID]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testSPKIWithUnexpectedKeyTypeOID]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testSPKIWithUnsupportedCurve]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testSPKIWithUnsupportedCurve]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testStraightforwardMultiPEMDocumentParsing]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testStraightforwardMultiPEMDocumentParsing]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testStraightforwardPEMAndPrivateKeyLineEndingParsing]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testStraightforwardPEMAndPrivateKeyLineEndingParsing]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testStraightforwardPEMAndPrivateKeyLineEndingSerialization]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testStraightforwardPEMAndPrivateKeyLineEndingSerialization]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testStraightforwardPEMDocumentParsing]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testStraightforwardPEMDocumentParsing]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testStraightforwardPEMLineEndingParsing]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testStraightforwardPEMLineEndingParsing]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testStraightforwardPEMParsing]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testStraightforwardPEMParsing]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testSupportMultibyteTags]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testSupportMultibyteTags]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testSupportSmallestValidMultibyteTags]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testSupportSmallestValidMultibyteTags]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testTrailingBytesAreForbidden]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testTrailingBytesAreForbidden]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.ASN1Tests testTruncatedPEMDocumentsAreRejected]' started.
+Test Case '-[SwiftASN1Tests.ASN1Tests testTruncatedPEMDocumentsAreRejected]' passed (0.021 seconds).
+Test Suite 'ASN1Tests' passed at 2026-12-24 14:27:56.655.
+	 Executed 89 tests, with 0 failures (0 unexpected) in 0.065 (0.081) seconds
+Test Suite 'GeneralizedTimeTests' started at 2026-12-24 14:27:56.655.
+Test Case '-[SwiftASN1Tests.GeneralizedTimeTests testComparisons]' started.
+Test Case '-[SwiftASN1Tests.GeneralizedTimeTests testComparisons]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.GeneralizedTimeTests testCreatingOutOfBoundsValuesViaInitFails]' started.
+Test Case '-[SwiftASN1Tests.GeneralizedTimeTests testCreatingOutOfBoundsValuesViaInitFails]' passed (0.001 seconds).
+Test Case '-[SwiftASN1Tests.GeneralizedTimeTests testRequiresAppropriateTag]' started.
+Test Case '-[SwiftASN1Tests.GeneralizedTimeTests testRequiresAppropriateTag]' passed (0.000 seconds).
+Test Case '-[SwiftASN1Tests.GeneralizedTimeTests testSimpleGeneralizedTimeTestVectors]' started.
+Test Case '-[SwiftASN1Tests.GeneralizedTimeTests testSimpleGeneralizedTimeTestVectors]' passed (0.002 seconds).
+Test Case '-[SwiftASN1Tests.GeneralizedTimeTests testTruncatedRepresentationsRejected]' started.
+Test Case '-[SwiftASN1Tests.GeneralizedTimeTests testTruncatedRepresentationsRejected]' passed (0.001 seconds).
+Test Suite 'GeneralizedTimeTests' passed at 2026-12-24 14:27:56.661.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.005 (0.006) seconds
+Test Suite 'UTCTimeTests' started at 2026-12-24 14:27:56.661.
+Test Case '-[SwiftASN1Tests.UTCTimeTests testComparisons]' started.
+Test Case '-[SwiftASN1Tests.UTCTimeTests testComparisons]' passed (0.000 seconds).
+Test Suite 'UTCTimeTests' passed at 2026-12-24 14:27:56.661.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'SwiftASN1Tests.xctest' passed at 2026-12-24 14:27:56.662.
+	 Executed 121 tests, with 0 failures (0 unexpected) in 0.126 (0.151) seconds
+Test Suite 'All tests' passed at 2026-12-24 14:27:56.662.
+	 Executed 121 tests, with 0 failures (0 unexpected) in 0.126 (0.153) seconds
+Test Suite 'All tests' started at 2026-12-24 14:27:56.833.
+Test Suite 'All tests' passed at 2026-12-24 14:27:56.835.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "SwiftASN1 Tests" started.
+◇ Test "numbers around each octet boundary are written and read back" started.
+◇ Test "a PEM document is written in lines of 64 characters, with any discriminator" started.
+◇ Test "each member of a lazy set is read on its own" started.
+◇ Test "a node keeps what is set on it" started.
+◇ Test "a number that is too long, empty or not minimal is refused" started.
+◇ Test "an error names its code and its reason" started.
+◇ Test "the fields of a time are set one by one" started.
+◇ Test "the bytes of a positive signed number hold its sign" started.
+◇ Test "a PEM body is read" started.
+◇ Test "a SET takes its fields in any order, and a SET OF does not" started.
+◇ Test "a PEM body that is no strict base64 is refused" started.
+◇ Test "strings keep the bytes that Apple's keep" started.
+◇ Test "the elements of a SET OF are written in order" started.
+◇ Test "nested values with long lengths are written and read back" started.
+◇ Test "a fraction of a second that is no row of digits, or ends in a zero, is refused" started.
+◇ Test "an object identifier takes and gives its first two components as Apple's does" started.
+◇ Test "the constructed encoding of a bit string is refused in BER, and that of an octet string is read" started.
+◇ Test "an error of a builder reaches the caller as it was thrown" started.
+◇ Test case passing 1 argument body → "AQ==" to "a PEM body is read" started.
+◇ Test case passing 1 argument body → "AR==" to "a PEM body is read" started.
+◇ Test case passing 1 argument body → "AQI=" to "a PEM body is read" started.
+◇ Test case passing 1 argument body → "AQID" to "a PEM body is read" started.
+◇ Test case passing 1 argument body → "AQID" to "a PEM body is read" started.
+◇ Test case passing 1 argument body → "" to "a PEM body that is no strict base64 is refused" started.
+◇ Test case passing 1 argument fraction → "1e-5" to "a fraction of a second that is no row of digits, or ends in a zero, is refused" started.
+◇ Test case passing 1 argument fraction → "e" to "a fraction of a second that is no row of digits, or ends in a zero, is refused" started.
+◇ Test case passing 1 argument fraction → " 5" to "a fraction of a second that is no row of digits, or ends in a zero, is refused" started.
+◇ Test case passing 1 argument fraction → "+5" to "a fraction of a second that is no row of digits, or ends in a zero, is refused" started.
+◇ Test case passing 1 argument fraction → ".5" to "a fraction of a second that is no row of digits, or ends in a zero, is refused" started.
+◇ Test case passing 1 argument body → "AQ" to "a PEM body that is no strict base64 is refused" started.
+◇ Test case passing 1 argument fraction → "50" to "a fraction of a second that is no row of digits, or ends in a zero, is refused" started.
+◇ Test case passing 1 argument body → "AQ=" to "a PEM body that is no strict base64 is refused" started.
+◇ Test case passing 1 argument body → "A" to "a PEM body that is no strict base64 is refused" started.
+◇ Test case passing 1 argument body → "AQ ==" to "a PEM body that is no strict base64 is refused" started.
+◇ Test case passing 1 argument body → "AQ==
+" to "a PEM body that is no strict base64 is refused" started.
+◇ Test case passing 1 argument body → "AQ=A" to "a PEM body that is no strict base64 is refused" started.
+◇ Test case passing 1 argument body → "AQ==AQ==" to "a PEM body that is no strict base64 is refused" started.
+◇ Test case passing 1 argument body → "é" to "a PEM body that is no strict base64 is refused" started.
+◇ Test case passing 1 argument body → "
+" to "a PEM body that is no strict base64 is refused" started.
+◇ Test case passing 1 argument body → "====" to "a PEM body that is no strict base64 is refused" started.
+◇ Test case passing 1 argument body → "AQI=
+AQI=" to "a PEM body that is no strict base64 is refused" started.
+◇ Test case passing 1 argument body → "AQID=" to "a PEM body that is no strict base64 is refused" started.
+◇ Test case passing 1 argument body → "AQI==" to "a PEM body that is no strict base64 is refused" started.
+✔ Test "a PEM document is written in lines of 64 characters, with any discriminator" passed after 0.007 seconds.
+✔ Test "a node keeps what is set on it" passed after 0.007 seconds.
+✔ Test "an error names its code and its reason" passed after 0.007 seconds.
+✔ Test "each member of a lazy set is read on its own" passed after 0.007 seconds.
+✔ Test "numbers around each octet boundary are written and read back" passed after 0.007 seconds.
+✔ Test "the bytes of a positive signed number hold its sign" passed after 0.007 seconds.
+✔ Test "a PEM body is read" with 5 test cases passed after 0.007 seconds.
+✔ Test "a SET takes its fields in any order, and a SET OF does not" passed after 0.007 seconds.
+✔ Test "the fields of a time are set one by one" passed after 0.007 seconds.
+✔ Test "a number that is too long, empty or not minimal is refused" passed after 0.007 seconds.
+✔ Test "strings keep the bytes that Apple's keep" passed after 0.007 seconds.
+✔ Test "the elements of a SET OF are written in order" passed after 0.007 seconds.
+✔ Test "a fraction of a second that is no row of digits, or ends in a zero, is refused" with 6 test cases passed after 0.007 seconds.
+✔ Test "nested values with long lengths are written and read back" passed after 0.007 seconds.
+✔ Test "a PEM body that is no strict base64 is refused" with 14 test cases passed after 0.007 seconds.
+✔ Test "an object identifier takes and gives its first two components as Apple's does" passed after 0.007 seconds.
+✔ Test "the constructed encoding of a bit string is refused in BER, and that of an octet string is read" passed after 0.007 seconds.
+✔ Test "an error of a builder reaches the caller as it was thrown" passed after 0.007 seconds.
+✔ Suite "SwiftASN1 Tests" passed after 0.008 seconds.
+✔ Test run with 18 tests in 1 suite passed after 0.008 seconds.
