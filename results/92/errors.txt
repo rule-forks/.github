@@ -1,0 +1,1 @@
+attaswift-BigInt/Sources/BigUInt.swift:517:63: error: 'mantissaParts' is inaccessible due to 'fileprivate' protection level

@@ -1,0 +1,9 @@
+===== SUMMARY (pkg rule-forks/attaswift-BigInt@a3f53673a541f58300f3511a12678e0cee3fd1d6, exit 1) =====
+rule-forks/attaswift-BigInt a3f5367
+----- failed expectations -----
+----- error lines -----
+    |                                                               `- error: 'mantissaParts' is inaccessible due to 'fileprivate' protection level
+/Users/runner/work/_temp/w/src/attaswift-BigInt/Sources/BigUInt.swift:517:63: error: 'mantissaParts' is inaccessible due to 'fileprivate' protection level
+error: Build failed
+error: SwiftCompile normal arm64 /Users/runner/work/_temp/w/src/attaswift-BigInt/Sources/BigUInt.swift failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+error: fatalError
