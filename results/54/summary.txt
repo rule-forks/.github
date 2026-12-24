@@ -1,0 +1,12 @@
+===== SUMMARY (pkg rule-forks/pointfreeco-swift-snapshot-testing@03340bb4928874e7395adccdb035991fb0de20f0, exit 0) =====
+	 Executed 16 tests, with 0 failures (0 unexpected) in 3.054 (3.058) seconds
+	 Executed 16 tests, with 0 failures (0 unexpected) in 3.054 (3.059) seconds
+	 Executed 40 tests, with 0 failures (0 unexpected) in 2.419 (2.426) seconds
+	 Executed 51 tests, with 0 failures (0 unexpected) in 4.547 (4.559) seconds
+	 Executed 51 tests, with 0 failures (0 unexpected) in 4.547 (4.562) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.511 (0.513) seconds
+rule-forks/pointfreeco-swift-snapshot-testing 03340bb
+━ Test run with 10 tests in 9 suites passed after 0.011 seconds with 1 known issue.
+━ Test run with 19 tests in 3 suites passed after 0.048 seconds with 3 known issues.
+----- failed expectations -----
+----- error lines -----
