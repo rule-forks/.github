@@ -1,0 +1,6 @@
+rule-forks/sideeffect-io-asyncextensions 5288e9a
+lint --fix on rule-forks/sideeffect-io-asyncextensions: exit 0, 0 files changed
+rule codes fork surface: rule-forks/sideeffect-io-asyncextensions@5288e9a4d3dd against https://github.com/sideeffect-io/AsyncExtensions 0.7: 263 upstream symbols, 0 missing, 0 different, 0 relationships missing, 0 added, 0 SPI
+rule codes fork surface: rule-forks/sideeffect-io-asyncextensions: 0 gaps not listed in the README, 0 listed without a gap, 0 README differences not checked
+rule codes fork surface: the gaps are in /Users/runner/work/_temp/w/out/surface.jsonl
+rule codes fork surface exit 0
