@@ -1,0 +1,399 @@
+ 52 |       var result = Optional(Destination.State.alert)
+ 53 |       XCTModify(&result, case: \.some.sheet) {
+    |       `- warning: 'XCTModify(_:case:_:_:file:line:)' is deprecated: Use 'CasePathable.modify' to mutate an expected case, instead. [#DeprecatedDeclaration]
+ 54 |         $0.count += 1
+ 55 |       }
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/XCTModifyTests.swift:72:7: warning: 'XCTModify(_:case:_:_:file:line:)' is deprecated: Use 'CasePathable.modify' to mutate an expected case, instead. [#DeprecatedDeclaration]
+ 70 | 
+ 71 |       var result = Optional<Result<Int, Error>>.none
+ 72 |       XCTModify(&result, case: \.some.success) {
+    |       `- warning: 'XCTModify(_:case:_:_:file:line:)' is deprecated: Use 'CasePathable.modify' to mutate an expected case, instead. [#DeprecatedDeclaration]
+ 73 |         $0 += 1
+ 74 |       }
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/XCTModifyTests.swift:91:7: warning: 'XCTModify(_:case:_:_:file:line:)' is deprecated: Use 'CasePathable.modify' to mutate an expected case, instead. [#DeprecatedDeclaration]
+ 89 | 
+ 90 |       var result = Result<Int, Error>.failure(SomeError())
+ 91 |       XCTModify(&result, case: \.success, "Should be success") {
+    |       `- warning: 'XCTModify(_:case:_:_:file:line:)' is deprecated: Use 'CasePathable.modify' to mutate an expected case, instead. [#DeprecatedDeclaration]
+ 92 |         $0 += 1
+ 93 |       }
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/XCTModifyTests.swift:100:7: warning: 'XCTModify(_:case:_:_:file:line:)' is deprecated: Use 'CasePathable.modify' to mutate an expected case, instead. [#DeprecatedDeclaration]
+ 98 | 
+ 99 |       var result = Result<Int, SomeError>.success(2)
+100 |       XCTModify(&result, case: \.success) {
+    |       `- warning: 'XCTModify(_:case:_:_:file:line:)' is deprecated: Use 'CasePathable.modify' to mutate an expected case, instead. [#DeprecatedDeclaration]
+101 |         $0 += 1
+102 |       }
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/XCTModifyTests.swift:110:7: warning: 'XCTModify(_:case:_:_:file:line:)' is deprecated: Use 'CasePathable.modify' to mutate an expected case, instead. [#DeprecatedDeclaration]
+108 | 
+109 |       var result = Optional(Result<Int, SomeError>.success(2))
+110 |       XCTModify(&result, case: \.some.success) {
+    |       `- warning: 'XCTModify(_:case:_:_:file:line:)' is deprecated: Use 'CasePathable.modify' to mutate an expected case, instead. [#DeprecatedDeclaration]
+111 |         $0 += 1
+112 |       }
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/XCTModifyTests.swift:126:7: warning: 'XCTModify(_:case:_:_:file:line:)' is deprecated: Use 'CasePathable.modify' to mutate an expected case, instead. [#DeprecatedDeclaration]
+124 | 
+125 |       var result = Result<Int, SomeError>.success(2)
+126 |       XCTModify(&result, case: \.success) {
+    |       `- warning: 'XCTModify(_:case:_:_:file:line:)' is deprecated: Use 'CasePathable.modify' to mutate an expected case, instead. [#DeprecatedDeclaration]
+127 |         _ = $0
+128 |       }
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/XCTModifyTests.swift:142:7: warning: 'XCTModify(_:case:_:_:file:line:)' is deprecated: Use 'CasePathable.modify' to mutate an expected case, instead. [#DeprecatedDeclaration]
+140 | 
+141 |       var result = Result<Int, SomeError>.success(2)
+142 |       XCTModify(&result, case: \.success) { _ in
+    |       `- warning: 'XCTModify(_:case:_:_:file:line:)' is deprecated: Use 'CasePathable.modify' to mutate an expected case, instead. [#DeprecatedDeclaration]
+143 |         throw SomeError()
+144 |       }
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/XCTModifyTests.swift:153:9: warning: 'XCTModify(_:case:_:_:file:line:)' is deprecated: Use 'CasePathable.modify' to mutate an expected case, instead. [#DeprecatedDeclaration]
+151 |       var result = Result<Int, SomeError>.success(2)
+152 |       XCTModifyLocals.$isExhaustive.withValue(false) {
+153 |         XCTModify(&result, case: \.success) {
+    |         `- warning: 'XCTModify(_:case:_:_:file:line:)' is deprecated: Use 'CasePathable.modify' to mutate an expected case, instead. [#DeprecatedDeclaration]
+154 |           _ = $0
+155 |         }
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[890 / 908] CasePathsTests-product
+[890 / 908] CasePathsMacrosTests-product
+[892 / 908] CasePathsTests-product
+[898 / 908] CasePathsTests-product
+[899 / 908] AllIncludingTests
+<unknown>:0: warning: 'subscript(dynamicMember:)' is deprecated: This subscript will be removed in CasePaths 2.0 [#DeprecatedDeclaration]
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[900 / 908] CasePathsMacrosTests-product
+[904 / 908] CasePathsTests-product
+Build complete! (107.34 sec)
+Test Suite 'All tests' started at 2026-12-24 09:41:44.320.
+Test Suite 'CasePathsTests.xctest' started at 2026-12-24 09:41:44.322.
+Test Suite 'CasePathableTests' started at 2026-12-24 09:41:44.322.
+Test Case '-[CasePathsTests.CasePathableTests testModify]' started.
+Test Case '-[CasePathsTests.CasePathableTests testModify]' passed (0.002 seconds).
+Test Case '-[CasePathsTests.CasePathableTests testModifyWrongCase]' started.
+Test Case '-[CasePathsTests.CasePathableTests testModifyWrongCase]' passed (0.001 seconds).
+Test Suite 'CasePathableTests' passed at 2026-12-24 09:41:44.326.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+Test Suite 'CasePathsTests' started at 2026-12-24 09:41:44.326.
+Test Case '-[CasePathsTests.CasePathsTests testAppend]' started.
+Test Case '-[CasePathsTests.CasePathsTests testAppend]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.CasePathsTests testCaseKeyPaths]' started.
+Test Case '-[CasePathsTests.CasePathsTests testCaseKeyPaths]' passed (0.001 seconds).
+Test Case '-[CasePathsTests.CasePathsTests testCasePathableModify]' started.
+Test Case '-[CasePathsTests.CasePathsTests testCasePathableModify]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.CasePathsTests testCasePathableModify_Failure]' started.
+Test Case '-[CasePathsTests.CasePathsTests testCasePathableModify_Failure]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.CasePathsTests testExistentials]' started.
+Test Case '-[CasePathsTests.CasePathsTests testExistentials]' passed (0.001 seconds).
+Test Case '-[CasePathsTests.CasePathsTests testExistentials_Optional]' started.
+Test Case '-[CasePathsTests.CasePathsTests testExistentials_Optional]' passed (0.001 seconds).
+Test Case '-[CasePathsTests.CasePathsTests testIs_Optional]' started.
+Test Case '-[CasePathsTests.CasePathsTests testIs_Optional]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.CasePathsTests testMatch]' started.
+Test Case '-[CasePathsTests.CasePathsTests testMatch]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.CasePathsTests testOptional]' started.
+Test Case '-[CasePathsTests.CasePathsTests testOptional]' passed (0.001 seconds).
+Test Case '-[CasePathsTests.CasePathsTests testPartialCaseKeyPath]' started.
+Test Case '-[CasePathsTests.CasePathsTests testPartialCaseKeyPath]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.CasePathsTests testResult]' started.
+Test Case '-[CasePathsTests.CasePathsTests testResult]' passed (0.001 seconds).
+Test Case '-[CasePathsTests.CasePathsTests testSelfCaseKeyPathCallAsFunction]' started.
+Test Case '-[CasePathsTests.CasePathsTests testSelfCaseKeyPathCallAsFunction]' passed (0.000 seconds).
+Test Suite 'CasePathsTests' passed at 2026-12-24 09:41:44.334.
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.006 (0.008) seconds
+Test Suite 'DeprecatedTests' started at 2026-12-24 09:41:44.334.
+Test Case '-[CasePathsTests.DeprecatedTests testA]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testA]' passed (0.001 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testAnyObjectPayload]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testAnyObjectPayload]' passed (0.001 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testAnyPayload]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testAnyPayload]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testAppending]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testAppending]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testAssociatedValueIsExistential]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testAssociatedValueIsExistential]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testCasePaths]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testCasePaths]' passed (0.001 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testClassConstrainedExistential]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testClassConstrainedExistential]' passed (0.001 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testClosurePayload]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testClosurePayload]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testCompoundContravariantEmbed]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testCompoundContravariantEmbed]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testCompoundUninhabitedType]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testCompoundUninhabitedType]' passed (0.001 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testConcurrency_SharedCasePath]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testConcurrency_SharedCasePath]' passed (0.247 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testConstantAnyCasePath]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testConstantAnyCasePath]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testContravariantEmbed]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testContravariantEmbed]' passed (0.001 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testCustomStringConvertible]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testCustomStringConvertible]' passed (0.003 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testDefaults]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testDefaults]' passed (0.002 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testDescriptionPath]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testDescriptionPath]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testDifferentMemoryLayouts]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testDifferentMemoryLayouts]' passed (0.001 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testEmbed]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testEmbed]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testEnumsWithClosures]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testEnumsWithClosures]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testEnumsWithoutAssociatedValues]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testEnumsWithoutAssociatedValues]' passed (0.001 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testExample]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testExample]' passed (0.001 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testExtract]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testExtract]' passed (0.001 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testExtractFromOptionalRoot]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testExtractFromOptionalRoot]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testExtractFromOptionalRootWithEmbeddedTagBits]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testExtractFromOptionalRootWithEmbeddedTagBits]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testExtractionFailureOfOptional]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testExtractionFailureOfOptional]' passed (0.001 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testExtractSuccessFromFailedResultWithErrorProtocolError]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testExtractSuccessFromFailedResultWithErrorProtocolError]' passed (0.001 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testIdentity]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testIdentity]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testIndirectCompoundPayload]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testIndirectCompoundPayload]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testIndirectSimplePayload]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testIndirectSimplePayload]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testInstanceReflection]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testInstanceReflection]' passed (0.001 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testIteration]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testIteration]' passed (0.001 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testLabeledCases]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testLabeledCases]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testModify]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testModify]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testMultiCases]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testMultiCases]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testMultiLabeledCases]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testMultiLabeledCases]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testMultiLabeledPayload]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testMultiLabeledPayload]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testMultiMixedCases]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testMultiMixedCases]' passed (0.001 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testMultiPayload]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testMultiPayload]' passed (0.001 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testNestedEmbed]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testNestedEmbed]' passed (0.001 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testNestedUninhabitedTypes]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testNestedUninhabitedTypes]' passed (0.001 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testNestedZeroMemoryLayout]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testNestedZeroMemoryLayout]' passed (0.001 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testNeverAnyCasePath]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testNeverAnyCasePath]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testNoPayload]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testNoPayload]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testOptionalInsideResult]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testOptionalInsideResult]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testOptionalPayload]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testOptionalPayload]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testPathExtractFromOptionalRoot]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testPathExtractFromOptionalRoot]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testPathExtractFromOptionalRoot_AnyHashable]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testPathExtractFromOptionalRoot_AnyHashable]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testPatternMatching]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testPatternMatching]' passed (0.001 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testProtocolPayload]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testProtocolPayload]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testRawValuePath]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testRawValuePath]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testRecursive]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testRecursive]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testRecursivePayload]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testRecursivePayload]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testRegression_gh72]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testRegression_gh72]' passed (0.003 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testSimpleLabeledPayload]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testSimpleLabeledPayload]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testSimpleOverloadedPayload]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testSimpleOverloadedPayload]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testSimplePayload]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testSimplePayload]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testSome]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testSome]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testSubclassPayload]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testSubclassPayload]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testUninhabitedPayload]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testUninhabitedPayload]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testVoidAnyCasePath]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testVoidAnyCasePath]' passed (0.001 seconds).
+Test Case '-[CasePathsTests.DeprecatedTests testZeroMemoryLayoutPayload]' started.
+Test Case '-[CasePathsTests.DeprecatedTests testZeroMemoryLayoutPayload]' passed (0.001 seconds).
+Test Suite 'DeprecatedTests' passed at 2026-12-24 09:41:44.628.
+	 Executed 61 tests, with 0 failures (0 unexpected) in 0.283 (0.294) seconds
+Test Suite 'DeprecatedXCTModifyTests' started at 2026-12-24 09:41:44.628.
+Test Case '-[CasePathsTests.DeprecatedXCTModifyTests testXCTModify_BodyThrowsError]' started.
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/DeprecatedXCTModifyTests.swift:134: -[CasePathsTests.DeprecatedXCTModifyTests testXCTModify_BodyThrowsError] : Test skipped
+Test Case '-[CasePathsTests.DeprecatedXCTModifyTests testXCTModify_BodyThrowsError]' skipped (0.002 seconds).
+Test Case '-[CasePathsTests.DeprecatedXCTModifyTests testXCTModifyFailUnchangedEquatable_NonExhaustive]' started.
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/DeprecatedXCTModifyTests.swift:150: -[CasePathsTests.DeprecatedXCTModifyTests testXCTModifyFailUnchangedEquatable_NonExhaustive] : Test skipped
+Test Case '-[CasePathsTests.DeprecatedXCTModifyTests testXCTModifyFailUnchangedEquatable_NonExhaustive]' skipped (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedXCTModifyTests testXCTModifyFailUnchangedEquatable]' started.
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/DeprecatedXCTModifyTests.swift:118: -[CasePathsTests.DeprecatedXCTModifyTests testXCTModifyFailUnchangedEquatable] : Test skipped
+Test Case '-[CasePathsTests.DeprecatedXCTModifyTests testXCTModifyFailUnchangedEquatable]' skipped (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedXCTModifyTests testXCTModifyFailure_Nil_OptionalPromotion]' started.
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/DeprecatedXCTModifyTests.swift:60: -[CasePathsTests.DeprecatedXCTModifyTests testXCTModifyFailure_Nil_OptionalPromotion] : Test skipped
+Test Case '-[CasePathsTests.DeprecatedXCTModifyTests testXCTModifyFailure_Nil_OptionalPromotion]' skipped (0.001 seconds).
+Test Case '-[CasePathsTests.DeprecatedXCTModifyTests testXCTModifyFailure_OptionalPromotion]' started.
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/DeprecatedXCTModifyTests.swift:40: -[CasePathsTests.DeprecatedXCTModifyTests testXCTModifyFailure_OptionalPromotion] : Test skipped
+Test Case '-[CasePathsTests.DeprecatedXCTModifyTests testXCTModifyFailure_OptionalPromotion]' skipped (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedXCTModifyTests testXCTModifyFailure_WithMessage]' started.
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/DeprecatedXCTModifyTests.swift:79: -[CasePathsTests.DeprecatedXCTModifyTests testXCTModifyFailure_WithMessage] : Test skipped
+Test Case '-[CasePathsTests.DeprecatedXCTModifyTests testXCTModifyFailure_WithMessage]' skipped (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedXCTModifyTests testXCTModifyFailure]' started.
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/DeprecatedXCTModifyTests.swift:22: -[CasePathsTests.DeprecatedXCTModifyTests testXCTModifyFailure] : Test skipped
+Test Case '-[CasePathsTests.DeprecatedXCTModifyTests testXCTModifyFailure]' skipped (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedXCTModifyTests testXCTModifyPass_OptionalPromotion]' started.
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/DeprecatedXCTModifyTests.swift:108: -[CasePathsTests.DeprecatedXCTModifyTests testXCTModifyPass_OptionalPromotion] : Test skipped
+Test Case '-[CasePathsTests.DeprecatedXCTModifyTests testXCTModifyPass_OptionalPromotion]' skipped (0.000 seconds).
+Test Case '-[CasePathsTests.DeprecatedXCTModifyTests testXCTModifyPass]' started.
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/DeprecatedXCTModifyTests.swift:98: -[CasePathsTests.DeprecatedXCTModifyTests testXCTModifyPass] : Test skipped
+Test Case '-[CasePathsTests.DeprecatedXCTModifyTests testXCTModifyPass]' skipped (0.000 seconds).
+Test Suite 'DeprecatedXCTModifyTests' passed at 2026-12-24 09:41:44.635.
+	 Executed 9 tests, with 9 tests skipped and 0 failures (0 unexpected) in 0.005 (0.007) seconds
+Test Suite 'ReflectionTests' started at 2026-12-24 09:41:44.635.
+Test Case '-[CasePathsTests.ReflectionTests testCompound]' started.
+Test Case '-[CasePathsTests.ReflectionTests testCompound]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.ReflectionTests testLabel]' started.
+Test Case '-[CasePathsTests.ReflectionTests testLabel]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.ReflectionTests testProject_Existential]' started.
+Test Case '-[CasePathsTests.ReflectionTests testProject_Existential]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.ReflectionTests testProject_Indirect]' started.
+Test Case '-[CasePathsTests.ReflectionTests testProject_Indirect]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.ReflectionTests testProject_NoPayload]' started.
+Test Case '-[CasePathsTests.ReflectionTests testProject_NoPayload]' passed (0.000 seconds).
+Test Case '-[CasePathsTests.ReflectionTests testProject]' started.
+Test Case '-[CasePathsTests.ReflectionTests testProject]' passed (0.000 seconds).
+Test Suite 'ReflectionTests' passed at 2026-12-24 09:41:44.637.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+Test Suite 'XCTModifyTests' started at 2026-12-24 09:41:44.637.
+Test Case '-[CasePathsTests.XCTModifyTests testXCTModify_BodyThrowsError]' started.
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/XCTModifyTests.swift:133: -[CasePathsTests.XCTModifyTests testXCTModify_BodyThrowsError] : Test skipped
+Test Case '-[CasePathsTests.XCTModifyTests testXCTModify_BodyThrowsError]' skipped (0.000 seconds).
+Test Case '-[CasePathsTests.XCTModifyTests testXCTModifyFailUnchangedEquatable_NonExhaustive]' started.
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/XCTModifyTests.swift:149: -[CasePathsTests.XCTModifyTests testXCTModifyFailUnchangedEquatable_NonExhaustive] : Test skipped
+Test Case '-[CasePathsTests.XCTModifyTests testXCTModifyFailUnchangedEquatable_NonExhaustive]' skipped (0.000 seconds).
+Test Case '-[CasePathsTests.XCTModifyTests testXCTModifyFailUnchangedEquatable]' started.
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/XCTModifyTests.swift:117: -[CasePathsTests.XCTModifyTests testXCTModifyFailUnchangedEquatable] : Test skipped
+Test Case '-[CasePathsTests.XCTModifyTests testXCTModifyFailUnchangedEquatable]' skipped (0.000 seconds).
+Test Case '-[CasePathsTests.XCTModifyTests testXCTModifyFailure_Nil_OptionalPromotion]' started.
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/XCTModifyTests.swift:59: -[CasePathsTests.XCTModifyTests testXCTModifyFailure_Nil_OptionalPromotion] : Test skipped
+Test Case '-[CasePathsTests.XCTModifyTests testXCTModifyFailure_Nil_OptionalPromotion]' skipped (0.000 seconds).
+Test Case '-[CasePathsTests.XCTModifyTests testXCTModifyFailure_OptionalPromotion]' started.
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/XCTModifyTests.swift:40: -[CasePathsTests.XCTModifyTests testXCTModifyFailure_OptionalPromotion] : Test skipped
+Test Case '-[CasePathsTests.XCTModifyTests testXCTModifyFailure_OptionalPromotion]' skipped (0.000 seconds).
+Test Case '-[CasePathsTests.XCTModifyTests testXCTModifyFailure_WithMessage]' started.
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/XCTModifyTests.swift:78: -[CasePathsTests.XCTModifyTests testXCTModifyFailure_WithMessage] : Test skipped
+Test Case '-[CasePathsTests.XCTModifyTests testXCTModifyFailure_WithMessage]' skipped (0.000 seconds).
+Test Case '-[CasePathsTests.XCTModifyTests testXCTModifyFailure]' started.
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/XCTModifyTests.swift:22: -[CasePathsTests.XCTModifyTests testXCTModifyFailure] : Test skipped
+Test Case '-[CasePathsTests.XCTModifyTests testXCTModifyFailure]' skipped (0.000 seconds).
+Test Case '-[CasePathsTests.XCTModifyTests testXCTModifyPass_OptionalPromotion]' started.
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/XCTModifyTests.swift:107: -[CasePathsTests.XCTModifyTests testXCTModifyPass_OptionalPromotion] : Test skipped
+Test Case '-[CasePathsTests.XCTModifyTests testXCTModifyPass_OptionalPromotion]' skipped (0.000 seconds).
+Test Case '-[CasePathsTests.XCTModifyTests testXCTModifyPass]' started.
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/XCTModifyTests.swift:97: -[CasePathsTests.XCTModifyTests testXCTModifyPass] : Test skipped
+Test Case '-[CasePathsTests.XCTModifyTests testXCTModifyPass]' skipped (0.000 seconds).
+Test Suite 'XCTModifyTests' passed at 2026-12-24 09:41:44.642.
+	 Executed 9 tests, with 9 tests skipped and 0 failures (0 unexpected) in 0.004 (0.005) seconds
+Test Suite 'XCTUnwrapTests' started at 2026-12-24 09:41:44.642.
+Test Case '-[CasePathsTests.XCTUnwrapTests testXCTUnwrapFailure_WithMessage]' started.
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/XCTUnwrapTests.swift:22: -[CasePathsTests.XCTUnwrapTests testXCTUnwrapFailure_WithMessage] : Test skipped
+Test Case '-[CasePathsTests.XCTUnwrapTests testXCTUnwrapFailure_WithMessage]' skipped (0.000 seconds).
+Test Case '-[CasePathsTests.XCTUnwrapTests testXCTUnwrapFailure]' started.
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/XCTUnwrapTests.swift:8: -[CasePathsTests.XCTUnwrapTests testXCTUnwrapFailure] : Test skipped
+Test Case '-[CasePathsTests.XCTUnwrapTests testXCTUnwrapFailure]' skipped (0.000 seconds).
+Test Case '-[CasePathsTests.XCTUnwrapTests testXCTUnwrapPass]' started.
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/XCTUnwrapTests.swift:37: -[CasePathsTests.XCTUnwrapTests testXCTUnwrapPass] : Test skipped
+Test Case '-[CasePathsTests.XCTUnwrapTests testXCTUnwrapPass]' skipped (0.000 seconds).
+Test Suite 'XCTUnwrapTests' passed at 2026-12-24 09:41:44.644.
+	 Executed 3 tests, with 3 tests skipped and 0 failures (0 unexpected) in 0.001 (0.002) seconds
+Test Suite 'CasePathsTests.xctest' passed at 2026-12-24 09:41:44.644.
+	 Executed 102 tests, with 21 tests skipped and 0 failures (0 unexpected) in 0.303 (0.321) seconds
+Test Suite 'All tests' passed at 2026-12-24 09:41:44.644.
+	 Executed 102 tests, with 21 tests skipped and 0 failures (0 unexpected) in 0.303 (0.323) seconds
+Test Suite 'All tests' started at 2026-12-24 09:41:44.857.
+Test Suite 'CasePathsMacrosTests.xctest' started at 2026-12-24 09:41:44.858.
+Test Suite 'CasePathableMacroTests' started at 2026-12-24 09:41:44.858.
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testAssociatedValueElementArray]' started.
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testAssociatedValueElementArray]' passed (0.063 seconds).
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testAvailability]' started.
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testAvailability]' passed (0.041 seconds).
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testCasePathable]' started.
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testCasePathable]' passed (0.070 seconds).
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testCasePathable_AccessControl]' started.
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testCasePathable_AccessControl]' passed (0.103 seconds).
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testCasePathable_ElementList]' started.
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testCasePathable_ElementList]' passed (0.035 seconds).
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testCasePathable_NeverCase]' started.
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testCasePathable_NeverCase]' passed (0.025 seconds).
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testCasePathable_NoCases]' started.
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testCasePathable_NoCases]' passed (0.024 seconds).
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testComments]' started.
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testComments]' passed (0.075 seconds).
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testConditionalCompilation]' started.
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testConditionalCompilation]' passed (0.108 seconds).
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testDefaults]' started.
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testDefaults]' passed (0.035 seconds).
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testDocumentation]' started.
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testDocumentation]' passed (0.057 seconds).
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testDocumentationIndentationTrimming]' started.
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testDocumentationIndentationTrimming]' passed (0.024 seconds).
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testElementGeneric]' started.
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testElementGeneric]' passed (0.033 seconds).
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testMultipleAssociatedValueElement]' started.
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testMultipleAssociatedValueElement]' passed (0.054 seconds).
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testOverloadedCaseName]' started.
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testOverloadedCaseName]' passed (0.005 seconds).
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testParentElementGeneric]' started.
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testParentElementGeneric]' passed (0.033 seconds).
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testRedundantConformances]' started.
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testRedundantConformances]' passed (0.042 seconds).
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testRequiresEnum]' started.
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testRequiresEnum]' passed (0.002 seconds).
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testSelf]' started.
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testSelf]' passed (0.024 seconds).
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testTrailingCommas]' started.
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testTrailingCommas]' passed (0.050 seconds).
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testWildcard]' started.
+Test Case '-[CasePathsMacrosTests.CasePathableMacroTests testWildcard]' passed (0.048 seconds).
+Test Suite 'CasePathableMacroTests' passed at 2026-12-24 09:41:45.812.
+	 Executed 21 tests, with 0 failures (0 unexpected) in 0.949 (0.954) seconds
+Test Suite 'CasePathsMacrosTests.xctest' passed at 2026-12-24 09:41:45.813.
+	 Executed 21 tests, with 0 failures (0 unexpected) in 0.949 (0.954) seconds
+Test Suite 'All tests' passed at 2026-12-24 09:41:45.813.
+	 Executed 21 tests, with 0 failures (0 unexpected) in 0.949 (0.956) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Test caseSet() started.
+✔ Test caseSet() passed after 0.001 seconds.
+✔ Test run with 1 test in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite CasePathsMacrosSupportTests started.
+◇ Test "3rd party macros are allowed to expand case paths" started.
+◇ Test "multiple macros that expand @CasePathable without @CasePathable" started.
+◇ Test "with '@CasePathable'" started.
+◇ Test basics() started.
+◇ Test "multiple macros that expand @CasePathable with @CasePathable" started.
+✔ Test "3rd party macros are allowed to expand case paths" passed after 0.070 seconds.
+✔ Test "multiple macros that expand @CasePathable without @CasePathable" passed after 0.070 seconds.
+✔ Test "with '@CasePathable'" passed after 0.071 seconds.
+✔ Test basics() passed after 0.107 seconds.
+✔ Test "multiple macros that expand @CasePathable with @CasePathable" passed after 0.133 seconds.
+✔ Suite CasePathsMacrosSupportTests passed after 0.133 seconds.
+✔ Test run with 5 tests in 1 suite passed after 0.134 seconds.
