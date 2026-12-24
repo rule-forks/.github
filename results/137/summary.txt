@@ -1,0 +1,7 @@
+===== SUMMARY (fork-surface rule-forks/weichsel-zipfoundation@846809e7e4e9e821a5a9e7aee2743f64796dd539, exit 2) =====
+lint --fix on rule-forks/weichsel-zipfoundation@846809e7e4e9e821a5a9e7aee2743f64796dd539: exit 0, 0 files changed
+rule codes fork surface exit 2
+rule-forks/weichsel-zipfoundation 846809e
+----- failed expectations -----
+----- error lines -----
+rule codes fork surface: /Users/runner/work/_temp/w/src/weichsel-zipfoundation: not compared: the compiler wrote no symbol graphs of the fork (/Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/FileManager.attributes.swift:203:44: error: expression uses unsafe constructs but
