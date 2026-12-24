@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/apple-swift-service-context@49fee1969a1a924bbeed9947fd39c8b887eedf63, exit 0) =====
+lint --fix on rule-forks/apple-swift-service-context@49fee1969a1a924bbeed9947fd39c8b887eedf63: exit 0, 0 files changed
+rule codes fork surface exit 0
+rule-forks/apple-swift-service-context 49fee19
+----- failed expectations -----
+----- error lines -----

@@ -1,0 +1,6 @@
+rule-forks/apple-swift-service-context 49fee19
+lint --fix on rule-forks/apple-swift-service-context@49fee1969a1a924bbeed9947fd39c8b887eedf63: exit 0, 0 files changed
+rule codes fork surface: rule-forks/apple-swift-service-context@49fee1969a1a against https://github.com/apple/swift-service-context 1.5.1: 51 upstream symbols, 0 missing, 0 different, 0 relationships missing, 0 added, 0 SPI
+rule codes fork surface: rule-forks/apple-swift-service-context: 0 gaps not listed in the README, 0 listed without a gap, 0 README differences not checked
+rule codes fork surface: the gaps are in /Users/runner/work/_temp/w/out/surface.jsonl
+rule codes fork surface exit 0
