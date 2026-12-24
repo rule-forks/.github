@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/square-Valet@379e75921f4bda384e64976298ef512959883fc3, exit 1) =====
+lint --fix on rule-forks/square-Valet@379e75921f4bda384e64976298ef512959883fc3: exit 1, 4 files changed
+rule codes fork surface exit 1
+rule-forks/square-Valet 379e759
+----- failed expectations -----
+----- error lines -----
