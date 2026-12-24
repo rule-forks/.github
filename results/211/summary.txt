@@ -1,0 +1,33 @@
+===== SUMMARY (pkg rule-forks/nicklockwood-euclid@10da48edd1b57b7ae4548a245985e9babdfbdc0b, exit 0) =====
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.004 (0.008) seconds
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.005 (0.008) seconds
+	 Executed 112 tests, with 0 failures (0 unexpected) in 0.085 (0.109) seconds
+	 Executed 126 tests, with 0 failures (0 unexpected) in 0.040 (0.055) seconds
+	 Executed 13 tests, with 0 failures (0 unexpected) in 0.086 (0.091) seconds
+	 Executed 138 tests, with 0 failures (0 unexpected) in 76.576 (76.636) seconds
+	 Executed 15 tests, with 0 failures (0 unexpected) in 0.009 (0.014) seconds
+	 Executed 15 tests, with 0 failures (0 unexpected) in 0.016 (0.019) seconds
+	 Executed 15 tests, with 0 failures (0 unexpected) in 0.018 (0.023) seconds
+	 Executed 15 tests, with 0 failures (0 unexpected) in 0.032 (0.036) seconds
+	 Executed 1523 tests, with 5 tests skipped and 0 failures (0 unexpected) in 394.594 (394.997) seconds
+	 Executed 1523 tests, with 5 tests skipped and 0 failures (0 unexpected) in 394.594 (394.999) seconds
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.004 (0.007) seconds
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.033 (0.037) seconds
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.400 (0.405) seconds
+	 Executed 19 tests, with 0 failures (0 unexpected) in 0.024 (0.027) seconds
+	 Executed 19 tests, with 0 failures (0 unexpected) in 0.082 (0.086) seconds
+	 Executed 21 tests, with 0 failures (0 unexpected) in 0.005 (0.009) seconds
+	 Executed 23 tests, with 0 failures (0 unexpected) in 0.010 (0.017) seconds
+	 Executed 24 tests, with 0 failures (0 unexpected) in 0.010 (0.016) seconds
+	 Executed 25 tests, with 0 failures (0 unexpected) in 1.158 (1.164) seconds
+	 Executed 25 tests, with 3 tests skipped and 0 failures (0 unexpected) in 3.093 (3.100) seconds
+	 Executed 28 tests, with 0 failures (0 unexpected) in 5.961 (5.972) seconds
+	 Executed 29 tests, with 0 failures (0 unexpected) in 0.017 (0.027) seconds
+	 Executed 29 tests, with 0 failures (0 unexpected) in 0.668 (0.677) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+	 Executed 30 tests, with 0 failures (0 unexpected) in 0.007 (0.011) seconds
+	 Executed 30 tests, with 0 failures (0 unexpected) in 0.009 (0.015) seconds
+	 Executed 30 tests, with 0 failures (0 unexpected) in 0.016 (0.026) seconds
+	 Executed 34 tests, with 0 failures (0 unexpected) in 0.014 (0.018) seconds
+----- failed expectations -----
+----- error lines -----
