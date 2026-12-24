@@ -1,0 +1,399 @@
+◇ Test modulo() started.
+◇ Test decodableString() started.
+◇ Test decodableStringError() started.
+◇ Test init_Buffer() started.
+◇ Test dict_insertReplaceAndFind() started.
+◇ Test remainder() started.
+◇ Test init_() started.
+◇ Test binaryXor() started.
+◇ Test set_insertAndFind() started.
+◇ Test trailingZeroBitCount() started.
+◇ Test dict_insertAndRemove() started.
+◇ Test set_insertAndRemove() started.
+◇ Test conversionToData() started.
+◇ Test dict_insertAndFind() started.
+◇ Test strideableRequirements() started.
+◇ Test binaryOr() started.
+◇ Test gCD() started.
+◇ Test bitWidth() started.
+◇ Test conversionToFloatingPoint() started.
+◇ Test quotientAndRemainder() started.
+◇ Test multiplication() started.
+◇ Test magnitude_int() started.
+◇ Test magnitude_heap() started.
+◇ Test words_multipleWords_negative_notPowerOf2() started.
+◇ Test bitWidth_positivePowersOf2() started.
+◇ Test trailingZeroBitCount_heap_zeroFirstWord() started.
+◇ Test trailingZeroBitCount_zero() started.
+◇ Test trailingZeroBitCount_int() started.
+◇ Test bitWidth_multipleWords_positivePowersOf2() started.
+◇ Test trailingZeroBitCount_heap_nonZeroFirstWord() started.
+◇ Test octal_threeWords() started.
+◇ Test invalidDigit_biggerThanRadix_fails() started.
+◇ Test description() started.
+◇ Test underscore_before_minusSign_fails() started.
+◇ Test words_multipleWords_positive() started.
+◇ Test binary_singleWord() started.
+◇ Test zero_single() started.
+◇ Test decimal_fourWords() started.
+◇ Test underscore_prefix_withoutSign_fails() started.
+◇ Test zero_single_plus() started.
+◇ Test onlyMinusSign_withoutDigits_fails() started.
+◇ Test octal_singleWord() started.
+◇ Test underscore_before_plusSign_fails() started.
+◇ Test onlyPlusSign_withoutDigits_fails() started.
+◇ Test underscore_after_plusSign_fails() started.
+◇ Test quinary_twoWords() started.
+◇ Test smi_decimal() started.
+◇ Test decimal_threeWords() started.
+◇ Test decimal_twoWords() started.
+◇ Test hex_twoWords() started.
+◇ Test zero_multiple() started.
+◇ Test underscore_suffix_fails() started.
+◇ Test invalidDigit_emoji_fails() started.
+◇ Test empty_fails() started.
+◇ Test octal_twoWords() started.
+◇ Test modEqual_toInout_doesModifyOriginal() started.
+◇ Test hex_singleWord() started.
+◇ Test zero_single_minus() started.
+◇ Test plus_doesNotModifyOriginal() started.
+◇ Test div_toInout_doesNotModifyOriginal() started.
+◇ Test shiftRight_copy_doesNotModifyOriginal() started.
+◇ Test underscore_double_fails() started.
+◇ Test shiftRightEqual_copy_doesNotModifyOriginal() started.
+◇ Test underscore_after_minusSign_fails() started.
+◇ Test decimal_singleWord() started.
+◇ Test mul_toInout_doesNotModifyOriginal() started.
+◇ Test shiftLeftEqual_copy_doesNotModifyOriginal() started.
+◇ Test invert_doesNotModifyOriginal() started.
+◇ Test div_toCopy_doesNotModifyOriginal() started.
+◇ Test quinary_singleWord() started.
+◇ Test binary_twoWords() started.
+◇ Test mod_toCopy_doesNotModifyOriginal() started.
+◇ Test hex_threeWords() started.
+◇ Test addEqual_toInout_doesModifyOriginal() started.
+◇ Test divEqual_toCopy_doesNotModifyOriginal() started.
+◇ Test shiftLeft_copy_doesNotModifyOriginal() started.
+◇ Test sub_toCopy_doesNotModifyOriginal() started.
+◇ Test shiftLeftEqual_inout_doesModifyOriginal() started.
+◇ Test subEqual_toCopy_doesNotModifyOriginal() started.
+◇ Test mulEqual_toCopy_doesNotModifyOriginal() started.
+◇ Test sub_toInout_doesNotModifyOriginal() started.
+◇ Test shiftRightEqual_inout_doesModifyOriginal() started.
+◇ Test modEqual_toCopy_doesNotModifyOriginal() started.
+◇ Test mod_toInout_doesNotModifyOriginal() started.
+◇ Test add_toCopy_doesNotModifyOriginal() started.
+◇ Test shiftRight_inout_doesNotModifyOriginal() started.
+◇ Test subEqual_toInout_doesModifyOriginal() started.
+◇ Test addEqual_toCopy_doesNotModifyOriginal() started.
+◇ Test minus_doesNotModifyOriginal() started.
+◇ Test shiftLeft_inout_doesNotModifyOriginal() started.
+◇ Test divEqual_toInout_doesModifyOriginal() started.
+◇ Test add_toInout_doesNotModifyOriginal() started.
+◇ Test truncatingIfNeeded_unsigned() started.
+◇ Test mulEqual_toInout_doesModifyOriginal() started.
+◇ Test exactly_signed_biggerThanMax_returnsNil() started.
+◇ Test exactly_signed_lessThanMin_returnsNil() started.
+◇ Test truncatingIfNeeded_unsigned_biggerThanMax_returnsNil() started.
+◇ Test clamping_signed_biggerThanMax_returnsNil() started.
+◇ Test exactly_unsigned() started.
+◇ Test clamping_unsigned_lessThanMin_returnsNil() started.
+◇ Test mul_toCopy_doesNotModifyOriginal() started.
+◇ Test exactly_unsigned_lessThanMin_returnsNil() started.
+◇ Test clamping_signed_lessThanMin_returnsNil() started.
+◇ Test truncatingIfNeeded_signed_lessThanMin_returnsNil() started.
+◇ Test clamping_signed() started.
+◇ Test exactly_unsigned_biggerThanMax_returnsNil() started.
+◇ Test truncatingIfNeeded_signed() started.
+◇ Test exponent_zero() started.
+◇ Test truncatingIfNeeded_signed_biggerThanMax_returnsNil() started.
+◇ Test exponent_three() started.
+◇ Test exactly_signed() started.
+◇ Test base_one() started.
+◇ Test clamping_unsigned_biggerThanMax_returnsNil() started.
+◇ Test clamping_unsigned() started.
+◇ Test truncatingIfNeeded_unsigned_lessThanMin_returnsNil() started.
+◇ Test exponent_one() started.
+◇ Test base_minusOne() started.
+◇ Test exponent_two() started.
+◇ Test againstFoundationPow() started.
+◇ Test conversion() started.
+◇ Test fullDivide() started.
+["+",0]
+["+",1]
+["+",72623859790382856]
+["+",1,0]
+["+",7,6,5,4,3,2,1]
+1023! = 529153202740122781550480658660532689257964254251759125437780299871407286335290683958314549232052205734285076997762676517511713052509948601816849739583712831160515164074965814228289348161072159341558281894202878854799334379772146164605591004584311768763356713400354912861458704302535398860477412195738448881533435076553176703840115047268488436252013529107580865296802182920724791843983678838146182533409533448383481165906824103153566507857710269482367090193244541253842104528754017471490411529502796829370347046762713475050373271093412654825432411260646959906541612229641901932745777094869566703149307441838777084533034540068849856246998586985319698233162839641726206156936005751628868615364283434725559792829897101374176198991839906827231520082796344066853258646299157208765703612019303756244406841153727323364939192748601599096861988540978189078012384228772790080588539201037262741040707786485297194079583668627846776322039172798663697894391092800601939189737834636450845353785962947523822152846593726972339364541219328821441760725870106876028058716003173366700502023121489762632998810372301466711226335315543998170497978434064461441193117144010655178553446515844247955457654441182866433381475900767340770331439120009676751631713395371731541417012011575992462465170880710064236171420647003417599710438288656751665790859144524515556313521529415201807954229638196931055536187827019394418970314245395490788854799225797386984631833320108953714481842406972755354196835481597399080859924727807305329380079658595645207310115039659598687261059130658211855321432434218614013755139940254125702720220063255577725250666817423259047891268164730317329203471678528209766910694874721360730784512550550605189054015988817064194124548160489763056042544153222389255825100821492897801455761526363641860420008553110209519084250752953374072170233667803631013133012887129953942582946575699389982380640060989406681914444699616912003575393614297124834038119030068410269556063223100215760140984021373690204992959885081755245452320378401711439090940784068255495246381038638558603924538934916444411216092078670223073330528393573249204036269448787317141008134648223290663159505708710130686367677607002405885351792251550295249604970030896005254120234238741538839504300780667281601802321540980149693998387653638418945029850714475851900162853454737703226561712533113560957529393142045433660260641984856580358752174080000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 [137]
+2047
+1373653
+25326001
+3215031751
+2152302898747
+3474749660383
+341550071728321
+341550071728321
+3825123056546413051
+3825123056546413051
+3825123056546413051
+318665857834031151167461
+3317044064679887385961981
+["+",0]
+["+",1]
+["-",1]
+["+",72623859790382856]
+["-",72623859790382856]
+["+",1,0]
+["-",1,0]
+["+",7,6,5,4,3,2,1]
+["-",7,6,5,4,3,2,1]
+✔ Test split_() passed after 1.016 seconds.
+✔ Test hashing_() passed after 1.016 seconds.
+✔ Test conversionToString() passed after 1.016 seconds.
+✔ Test bits() passed after 1.016 seconds.
+✔ Test signs_() passed after 1.016 seconds.
+✔ Test subscriptingGetter() passed after 1.016 seconds.
+✔ Test bitWidth_() passed after 1.017 seconds.
+✔ Test subtraction_() passed after 1.017 seconds.
+✔ Test multiplyByWord() passed after 1.017 seconds.
+✔ Test squareRoot_() passed after 1.017 seconds.
+✔ Test init_BinaryInteger() passed after 1.017 seconds.
+✔ Test comparison() passed after 1.017 seconds.
+✔ Test conversionFromBytes() passed after 1.017 seconds.
+✔ Test init_Misc() passed after 1.017 seconds.
+✔ Test subscriptingSetter() passed after 1.017 seconds.
+✔ Test inverse_() passed after 1.017 seconds.
+✔ Test codable_() passed after 1.017 seconds.
+✔ Test init_WordBased() passed after 1.017 seconds.
+✔ Test randomIntegerLessThan() passed after 1.017 seconds.
+✔ Test division_() passed after 1.017 seconds.
+✔ Test shiftedAddition() passed after 1.017 seconds.
+✔ Test lowHigh() passed after 1.017 seconds.
+✔ Test factorial() passed after 1.017 seconds.
+✔ Test modularExponentiation_() passed after 1.017 seconds.
+✔ Test init_Buffer() passed after 1.017 seconds.
+✔ Test slice() passed after 1.017 seconds.
+✔ Test init_FloatingPoint() passed after 1.017 seconds.
+✔ Test capacity() passed after 1.017 seconds.
+✔ Test conversionFromString() passed after 1.017 seconds.
+✔ Test rightShift_ByWord() passed after 1.017 seconds.
+✔ Test conversionToData_() passed after 1.017 seconds.
+✔ Test randomFunctionsUseProvidedGenerator() passed after 1.018 seconds.
+✔ Test initFromLiterals() passed after 1.018 seconds.
+✔ Test isPrime() passed after 1.018 seconds.
+✔ Test shiftLeft() passed after 1.018 seconds.
+✔ Test leftShift_ByWord() passed after 1.018 seconds.
+✔ Test shiftRight() passed after 1.018 seconds.
+✔ Test sub() passed after 1.018 seconds.
+✔ Test add() passed after 1.018 seconds.
+✔ Test shiftRight_heap() passed after 1.018 seconds.
+✔ Test randomIntegerWithExactWidth() passed after 1.018 seconds.
+✔ Test mul() passed after 1.018 seconds.
+✔ Test strideableRequirements() passed after 1.018 seconds.
+✔ Test bitwise_() passed after 1.018 seconds.
+✔ Test div() passed after 1.018 seconds.
+✔ Test leftShifts() passed after 1.018 seconds.
+✔ Test addition_() passed after 1.018 seconds.
+✔ Test rightShifts() passed after 1.018 seconds.
+✔ Test reserveCapacity() passed after 1.018 seconds.
+✔ Test shiftLeft_heap() passed after 1.018 seconds.
+✔ Test ensureArray() passed after 1.018 seconds.
+✔ Test exponentiation_() passed after 1.018 seconds.
+✔ Test init_Decimal() passed after 1.018 seconds.
+✔ Test randomIntegerWithMaximumWidth() passed after 1.018 seconds.
+✔ Test hashable() passed after 1.018 seconds.
+✔ Test conversionToFloatingPoint() passed after 1.018 seconds.
+✔ Test load() passed after 1.018 seconds.
+✔ Test division() passed after 1.018 seconds.
+✔ Test inverse() passed after 1.018 seconds.
+✔ Test multiplication_() passed after 1.018 seconds.
+✔ Test exponentiation() passed after 1.018 seconds.
+✔ Test codable() passed after 1.018 seconds.
+✔ Test mulDiv() passed after 1.018 seconds.
+✔ Test init_FloatingPoint() passed after 1.018 seconds.
+✔ Test assignmentOperators() passed after 1.018 seconds.
+✔ Test shiftLeftRight() passed after 1.018 seconds.
+✔ Test toStringInit() passed after 1.018 seconds.
+✔ Test addSub() passed after 1.018 seconds.
+✔ Test shifts() passed after 1.018 seconds.
+✔ Test words() passed after 1.018 seconds.
+✔ Test absoluteValuableRequirements() passed after 1.018 seconds.
+✔ Test conversionToString() passed after 1.018 seconds.
+✔ Test twosComplement() passed after 1.018 seconds.
+✔ Test integerArithmeticRequirements() passed after 1.018 seconds.
+✔ Test signs() passed after 1.018 seconds.
+✔ Test sign() passed after 1.018 seconds.
+✔ Test binaryAnd() passed after 1.018 seconds.
+✔ Test squareRoot() passed after 1.018 seconds.
+✔ Test subtraction() passed after 1.018 seconds.
+✔ Test shiftAssignments() passed after 1.018 seconds.
+✔ Test primes() passed after 1.018 seconds.
+✔ Test strideable() passed after 1.018 seconds.
+✔ Test complement() passed after 1.018 seconds.
+✔ Test modularExponentiation() passed after 1.018 seconds.
+✔ Test init_Decimal() passed after 1.018 seconds.
+✔ Test addition() passed after 1.018 seconds.
+✔ Test comparable() passed after 1.019 seconds.
+✔ Test negation() passed after 1.018 seconds.
+✔ Test modulo() passed after 1.019 seconds.
+✔ Test decodableString() passed after 1.019 seconds.
+✔ Test decodableStringError() passed after 1.019 seconds.
+✔ Test init_Buffer() passed after 1.019 seconds.
+✔ Test dict_insertReplaceAndFind() passed after 1.019 seconds.
+✔ Test init_() passed after 1.019 seconds.
+✔ Test remainder() passed after 1.019 seconds.
+✔ Test binaryXor() passed after 1.019 seconds.
+✔ Test set_insertAndFind() passed after 1.019 seconds.
+✔ Test trailingZeroBitCount() passed after 1.019 seconds.
+✔ Test dict_insertAndRemove() passed after 1.019 seconds.
+✔ Test set_insertAndRemove() passed after 1.019 seconds.
+✔ Test conversionToData() passed after 1.019 seconds.
+✔ Test dict_insertAndFind() passed after 1.019 seconds.
+✔ Test strideableRequirements() passed after 1.019 seconds.
+✔ Test binaryOr() passed after 1.019 seconds.
+✔ Test gCD() passed after 1.019 seconds.
+✔ Test bitWidth() passed after 1.019 seconds.
+✔ Test conversionToFloatingPoint() passed after 1.019 seconds.
+✔ Test quotientAndRemainder() passed after 1.019 seconds.
+✔ Test multiplication() passed after 1.019 seconds.
+✔ Test magnitude_int() passed after 1.019 seconds.
+✔ Test magnitude_heap() passed after 1.019 seconds.
+✔ Test strongProbablePrimeTest() passed after 1.021 seconds.
+✔ Test bitWidth_positivePowersOf2() passed after 1.019 seconds.
+✔ Test trailingZeroBitCount_heap_zeroFirstWord() passed after 1.019 seconds.
+✔ Test trailingZeroBitCount_zero() passed after 1.019 seconds.
+✔ Test trailingZeroBitCount_int() passed after 1.019 seconds.
+✔ Test bitWidth_multipleWords_positivePowersOf2() passed after 1.019 seconds.
+✔ Test trailingZeroBitCount_heap_nonZeroFirstWord() passed after 1.019 seconds.
+✔ Test octal_threeWords() passed after 1.019 seconds.
+✔ Test words_multipleWords_negative_notPowerOf2() passed after 1.019 seconds.
+✔ Test invalidDigit_biggerThanRadix_fails() passed after 1.019 seconds.
+✔ Test underscore_before_minusSign_fails() passed after 1.019 seconds.
+✔ Test zero_single() passed after 1.019 seconds.
+✔ Test description() passed after 1.019 seconds.
+✔ Test binary_singleWord() passed after 1.019 seconds.
+✔ Test underscore_prefix_withoutSign_fails() passed after 1.019 seconds.
+✔ Test decimal_fourWords() passed after 1.019 seconds.
+✔ Test onlyMinusSign_withoutDigits_fails() passed after 1.019 seconds.
+✔ Test zero_single_plus() passed after 1.019 seconds.
+✔ Test octal_singleWord() passed after 1.019 seconds.
+✔ Test onlyPlusSign_withoutDigits_fails() passed after 1.019 seconds.
+✔ Test underscore_before_plusSign_fails() passed after 1.019 seconds.
+✔ Test underscore_after_plusSign_fails() passed after 1.019 seconds.
+✔ Test quinary_twoWords() passed after 1.019 seconds.
+✔ Test decimal_threeWords() passed after 1.019 seconds.
+✔ Test smi_decimal() passed after 1.019 seconds.
+✔ Test words_multipleWords_positive() passed after 1.019 seconds.
+✔ Test decimal_twoWords() passed after 1.019 seconds.
+✔ Test zero_multiple() passed after 1.019 seconds.
+✔ Test invalidDigit_emoji_fails() passed after 1.019 seconds.
+✔ Test underscore_suffix_fails() passed after 1.019 seconds.
+✔ Test empty_fails() passed after 1.019 seconds.
+✔ Test hex_twoWords() passed after 1.019 seconds.
+✔ Test octal_twoWords() passed after 1.019 seconds.
+✔ Test hex_singleWord() passed after 1.019 seconds.
+✔ Test zero_single_minus() passed after 1.019 seconds.
+✔ Test modEqual_toInout_doesModifyOriginal() passed after 1.019 seconds.
+✔ Test plus_doesNotModifyOriginal() passed after 1.019 seconds.
+✔ Test shiftRight_copy_doesNotModifyOriginal() passed after 1.019 seconds.
+✔ Test underscore_double_fails() passed after 1.019 seconds.
+✔ Test shiftRightEqual_copy_doesNotModifyOriginal() passed after 1.019 seconds.
+✔ Test div_toInout_doesNotModifyOriginal() passed after 1.019 seconds.
+✔ Test underscore_after_minusSign_fails() passed after 1.019 seconds.
+✔ Test mul_toInout_doesNotModifyOriginal() passed after 1.019 seconds.
+✔ Test shiftLeftEqual_copy_doesNotModifyOriginal() passed after 1.019 seconds.
+✔ Test decimal_singleWord() passed after 1.019 seconds.
+✔ Test invert_doesNotModifyOriginal() passed after 1.019 seconds.
+✔ Test binary_twoWords() passed after 1.019 seconds.
+✔ Test mod_toCopy_doesNotModifyOriginal() passed after 1.019 seconds.
+✔ Test quinary_singleWord() passed after 1.019 seconds.
+✔ Test div_toCopy_doesNotModifyOriginal() passed after 1.019 seconds.
+✔ Test addEqual_toInout_doesModifyOriginal() passed after 1.019 seconds.
+✔ Test divEqual_toCopy_doesNotModifyOriginal() passed after 1.019 seconds.
+✔ Test shiftLeft_copy_doesNotModifyOriginal() passed after 1.019 seconds.
+✔ Test sub_toCopy_doesNotModifyOriginal() passed after 1.019 seconds.
+✔ Test shiftLeftEqual_inout_doesModifyOriginal() passed after 1.019 seconds.
+✔ Test subEqual_toCopy_doesNotModifyOriginal() passed after 1.019 seconds.
+✔ Test mulEqual_toCopy_doesNotModifyOriginal() passed after 1.019 seconds.
+✔ Test sub_toInout_doesNotModifyOriginal() passed after 1.019 seconds.
+✔ Test shiftRightEqual_inout_doesModifyOriginal() passed after 1.019 seconds.
+✔ Test modEqual_toCopy_doesNotModifyOriginal() passed after 1.019 seconds.
+✔ Test mod_toInout_doesNotModifyOriginal() passed after 1.019 seconds.
+✔ Test add_toCopy_doesNotModifyOriginal() passed after 1.019 seconds.
+✔ Test hex_threeWords() passed after 1.019 seconds.
+✔ Test shiftRight_inout_doesNotModifyOriginal() passed after 1.019 seconds.
+✔ Test addEqual_toCopy_doesNotModifyOriginal() passed after 1.019 seconds.
+✔ Test subEqual_toInout_doesModifyOriginal() passed after 1.019 seconds.
+✔ Test minus_doesNotModifyOriginal() passed after 1.019 seconds.
+✔ Test shiftLeft_inout_doesNotModifyOriginal() passed after 1.019 seconds.
+✔ Test add_toInout_doesNotModifyOriginal() passed after 1.019 seconds.
+✔ Test divEqual_toInout_doesModifyOriginal() passed after 1.019 seconds.
+✔ Test mulEqual_toInout_doesModifyOriginal() passed after 1.019 seconds.
+✔ Test exactly_signed_biggerThanMax_returnsNil() passed after 1.019 seconds.
+✔ Test truncatingIfNeeded_unsigned_biggerThanMax_returnsNil() passed after 1.019 seconds.
+✔ Test exactly_signed_lessThanMin_returnsNil() passed after 1.019 seconds.
+✔ Test clamping_signed_biggerThanMax_returnsNil() passed after 1.019 seconds.
+✔ Test truncatingIfNeeded_unsigned() passed after 1.019 seconds.
+✔ Test clamping_unsigned_lessThanMin_returnsNil() passed after 1.019 seconds.
+✔ Test mul_toCopy_doesNotModifyOriginal() passed after 1.019 seconds.
+✔ Test exactly_unsigned_lessThanMin_returnsNil() passed after 1.019 seconds.
+✔ Test clamping_signed_lessThanMin_returnsNil() passed after 1.018 seconds.
+✔ Test truncatingIfNeeded_signed_lessThanMin_returnsNil() passed after 1.019 seconds.
+✔ Test exactly_unsigned() passed after 1.019 seconds.
+✔ Test exactly_unsigned_biggerThanMax_returnsNil() passed after 1.018 seconds.
+✔ Test exponent_zero() passed after 1.018 seconds.
+✔ Test clamping_signed() passed after 1.018 seconds.
+✔ Test truncatingIfNeeded_signed_biggerThanMax_returnsNil() passed after 1.018 seconds.
+✔ Test exactly_signed() passed after 1.018 seconds.
+✔ Test exponent_three() passed after 1.018 seconds.
+✔ Test base_one() passed after 1.018 seconds.
+✔ Test clamping_unsigned_biggerThanMax_returnsNil() passed after 1.018 seconds.
+✔ Test truncatingIfNeeded_signed() passed after 1.019 seconds.
+✔ Test truncatingIfNeeded_unsigned_lessThanMin_returnsNil() passed after 1.018 seconds.
+✔ Test clamping_unsigned() passed after 1.018 seconds.
+✔ Test base_minusOne() passed after 1.018 seconds.
+✔ Test exponent_two() passed after 1.018 seconds.
+✔ Test exponent_one() passed after 1.018 seconds.
+✔ Test conversion() passed after 1.016 seconds.
+✔ Test fullDivide() passed after 1.002 seconds.
+✔ Test againstFoundationPow() passed after 1.019 seconds.
+✔ Suite ApplyA_ApplyB_Equals_ApplyAB passed after 1.024 seconds.
+✔ Suite ApplyA_UndoA passed after 1.024 seconds.
+✔ Suite BigIntTests passed after 1.024 seconds.
+✔ Suite BigIntHashTests passed after 1.024 seconds.
+✔ Suite BigIntPropertyTests passed after 1.024 seconds.
+✔ Suite BigIntStringInitTests passed after 1.024 seconds.
+✔ Suite BigIntCOWTests passed after 1.024 seconds.
+✔ Suite WordTests passed after 1.024 seconds.
+✔ Suite BigIntIntegerInitTests passed after 1.024 seconds.
+✔ Suite BigIntPowerTests passed after 1.024 seconds.
+✔ Test gcd_() passed after 1.222 seconds.
+✔ Suite BigUIntTests passed after 1.224 seconds.
+✔ Test run with 211 tests in 11 suites passed after 1.224 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "BigInt Fork Tests" started.
+◇ Test "signed bytes keep the sign in the first byte" started.
+◇ Test "a value between two doubles rounds as in the original" started.
+◇ Test "a seeded generator gives the values it gives with the original" started.
+◇ Test "a value above the certain bound is tested by small divisors and random bases" started.
+◇ Test "a product is the sum of its shifted parts at every width" started.
+◇ Test "a value of two words and more divides back" started.
+◇ Test "text keeps the signs the original reads" started.
+◇ Test "a strong probable prime test takes even and small candidates as they are" started.
+◇ Test case passing 2 arguments text → "-+5", value → -5 to "text keeps the signs the original reads" started.
+◇ Test case passing 2 arguments text → "-0", value → 0 to "text keeps the signs the original reads" started.
+◇ Test case passing 2 arguments text → "--5", value → nil to "text keeps the signs the original reads" started.
+◇ Test case passing 2 arguments text → "+", value → nil to "text keeps the signs the original reads" started.
+◇ Test case passing 2 arguments text → "", value → nil to "text keeps the signs the original reads" started.
+✔ Test "a value between two doubles rounds as in the original" passed after 0.061 seconds.
+✔ Test "a seeded generator gives the values it gives with the original" passed after 0.061 seconds.
+✔ Test "signed bytes keep the sign in the first byte" passed after 0.061 seconds.
+✔ Test "a product is the sum of its shifted parts at every width" passed after 0.061 seconds.
+✔ Test "text keeps the signs the original reads" with 5 test cases passed after 0.061 seconds.
+✔ Test "a strong probable prime test takes even and small candidates as they are" passed after 0.061 seconds.
+✔ Test "a value above the certain bound is tested by small divisors and random bases" passed after 0.080 seconds.
+✔ Test "a value of two words and more divides back" passed after 0.095 seconds.
+✔ Suite "BigInt Fork Tests" passed after 0.095 seconds.
+✔ Test run with 8 tests in 1 suite passed after 0.095 seconds.
