@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/sideeffect-io-AsyncExtensions@74958fe044c4da81bee86ac0b84b48d0d3bc5e2d, exit 1) =====
+lint --fix on rule-forks/sideeffect-io-AsyncExtensions@74958fe044c4da81bee86ac0b84b48d0d3bc5e2d: exit 1, 0 files changed
+rule codes fork surface exit 1
+rule-forks/sideeffect-io-AsyncExtensions 74958fe
+----- failed expectations -----
+----- error lines -----
