@@ -1,0 +1,6 @@
+rule-forks/attaswift-BigInt fd226f4
+lint --fix on rule-forks/attaswift-BigInt@fd226f41fda195ec627d5f058cc345efcdbb3e16: exit 0, 0 files changed
+rule codes fork surface: rule-forks/attaswift-BigInt@fd226f41fda1 against https://github.com/attaswift/BigInt 6.0.1: 188 upstream symbols, 0 missing, 0 different, 0 relationships missing, 0 added, 0 SPI
+rule codes fork surface: rule-forks/attaswift-BigInt: 0 gaps not listed in the README, 0 listed without a gap, 0 README differences not checked
+rule codes fork surface: the gaps are in /Users/runner/work/_temp/w/out/surface.jsonl
+rule codes fork surface exit 0

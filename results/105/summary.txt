@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/attaswift-BigInt@fd226f41fda195ec627d5f058cc345efcdbb3e16, exit 0) =====
+lint --fix on rule-forks/attaswift-BigInt@fd226f41fda195ec627d5f058cc345efcdbb3e16: exit 0, 0 files changed
+rule codes fork surface exit 0
+rule-forks/attaswift-BigInt fd226f4
+----- failed expectations -----
+----- error lines -----
