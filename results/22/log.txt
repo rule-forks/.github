@@ -1,0 +1,6 @@
+rule-forks/pointfreeco-swift-concurrency-extras 6c995f8
+lint --fix on rule-forks/pointfreeco-swift-concurrency-extras@6c995f84f7c3beb6b97fe19e0b9a17c4a86abf9e: exit 1, 0 files changed
+rule codes fork surface: rule-forks/pointfreeco-swift-concurrency-extras@6c995f84f7c3 against https://github.com/pointfreeco/swift-concurrency-extras 1.4.3: 77 upstream symbols, 0 missing, 0 different, 0 relationships missing, 0 added, 0 SPI
+rule codes fork surface: rule-forks/pointfreeco-swift-concurrency-extras: 0 gaps not listed in the README, 0 listed without a gap, 0 README differences not checked
+rule codes fork surface: the gaps are in /Users/runner/work/_temp/w/out/surface.jsonl
+rule codes fork surface exit 0

@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/pointfreeco-swift-concurrency-extras@6c995f84f7c3beb6b97fe19e0b9a17c4a86abf9e, exit 0) =====
+lint --fix on rule-forks/pointfreeco-swift-concurrency-extras@6c995f84f7c3beb6b97fe19e0b9a17c4a86abf9e: exit 1, 0 files changed
+rule codes fork surface exit 0
+rule-forks/pointfreeco-swift-concurrency-extras 6c995f8
+----- failed expectations -----
+----- error lines -----
