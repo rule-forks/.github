@@ -1,0 +1,931 @@
+rule codes lint: https://github.com/elementary-swift/elementary 0.9.0 states no one list of default traits
+fixed: Package.swift: canonical settings tail: lines 53-62 changed or removed
+fixed: Sources/Elementary/Content/ContentBuilder+Tuples.swift: extension file naming: lines 1-277 changed or removed
+fixed: Sources/Elementary/Content/_TupleContent2.swift: extension file naming: lines added, none changed
+fixed: Sources/Elementary/Content/ForEach.swift: swift protocol qualification: lines 4 changed or removed
+fixed: Sources/Elementary/Content/Group.swift: minimal type body: lines 4 changed or removed
+fixed: Sources/Elementary/HTML/HTMLAttribute.Name.swift: extension file naming: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLAttributes+Common.swift: extension file naming: lines 1-774 changed or removed
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.swift: extension file naming: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLAttributes+Global.swift: extension file naming: lines 1-100 changed or removed
+fixed: Sources/Elementary/HTML/HTMLComment.swift: minimal type body: lines 4-5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLElement.swift: minimal type body: lines 4-5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLRaw.swift: minimal type body: lines 4-5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.swift: extension file naming: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTags.swift: extension file naming: lines 1-142 changed or removed
+fixed: Sources/Elementary/HTML/HTMLVoidElement.swift: minimal type body: lines 4-5 changed or removed
+fixed: Sources/Elementary/Markup/AttributeStorage.swift: extension file naming: lines 1-206 changed or removed
+fixed: Sources/Elementary/Markup/_AttributeStorage.swift: extension file naming: lines added, none changed
+fixed: Sources/Elementary/Markup/AttributedElement.swift: extension file naming: lines 1-78 changed or removed
+fixed: Sources/Elementary/Markup/_AttributedContent.swift: extension file naming: lines added, none changed
+fixed: Sources/Elementary/Markup/MarkupAttribute.swift: minimal type body: lines 6-9, 19-24 changed or removed
+fixed: Sources/Elementary/Markup/StoredAttribute+StyleKeyValuePairs.swift: extension file naming: lines 1-135 changed or removed
+fixed: Sources/Elementary/Markup/_StoredAttribute._StyleKeyValuePairs.swift: extension file naming: lines added, none changed
+fixed: Sources/Elementary/Markup/StoredAttribute.swift: file name nested path: lines 1-341 changed or removed
+fixed: Sources/Elementary/Markup/_StoredAttribute.swift: file name nested path: lines added, none changed
+fixed: Sources/Elementary/Rendering/ChunkWriter.swift: minimal type body: lines 22-23, 25-26, 30-31 changed or removed
+fixed: Sources/Elementary/Rendering/HTMLStreamWriter.swift: extension file naming: lines added, none changed
+fixed: Sources/Elementary/Rendering/MarkupContent+Render.swift: extension file naming: lines 1-35 changed or removed
+fixed: Sources/Elementary/Rendering/Renderable.swift: extension file naming: lines 1-49 changed or removed
+fixed: Sources/Elementary/Rendering/_Renderable.swift: extension file naming: lines added, none changed
+fixed: Sources/Elementary/Rendering/RenderingUtils.swift: extension file naming: lines 1-28 changed or removed
+fixed: Sources/Elementary/Rendering/_RenderingContext.swift: extension file naming: lines added, none changed
+fixed: Sources/Elementary/Rendering/TokenWriter.swift: minimal type body: lines 59-66 changed or removed
+fixed: Sources/Elementary/SVG/SVG.swift: single type per file: lines 1-11, 13-28 changed or removed
+fixed: Sources/Elementary/SVG/SVGContent.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTag.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTagDefinition.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGAttributes.swift: extension file naming: lines 1-485 changed or removed
+fixed: Sources/Elementary/SVG/SVGTrait.swift: extension file naming: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGElement.swift: minimal type body: lines 4 changed or removed
+fixed: Sources/Elementary/SVG/SVGTag.svg.swift: extension file naming: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTags.swift: extension file naming: lines 1-62 changed or removed
+fixed: Sources/Elementary/SVG/SVGAttributeValue.swift: extension file naming: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGValues.swift: extension file naming: lines 1-335 changed or removed
+fixed: Sources/Elementary/ServerSupport/SendableAnyHTMLBox.swift: file name nested path: lines 1-33 changed or removed
+fixed: Sources/Elementary/ServerSupport/_SendableAnyHTMLBox.swift: file name nested path: lines added, none changed
+fixed: Sources/Elementary/Content/ContentBuilder.swift: single type per file: lines 48-89 changed or removed
+fixed: Sources/Elementary/Content/EmptyContent.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/Content/StringContent.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/Content/_ArrayContent.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/Content/_ConditionalContent.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTML.swift: single type per file: lines 5-8, 10-18 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTagDefinition.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLAttribute.Name.swift: minimal type body: lines 14-18, 45-58, 69-72, 135-139, 167-168, 198-202, 264-266, 342-344, 377-385, 420-422, 431-434, 453-475, 488-489, 580-583, 675-677, 764-768 changed or removed
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.swift: minimal type body: lines 62-65, 72-75, 82-85, 92-94 changed or removed
+fixed: Sources/Elementary/HTML/HTMLAttributes+Event.swift: minimal type body: lines 15-23, 31-34, 52-62 changed or removed
+fixed: Sources/Elementary/Markup/MarkupAttribute.swift: single type per file: lines 8-16, 85-100, 106-113 changed or removed
+fixed: Sources/Elementary/Markup/MarkupAttributeMergeAction.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/Markup/MarkupAttributeValue.Role.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/Markup/MarkupAttributeValue.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/Markup/TaskLocalValue.swift: single type per file: lines 36-43 changed or removed
+fixed: Sources/Elementary/Markup/_ModifiedTaskLocal.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/Markup/_AttributedContent.swift: minimal type body: lines 4-5 changed or removed
+fixed: Sources/Elementary/Markup/_StoredAttribute._StyleKeyValuePairs.swift: swift protocol qualification: lines 17 changed or removed
+fixed: Sources/Elementary/Rendering/BufferWriter.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/Rendering/ChunkWriter.swift: single type per file: lines 15-18, 29-34 changed or removed
+fixed: Sources/Elementary/SVG/SVGAttributeValue.swift: minimal type body: lines 86-87, 102-104, 119-122, 137-142, 157-159, 174-177, 192-194, 209-211, 226-228, 243-247, 262-264, 279-281 changed or removed
+fixed: Sources/Elementary/SVG/SVGTag.svg.swift: minimal type body: lines 4-30 changed or removed
+fixed: Sources/Elementary/HTML/HTMLAttribute.Accept.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLAttribute.As.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLAttribute.ButtonType.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLAttribute.EncodingType.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLAttribute.InputType.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLAttribute.Method.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLAttribute.Name.swift: single type per file: lines 4-5, 7-15, 29-30, 48-50, 57-60, 72-75, 92-95, 101-114, 121-124, 128-141, 148-151, 157-170, 177-180, 191-194, 209-212, 218-231, 244-247, 257-260, 275-278, 294-297, 301-306, 313-316, 326-329, 333-338, 345-348, 368-370, 376-379, 394-396, 398-409, 488-489, 491-499, 517-520, 530-533, 543-546, 556-559, 569-572, 587-589, 673-675, 688-806 changed or removed
+fixed: Sources/Elementary/HTML/HTMLAttribute.Scope.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLAttribute.ScriptType.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLAttribute.Step.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLAttribute.Wrap.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.AutoComplete.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.CharacterSet.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.CrossOrigin.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.ReferrerPolicy.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.Relationship.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.Target.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.autocomplete.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.charset.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.crossorigin.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.dimensions.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.disabled.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.form.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.href.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.integrity.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.label.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.multiple.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.name.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.placeholder.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.readonly.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.referrerpolicy.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.rel.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.required.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.size.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.src.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.target.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.textLength.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.ContentEditable.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.Direction.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.Draggable.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.Popover.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.swift: single type per file: lines 60-83, 86-108 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.a.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.abbr.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.address.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.area.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.article.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.aside.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.audio.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.b.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.base.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.bdi.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.bdo.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.blockquote.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.body.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.br.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.button.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.canvas.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.caption.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.cite.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.code.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.col.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.colgroup.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.data.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.datalist.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.dd.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.del.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.details.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.dfn.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.dialog.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.div.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.dl.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.dt.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.em.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.embed.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.fieldset.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.figcaption.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.figure.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.footer.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.form.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.h1.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.h2.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.h3.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.h4.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.h5.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.h6.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.head.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.header.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.hgroup.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.hr.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.html.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.i.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.iframe.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.img.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.input.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.ins.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.kbd.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.label.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.legend.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.li.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.link.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.main.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.map.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.mark.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.menu.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.meta.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.meter.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.nav.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.noscript.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.object.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.ol.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.optgroup.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.option.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.output.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.p.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.param.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.picture.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.pre.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.progress.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.q.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.rp.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.rt.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.ruby.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.s.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.samp.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.script.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.section.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.select.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.slot.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.small.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.source.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.span.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.strong.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.style.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.sub.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.summary.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.sup.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.svg.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.swift: single type per file: lines 4-142 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.table.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.tbody.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.td.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.template.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.textarea.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.tfoot.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.th.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.thead.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.time.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.title.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.tr.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.track.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.u.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.ul.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.video.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.wbr.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.Global.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTrait.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/Markup/MarkupAttribute.swift: swift protocol qualification: lines 56, 71 changed or removed
+fixed: Sources/Elementary/Markup/_AttributeStorage.swift: single type per file: lines 159-206 changed or removed
+fixed: Sources/Elementary/Markup/_MergedAttributes.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/Markup/_Attributed.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/Markup/_AttributedContent.swift: single type per file: lines 37-40 changed or removed
+fixed: Sources/Elementary/Markup/_StoredAttribute.swift: swift protocol qualification: lines 238, 295 changed or removed
+fixed: Sources/Elementary/SVG/SVGTag.a.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTag.circle.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTag.clipPath.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTag.defs.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTag.desc.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTag.ellipse.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTag.g.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTag.image.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTag.line.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTag.linearGradient.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTag.marker.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTag.mask.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTag.path.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTag.pattern.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTag.polygon.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTag.polyline.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTag.radialGradient.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTag.rect.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTag.stop.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTag.style.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTag.svg.swift: single type per file: lines 5-30, 65-116 changed or removed
+fixed: Sources/Elementary/SVG/SVGTag.symbol.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTag.text.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTag.textPath.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTag.title.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTag.tspan.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTag.use.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTrait.Attributes.Gradient.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTrait.Attributes.Href.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTrait.Attributes.Points.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTrait.Attributes.Position.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTrait.Attributes.Presentation.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTrait.Attributes.PreserveAspectRatio.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTrait.Attributes.Sizing.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTrait.Attributes.TextPresentation.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTrait.Attributes.ViewBox.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/SVG/SVGTrait.swift: single type per file: lines 15-19, 43-46, 65-68, 89-92, 102-105, 197-200, 247-250, 272-275 changed or removed
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.FormEvent.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.KeyboardEvent.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLAttributes+Event.swift: single type per file: lines 16-29, 32-33, 50-68 changed or removed
+fixed: Sources/Elementary/HTML/HTMLEventName.swift: single type per file: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLTag.a.swift: minimal type body: lines 4 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.abbr.swift: minimal type body: lines 3 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.address.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.area.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.article.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.aside.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.audio.swift: minimal type body: lines 3 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.b.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.base.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.bdi.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.bdo.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.blockquote.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.body.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.br.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.button.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.canvas.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.caption.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.cite.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.code.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.col.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.colgroup.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.data.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.datalist.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.dd.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.del.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.details.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.dfn.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.dialog.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.div.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.dl.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.dt.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.em.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.embed.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.fieldset.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.figcaption.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.figure.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.footer.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.form.swift: minimal type body: lines 3 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.h1.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.h2.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.h3.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.h4.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.h5.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.h6.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.head.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.header.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.hgroup.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.hr.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.html.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.i.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.iframe.swift: minimal type body: lines 3 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.img.swift: minimal type body: lines 3 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.input.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.ins.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.kbd.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.label.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.legend.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.li.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.link.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.main.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.map.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.mark.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.menu.swift: minimal type body: lines 3 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.meta.swift: minimal type body: lines 3 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.meter.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.nav.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.noscript.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.object.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.ol.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.optgroup.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.option.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.output.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.p.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.param.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.picture.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.pre.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.progress.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.q.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.rp.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.rt.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.ruby.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.s.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.samp.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.script.swift: minimal type body: lines 3 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.section.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.select.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.slot.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.small.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.source.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.span.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.strong.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.style.swift: minimal type body: lines 3 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.sub.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.summary.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.sup.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.table.swift: minimal type body: lines 3 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.tbody.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.td.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.template.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.textarea.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.tfoot.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.th.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.thead.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.time.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.title.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.tr.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.track.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.u.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.ul.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.video.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.wbr.swift: minimal type body: lines 2 changed or removed
+fixed: Sources/Elementary/Markup/_AttributeStorage.swift: minimal type body: lines 38-95 changed or removed
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.MouseEvent.swift: extension file naming: lines added, none changed
+fixed: Sources/Elementary/HTML/HTMLAttributes+Event.swift: extension file naming: lines 1-33 changed or removed
+fixed: Sources/Elementary/Markup/_AttributeStorage.swift: swift protocol qualification: lines 42, 78 changed or removed
+fixed: Sources/Elementary/Markup/_MergedAttributes.swift: swift protocol qualification: lines 1, 20 changed or removed
+fixed: Sources/Elementary/Markup/MarkupAttributeMergeAction.swift: unneeded_synthesized_initializer: lines 4-7 changed or removed
+fixed: Sources/Elementary/Markup/TaskLocalValue.swift: vertical_whitespace_between_cases: lines added, none changed
+fixed: Sources/Elementary/Markup/_AttributeStorage.swift: vertical_whitespace_between_cases: lines added, none changed
+fixed: Sources/Elementary/Markup/_MergedAttributes.swift: vertical_whitespace_between_cases: lines added, none changed
+fixed: Sources/Elementary/Markup/_StoredAttribute._StyleKeyValuePairs.swift: vertical_whitespace_between_cases: lines added, none changed
+fixed: Sources/Elementary/Markup/_StoredAttribute.swift: vertical_whitespace_between_cases: lines added, none changed
+fixed: Sources/Elementary/Rendering/TokenWriter.swift: vertical_whitespace_between_cases: lines added, none changed
+fixed: Sources/Elementary/ServerSupport/_SendableAnyHTMLBox.swift: vertical_whitespace_between_cases: lines added, none changed
+fixed: Sources/Elementary/Content/EmptyContent.swift (new file)
+fixed: Sources/Elementary/Content/StringContent.swift (new file)
+fixed: Sources/Elementary/Content/_ArrayContent.swift (new file)
+fixed: Sources/Elementary/Content/_ConditionalContent.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLAttribute.Accept.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLAttribute.As.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLAttribute.ButtonType.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLAttribute.EncodingType.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLAttribute.InputType.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLAttribute.Method.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLAttribute.Name.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLAttribute.Scope.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLAttribute.ScriptType.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLAttribute.Step.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLAttribute.Wrap.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.AutoComplete.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.CharacterSet.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.ContentEditable.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.CrossOrigin.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.Direction.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.Draggable.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.FormEvent.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.KeyboardEvent.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.MouseEvent.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.Popover.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.ReferrerPolicy.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.Relationship.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.Target.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLEventName.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.a.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.abbr.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.address.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.area.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.article.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.aside.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.audio.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.b.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.base.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.bdi.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.bdo.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.blockquote.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.body.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.br.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.button.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.canvas.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.caption.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.cite.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.code.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.col.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.colgroup.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.data.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.datalist.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.dd.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.del.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.details.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.dfn.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.dialog.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.div.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.dl.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.dt.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.em.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.embed.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.fieldset.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.figcaption.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.figure.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.footer.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.form.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.h1.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.h2.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.h3.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.h4.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.h5.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.h6.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.head.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.header.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.hgroup.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.hr.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.html.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.i.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.iframe.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.img.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.input.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.ins.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.kbd.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.label.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.legend.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.li.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.link.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.main.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.map.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.mark.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.menu.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.meta.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.meter.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.nav.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.noscript.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.object.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.ol.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.optgroup.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.option.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.output.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.p.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.param.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.picture.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.pre.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.progress.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.q.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.rp.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.rt.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.ruby.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.s.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.samp.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.script.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.section.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.select.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.slot.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.small.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.source.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.span.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.strong.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.style.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.sub.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.summary.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.sup.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.svg.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.table.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.tbody.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.td.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.template.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.textarea.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.tfoot.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.th.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.thead.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.time.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.title.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.tr.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.track.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.u.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.ul.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.video.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTag.wbr.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTagDefinition.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.Global.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.autocomplete.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.charset.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.crossorigin.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.dimensions.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.disabled.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.form.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.href.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.integrity.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.label.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.multiple.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.name.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.placeholder.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.readonly.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.referrerpolicy.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.rel.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.required.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.size.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.src.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.target.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTrait.Attributes.textLength.swift (new file)
+fixed: Sources/Elementary/HTML/HTMLTrait.swift (new file)
+fixed: Sources/Elementary/Markup/MarkupAttributeMergeAction.swift (new file)
+fixed: Sources/Elementary/Markup/MarkupAttributeValue.Role.swift (new file)
+fixed: Sources/Elementary/Markup/MarkupAttributeValue.swift (new file)
+fixed: Sources/Elementary/Markup/_AttributeStorage.swift (new file)
+fixed: Sources/Elementary/Markup/_Attributed.swift (new file)
+fixed: Sources/Elementary/Markup/_AttributedContent.swift (new file)
+fixed: Sources/Elementary/Markup/_MergedAttributes.swift (new file)
+fixed: Sources/Elementary/Markup/_ModifiedTaskLocal.swift (new file)
+fixed: Sources/Elementary/Markup/_StoredAttribute._StyleKeyValuePairs.swift (new file)
+fixed: Sources/Elementary/Markup/_StoredAttribute.swift (new file)
+fixed: Sources/Elementary/Rendering/BufferWriter.swift (new file)
+fixed: Sources/Elementary/SVG/SVGAttributeValue.swift (new file)
+fixed: Sources/Elementary/SVG/SVGContent.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTag.a.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTag.circle.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTag.clipPath.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTag.defs.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTag.desc.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTag.ellipse.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTag.g.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTag.image.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTag.line.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTag.linearGradient.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTag.marker.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTag.mask.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTag.path.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTag.pattern.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTag.polygon.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTag.polyline.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTag.radialGradient.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTag.rect.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTag.stop.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTag.style.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTag.svg.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTag.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTag.symbol.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTag.text.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTag.textPath.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTag.title.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTag.tspan.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTag.use.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTagDefinition.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTrait.Attributes.Gradient.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTrait.Attributes.Href.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTrait.Attributes.Points.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTrait.Attributes.Position.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTrait.Attributes.Presentation.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTrait.Attributes.PreserveAspectRatio.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTrait.Attributes.Sizing.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTrait.Attributes.TextPresentation.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTrait.Attributes.ViewBox.swift (new file)
+fixed: Sources/Elementary/SVG/SVGTrait.swift (new file)
+fixed: Sources/Elementary/ServerSupport/_SendableAnyHTMLBox.swift (new file)
+fixed: Sources/Elementary/Content/ContentBuilder+Tuples.swift -> Sources/Elementary/Content/_TupleContent2.swift
+fixed: Sources/Elementary/Rendering/MarkupContent+Render.swift -> Sources/Elementary/Rendering/HTMLStreamWriter.swift
+fixed: Sources/Elementary/Rendering/Renderable.swift -> Sources/Elementary/Rendering/_Renderable.swift
+fixed: Sources/Elementary/Rendering/RenderingUtils.swift -> Sources/Elementary/Rendering/_RenderingContext.swift
+fixed: Sources/Elementary/HTML/HTMLAttributes+Common.swift (removed, its text is in another file)
+fixed: Sources/Elementary/HTML/HTMLAttributes+Event.swift (removed, its text is in another file)
+fixed: Sources/Elementary/HTML/HTMLAttributes+Global.swift (removed, its text is in another file)
+fixed: Sources/Elementary/HTML/HTMLTags.swift (removed, its text is in another file)
+fixed: Sources/Elementary/Markup/AttributeStorage.swift (removed, its text is in another file)
+fixed: Sources/Elementary/Markup/AttributedElement.swift (removed, its text is in another file)
+fixed: Sources/Elementary/Markup/StoredAttribute+StyleKeyValuePairs.swift (removed, its text is in another file)
+fixed: Sources/Elementary/Markup/StoredAttribute.swift (removed, its text is in another file)
+fixed: Sources/Elementary/SVG/SVGAttributes.swift (removed, its text is in another file)
+fixed: Sources/Elementary/SVG/SVGTags.swift (removed, its text is in another file)
+fixed: Sources/Elementary/SVG/SVGValues.swift (removed, its text is in another file)
+fixed: Sources/Elementary/ServerSupport/SendableAnyHTMLBox.swift (removed, its text is in another file)
+not fixed: Sources/Elementary/Content/ContentBuilder.swift: the repair of 'minimal type body' made a finding of another rule and was taken back
+not fixed: Sources/Elementary/Content/_ConditionalContent.swift: the repair of 'minimal type body' made a finding of another rule and was taken back
+not fixed: Sources/Elementary/HTML/HTML+TaskLocalValue.swift: the repair of 'extension file naming' made a finding of another rule and was taken back
+not fixed: Sources/Elementary/HTML/HTMLAttributes+Event.swift: the repair of 'extension file naming' made a finding of another rule and was taken back
+not fixed: Sources/Elementary/HTML/HTMLTag.swift: the repair of 'minimal type body' made a finding of another rule and was taken back
+not fixed: Sources/Elementary/HTML/HTMLTrait.swift: the repair of 'minimal type body' made a finding of another rule and was taken back
+not fixed: Sources/Elementary/Markup/MarkupTagDefinition.swift: the repair of 'single type per file' made a finding of another rule and was taken back
+not fixed: Sources/Elementary/Markup/TaskLocalValue.swift: the repair of 'minimal type body' made a finding of another rule and was taken back
+not fixed: Sources/Elementary/Markup/_AttributeStorage.swift: the repair of 'minimal type body' made a finding of another rule and was taken back
+not fixed: Sources/Elementary/Markup/_MergedAttributes.swift: the repair of 'minimal type body' made a finding of another rule and was taken back
+not fixed: Sources/Elementary/Markup/_StoredAttribute.swift: the repair of 'minimal type body' made a finding of another rule and was taken back
+not fixed: Sources/Elementary/SVG/SVGTrait.swift: the repair of 'minimal type body' made a finding of another rule and was taken back
+not fixed: Sources/Elementary/ServerSupport/_SendableAnyHTMLBox.swift: the repair of 'minimal type body' made a finding of another rule and was taken back
+rule codes lint: the repair moved or removed 16 files and took their old paths out of Git's index; `git status` shows them
+fixed: Package.swift: swift-format: lines 53-62 changed or removed
+fixed: Sources/Elementary/Content/Group.swift: swift-format: lines 16 changed or removed
+fixed: Sources/Elementary/HTML/HTMLAttribute.As.swift: swift-format: lines 17-29 changed or removed
+fixed: Sources/Elementary/HTML/HTMLAttribute.ButtonType.swift: swift-format: lines 9-11 changed or removed
+fixed: Sources/Elementary/HTML/HTMLAttribute.EncodingType.swift: swift-format: lines 10-12 changed or removed
+fixed: Sources/Elementary/HTML/HTMLAttribute.InputType.swift: swift-format: lines 9-30 changed or removed
+fixed: Sources/Elementary/HTML/HTMLAttribute.Method.swift: swift-format: lines 9-10 changed or removed
+fixed: Sources/Elementary/HTML/HTMLAttribute.Name.swift: swift-format: lines 486-489 changed or removed
+fixed: Sources/Elementary/HTML/HTMLAttribute.Scope.swift: swift-format: lines 9-12 changed or removed
+fixed: Sources/Elementary/HTML/HTMLAttribute.ScriptType.swift: swift-format: lines 17-19 changed or removed
+fixed: Sources/Elementary/HTML/HTMLAttribute.Step.swift: swift-format: lines 10 changed or removed
+fixed: Sources/Elementary/HTML/HTMLAttribute.Wrap.swift: swift-format: lines 9-10 changed or removed
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.AutoComplete.swift: swift-format: lines 17-18 changed or removed
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.CharacterSet.swift: swift-format: lines 17 changed or removed
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.ContentEditable.swift: swift-format: lines 9-11 changed or removed
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.CrossOrigin.swift: swift-format: lines 9-10 changed or removed
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.Direction.swift: swift-format: lines 9-11 changed or removed
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.Draggable.swift: swift-format: lines 9-10 changed or removed
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.FormEvent.swift: swift-format: lines 13-22 changed or removed
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.KeyboardEvent.swift: swift-format: lines 13-15 changed or removed
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.MouseEvent.swift: swift-format: lines 26-33 changed or removed
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.Popover.swift: swift-format: lines 9-11 changed or removed
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.ReferrerPolicy.swift: swift-format: lines 9-16 changed or removed
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.Relationship.swift: swift-format: lines 17-20 changed or removed
+fixed: Sources/Elementary/HTML/HTMLAttributeValue.Target.swift: swift-format: lines 17-20 changed or removed
+fixed: Sources/Elementary/HTML/HTMLComment.swift: swift-format: lines 16 changed or removed
+fixed: Sources/Elementary/HTML/HTMLElement.swift: swift-format: lines 90 changed or removed
+fixed: Sources/Elementary/HTML/HTMLRaw.swift: swift-format: lines 16 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.a.swift: swift-format: lines 4, 7 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.abbr.swift: swift-format: lines 3, 6 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.address.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.area.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.article.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.aside.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.audio.swift: swift-format: lines 3, 6 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.b.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.base.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.bdi.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.bdo.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.blockquote.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.body.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.br.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.button.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.canvas.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.caption.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.cite.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.code.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.col.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.colgroup.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.data.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.datalist.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.dd.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.del.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.details.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.dfn.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.dialog.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.div.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.dl.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.dt.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.em.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.embed.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.fieldset.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.figcaption.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.figure.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.footer.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.form.swift: swift-format: lines 3, 6 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.h1.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.h2.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.h3.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.h4.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.h5.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.h6.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.head.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.header.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.hgroup.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.hr.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.html.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.i.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.iframe.swift: swift-format: lines 3, 6 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.img.swift: swift-format: lines 3, 6 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.input.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.ins.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.kbd.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.label.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.legend.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.li.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.link.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.main.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.map.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.mark.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.menu.swift: swift-format: lines 3, 6 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.meta.swift: swift-format: lines 3, 6 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.meter.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.nav.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.noscript.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.object.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.ol.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.optgroup.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.option.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.output.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.p.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.param.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.picture.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.pre.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.progress.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.q.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.rp.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.rt.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.ruby.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.s.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.samp.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.script.swift: swift-format: lines 3, 6 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.section.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.select.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.slot.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.small.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.source.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.span.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.strong.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.style.swift: swift-format: lines 3, 6 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.sub.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.summary.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.sup.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.table.swift: swift-format: lines 3, 6 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.tbody.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.td.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.template.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.textarea.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.tfoot.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.th.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.thead.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.time.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.title.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.tr.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.track.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.u.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.ul.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.video.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLTag.wbr.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/HTML/HTMLVoidElement.swift: swift-format: lines 32 changed or removed
+fixed: Sources/Elementary/Markup/MarkupAttribute.swift: swift-format: lines 80 changed or removed
+fixed: Sources/Elementary/Markup/MarkupAttributeMergeAction.swift: swift-format: lines 12 changed or removed
+fixed: Sources/Elementary/Markup/_AttributeStorage.swift: swift-format: lines 168 changed or removed
+fixed: Sources/Elementary/Markup/_AttributedContent.swift: swift-format: lines 76 changed or removed
+fixed: Sources/Elementary/Rendering/BufferWriter.swift: swift-format: lines 2, 8, 12 changed or removed
+fixed: Sources/Elementary/Rendering/ChunkWriter.swift: swift-format: lines 15, 25 changed or removed
+fixed: Sources/Elementary/Rendering/TokenWriter.swift: swift-format: lines 20, 73 changed or removed
+fixed: Sources/Elementary/SVG/SVGAttributeValue.swift: swift-format: lines 297, 301-302, 306-308, 312-316, 320-321, 325-327, 331-332, 336-337, 341-342, 346-349, 353-354, 358-359 changed or removed
+fixed: Sources/Elementary/SVG/SVGElement.swift: swift-format: lines 65 changed or removed
+fixed: Sources/Elementary/SVG/SVGTag.a.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/SVG/SVGTag.circle.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/SVG/SVGTag.clipPath.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/SVG/SVGTag.defs.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/SVG/SVGTag.desc.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/SVG/SVGTag.ellipse.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/SVG/SVGTag.g.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/SVG/SVGTag.image.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/SVG/SVGTag.line.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/SVG/SVGTag.linearGradient.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/SVG/SVGTag.marker.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/SVG/SVGTag.mask.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/SVG/SVGTag.path.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/SVG/SVGTag.pattern.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/SVG/SVGTag.polygon.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/SVG/SVGTag.polyline.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/SVG/SVGTag.radialGradient.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/SVG/SVGTag.rect.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/SVG/SVGTag.stop.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/SVG/SVGTag.style.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/SVG/SVGTag.svg.swift: swift-format: lines 4, 38 changed or removed
+fixed: Sources/Elementary/SVG/SVGTag.symbol.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/SVG/SVGTag.text.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/SVG/SVGTag.textPath.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/SVG/SVGTag.title.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/SVG/SVGTag.tspan.swift: swift-format: lines 2, 5 changed or removed
+fixed: Sources/Elementary/SVG/SVGTag.use.swift: swift-format: lines 2, 5 changed or removed
+ratchet: no rule has more findings than at 531acc5
+Sources/Elementary: note: [target growth] the target grew from 4095 to 4633 lines, more than 50 (growth that is not committed yet: its commit must name an issue). Look here: put the code in the lowest package that owns the idea, or name in the commit message the open issue that asks for the growth, as owner/name#number
+Sources/Elementary/Content/AsyncContent.swift:6:37: warning: [swift-linter untyped throws] [untyped throws] [API-ERR-001]: bare `throws` erases the error type. Use `throws(SpecificError)` so callers know which errors are possible at compile time and the error path stays exhaustive. Untyped throws boxes the error as `any Error`, which the rule.codes convention forbids. `@Test` and `@Suite`-member declarations and every file of a test target (under `Tests/`) are exempt (#16 Option C ledger, Entry III.c — a test rethrows to the runner and has no API surface). `throws(any Error)` is the same thing spelled out, and is reported the same way. On a `do` it is not: `do throws(any Swift.Error)` has no caller and states that the callee is untyped.
+Sources/Elementary/Content/Content+Renderable.swift:4:15: warning: [swift-linter extension file naming] [extension file naming] [API-IMPL-007]: file 'Content+Renderable.swift' mixes extensions on different base types ('AsyncContent', 'AsyncForEach', 'EmptyContent', 'ForEach', 'Group', 'Optional', 'StringContent', '_ArrayContent', '_ConditionalContent', '_ModifiedTaskLocal', '_TupleContent', '_TupleContent2', '_TupleContent3', '_TupleContent4', '_TupleContent5', '_TupleContent6'); a mixed-base extension file has no lawful name — split into one file per base type.
+Sources/Elementary/Content/Content+Renderable.swift:435:112: warning: [swift-linter untyped throws] [untyped throws] [API-ERR-001]: bare `throws` erases the error type. Use `throws(SpecificError)` so callers know which errors are possible at compile time and the error path stays exhaustive. Untyped throws boxes the error as `any Error`, which the rule.codes convention forbids. `@Test` and `@Suite`-member declarations and every file of a test target (under `Tests/`) are exempt (#16 Option C ledger, Entry III.c — a test rethrows to the runner and has no API surface). `throws(any Error)` is the same thing spelled out, and is reported the same way. On a `do` it is not: `do throws(any Swift.Error)` has no caller and states that the callee is untyped.
+Sources/Elementary/Content/_ConditionalContent.swift:5:12: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/Content/_TupleContent2.swift:175:15: warning: [swift-linter single type per file] [single type per file] [API-IMPL-005]: each `.swift` source file MUST contain exactly one type declaration (`struct`, `class`, `enum`, `actor`, `protocol`). Multiple `extension` declarations of the enclosing type are permitted. Move additional types to their own files; the file naming convention [API-IMPL-006] requires the file name to match the type's nested path.
+Sources/Elementary/Content/_TupleContent2.swift:189:15: warning: [swift-linter single type per file] [single type per file] [API-IMPL-005]: each `.swift` source file MUST contain exactly one type declaration (`struct`, `class`, `enum`, `actor`, `protocol`). Multiple `extension` declarations of the enclosing type are permitted. Move additional types to their own files; the file naming convention [API-IMPL-006] requires the file name to match the type's nested path.
+Sources/Elementary/Content/_TupleContent2.swift:205:15: warning: [swift-linter single type per file] [single type per file] [API-IMPL-005]: each `.swift` source file MUST contain exactly one type declaration (`struct`, `class`, `enum`, `actor`, `protocol`). Multiple `extension` declarations of the enclosing type are permitted. Move additional types to their own files; the file naming convention [API-IMPL-006] requires the file name to match the type's nested path.
+Sources/Elementary/Content/_TupleContent2.swift:223:15: warning: [swift-linter single type per file] [single type per file] [API-IMPL-005]: each `.swift` source file MUST contain exactly one type declaration (`struct`, `class`, `enum`, `actor`, `protocol`). Multiple `extension` declarations of the enclosing type are permitted. Move additional types to their own files; the file naming convention [API-IMPL-006] requires the file name to match the type's nested path.
+Sources/Elementary/Content/_TupleContent2.swift:247:19: warning: [swift-linter single type per file] [single type per file] [API-IMPL-005]: each `.swift` source file MUST contain exactly one type declaration (`struct`, `class`, `enum`, `actor`, `protocol`). Multiple `extension` declarations of the enclosing type are permitted. Move additional types to their own files; the file naming convention [API-IMPL-006] requires the file name to match the type's nested path.
+Sources/Elementary/HTML/HTML+Renderable.swift:4:15: warning: [swift-linter extension file naming] [extension file naming] [API-IMPL-007]: file 'HTML+Renderable.swift' mixes extensions on different base types ('HTMLComment', 'HTMLElement', 'HTMLRaw', 'HTMLTagDefinition', 'HTMLVoidElement'); a mixed-base extension file has no lawful name — split into one file per base type.
+Sources/Elementary/HTML/HTML+StructuralContent.swift:3:11: warning: [swift-linter extension file naming] [extension file naming] [API-IMPL-007]: file 'HTML+StructuralContent.swift' mixes extensions on different base types ('AsyncContent', 'AsyncForEach', 'EmptyContent', 'ForEach', 'Group', 'Never', 'Optional', 'StringContent', '_ArrayContent', '_ConditionalContent', '_ModifiedTaskLocal', '_TupleContent', '_TupleContent2', '_TupleContent3', '_TupleContent4', '_TupleContent5', '_TupleContent6'); a mixed-base extension file has no lawful name — split into one file per base type.
+Sources/Elementary/HTML/HTML+TaskLocalValue.swift:4:15: warning: [swift-linter extension file naming] [extension file naming] [API-IMPL-007]: file 'HTML+TaskLocalValue.swift' must be named 'HTML.swift' for the type it holds; a '+' names only a protocol that the file makes the type adopt
+Sources/Elementary/HTML/HTMLDocument.swift:9:9: warning: [swift-linter raw concept] [raw concept]: `lang` is a raw value in a signature or a stored property, and IETF.RFC.`5646`.Tag owns what it holds. Fix: take IETF.RFC.`5646`.Tag, converting at the leaf. A path inside a repository, written with / on every platform, is a Git.Path. If it is something else, as a URL's path is, suppress this with a reason.
+Sources/Elementary/HTML/HTMLDocument.swift:24:16: warning: [swift-linter raw concept] [raw concept]: `lang` is a raw value in a signature or a stored property, and IETF.RFC.`5646`.Tag owns what it holds. Fix: take IETF.RFC.`5646`.Tag, converting at the leaf. A path inside a repository, written with / on every platform, is a Git.Path. If it is something else, as a URL's path is, suppress this with a reason.
+Sources/Elementary/HTML/HTMLDocument.swift:53:21: warning: [swift-linter untyped throws] [untyped throws] [API-ERR-001]: bare `throws` erases the error type. Use `throws(SpecificError)` so callers know which errors are possible at compile time and the error path stays exhaustive. Untyped throws boxes the error as `any Error`, which the rule.codes convention forbids. `@Test` and `@Suite`-member declarations and every file of a test target (under `Tests/`) are exempt (#16 Option C ledger, Entry III.c — a test rethrows to the runner and has no API surface). `throws(any Error)` is the same thing spelled out, and is reported the same way. On a `do` it is not: `do throws(any Swift.Error)` has no caller and states that the callee is untyped.
+Sources/Elementary/HTML/HTMLTrait.swift:2:12: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/HTML/HTMLTrait.swift:3:12: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/HTML/HTMLTrait.swift:4:12: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/HTML/HTMLTrait.swift:5:12: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/Markup/Markup+Renderable.swift:4:15: warning: [swift-linter extension file naming] [extension file naming] [API-IMPL-007]: file 'Markup+Renderable.swift' mixes extensions on different base types ('MarkupContent', '_AttributedContent', '_RenderingContext'); a mixed-base extension file has no lawful name — split into one file per base type.
+Sources/Elementary/Markup/MarkupContent+Structural.swift:3:11: warning: [swift-linter extension file naming] [extension file naming] [API-IMPL-007]: file 'MarkupContent+Structural.swift' mixes extensions on different base types ('AsyncContent', 'AsyncForEach', 'EmptyContent', 'ForEach', 'Group', 'Never', 'Optional', 'StringContent', '_ArrayContent', '_ConditionalContent', '_ModifiedTaskLocal', '_TupleContent', '_TupleContent2', '_TupleContent3', '_TupleContent4', '_TupleContent5', '_TupleContent6'); a mixed-base extension file has no lawful name — split into one file per base type.
+Sources/Elementary/Markup/MarkupContent.swift:14:13: warning: [swift-linter fatal error outside tests] [fatal error outside tests] [SOURCE-FATAL-ERROR]: `fatalError` traps the process; library and executable sources model the failure as a typed error or make the state unrepresentable. `fatalError` is admitted only in tests and fixtures.
+Sources/Elementary/Markup/MarkupContent.swift:16:13: warning: [swift-linter fatal error outside tests] [fatal error outside tests] [SOURCE-FATAL-ERROR]: `fatalError` traps the process; library and executable sources model the failure as a typed error or make the state unrepresentable. `fatalError` is admitted only in tests and fixtures.
+Sources/Elementary/Markup/MarkupTagDefinition.swift:7:13: warning: [swift-linter single type per file] [single type per file] [API-IMPL-005]: each `.swift` source file MUST contain exactly one type declaration (`struct`, `class`, `enum`, `actor`, `protocol`). Multiple `extension` declarations of the enclosing type are permitted. Move additional types to their own files; the file naming convention [API-IMPL-006] requires the file name to match the type's nested path.
+Sources/Elementary/Markup/MarkupTagDefinition.swift:8:12: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/Markup/MarkupTagDefinition.swift:12:38: warning: [swift-linter fatal error outside tests] [fatal error outside tests] [SOURCE-FATAL-ERROR]: `fatalError` traps the process; library and executable sources model the failure as a typed error or make the state unrepresentable. `fatalError` is admitted only in tests and fixtures.
+Sources/Elementary/Markup/TaskLocalValue.swift:6:9: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/Markup/TaskLocalValue.swift:27:21: warning: [swift-linter fatal error outside tests] [fatal error outside tests] [SOURCE-FATAL-ERROR]: `fatalError` traps the process; library and executable sources model the failure as a typed error or make the state unrepresentable. `fatalError` is admitted only in tests and fixtures.
+Sources/Elementary/Markup/_MergedAttributes.swift:2:12: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/Markup/_MergedAttributes.swift:11:22: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/Markup/_MergedAttributes.swift:15:12: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/Markup/_MergedAttributes.swift:20:12: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/Markup/_MergedAttributes.swift:26:12: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/Markup/_MergedAttributes.swift:34:25: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/Markup/_StoredAttribute._StyleKeyValuePairs.swift:38:26: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/Markup/_StoredAttribute._StyleKeyValuePairs.swift:42:16: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/Markup/_StoredAttribute._StyleKeyValuePairs.swift:58:29: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/Markup/_StoredAttribute._StyleKeyValuePairs.swift:101:9: warning: [swift-linter statement where expression fits] [statement where expression fits] [SOURCE-EXPRESSION-OVER-STATEMENT]: every branch of this `if` returns or assigns one value; write it as an `if` or `switch` expression (`return if ...`, `let x = if ...`) or a ternary.
+Sources/Elementary/Markup/_StoredAttribute.swift:5:5: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/Markup/_StoredAttribute.swift:11:16: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/Markup/_StoredAttribute.swift:24:5: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/Markup/_StoredAttribute.swift:31:9: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/Markup/_StoredAttribute.swift:36:16: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/Markup/_StoredAttribute.swift:55:12: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/Markup/_StoredAttribute.swift:86:14: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/Markup/_StoredAttribute.swift:102:22: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/Markup/_StoredAttribute.swift:128:19: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/Markup/_StoredAttribute.swift:235:12: warning: [swift-linter single type per file] [single type per file] [API-IMPL-005]: each `.swift` source file MUST contain exactly one type declaration (`struct`, `class`, `enum`, `actor`, `protocol`). Multiple `extension` declarations of the enclosing type are permitted. Move additional types to their own files; the file naming convention [API-IMPL-006] requires the file name to match the type's nested path.
+Sources/Elementary/Markup/_StoredAttribute.swift:237:9: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/Markup/_StoredAttribute.swift:250:20: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/Markup/_StoredAttribute.swift:268:18: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/Markup/_StoredAttribute.swift:272:18: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/Markup/_StoredAttribute.swift:289:19: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/Markup/_StoredAttribute.swift:306:12: warning: [swift-linter single type per file] [single type per file] [API-IMPL-005]: each `.swift` source file MUST contain exactly one type declaration (`struct`, `class`, `enum`, `actor`, `protocol`). Multiple `extension` declarations of the enclosing type are permitted. Move additional types to their own files; the file naming convention [API-IMPL-006] requires the file name to match the type's nested path.
+Sources/Elementary/Markup/_StoredAttribute.swift:320:18: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/Markup/_StoredAttribute.swift:324:18: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/Markup/_StoredAttribute.swift:333:19: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/Markup/_StoredAttribute.swift:338:16: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/Rendering/ChunkWriter.swift:22:37: warning: [swift-linter untyped throws] [untyped throws] [API-ERR-001]: bare `throws` erases the error type. Use `throws(SpecificError)` so callers know which errors are possible at compile time and the error path stays exhaustive. Untyped throws boxes the error as `any Error`, which the rule.codes convention forbids. `@Test` and `@Suite`-member declarations and every file of a test target (under `Tests/`) are exempt (#16 Option C ledger, Entry III.c — a test rethrows to the runner and has no API surface). `throws(any Error)` is the same thing spelled out, and is reported the same way. On a `do` it is not: `do throws(any Swift.Error)` has no caller and states that the callee is untyped.
+Sources/Elementary/Rendering/_Renderable.swift:19:19: warning: [swift-linter single type per file] [single type per file] [API-IMPL-005]: each `.swift` source file MUST contain exactly one type declaration (`struct`, `class`, `enum`, `actor`, `protocol`). Multiple `extension` declarations of the enclosing type are permitted. Move additional types to their own files; the file naming convention [API-IMPL-006] requires the file name to match the type's nested path.
+Sources/Elementary/Rendering/_Renderable.swift:23:23: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/Rendering/_Renderable.swift:26:17: warning: [swift-linter single type per file] [single type per file] [API-IMPL-005]: each `.swift` source file MUST contain exactly one type declaration (`struct`, `class`, `enum`, `actor`, `protocol`). Multiple `extension` declarations of the enclosing type are permitted. Move additional types to their own files; the file naming convention [API-IMPL-006] requires the file name to match the type's nested path.
+Sources/Elementary/Rendering/_Renderable.swift:27:16: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/Rendering/_Renderable.swift:40:21: warning: [swift-linter single type per file] [single type per file] [API-IMPL-005]: each `.swift` source file MUST contain exactly one type declaration (`struct`, `class`, `enum`, `actor`, `protocol`). Multiple `extension` declarations of the enclosing type are permitted. Move additional types to their own files; the file naming convention [API-IMPL-006] requires the file name to match the type's nested path.
+Sources/Elementary/Rendering/_Renderable.swift:44:21: warning: [swift-linter single type per file] [single type per file] [API-IMPL-005]: each `.swift` source file MUST contain exactly one type declaration (`struct`, `class`, `enum`, `actor`, `protocol`). Multiple `extension` declarations of the enclosing type are permitted. Move additional types to their own files; the file naming convention [API-IMPL-006] requires the file name to match the type's nested path.
+Sources/Elementary/SVG/SVG+Renderable.swift:4:15: warning: [swift-linter extension file naming] [extension file naming] [API-IMPL-007]: file 'SVG+Renderable.swift' mixes extensions on different base types ('SVGElement', 'SVGTagDefinition'); a mixed-base extension file has no lawful name — split into one file per base type.
+Sources/Elementary/SVG/SVGAttributeValue.swift:8:19: warning: [swift-linter single type per file] [single type per file] [API-IMPL-005]: each `.swift` source file MUST contain exactly one type declaration (`struct`, `class`, `enum`, `actor`, `protocol`). Multiple `extension` declarations of the enclosing type are permitted. Move additional types to their own files; the file naming convention [API-IMPL-006] requires the file name to match the type's nested path.
+Sources/Elementary/SVG/SVGAttributeValue.swift:35:23: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/SVG/SVGAttributeValue.swift:39:23: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/SVG/SVGAttributeValue.swift:43:23: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/SVG/SVGAttributeValue.swift:47:23: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/SVG/SVGAttributeValue.swift:54:19: warning: [swift-linter single type per file] [single type per file] [API-IMPL-005]: each `.swift` source file MUST contain exactly one type declaration (`struct`, `class`, `enum`, `actor`, `protocol`). Multiple `extension` declarations of the enclosing type are permitted. Move additional types to their own files; the file naming convention [API-IMPL-006] requires the file name to match the type's nested path.
+Sources/Elementary/SVG/SVGAttributeValue.swift:76:19: warning: [swift-linter single type per file] [single type per file] [API-IMPL-005]: each `.swift` source file MUST contain exactly one type declaration (`struct`, `class`, `enum`, `actor`, `protocol`). Multiple `extension` declarations of the enclosing type are permitted. Move additional types to their own files; the file naming convention [API-IMPL-006] requires the file name to match the type's nested path.
+Sources/Elementary/SVG/SVGAttributeValue.swift:90:19: warning: [swift-linter single type per file] [single type per file] [API-IMPL-005]: each `.swift` source file MUST contain exactly one type declaration (`struct`, `class`, `enum`, `actor`, `protocol`). Multiple `extension` declarations of the enclosing type are permitted. Move additional types to their own files; the file naming convention [API-IMPL-006] requires the file name to match the type's nested path.
+Sources/Elementary/SVG/SVGAttributeValue.swift:104:19: warning: [swift-linter single type per file] [single type per file] [API-IMPL-005]: each `.swift` source file MUST contain exactly one type declaration (`struct`, `class`, `enum`, `actor`, `protocol`). Multiple `extension` declarations of the enclosing type are permitted. Move additional types to their own files; the file naming convention [API-IMPL-006] requires the file name to match the type's nested path.
+Sources/Elementary/SVG/SVGAttributeValue.swift:118:19: warning: [swift-linter single type per file] [single type per file] [API-IMPL-005]: each `.swift` source file MUST contain exactly one type declaration (`struct`, `class`, `enum`, `actor`, `protocol`). Multiple `extension` declarations of the enclosing type are permitted. Move additional types to their own files; the file naming convention [API-IMPL-006] requires the file name to match the type's nested path.
+Sources/Elementary/SVG/SVGAttributeValue.swift:132:19: warning: [swift-linter single type per file] [single type per file] [API-IMPL-005]: each `.swift` source file MUST contain exactly one type declaration (`struct`, `class`, `enum`, `actor`, `protocol`). Multiple `extension` declarations of the enclosing type are permitted. Move additional types to their own files; the file naming convention [API-IMPL-006] requires the file name to match the type's nested path.
+Sources/Elementary/SVG/SVGAttributeValue.swift:146:19: warning: [swift-linter single type per file] [single type per file] [API-IMPL-005]: each `.swift` source file MUST contain exactly one type declaration (`struct`, `class`, `enum`, `actor`, `protocol`). Multiple `extension` declarations of the enclosing type are permitted. Move additional types to their own files; the file naming convention [API-IMPL-006] requires the file name to match the type's nested path.
+Sources/Elementary/SVG/SVGAttributeValue.swift:160:19: warning: [swift-linter single type per file] [single type per file] [API-IMPL-005]: each `.swift` source file MUST contain exactly one type declaration (`struct`, `class`, `enum`, `actor`, `protocol`). Multiple `extension` declarations of the enclosing type are permitted. Move additional types to their own files; the file naming convention [API-IMPL-006] requires the file name to match the type's nested path.
+Sources/Elementary/SVG/SVGAttributeValue.swift:174:19: warning: [swift-linter single type per file] [single type per file] [API-IMPL-005]: each `.swift` source file MUST contain exactly one type declaration (`struct`, `class`, `enum`, `actor`, `protocol`). Multiple `extension` declarations of the enclosing type are permitted. Move additional types to their own files; the file naming convention [API-IMPL-006] requires the file name to match the type's nested path.
+Sources/Elementary/SVG/SVGAttributeValue.swift:188:19: warning: [swift-linter single type per file] [single type per file] [API-IMPL-005]: each `.swift` source file MUST contain exactly one type declaration (`struct`, `class`, `enum`, `actor`, `protocol`). Multiple `extension` declarations of the enclosing type are permitted. Move additional types to their own files; the file naming convention [API-IMPL-006] requires the file name to match the type's nested path.
+Sources/Elementary/SVG/SVGAttributeValue.swift:202:19: warning: [swift-linter single type per file] [single type per file] [API-IMPL-005]: each `.swift` source file MUST contain exactly one type declaration (`struct`, `class`, `enum`, `actor`, `protocol`). Multiple `extension` declarations of the enclosing type are permitted. Move additional types to their own files; the file naming convention [API-IMPL-006] requires the file name to match the type's nested path.
+Sources/Elementary/SVG/SVGAttributeValue.swift:216:19: warning: [swift-linter single type per file] [single type per file] [API-IMPL-005]: each `.swift` source file MUST contain exactly one type declaration (`struct`, `class`, `enum`, `actor`, `protocol`). Multiple `extension` declarations of the enclosing type are permitted. Move additional types to their own files; the file naming convention [API-IMPL-006] requires the file name to match the type's nested path.
+Sources/Elementary/SVG/SVGAttributeValue.swift:230:19: warning: [swift-linter single type per file] [single type per file] [API-IMPL-005]: each `.swift` source file MUST contain exactly one type declaration (`struct`, `class`, `enum`, `actor`, `protocol`). Multiple `extension` declarations of the enclosing type are permitted. Move additional types to their own files; the file naming convention [API-IMPL-006] requires the file name to match the type's nested path.
+Sources/Elementary/SVG/SVGAttributeValue.swift:244:19: warning: [swift-linter single type per file] [single type per file] [API-IMPL-005]: each `.swift` source file MUST contain exactly one type declaration (`struct`, `class`, `enum`, `actor`, `protocol`). Multiple `extension` declarations of the enclosing type are permitted. Move additional types to their own files; the file naming convention [API-IMPL-006] requires the file name to match the type's nested path.
+Sources/Elementary/SVG/SVGAttributeValue.swift:245:16: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/SVG/SVGAttributeValue.swift:256:27: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/SVG/SVGAttributeValue.swift:257:27: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/SVG/SVGAttributeValue.swift:270:23: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/SVG/SVGAttributeValue.swift:272:23: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/SVG/SVGAttributeValue.swift:273:23: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/SVG/SVGAttributeValue.swift:274:23: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/SVG/SVGAttributeValue.swift:275:23: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/SVG/SVGAttributeValue.swift:276:23: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/SVG/SVGAttributeValue.swift:277:23: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/SVG/SVGAttributeValue.swift:278:23: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/SVG/SVGAttributeValue.swift:279:23: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/SVG/SVGAttributeValue.swift:280:23: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/SVG/SVGAttributeValue.swift:282:24: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/SVG/SVGContent+Structural.swift:3:11: warning: [swift-linter extension file naming] [extension file naming] [API-IMPL-007]: file 'SVGContent+Structural.swift' mixes extensions on different base types ('AsyncContent', 'AsyncForEach', 'EmptyContent', 'ForEach', 'Group', 'Never', 'Optional', 'StringContent', '_ArrayContent', '_ConditionalContent', '_TupleContent', '_TupleContent2', '_TupleContent3', '_TupleContent4', '_TupleContent5', '_TupleContent6'); a mixed-base extension file has no lawful name — split into one file per base type.
+Sources/Elementary/SVG/SVGTrait.swift:4:12: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/SVG/SVGTrait.swift:6:12: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/ServerSupport/_SendableAnyHTMLBox.swift:10:9: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+Sources/Elementary/ServerSupport/_SendableAnyHTMLBox.swift:24:26: warning: [swift-linter minimal type body] [minimal type body] [API-IMPL-008]: type bodies MUST contain ONLY stored properties, the canonical initializer(s), (for classes / ~Copyable types) `deinit`, and the members Swift does not let out of a body: a method, computed property or subscript of a class that is marked `open` or that a subclass in the package overrides, the `static subscript(_enclosingInstance:wrapped:storage:)` of a `@propertyWrapper`, and a typealias named as a generic parameter of a type that encloses its type. Methods, computed properties, static members, nested types, and protocol conformances belong in extensions. Minimal bodies make storage layout immediately visible and separate stable data from evolving behavior.
+rule codes lint: rule-forks/elementary-swift-elementary@7e97a690dd19: measure: the fork's own code is 637 declarations in 2303 lines that are not a typealias, a re-export or a one-call forwarder
+rule codes lint: rule-forks/elementary-swift-elementary@7e97a690dd19, working tree: 0 errors, 104 warnings, 0 notes, 0 rules over their limit; Quality · source would pass (exit 0)
+target import edge: /var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/rule-source-repair-c6871067bb5fbbe8649396b23502d5c2/elementary-swift-elementary: could not read the manifest of byte, html, ownership, renderer (no sibling checkout, no .build/checkouts); imports of this package are not checked
+target import edge: /Users/runner/work/_temp/w/src/elementary-swift-elementary: could not read the manifest of byte, html, ownership, renderer (no sibling checkout, no .build/checkouts); imports of this package are not checked

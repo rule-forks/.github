@@ -1,0 +1,7 @@
+===== SUMMARY (fork-surface rule-forks/elementary-swift-elementary@7e97a690dd1900176fb6e78519e02c4ea39bc1a4, exit 2) =====
+lint --fix on rule-forks/elementary-swift-elementary@7e97a690dd1900176fb6e78519e02c4ea39bc1a4: exit 0, 254 files changed
+rule codes fork surface exit 2
+rule-forks/elementary-swift-elementary 7e97a69
+----- failed expectations -----
+----- error lines -----
+rule codes fork surface: /Users/runner/work/_temp/w/src/elementary-swift-elementary: not compared: the compiler wrote no symbol graphs of the fork (/Users/runner/work/_temp/w/src/elementary-swift-elementary/Sources/Elementary/HTML/HTMLAttribute.As.swift:17:31: error: cannot find 'As' in scope); see 
