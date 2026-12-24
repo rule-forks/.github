@@ -1,0 +1,7 @@
+===== SUMMARY (fork-surface rule-forks/apple-swift-http-types@be9131ee84d961ad19a37cc8f5dee2df3829218c, exit 2) =====
+lint --fix on rule-forks/apple-swift-http-types@be9131ee84d961ad19a37cc8f5dee2df3829218c: exit 1, 0 files changed
+rule codes fork surface exit 2
+rule-forks/apple-swift-http-types be9131e
+----- failed expectations -----
+----- error lines -----
+rule codes fork surface: /Users/runner/work/_temp/w/src/apple-swift-http-types: not compared: the compiler wrote no symbol graphs of the fork (/Users/runner/work/_temp/w/src/apple-swift-http-types/Sources/HTTPTypes/HTTPRequest+URL.swift:111:30: error: no unsafe operations occur within 'unsafe' expre
