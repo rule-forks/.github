@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/pointfreeco-combine-schedulers@3d82c0fd7a3613274343dda4ed6a408e3b48bdee, exit 0) =====
+lint --fix on rule-forks/pointfreeco-combine-schedulers@3d82c0fd7a3613274343dda4ed6a408e3b48bdee: exit 0, 0 files changed
+rule codes fork surface exit 0
+rule-forks/pointfreeco-combine-schedulers 3d82c0f
+----- failed expectations -----
+----- error lines -----

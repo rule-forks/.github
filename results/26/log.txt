@@ -1,0 +1,6 @@
+rule-forks/pointfreeco-combine-schedulers 3d82c0f
+lint --fix on rule-forks/pointfreeco-combine-schedulers@3d82c0fd7a3613274343dda4ed6a408e3b48bdee: exit 0, 0 files changed
+rule codes fork surface: rule-forks/pointfreeco-combine-schedulers@3d82c0fd7a36 against https://github.com/pointfreeco/combine-schedulers 1.2.2: 138 upstream symbols, 0 missing, 0 different, 0 relationships missing, 0 added, 0 SPI
+rule codes fork surface: rule-forks/pointfreeco-combine-schedulers: 0 gaps not listed in the README, 0 listed without a gap, 0 README differences not checked
+rule codes fork surface: the gaps are in /Users/runner/work/_temp/w/out/surface.jsonl
+rule codes fork surface exit 0
