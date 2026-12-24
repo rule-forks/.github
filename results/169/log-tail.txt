@@ -1,0 +1,399 @@
+[1/130] Fetching checkpoint
+Fetched https://github.com/rule-codes/checkpoint (0.91s)
+Fetching https://github.com/rule-codes/radix
+[1/85] Fetching radix
+Fetched https://github.com/rule-codes/radix (1.30s)
+Fetching https://github.com/rule-codes/subtraction
+[1/118] Fetching subtraction
+Fetched https://github.com/rule-codes/subtraction (0.57s)
+Fetching https://github.com/rule-codes/finite
+[1/379] Fetching finite
+Fetched https://github.com/rule-codes/finite (0.49s)
+Fetching https://github.com/rule-codes/collection
+[1/330] Fetching collection
+Fetched https://github.com/rule-codes/collection (0.86s)
+Fetching https://github.com/rule-codes/rounding
+[1/93] Fetching rounding
+Fetched https://github.com/rule-codes/rounding (0.41s)
+Fetching https://github.com/rule-codes/integer
+[1/223] Fetching integer
+Fetched https://github.com/rule-codes/integer (0.80s)
+Fetching https://github.com/rule-codes/multiplication
+[1/100] Fetching multiplication
+Fetched https://github.com/rule-codes/multiplication (0.42s)
+Fetching https://github.com/rule-codes/ietf
+[1/61] Fetching ietf
+Fetched https://github.com/rule-codes/ietf (0.48s)
+Fetching https://github.com/rule-codes/always
+[1/67] Fetching always
+Fetched https://github.com/rule-codes/always (0.46s)
+Fetching https://github.com/rule-codes/repetition
+[1/78] Fetching repetition
+Fetched https://github.com/rule-codes/repetition (0.44s)
+Fetching https://github.com/rule-codes/predicate
+[1/121] Fetching predicate
+Fetched https://github.com/rule-codes/predicate (0.75s)
+Fetching https://github.com/rule-codes/skip
+[1/54] Fetching skip
+Fetched https://github.com/rule-codes/skip (0.46s)
+Fetching https://github.com/rule-codes/map
+[1/57] Fetching map
+Fetched https://github.com/rule-codes/map (0.76s)
+Fetching https://github.com/rule-codes/optic
+[1/650] Fetching optic
+Fetched https://github.com/rule-codes/optic (0.50s)
+Fetching https://github.com/rule-codes/operation
+[1/496] Fetching operation
+Fetched https://github.com/rule-codes/operation (0.53s)
+Fetching https://github.com/rule-codes/append
+[1/70] Fetching append
+Fetched https://github.com/rule-codes/append (0.45s)
+Fetching https://github.com/rule-codes/flatmap
+[1/63] Fetching flatmap
+Fetched https://github.com/rule-codes/flatmap (0.47s)
+Fetching https://github.com/rule-codes/lazy
+[1/60] Fetching lazy
+Fetched https://github.com/rule-codes/lazy (0.82s)
+Fetching https://github.com/rule-codes/search
+[1/107] Fetching search
+Fetched https://github.com/rule-codes/search (0.45s)
+Fetching https://github.com/rule-codes/product
+[1/315] Fetching product
+Fetched https://github.com/rule-codes/product (0.50s)
+Fetching https://github.com/rule-codes/stack
+[1/153] Fetching stack
+Fetched https://github.com/rule-codes/stack (0.44s)
+Fetching https://github.com/rule-codes/storage
+[1/236] Fetching storage
+Fetched https://github.com/rule-codes/storage (0.45s)
+Fetching https://github.com/rule-codes/set
+[1/344] Fetching set
+Fetched https://github.com/rule-codes/set (0.49s)
+Fetching https://github.com/rule-codes/heap
+[1/183] Fetching heap
+Fetched https://github.com/rule-codes/heap (0.51s)
+Fetching https://github.com/rule-codes/array
+[1/181] Fetching array
+Fetched https://github.com/rule-codes/array (0.65s)
+Fetching https://github.com/rule-codes/fixed
+[1/132] Fetching fixed
+Fetched https://github.com/rule-codes/fixed (0.50s)
+Fetching https://github.com/rule-codes/hash-table
+[1/307] Fetching hash-table
+Fetched https://github.com/rule-codes/hash-table (0.48s)
+Fetching https://github.com/rule-codes/queue
+[1/325] Fetching queue
+Fetched https://github.com/rule-codes/queue (0.51s)
+Fetching https://github.com/rule-codes/store
+[1/186] Fetching store
+Fetched https://github.com/rule-codes/store (0.48s)
+Fetching https://github.com/rule-codes/shear
+[1/85] Fetching shear
+Fetched https://github.com/rule-codes/shear (0.44s)
+Fetching https://github.com/rule-codes/cyclic
+[1/201] Fetching cyclic
+Fetched https://github.com/rule-codes/cyclic (0.52s)
+Fetching https://github.com/rule-codes/link
+[1/107] Fetching link
+Fetched https://github.com/rule-codes/link (0.43s)
+Fetching https://github.com/rule-codes/empty
+[1/71] Fetching empty
+Fetched https://github.com/rule-codes/empty (0.46s)
+Fetching https://github.com/rule-codes/single
+[1/63] Fetching single
+Fetched https://github.com/rule-codes/single (0.44s)
+Fetching https://github.com/rule-codes/algebra
+[1/932] Fetching algebra
+Fetched https://github.com/rule-codes/algebra (0.56s)
+Fetching https://github.com/rule-codes/order
+[1/140] Fetching order
+Fetched https://github.com/rule-codes/order (0.71s)
+Fetching https://github.com/rule-codes/parity
+[1/99] Fetching parity
+Fetched https://github.com/rule-codes/parity (0.44s)
+Fetching https://github.com/rule-codes/logic
+[1/113] Fetching logic
+Fetched https://github.com/rule-codes/logic (0.86s)
+Fetching https://github.com/rule-codes/contramap
+[1/56] Fetching contramap
+Fetched https://github.com/rule-codes/contramap (0.44s)
+Fetching https://github.com/rule-codes/hash
+[1/56] Fetching hash
+Fetched https://github.com/rule-codes/hash (0.49s)
+Fetching https://github.com/rule-codes/axis
+[1/137] Fetching axis
+Fetched https://github.com/rule-codes/axis (0.47s)
+Fetching https://github.com/rule-codes/indexed
+[1/220] Fetching indexed
+Fetched https://github.com/rule-codes/indexed (0.97s)
+Fetching https://github.com/swiftlang/swift-syntax.git
+[1/82848] Fetching swift-syntax
+Fetched https://github.com/swiftlang/swift-syntax.git (5.17s)
+Computing version for https://github.com/swiftlang/swift-syntax.git
+Computed https://github.com/swiftlang/swift-syntax.git at 604.0.0 (10.58s)
+Computed https://github.com/swiftlang/swift-syntax.git at 604.0.0 (0.00s)
+Creating working copy for https://github.com/rule-codes/property
+Working copy of https://github.com/rule-codes/property resolved at main (71581c3)
+Creating working copy for https://github.com/rule-codes/flatmap
+Working copy of https://github.com/rule-codes/flatmap resolved at main (360097d)
+Creating working copy for https://github.com/rule-codes/map
+Working copy of https://github.com/rule-codes/map resolved at main (1031060)
+Creating working copy for https://github.com/rule-codes/quantity
+Working copy of https://github.com/rule-codes/quantity resolved at main (77d4feb)
+Creating working copy for https://github.com/rule-codes/lock
+Working copy of https://github.com/rule-codes/lock resolved at main (7b17313)
+Creating working copy for https://github.com/rule-codes/cyclic
+Working copy of https://github.com/rule-codes/cyclic resolved at main (03b6410)
+Creating working copy for https://github.com/rule-codes/subtraction
+Working copy of https://github.com/rule-codes/subtraction resolved at main (52e12ad)
+Creating working copy for https://github.com/rule-codes/scale
+Working copy of https://github.com/rule-codes/scale resolved at main (effe905)
+Creating working copy for https://github.com/rule-codes/rational
+Working copy of https://github.com/rule-codes/rational resolved at main (6cdc244)
+Creating working copy for https://github.com/rule-codes/ietf-rfc-768
+Working copy of https://github.com/rule-codes/ietf-rfc-768 resolved at main (7eb5d9e)
+Creating working copy for https://github.com/rule-codes/parity
+Working copy of https://github.com/rule-codes/parity resolved at main (320471f)
+Creating working copy for https://github.com/rule-forks/apple-swift-distributed-tracing
+Working copy of https://github.com/rule-forks/apple-swift-distributed-tracing resolved at main (3b84bd7)
+Creating working copy for https://github.com/rule-codes/empty
+Working copy of https://github.com/rule-codes/empty resolved at main (7a5204d)
+Creating working copy for https://github.com/rule-codes/single
+Working copy of https://github.com/rule-codes/single resolved at main (f28c217)
+Creating working copy for https://github.com/rule-codes/buffer
+Working copy of https://github.com/rule-codes/buffer resolved at main (90839a2)
+Creating working copy for https://github.com/rule-codes/contramap
+Working copy of https://github.com/rule-codes/contramap resolved at main (0296407)
+Creating working copy for https://github.com/rule-codes/quantizer
+Working copy of https://github.com/rule-codes/quantizer resolved at main (b90dc07)
+Creating working copy for https://github.com/rule-codes/set
+Working copy of https://github.com/rule-codes/set resolved at main (870620e)
+Creating working copy for https://github.com/rule-codes/error
+Working copy of https://github.com/rule-codes/error resolved at main (637e3de)
+Creating working copy for https://github.com/rule-codes/division
+Working copy of https://github.com/rule-codes/division resolved at main (43212d1)
+Creating working copy for https://github.com/rule-codes/array
+Working copy of https://github.com/rule-codes/array resolved at main (d1c3799)
+Creating working copy for https://github.com/rule-codes/coder
+Working copy of https://github.com/rule-codes/coder resolved at main (22fc4b9)
+Creating working copy for https://github.com/rule-codes/standard-library-extensions
+Working copy of https://github.com/rule-codes/standard-library-extensions resolved at main (507f967)
+Creating working copy for https://github.com/rule-codes/cpu
+Working copy of https://github.com/rule-codes/cpu resolved at main (7cbd067)
+Creating working copy for https://github.com/rule-codes/integer
+Working copy of https://github.com/rule-codes/integer resolved at main (e63afe9)
+Creating working copy for https://github.com/rule-codes/queue
+Working copy of https://github.com/rule-codes/queue resolved at main (8c397b8)
+Creating working copy for https://github.com/rule-codes/algebra
+Working copy of https://github.com/rule-codes/algebra resolved at main (f4a0aa5)
+Creating working copy for https://github.com/rule-codes/index
+Working copy of https://github.com/rule-codes/index resolved at main (1de8fac)
+Creating working copy for https://github.com/rule-codes/link
+Working copy of https://github.com/rule-codes/link resolved at main (db8619a)
+Creating working copy for https://github.com/rule-codes/collection
+Working copy of https://github.com/rule-codes/collection resolved at main (c50c30c)
+Creating working copy for https://github.com/rule-codes/rounding
+Working copy of https://github.com/rule-codes/rounding resolved at main (0119867)
+Creating working copy for https://github.com/rule-codes/hash-table
+Working copy of https://github.com/rule-codes/hash-table resolved at main (2658330)
+Creating working copy for https://github.com/rule-codes/ordinal
+Working copy of https://github.com/rule-codes/ordinal resolved at main (27b2d67)
+Creating working copy for https://github.com/rule-codes/multiplication
+Working copy of https://github.com/rule-codes/multiplication resolved at main (f50e499)
+Creating working copy for https://github.com/rule-codes/ietf-rfc-791
+Working copy of https://github.com/rule-codes/ietf-rfc-791 resolved at main (57728c7)
+Creating working copy for https://github.com/rule-codes/binary
+Working copy of https://github.com/rule-codes/binary resolved at main (31fa127)
+Creating working copy for https://github.com/rule-codes/span
+Working copy of https://github.com/rule-codes/span resolved at main (8cd089d)
+Creating working copy for https://github.com/rule-codes/bit
+Working copy of https://github.com/rule-codes/bit resolved at main (06ce23f)
+Creating working copy for https://github.com/rule-codes/path
+Working copy of https://github.com/rule-codes/path resolved at main (b9469bf)
+Creating working copy for https://github.com/rule-codes/optic
+Working copy of https://github.com/rule-codes/optic resolved at main (56b594d)
+Creating working copy for https://github.com/rule-codes/pair
+Working copy of https://github.com/rule-codes/pair resolved at main (15a7e0a)
+Creating working copy for https://github.com/rule-codes/serializer
+Working copy of https://github.com/rule-codes/serializer resolved at main (3b6edaf)
+Creating working copy for https://github.com/rule-codes/carrier
+Working copy of https://github.com/rule-codes/carrier resolved at main (2f3ae34)
+Creating working copy for https://github.com/rule-codes/axis
+Working copy of https://github.com/rule-codes/axis resolved at main (cff1ca9)
+Creating working copy for https://github.com/rule-codes/parser
+Working copy of https://github.com/rule-codes/parser resolved at main (d3001bd)
+Creating working copy for https://github.com/rule-codes/indexed
+Working copy of https://github.com/rule-codes/indexed resolved at main (6e9addc)
+Creating working copy for https://github.com/swiftlang/swift-syntax.git
+Working copy of https://github.com/swiftlang/swift-syntax.git resolved at 604.0.0
+Creating working copy for https://github.com/rule-codes/iterator
+Working copy of https://github.com/rule-codes/iterator resolved at main (44e199e)
+Creating working copy for https://github.com/rule-codes/coordinate
+Working copy of https://github.com/rule-codes/coordinate resolved at main (f7a5128)
+Creating working copy for https://github.com/rule-codes/storage
+Working copy of https://github.com/rule-codes/storage resolved at main (1b67e55)
+Creating working copy for https://github.com/rule-codes/cursor
+Working copy of https://github.com/rule-codes/cursor resolved at main (5ac0a72)
+Creating working copy for https://github.com/rule-codes/memory
+Working copy of https://github.com/rule-codes/memory resolved at main (e18cd07)
+Creating working copy for https://github.com/rule-codes/heap
+Working copy of https://github.com/rule-codes/heap resolved at main (a1d9395)
+Creating working copy for https://github.com/rule-codes/repetition
+Working copy of https://github.com/rule-codes/repetition resolved at main (c68ddbc)
+Creating working copy for https://github.com/rule-codes/ietf
+Working copy of https://github.com/rule-codes/ietf resolved at main (681ff52)
+Creating working copy for https://github.com/rule-codes/machine
+Working copy of https://github.com/rule-codes/machine resolved at main (7f1d3a4)
+Creating working copy for https://github.com/rule-codes/always
+Working copy of https://github.com/rule-codes/always resolved at main (ae30251)
+Creating working copy for https://github.com/rule-codes/product
+Working copy of https://github.com/rule-codes/product resolved at main (09cdd31)
+Creating working copy for https://github.com/rule-codes/addition
+Working copy of https://github.com/rule-codes/addition resolved at main (a69ba08)
+Creating working copy for https://github.com/rule-codes/vector
+Working copy of https://github.com/rule-codes/vector resolved at main (400208d)
+Creating working copy for https://github.com/rule-codes/order
+Working copy of https://github.com/rule-codes/order resolved at main (beb3e0a)
+Creating working copy for https://github.com/rule-codes/hash
+Working copy of https://github.com/rule-codes/hash resolved at main (9413259)
+Creating working copy for https://github.com/rule-codes/graph
+Working copy of https://github.com/rule-codes/graph resolved at main (15c0862)
+Creating working copy for https://github.com/rule-codes/skip
+Working copy of https://github.com/rule-codes/skip resolved at main (573bdb6)
+Creating working copy for https://github.com/rule-codes/iso
+Working copy of https://github.com/rule-codes/iso resolved at main (be0f994)
+Creating working copy for https://github.com/rule-codes/search
+Working copy of https://github.com/rule-codes/search resolved at main (996cf6b)
+Creating working copy for https://github.com/rule-codes/stack
+Working copy of https://github.com/rule-codes/stack resolved at main (4dd9c38)
+Creating working copy for https://github.com/rule-codes/tagged
+Working copy of https://github.com/rule-codes/tagged resolved at main (95e1cf6)
+Creating working copy for https://github.com/rule-codes/checkpoint
+Working copy of https://github.com/rule-codes/checkpoint resolved at main (e341806)
+Creating working copy for https://github.com/rule-codes/microsoft-windows-32
+Working copy of https://github.com/rule-codes/microsoft-windows-32 resolved at main (b27c1ec)
+Creating working copy for https://github.com/rule-codes/iso-9945
+Working copy of https://github.com/rule-codes/iso-9945 resolved at main (7ea58dd)
+Creating working copy for https://github.com/rule-codes/ietf-rfc
+Working copy of https://github.com/rule-codes/ietf-rfc resolved at main (ae4ba74)
+Creating working copy for https://github.com/rule-codes/affine
+Working copy of https://github.com/rule-codes/affine resolved at main (24ed282)
+Creating working copy for https://github.com/rule-codes/ratio
+Working copy of https://github.com/rule-codes/ratio resolved at main (1fd5886)
+Creating working copy for https://github.com/rule-codes/context
+Working copy of https://github.com/rule-codes/context resolved at main (8731d44)
+Creating working copy for https://github.com/rule-codes/predicate
+Working copy of https://github.com/rule-codes/predicate resolved at main (9d30b9e)
+Creating working copy for https://github.com/rule-codes/space
+Working copy of https://github.com/rule-codes/space resolved at main (d921b50)
+Creating working copy for https://github.com/rule-codes/polarity
+Working copy of https://github.com/rule-codes/polarity resolved at main (b3c976c)
+Creating working copy for https://github.com/rule-codes/finite
+Working copy of https://github.com/rule-codes/finite resolved at main (099b9f2)
+Creating working copy for https://github.com/rule-codes/random
+Working copy of https://github.com/rule-codes/random resolved at main (eff1774)
+Creating working copy for https://github.com/rule-codes/cardinal
+Working copy of https://github.com/rule-codes/cardinal resolved at main (b3ce48c)
+Creating working copy for https://github.com/rule-codes/clock
+Working copy of https://github.com/rule-codes/clock resolved at main (372de8d)
+Creating working copy for https://github.com/rule-codes/store
+Working copy of https://github.com/rule-codes/store resolved at main (163232e)
+Creating working copy for https://github.com/rule-codes/microsoft
+Working copy of https://github.com/rule-codes/microsoft resolved at main (f5f17f2)
+Creating working copy for https://github.com/rule-codes/time
+Working copy of https://github.com/rule-codes/time resolved at main (04e58de)
+Creating working copy for https://github.com/rule-codes/sequence
+Working copy of https://github.com/rule-codes/sequence resolved at main (7f92606)
+Creating working copy for https://github.com/rule-codes/append
+Working copy of https://github.com/rule-codes/append resolved at main (73c72b9)
+Creating working copy for https://github.com/rule-codes/difference
+Working copy of https://github.com/rule-codes/difference resolved at main (f3936aa)
+Creating working copy for https://github.com/rule-codes/radix
+Working copy of https://github.com/rule-codes/radix resolved at main (3c02b73)
+Creating working copy for https://github.com/rule-codes/ownership
+Working copy of https://github.com/rule-codes/ownership resolved at main (220be1a)
+Creating working copy for https://github.com/rule-codes/string
+Working copy of https://github.com/rule-codes/string resolved at main (17111c5)
+Creating working copy for https://github.com/rule-codes/fixed
+Working copy of https://github.com/rule-codes/fixed resolved at main (8a54c85)
+Creating working copy for https://github.com/rule-codes/ascii
+Working copy of https://github.com/rule-codes/ascii resolved at main (746bc96)
+Creating working copy for https://github.com/rule-codes/logic
+Working copy of https://github.com/rule-codes/logic resolved at main (192730c)
+Creating working copy for https://github.com/rule-codes/byte
+Working copy of https://github.com/rule-codes/byte resolved at main (1216d4f)
+Creating working copy for https://github.com/rule-codes/shear
+Working copy of https://github.com/rule-codes/shear resolved at main (ee38460)
+Creating working copy for https://github.com/rule-codes/either
+Working copy of https://github.com/rule-codes/either resolved at main (0818555)
+Creating working copy for https://github.com/rule-codes/magnitude
+Working copy of https://github.com/rule-codes/magnitude resolved at main (8b50419)
+Creating working copy for https://github.com/rule-codes/operation
+Working copy of https://github.com/rule-codes/operation resolved at main (b78fc2b)
+Creating working copy for https://github.com/rule-codes/lazy
+Working copy of https://github.com/rule-codes/lazy resolved at main (7e31cc9)
+$ env -u MACOS_READ_RULE_CODES -u MACOS_READ_RULE_WORKS swift test --enable-all-traits
+Building for debugging...
+[Computing dependencies]
+[Constructing description]
+[Pre-planning 1 / 311]
+[Planning deferred tasks]
+[68 / 148]
+[70 / 150] Context
+[72 / 156]
+[75 / 156] Context
+[76 / 156] Context
+[84 / 174]
+[86 / 174]
+[90 / 174] Context-product
+[91 / 174]
+[93 / 174]
+[96 / 174]
+[98 / 174]
+[102 / 174] Lock
+[103 / 174] Lock
+[111 / 175] Instrumentation
+[115 / 179] Instrumentation
+[122 / 180]
+[122 / 180] ServiceContextModule
+[133 / 182]
+[136 / 184] ServiceContextModuleCompatibility
+[146 / 188] ServiceContextModuleCompatibility
+[162 / 189] InstrumentationBaggage
+[168 / 190] Service Context Fork Tests-product
+[169 / 199]
+[171 / 199]
+[175 / 199] ServiceContextTests-product
+[177 / 199] Service Context Fork Tests-product
+[189 / 199] Service Context Fork Tests-product
+[191 / 199] ServiceContextTests-product
+[195 / 199] ServiceContextTests-product
+Build complete! (31.85 sec)
+Test Suite 'All tests' started at 2026-12-24 13:19:40.019.
+Test Suite 'All tests' passed at 2026-12-24 13:19:40.022.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.003) seconds
+Test Suite 'All tests' started at 2026-12-24 13:19:40.193.
+Test Suite 'All tests' passed at 2026-12-24 13:19:40.197.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.003) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "ServiceContextModule compatibility shim" started.
+◇ Test "ServiceContext propagates through task-local current" started.
+◇ Test "ServiceContext is usable through the ServiceContextModule import" started.
+✔ Test "ServiceContext is usable through the ServiceContextModule import" passed after 0.001 seconds.
+✔ Test "ServiceContext propagates through task-local current" passed after 0.001 seconds.
+✔ Suite "ServiceContextModule compatibility shim" passed after 0.001 seconds.
+✔ Test run with 2 tests in 1 suite passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "CompatibilityShims Tests" started.
+◇ Test "a walk gives each key with its name" started.
+◇ Test "a value set through the old names is read as the current ServiceContext" started.
+◇ Test "the old names are the types of ServiceContext" started.
+✔ Test "the old names are the types of ServiceContext" passed after 0.001 seconds.
+✔ Test "a value set through the old names is read as the current ServiceContext" passed after 0.001 seconds.
+✔ Test "a walk gives each key with its name" passed after 0.001 seconds.
+✔ Suite "CompatibilityShims Tests" passed after 0.001 seconds.
+✔ Test run with 3 tests in 1 suite passed after 0.001 seconds.
