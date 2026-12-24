@@ -1,0 +1,25 @@
+===== SUMMARY (pkg rule-forks/square-Valet@379e75921f4bda384e64976298ef512959883fc3 --filter ValetIntegrationTests/test_[r-z], exit 1) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.004) seconds
+	 Executed 26 tests, with 172 failures (12 unexpected) in 0.620 (0.628) seconds
+	 Executed 26 tests, with 172 failures (12 unexpected) in 0.620 (0.629) seconds
+	 Executed 26 tests, with 172 failures (12 unexpected) in 0.620 (0.630) seconds
+rule-forks/square-Valet 379e759
+----- failed expectations -----
+----- error lines -----
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingIdentifier_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x7b8d4f6200> 9XUJ7M53NG.com.square
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withEquivalentConfigurationButDifferingFlavor_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x107b8cf10> 
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withEquivalentConfigurationButDifferingFlavor_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x7b8d4f6000>
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withEquivalentConfigurationButDifferingFlavor_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x7b8d4f6080>
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withEquivalentConfigurationButDifferingFlavor_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x7b8d4f6180>
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withEquivalentConfigurationButDifferingFlavor_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x7b8d4f6380>
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withSameIdentifierInDifferentAccessGroup_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x107b8cf10> 9XUJ7
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withSameIdentifierInDifferentAccessGroup_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x7b8d4f5980> 9XUJ
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withSameIdentifierInDifferentAccessGroup_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x7b8d4f5a00> 9XUJ
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withSameIdentifierInDifferentAccessGroup_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x7b8d4f6200> 9XUJ
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withSameIdentifierInDifferentAccessGroup_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x7b8d4f6400> 9XUJ
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:698: error: -[ValetTests.ValetIntegrationTests test_stringForKey_canReadDataWrittenOnAnotherThread] : failed - Threw KeychainError.missingEntitlement trying to set value
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:706: error: -[ValetTests.ValetIntegrationTests test_stringForKey_canReadDataWrittenOnAnotherThread] : failed - Threw KeychainError.itemNotFound trying to read value
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:731: error: -[ValetTests.ValetIntegrationTests test_stringForKey_canReadDataWrittenToValetAllocatedOnDifferentThread] : failed - Threw KeychainError.missingEntitlement trying to write value
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:739: error: -[ValetTests.ValetIntegrationTests test_stringForKey_canReadDataWrittenToValetAllocatedOnDifferentThread] : failed - Threw KeychainError.itemNotFound trying to read value
