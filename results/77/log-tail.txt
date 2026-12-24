@@ -1,0 +1,399 @@
+Creating working copy for https://github.com/rule-codes/parity
+Working copy of https://github.com/rule-codes/parity resolved at main (320471f)
+Creating working copy for https://github.com/rule-codes/ratio
+Working copy of https://github.com/rule-codes/ratio resolved at main (1fd5886)
+Creating working copy for https://github.com/rule-codes/product
+Working copy of https://github.com/rule-codes/product resolved at main (09cdd31)
+Creating working copy for https://github.com/rule-codes/indexed
+Working copy of https://github.com/rule-codes/indexed resolved at main (6e9addc)
+Building for debugging...
+[Computing dependencies]
+[Provisioning 4 / 209]
+[Constructing description]
+[Pre-planning 1 / 3407]
+[Planning 1 / 3407]
+[Planning 767 / 3407]
+[Planning 1229 / 3407]
+[Planning 1833 / 3407]
+[Planning 2625 / 3407]
+[Planning 2933 / 3407]
+[Planning 3102 / 3407]
+[Planning deferred tasks]
+[Constructing 1 / 8008]
+[Constructing 2545 / 8008]
+[Constructing 6468 / 8008]
+[Starting]
+[7 / 1516]
+[63 / 1516] Span
+[181 / 1516] Rational
+[296 / 1516] Map
+[426 / 1516] Hash Table
+[553 / 1516] Buffer
+[658 / 1516]
+In file included from /Users/runner/work/_temp/w/src/sqlite-handle/Sources/SQLite C Library Shims/library.c:8:
+/Users/runner/work/_temp/w/src/sqlite-handle/Sources/SQLite C Library Shims/include/sqlite3.h:7:2: warning: #include_next in file found relative to primary source file or found by absolute path; will search from start of include path [-Winclude-next-absolute-path]
+    7 | #include_next <sqlite3.h>
+      |  ^
+1 warning generated.
+[662 / 1541] Single
+[666 / 1551] Product
+[671 / 1564] Lazy
+[675 / 1577] FlatMap
+[681 / 1593] Carrier
+[684 / 1601] Always
+[687 / 1613] SQLite C Library Shims
+[694 / 1618] Single
+[698 / 1618] Standard Library Extensions Span
+[714 / 1618] Single
+[724 / 1618] SQLite Error
+[738 / 1618] Pair
+[752 / 1618] Map
+[771 / 1618] IETF
+[772 / 1618] ISO
+[787 / 1640] Integer
+[814 / 1640] Carrier
+[835 / 1640] Always
+[856 / 1640]
+[864 / 1640]
+[869 / 1640] Algebra
+[877 / 1640]
+[878 / 1640]
+[880 / 1640]
+[883 / 1640] Skip-product
+[886 / 1640] Single
+[892 / 1640]
+[896 / 1640] Serializer
+[898 / 1640] SQLite Error
+[901 / 1640] Pair-product
+[906 / 1640] Pair
+[908 / 1640] Map
+[910 / 1640] Map-product
+[913 / 1640] Operation
+[915 / 1640] Logic-product
+[916 / 1640] Lazy
+[921 / 1640] SQLite C Library Shims Tests-product
+[922 / 1640] SQLite C Library Shims Tests-product
+[926 / 1640] SQLite C Library Shims Tests-product
+[931 / 1640] Integer-product
+[934 / 1640] ISO-product
+[938 / 1640] Error-product
+[940 / 1640] FlatMap
+[943 / 1640] Integer
+[945 / 1640] Empty-product
+[950 / 1640] Contramap
+[952 / 1640] Checkpoint-product
+[954 / 1640] Checkpoint
+[957 / 1640] Tagged
+[959 / 1640] Tagged
+[964 / 1640] Append-product
+[968 / 1640]
+[975 / 1640] Pair
+[984 / 1640] Error
+[992 / 1640] Always
+[997 / 1642]
+[1000 / 1643] Polarity
+[1003 / 1650] Polarity
+[1009 / 1654] SQLite Handle
+[1013 / 1654] Polarity
+[1025 / 1654] Tagged-product
+[1027 / 1654] Tagged-product
+[1029 / 1654] Polarity
+[1032 / 1654] SQLite Error-product
+[1035 / 1655]
+[1042 / 1660] SQLite Handle
+[1044 / 1660] Optic
+[1053 / 1664] Ownership
+[1055 / 1664] Optic
+[1058 / 1664] Ownership
+[1061 / 1665]
+[1068 / 1667]
+[1071 / 1675] Predicate
+[1075 / 1678] Property
+[1087 / 1678] Property-product
+[1090 / 1678] SQLite Handle Tests-product
+[1091 / 1678] SQLite Handle Tests-product
+[1097 / 1678] IETF
+[1101 / 1683] Predicate
+[1109 / 1683] Multiplication
+[1113 / 1685]
+[1114 / 1688] IETF
+[1120 / 1692] IETF RFC
+[1124 / 1692] Magnitude
+[1127 / 1692] Magnitude
+[1132 / 1692]
+[1139 / 1693]
+[1142 / 1694] Ownership
+[1146 / 1702] Hash
+[1149 / 1702] Addition
+[1163 / 1702] Addition-product
+[1173 / 1707] Subtraction
+[1174 / 1707] Hash
+[1185 / 1708]
+[1188 / 1709] Subtraction
+[1191 / 1713] Rational
+[1193 / 1717] Rational
+[1195 / 1717] Rational
+[1204 / 1717] Cardinal
+[1212 / 1719]
+[1215 / 1720]
+[1218 / 1728] Search
+[1222 / 1732] Repetition
+[1229 / 1732] Search
+[1242 / 1732] Iterator
+[1244 / 1732] Search
+[1247 / 1732] Search
+[1253 / 1734] Search
+[1253 / 1734] Ordinal
+[1257 / 1742] Iterator
+[1258 / 1742] Ordinal
+[1261 / 1742] Ordinal
+[1268 / 1742] Iterator
+[1274 / 1743]
+[1277 / 1748] Sequence
+[1278 / 1748] Sequence
+[1279 / 1748] Sequence
+[1281 / 1748] Sequence
+[1289 / 1748]
+[1290 / 1749] Iterator
+[1293 / 1753] Scale
+[1296 / 1753] Scale
+[1301 / 1754]
+[1305 / 1758] Radix
+[1315 / 1760] Cursor
+[1315 / 1760] Radix
+[1319 / 1763] Sequence
+[1322 / 1767] Sequence
+[1326 / 1767] Index
+[1339 / 1767] Index-product
+[1343 / 1769] Index
+[1344 / 1769]
+[1345 / 1770]
+[1349 / 1782] Indexed
+[1352 / 1782] Span
+[1363 / 1782] Store
+[1367 / 1782] Indexed
+[1373 / 1782] Radix-product
+[1376 / 1782] Indexed
+[1378 / 1783] Index-product
+[1380 / 1786] Cyclic
+[1382 / 1794] Finite
+[1385 / 1798] Link
+[1395 / 1802] Cyclic
+[1403 / 1802] Finite
+[1414 / 1802] Bit Pattern
+[1420 / 1802] Link
+[1422 / 1802] Cyclic-product
+[1425 / 1802] Finite
+[1430 / 1802] Finite
+[1433 / 1808] Parity
+[1436 / 1812] Parity
+[1439 / 1812] Parity
+[1452 / 1812] Parity-product
+[1457 / 1814]
+[1460 / 1822] Rounding
+[1463 / 1822] Axis
+[1466 / 1822] Axis
+[1472 / 1822] Rounding
+[1479 / 1822]
+[1484 / 1823]
+[1488 / 1825]
+[1491 / 1833] Division
+[1499 / 1837] Shear
+[1502 / 1837] Division
+[1510 / 1837] Division-product
+[1512 / 1837] Ratio
+[1516 / 1837] Collection
+[1521 / 1838]
+[1523 / 1842] Vector
+[1524 / 1842] Vector
+[1525 / 1842] Vector
+[1527 / 1842] Vector
+[1533 / 1842] Vector
+[1535 / 1843] Division
+[1536 / 1844] Bit Pattern
+[1538 / 1848] Ratio
+[1539 / 1852] Coordinate
+[1541 / 1852] Ratio
+[1542 / 1852] Ratio
+[1554 / 1852] Ratio-product
+[1557 / 1852] Coordinate
+[1558 / 1853]
+[1563 / 1855] Affine
+[1563 / 1855] Ratio
+[1564 / 1858] Collection-product
+[1567 / 1862] Affine
+[1569 / 1866] Affine
+[1581 / 1866] Memory
+[1582 / 1866] Memory
+[1584 / 1866] Byte
+[1587 / 1866] Bit Vector
+[1593 / 1866] Shear
+[1597 / 1867]
+[1598 / 1868] Byte
+[1603 / 1873] Time
+[1604 / 1878] Memory
+[1606 / 1882] Time
+[1619 / 1882] Time
+[1622 / 1882] Memory
+[1628 / 1882] Memory
+[1629 / 1882] Memory
+[1631 / 1882] Memory-product
+[1633 / 1882] Storage
+[1635 / 1883]
+[1641 / 1884]
+[1643 / 1884] Storage
+[1647 / 1892] Memory Inline
+[1651 / 1892] Storage
+[1663 / 1892] Storage-product
+[1667 / 1894]
+[1669 / 1894] Memory Small
+[1674 / 1901] Memory Small
+[1677 / 1901] Buffer Storage
+[1688 / 1901] Buffer Storage
+[1692 / 1903] Memory Small
+[1695 / 1904]
+[1698 / 1912] Buffer Ring
+[1700 / 1916] Buffer Slots
+[1702 / 1916] Buffer Slots
+[1707 / 1916] Buffer Slots
+[1718 / 1916] Buffer Ring
+[1720 / 1916] Buffer Ring
+[1725 / 1916] Buffer Ring
+[1726 / 1916] Stack
+[1729 / 1916] Heap
+[1731 / 1919] Hash Table
+[1732 / 1921] Hash Table
+[1734 / 1929] Stack
+[1735 / 1933] Hash Table
+[1737 / 1933] Heap
+[1750 / 1933] Stack
+[1752 / 1941] Buffer Sharing
+[1753 / 1941] Stack
+[1767 / 1941] Heap
+[1768 / 1941] Stack
+[1777 / 1941] Buffer Sharing
+[1778 / 1941] Heap-product
+[1782 / 1941] Heap
+[1784 / 1941] Buffer Sharing
+[1788 / 1941]
+[1791 / 1942]
+[1792 / 1943]
+[1796 / 1948] Queue
+[1798 / 1956] Queue
+[1799 / 1956] Queue
+[1801 / 1956] Queue
+[1820 / 1956] Hash Table Indexed
+[1823 / 1956] Hash Table Indexed-product
+[1830 / 1956] Array
+[1832 / 1957]
+[1834 / 1957]
+[1840 / 1961] Set
+[1846 / 1961] Array-product
+[1849 / 1962] Set Ordered
+[1853 / 1966] Set Ordered
+[1860 / 1967] Set Ordered
+[1866 / 1971] Graph
+[1867 / 1971] Graph
+[1873 / 1972] Graph
+[1875 / 1972] Machine
+[1879 / 1976] Machine
+[1883 / 1976] Machine
+[1886 / 1977] Machine
+[1888 / 1977] Parser
+[1892 / 1983] Parser
+[1893 / 1983] Parser
+[1894 / 1983] Parser
+[1901 / 1984]
+[1904 / 1988] Binary
+[1909 / 1988] Binary
+[1914 / 1989]
+[1916 / 1989] Binary
+[1920 / 1993] Coder
+[1921 / 1993]
+[1927 / 1994] ASCII
+[1930 / 2000] ASCII
+[1931 / 2000] Coder
+[1933 / 2000] Coder
+[1934 / 2000] Coder
+[1936 / 2000] ASCII
+[1943 / 2002] IETF RFC 9562
+[1944 / 2006] ISO 8601
+[1946 / 2010] ISO 8601
+[1947 / 2010] IETF RFC 9562
+[1959 / 2010] ISO 8601-product
+[1960 / 2010] ISO 8601-product
+[1961 / 2010] ISO 8601-product
+[1962 / 2010] ISO 8601-1
+[1963 / 2010] IETF RFC 9562-product
+[1965 / 2011]
+[1968 / 2012]
+[1971 / 2014]
+[1983 / 2017] IETF RFC 4122
+[1993 / 2018] ISO 9075
+[1997 / 2022] ISO 9075
+[1998 / 2022] ISO 9075
+[2006 / 2023]
+[2006 / 2023] ISO 9075-2
+[2013 / 2025] ISO 9075-2
+[2017 / 2026] SQLite Handle Dialect
+[2019 / 2028] SQLite Handle Dialect
+[2028 / 2028] SQLite Handle Dialect-product
+Build complete! (90.70 sec)
+Test Suite 'All tests' started at 2026-12-24 11:34:35.846.
+Test Suite 'All tests' passed at 2026-12-24 11:34:35.852.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.006) seconds
+Test Suite 'All tests' started at 2026-12-24 11:34:36.238.
+Test Suite 'All tests' passed at 2026-12-24 11:34:36.242.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.003) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "SQLite Handle Tests" started.
+◇ Test "finalizing reports the error of the last step" started.
+◇ Test "an error has the extended code, the message and the statement" started.
+◇ Test "every type of value binds by index, and parameters have a count and names" started.
+◇ Test "a file, an in-memory and a URI database open with the caller's options, and close" started.
+◇ Test "a connection counts changes, knows the last row id and can be interrupted" started.
+◇ Test "a connection and a statement are not Sendable" started.
+◇ Test "the C handle takes calls this package does not make" started.
+◇ Test "a statement outlives its closed connection" started.
+◇ Test "the statements of a script are taken one by one, with the persistent option" started.
+◇ Test "a database that cannot be opened is an error that names it" started.
+◇ Test "a text that is not UTF-8 is an error" started.
+◇ Test "columns have a count, names, declared types and values that are lent, not copied" started.
+◇ Test "a statement steps, resets, unbinds and finalizes" started.
+◇ Test "opening installs no setting of its own" started.
+◇ Test "a statement says whether it only reads and gives its C handle" started.
+✔ Test "every type of value binds by index, and parameters have a count and names" passed after 0.006 seconds.
+✔ Test "finalizing reports the error of the last step" passed after 0.006 seconds.
+✔ Test "a connection and a statement are not Sendable" passed after 0.006 seconds.
+✔ Test "the C handle takes calls this package does not make" passed after 0.006 seconds.
+✔ Test "an error has the extended code, the message and the statement" passed after 0.006 seconds.
+✔ Test "a connection counts changes, knows the last row id and can be interrupted" passed after 0.006 seconds.
+✔ Test "the statements of a script are taken one by one, with the persistent option" passed after 0.006 seconds.
+✔ Test "a statement outlives its closed connection" passed after 0.006 seconds.
+✔ Test "a database that cannot be opened is an error that names it" passed after 0.006 seconds.
+✔ Test "a text that is not UTF-8 is an error" passed after 0.006 seconds.
+✔ Test "columns have a count, names, declared types and values that are lent, not copied" passed after 0.006 seconds.
+✔ Test "a statement steps, resets, unbinds and finalizes" passed after 0.006 seconds.
+✔ Test "opening installs no setting of its own" passed after 0.006 seconds.
+✔ Test "a statement says whether it only reads and gives its C handle" passed after 0.006 seconds.
+✔ Test "a file, an in-memory and a URI database open with the caller's options, and close" passed after 0.008 seconds.
+✔ Suite "SQLite Handle Tests" passed after 0.008 seconds.
+✔ Test run with 15 tests in 1 suite passed after 0.008 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "SQLite C Library Shims Tests" started.
+◇ Test "an FTS4 table takes columns, prefix indexes and FTS4 options" started.
+◇ Test "an FTS3 table answers the queries of the enhanced syntax, with parentheses" started.
+◇ Test "a name that is a URI opens the database the URI names" started.
+◇ Test "the library has the pre-update hook" started.
+◇ Test "an R-tree table finds the boxes within a box" started.
+✔ Test "a name that is a URI opens the database the URI names" passed after 0.003 seconds.
+✔ Test "the library has the pre-update hook" passed after 0.003 seconds.
+✔ Test "an R-tree table finds the boxes within a box" passed after 0.003 seconds.
+✔ Test "an FTS3 table answers the queries of the enhanced syntax, with parentheses" passed after 0.003 seconds.
+✔ Test "an FTS4 table takes columns, prefix indexes and FTS4 options" passed after 0.003 seconds.
+✔ Suite "SQLite C Library Shims Tests" passed after 0.004 seconds.
+✔ Test run with 5 tests in 1 suite passed after 0.004 seconds.

@@ -1,0 +1,8 @@
+===== SUMMARY (pkg rule-codes/sqlite-handle@126eaa93e3b71e8e42834ebed05e7f5d93e109ef, exit 0) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.003) seconds
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.006) seconds
+rule-codes/sqlite-handle 126eaa9
+✔ Test run with 15 tests in 1 suite passed after 0.008 seconds.
+✔ Test run with 5 tests in 1 suite passed after 0.004 seconds.
+----- failed expectations -----
+----- error lines -----
