@@ -1,0 +1,8 @@
+===== SUMMARY (pkg rule-forks/dduan-tomldecoder@e852c59938826dea0a2e8730e5d1a9f86be98f99, exit 0) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.004) seconds
+rule-forks/dduan-tomldecoder e852c59
+✔ Test run with 10 tests in 1 suite passed after 0.027 seconds.
+✔ Test run with 751 tests in 8 suites passed after 4.860 seconds.
+----- failed expectations -----
+----- error lines -----

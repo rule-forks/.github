@@ -1,0 +1,399 @@
+✔ Test "[inline-table] empty 01" passed after 1.142 seconds.
+✔ Test "[encoding] bom not at start 02" passed after 1.139 seconds.
+✔ Test "[local-date] year 3digits" passed after 1.139 seconds.
+✔ Test "[control] multi lf" passed after 1.138 seconds.
+✔ Test "[integer] capital oct" passed after 1.138 seconds.
+✔ Test "[integer] us after oct" passed after 1.138 seconds.
+✔ Test "[integer] leading zero 03" passed after 1.138 seconds.
+✔ Test "[table] llbrace" passed after 1.138 seconds.
+✔ Test "[bool] just t" passed after 1.137 seconds.
+✔ Test "[table] append with dotted keys 02" passed after 1.137 seconds.
+✔ Test "[datetime] offset plus no minute" passed after 1.138 seconds.
+✔ Test "[spec-1.1.0] common 46 1" passed after 1.136 seconds.
+✔ Test "[key] after array" passed after 1.132 seconds.
+✔ Test "[inline-table] duplicate key 01" passed after 1.130 seconds.
+✔ Test "[control] rawmulti cr" passed after 1.133 seconds.
+✔ Test "[table] newline 01" passed after 1.129 seconds.
+✔ Test "[integer] double us" passed after 1.130 seconds.
+✔ Test "[datetime] second trailing dotz" passed after 1.130 seconds.
+✔ Test "[key] without value 07" passed after 1.129 seconds.
+✔ Test "[integer] negative hex" passed after 1.129 seconds.
+✔ Test "[key] no eol 02" passed after 1.126 seconds.
+✔ Test "[array] no close 06" passed after 1.126 seconds.
+✔ Test "[string] missing quotes" passed after 1.129 seconds.
+✔ Test "[string] no close 03" passed after 1.124 seconds.
+✔ Test "[string] multiline bad escape 04" passed after 1.123 seconds.
+✔ Test "[string] multiline no close 05" passed after 1.123 seconds.
+✔ Test "[key] duplicate keys 01" passed after 1.123 seconds.
+✔ Test "[inline-table] bad key syntax" passed after 1.123 seconds.
+✔ Test "[control] multi del" passed after 1.123 seconds.
+✔ Test "[string] bad hex esc 03" passed after 1.123 seconds.
+✔ Test "[table] duplicate key 07" passed after 1.121 seconds.
+✔ Test "[string] bad hex esc 01" passed after 1.123 seconds.
+✔ Test "[integer] leading zero 02" passed after 1.123 seconds.
+✔ Test "[encoding] bad utf8 in string literal" passed after 1.121 seconds.
+✔ Test "[key] no eol 03" passed after 1.119 seconds.
+✔ Test "[string] literal multiline quotes 02" passed after 1.119 seconds.
+✔ Test "[control] comment del" passed after 1.119 seconds.
+✔ Test "[inline-table] no comma 01" passed after 1.119 seconds.
+✔ Test "[string] bad uni esc ml 01" passed after 1.119 seconds.
+✔ Test "[float] trailing dot plus" passed after 1.119 seconds.
+✔ Test "[control] string cr" passed after 1.119 seconds.
+✔ Test "[array] missing separator 02" passed after 1.119 seconds.
+✔ Test "[table] append with dotted keys 07" passed after 1.124 seconds.
+✔ Test "[integer] incomplete hex" passed after 1.119 seconds.
+✔ Test "[array] no comma 02" passed after 1.119 seconds.
+✔ Test "[string] bad multiline" passed after 1.119 seconds.
+✔ Test "[control] rawmulti us" passed after 1.119 seconds.
+✔ Test "[key] space" passed after 1.117 seconds.
+✔ Test "[datetime] no date time sep" passed after 1.117 seconds.
+✔ Test "[string] multiline bad escape 03" passed after 1.117 seconds.
+✔ Test "[key] no eol 05" passed after 1.117 seconds.
+✔ Test "[key] start dot" passed after 1.117 seconds.
+✔ Test "[string] bad hex esc 05" passed after 1.106 seconds.
+✔ Test "[control] comment null" passed after 1.106 seconds.
+✔ Test "[array] only comma 02" passed after 1.103 seconds.
+✔ Test "[table] no close 09" passed after 1.106 seconds.
+✔ Test "[key] special character" passed after 1.087 seconds.
+✔ Test "[table] no close 07" passed after 1.103 seconds.
+✔ Test "[float] exp double us" passed after 1.049 seconds.
+✔ Test "[array] text before array separator" passed after 1.049 seconds.
+✔ Test "[key] end in escape" passed after 1.049 seconds.
+✔ Test "[inline-table] overwrite 03" passed after 1.045 seconds.
+✔ Test "[key] partial quoted" passed after 1.042 seconds.
+✔ Test "[datetime] only T" passed after 1.045 seconds.
+✔ Test "[datetime] no leads month" passed after 1.049 seconds.
+✔ Test "[string] wrong close" passed after 1.042 seconds.
+✔ Test "[control] comment lf" passed after 1.042 seconds.
+✔ Test "[string] no open 02" passed after 1.031 seconds.
+✔ Test "[float] exp double e 01" passed after 1.035 seconds.
+✔ Test "[table] no close 04" passed after 1.031 seconds.
+✔ Test "[float] trailing us exp 01" passed after 1.035 seconds.
+✔ Test "[integer] incomplete oct" passed after 1.025 seconds.
+✔ Test "[table] newline 04" passed after 1.025 seconds.
+✔ Test "[table] no close 01" passed after 1.025 seconds.
+✔ Test "[datetime] feb 30" passed after 1.025 seconds.
+✔ Test "[inline-table] no close 02" passed after 1.024 seconds.
+✔ Test "[key] multiline key 01" passed after 1.024 seconds.
+✔ Test "[table] array no close 03" passed after 1.022 seconds.
+✔ Test "[string] literal multiline quotes 01" passed after 1.022 seconds.
+✔ Test "[float] trailing dot 01" passed after 1.022 seconds.
+✔ Test "[table] append with dotted keys 05" passed after 1.022 seconds.
+✔ Test "[string] missing quotes inline table" passed after 1.022 seconds.
+✔ Test "[local-datetime] mday under" passed after 1.031 seconds.
+✔ Test "[table] no close 05" passed after 1.025 seconds.
+✔ Test "[table] dotdot" passed after 1.020 seconds.
+✔ Test "[float] leading zero plus" passed after 1.022 seconds.
+✔ Test "[inline-table] no comma 02" passed after 1.020 seconds.
+✔ Test "[table] bare invalid character 01" passed after 1.020 seconds.
+✔ Test "[string] bad uni esc ml 04" passed after 1.017 seconds.
+✔ Test "[string] no close 08" passed after 1.013 seconds.
+✔ Test "[table] empty" passed after 1.013 seconds.
+✔ Test "[table] append with dotted keys 04" passed after 1.007 seconds.
+✔ Test "[key] only int" passed after 1.006 seconds.
+✔ Test "[float] exp trailing us" passed after 1.006 seconds.
+✔ Test "[key] without value 05" passed after 1.005 seconds.
+✔ Test "[integer] leading zero 01" passed after 1.005 seconds.
+✔ Test "[integer] capital bin" passed after 1.020 seconds.
+✔ Test "[string] multiline quotes 01" passed after 1.004 seconds.
+✔ Test "[control] rawstring cr" passed after 1.013 seconds.
+✔ Test "[local-date] mday under" passed after 1.004 seconds.
+✔ Test "[array] text after array entries" passed after 1.003 seconds.
+✔ Test "[string] bad uni esc ml 05" passed after 1.003 seconds.
+✔ Test "[float] double dot 01" passed after 1.004 seconds.
+✔ Test "[array] no close 01" passed after 1.003 seconds.
+✔ Test "[string] basic multiline unknown escape" passed after 0.999 seconds.
+✔ Test "[encoding] utf16 key" passed after 0.999 seconds.
+✔ Test "[spec-1.1.0] common 46 0" passed after 0.999 seconds.
+✔ Test "[table] append with dotted keys 06" passed after 1.003 seconds.
+✔ Test "[key] no eol 07" passed after 0.999 seconds.
+✔ Test "[table] duplicate key 08" passed after 0.996 seconds.
+✔ Test "[key] newline 05" passed after 0.999 seconds.
+✔ Test "[integer] positive oct" passed after 0.992 seconds.
+✔ Test "[string] bad slash escape" passed after 0.997 seconds.
+✔ Test "[bool] mixed case false" passed after 0.992 seconds.
+✔ Test "[datetime] offset minus no minute" passed after 0.992 seconds.
+✔ Test "[inline-table] overwrite 04" passed after 0.992 seconds.
+✔ Test "[string] multiline lit no close 04" passed after 0.992 seconds.
+✔ Test "[inline-table] overwrite 07" passed after 0.991 seconds.
+✔ Test "[table] no close 08" passed after 0.991 seconds.
+✔ Test "[control] string bs" passed after 0.991 seconds.
+✔ Test "[key] without value 01" passed after 0.991 seconds.
+✔ Test "[datetime] day zero" passed after 0.989 seconds.
+✔ Test "[key] after value" passed after 0.990 seconds.
+✔ Test "[key] multiline key 02" passed after 0.989 seconds.
+✔ Test "[datetime] only Tdot" passed after 0.989 seconds.
+✔ Test "[table] whitespace" passed after 0.989 seconds.
+✔ Test "[array] no close 02" passed after 0.989 seconds.
+✔ Test "[string] multiline no close 01" passed after 0.989 seconds.
+✔ Test "[datetime] offset minus no hour minute sep" passed after 0.985 seconds.
+✔ Test "[table] redefine 02" passed after 0.985 seconds.
+✔ Test "[control] only null" passed after 0.985 seconds.
+✔ Test "[float] trailing us" passed after 0.985 seconds.
+✔ Test "[encoding] bad utf8 in multiline" passed after 0.981 seconds.
+✔ Test "[key] bare invalid character 02" passed after 0.983 seconds.
+✔ Test "[datetime] offset plus no hour minute" passed after 0.981 seconds.
+✔ Test "[datetime] offset overflow hour" passed after 0.982 seconds.
+✔ Test "[control] bare null" passed after 0.975 seconds.
+✔ Test "[key] escape" passed after 0.974 seconds.
+✔ Test "[string] basic multiline out of range unicode escape 02" passed after 0.975 seconds.
+✔ Test "[bool] capitalized false" passed after 0.983 seconds.
+✔ Test "[control] string us" passed after 0.976 seconds.
+✔ Test "[local-date] no leads" passed after 0.976 seconds.
+✔ Test "[control] rawmulti null" passed after 0.976 seconds.
+✔ Test "[integer] leading zero sign 03" passed after 0.976 seconds.
+✔ Test "[float] trailing dot min" passed after 0.976 seconds.
+✔ Test "[string] basic unknown escape" passed after 0.976 seconds.
+✔ Test "[float] exp trailing us 02" passed after 0.976 seconds.
+✔ Test "[table] multiline key 02" passed after 0.976 seconds.
+✔ Test "[array] no close 03" passed after 0.976 seconds.
+✔ Test "[control] comment ff" passed after 0.976 seconds.
+✔ Test "[control] string null" passed after 0.976 seconds.
+✔ Test "[datetime] y10k" passed after 0.976 seconds.
+✔ Test "[control] bare cr" passed after 0.969 seconds.
+✔ Test "[integer] leading us bin" passed after 0.976 seconds.
+✔ Test "[datetime] time no leads" passed after 0.968 seconds.
+✔ Test "[float] leading dot" passed after 0.969 seconds.
+✔ Test "[inline-table] empty 02" passed after 0.968 seconds.
+✔ Test "[inline-table] duplicate key 04" passed after 0.968 seconds.
+✔ Test "[table] array no close 01" passed after 0.967 seconds.
+✔ Test "[inline-table] overwrite 01" passed after 0.968 seconds.
+✔ Test "[inline-table] empty 03" passed after 0.967 seconds.
+✔ Test "[float] inf incomplete 01" passed after 0.967 seconds.
+✔ Test "[table] no close 03" passed after 0.968 seconds.
+✔ Test "[table] duplicate key 04" passed after 0.967 seconds.
+✔ Test "[key] without value 02" passed after 0.966 seconds.
+✔ Test "[control] string lf" passed after 0.966 seconds.
+✔ Test "[table] no close 02" passed after 0.965 seconds.
+✔ Test "[key] only str" passed after 0.963 seconds.
+✔ Test "[float] nan capital" passed after 0.962 seconds.
+✔ Test "[string] bad escape 01" passed after 0.962 seconds.
+✔ Test "[string] no close 02" passed after 0.962 seconds.
+✔ Test "[float] leading dot plus" passed after 0.965 seconds.
+✔ Test "[string] no close 05" passed after 0.962 seconds.
+✔ Test "[key] newline 01" passed after 0.965 seconds.
+✔ Test "[key] open bracket" passed after 0.962 seconds.
+✔ Test "[string] bad uni esc ml 03" passed after 0.961 seconds.
+✔ Test "[bool] almost false" passed after 0.962 seconds.
+✔ Test "[float] inf capital" passed after 0.960 seconds.
+✔ Test "[string] bad uni esc 04" passed after 0.961 seconds.
+✔ Test "[local-datetime] time no leads" passed after 0.960 seconds.
+✔ Test "[datetime] no leads with milli" passed after 0.959 seconds.
+✔ Test "[datetime] offset minus minute 1digit" passed after 0.958 seconds.
+✔ Test "[key] newline 06" passed after 0.959 seconds.
+✔ Test "[local-datetime] feb 30" passed after 0.958 seconds.
+✔ Test "[table] empty implicit table" passed after 0.953 seconds.
+✔ Test "[float] double dot 02" passed after 0.959 seconds.
+✔ Test "[control] multi us" passed after 0.952 seconds.
+✔ Test "[string] text after string" passed after 0.951 seconds.
+✔ Test "[float] exp double e 02" passed after 0.950 seconds.
+✔ Test "[key] multiline key 04" passed after 0.950 seconds.
+✔ Test "[key] two equals 03" passed after 0.950 seconds.
+✔ Test "[bool] almost true with extra" passed after 0.950 seconds.
+✔ Test "[control] rawmulti lf" passed after 0.950 seconds.
+✔ Test "[control] comment us" passed after 0.950 seconds.
+✔ Test "[control] bare formfeed" passed after 0.949 seconds.
+✔ Test "[bool] almost true" passed after 0.953 seconds.
+✔ Test "[integer] capital hex" passed after 0.953 seconds.
+✔ Test "[float] nan incomplete 03" passed after 0.949 seconds.
+✔ Test "[array] missing separator 01" passed after 0.948 seconds.
+✔ Test "[string] bad uni esc 07" passed after 0.943 seconds.
+✔ Test "[string] basic out of range unicode escape 02" passed after 0.948 seconds.
+✔ Test "[encoding] bad utf8 in array" passed after 0.941 seconds.
+✔ Test "[spec-1.1.0] common 5" passed after 0.941 seconds.
+✔ Test "[bool] wrong case true" passed after 0.948 seconds.
+✔ Test "[local-time] hour over" passed after 0.948 seconds.
+✔ Test "[key] duplicate keys 02" passed after 0.938 seconds.
+✔ Test "[string] multiline bad escape 02" passed after 0.938 seconds.
+✔ Test "[array] tables 02" passed after 0.930 seconds.
+✔ Test "[table] duplicate key 02" passed after 0.938 seconds.
+✔ Test "[local-datetime] no leads with milli" passed after 0.930 seconds.
+✔ Test "[key] duplicate keys 04" passed after 0.930 seconds.
+✔ Test "[control] rawstring null" passed after 0.928 seconds.
+✔ Test "[local-datetime] mday over" passed after 0.928 seconds.
+✔ Test "[array] no close 04" passed after 0.928 seconds.
+✔ Test "[control] rawmulti del" passed after 0.928 seconds.
+✔ Test "[key] duplicate keys 09" passed after 0.922 seconds.
+✔ Test "[string] bad uni esc ml 02" passed after 0.919 seconds.
+✔ Test "[bool] mixed case" passed after 0.920 seconds.
+✔ Test "[local-datetime] y10k" passed after 0.928 seconds.
+✔ Test "[float] nan incomplete 01" passed after 0.916 seconds.
+✔ Test "[encoding] bom not at start 01" passed after 0.914 seconds.
+✔ Test "[string] bad uni esc 01" passed after 0.916 seconds.
+✔ Test "[inline-table] overwrite 10" passed after 0.914 seconds.
+✔ Test "[table] array implicit" passed after 0.914 seconds.
+✔ Test "[array] no comma 01" passed after 0.913 seconds.
+✔ Test "[integer] leading zero sign 01" passed after 0.914 seconds.
+✔ Test "[float] trailing exp minus" passed after 0.914 seconds.
+✔ Test "[key] single open bracket" passed after 0.912 seconds.
+✔ Test "[array] no close 05" passed after 0.912 seconds.
+✔ Test "[local-datetime] month under" passed after 0.912 seconds.
+✔ Test "[string] no open 03" passed after 0.912 seconds.
+✔ Test "[integer] negative oct" passed after 0.910 seconds.
+✔ Test "[key] dotted redefine table 01" passed after 0.910 seconds.
+✔ Test "[spec-1.1.0] common 49 0" passed after 0.899 seconds.
+✔ Test "[string] no open 01" passed after 0.899 seconds.
+✔ Test "[key] dotdot" passed after 0.898 seconds.
+✔ Test "[key] only float" passed after 0.898 seconds.
+✔ Test "[float] leading zero neg" passed after 0.898 seconds.
+✔ Test "[table] bare invalid character 02" passed after 0.894 seconds.
+✔ Test "[local-date] y10k" passed after 0.900 seconds.
+✔ Test "[string] multiline no close 04" passed after 0.894 seconds.
+✔ Test "[string] no close 07" passed after 0.893 seconds.
+✔ Test "[string] multiline escape space 01" passed after 0.897 seconds.
+✔ Test "[integer] trailing us hex" passed after 0.894 seconds.
+✔ Test "[encoding] bad utf8 in string" passed after 0.893 seconds.
+✔ Test "[key] without value 04" passed after 0.893 seconds.
+✔ Test "[array] double comma 01" passed after 0.893 seconds.
+✔ Test "[string] no open 07" passed after 0.893 seconds.
+✔ Test "[table] duplicate key 10" passed after 0.892 seconds.
+✔ Test "[string] multiline escape space 02" passed after 0.893 seconds.
+✔ Test "[string] bad byte escape" passed after 0.893 seconds.
+✔ Test "[datetime] only TZ" passed after 0.892 seconds.
+✔ Test "[datetime] minute over" passed after 0.892 seconds.
+✔ Test "[control] bare vertical tab" passed after 0.892 seconds.
+✔ Test "[table] nested brackets close" passed after 0.892 seconds.
+✔ Test "[integer] positive hex" passed after 0.892 seconds.
+✔ Test "[string] missing quotes array" passed after 0.892 seconds.
+✔ Test "[integer] double sign plus" passed after 0.892 seconds.
+✔ Test "[float] inf underscore" passed after 0.892 seconds.
+✔ Test "[local-datetime] feb 29" passed after 0.892 seconds.
+✔ Test "[local-date] trailing t" passed after 0.892 seconds.
+✔ Test "[string] no close 10" passed after 0.892 seconds.
+✔ Test "[string] no close 01" passed after 0.892 seconds.
+✔ Test "[table] duplicate key 06" passed after 0.892 seconds.
+✔ Test "[string] multiline no close 03" passed after 0.892 seconds.
+✔ Test "[encoding] bad codepoint" passed after 0.892 seconds.
+✔ Test "[local-time] time no leads 01" passed after 0.892 seconds.
+✔ Test "[array] no close table 01" passed after 0.892 seconds.
+✔ Test "[inline-table] overwrite 06" passed after 0.892 seconds.
+✔ Test "[datetime] trailing x" passed after 0.891 seconds.
+✔ Test "[spec-1.1.0] common 50 0" passed after 0.891 seconds.
+✔ Test "[key] duplicate keys 08" passed after 0.891 seconds.
+✔ Test "[float] exp dot 02" passed after 0.891 seconds.
+✔ Test "[key] duplicate keys 06" passed after 0.891 seconds.
+✔ Test "[key] two equals 01" passed after 0.891 seconds.
+✔ Test "[string] basic out of range unicode escape 01" passed after 0.891 seconds.
+✔ Test "[array] extending table" passed after 0.891 seconds.
+✔ Test "[array] no close 08" passed after 0.891 seconds.
+✔ Test "[string] bad escape 03" passed after 0.891 seconds.
+✔ Test "[string] no open 08" passed after 0.891 seconds.
+✔ Test "[float] exp leading us" passed after 0.891 seconds.
+✔ Test "[control] only ff" passed after 0.891 seconds.
+✔ Test "[inline-table] double comma" passed after 0.891 seconds.
+✔ Test "[array] no close table 02" passed after 0.891 seconds.
+✔ Test "[string] no open 06" passed after 0.891 seconds.
+✔ Test "[integer] trailing us" passed after 0.891 seconds.
+✔ Test "[encoding] utf16 comment" passed after 0.891 seconds.
+✔ Test "[table] newline 05" passed after 0.890 seconds.
+✔ Test "[inline-table] duplicate key 02" passed after 0.890 seconds.
+✔ Test "[bool] just f" passed after 0.890 seconds.
+✔ Test "[table] nested brackets open" passed after 0.889 seconds.
+✔ Test "[local-datetime] no t" passed after 0.889 seconds.
+✔ Test "[datetime] offset overflow minute" passed after 0.889 seconds.
+✔ Test "[table] duplicate key 05" passed after 0.889 seconds.
+✔ Test "[key] duplicate keys 05" passed after 0.889 seconds.
+✔ Test "[key] empty" passed after 0.889 seconds.
+✔ Test "[local-time] time no leads 02" passed after 0.889 seconds.
+✔ Test "[key] newline 02" passed after 0.889 seconds.
+✔ Test "[float] leading dot neg" passed after 0.889 seconds.
+✔ Test "[encoding] bad utf8 in comment" passed after 0.888 seconds.
+✔ Test "[string] basic multiline out of range unicode escape 01" passed after 0.889 seconds.
+✔ Test "[bool] mixed case true" passed after 0.888 seconds.
+✔ Test "[float] trailing exp plus" passed after 0.888 seconds.
+✔ Test "[float] inf incomplete 03" passed after 0.888 seconds.
+✔ Test "[table] overwrite array in parent" passed after 0.888 seconds.
+✔ Test "[key] duplicate keys 07" passed after 0.887 seconds.
+✔ Test "[spec-1.1.0] common 2" passed after 0.887 seconds.
+✔ Test "[string] bad hex esc 04" passed after 0.887 seconds.
+✔ Test "[table] with pound" passed after 0.887 seconds.
+✔ Test "[key] no eol 04" passed after 0.887 seconds.
+✔ Test "[key] quoted unclosed 01" passed after 0.887 seconds.
+✔ Test "[local-time] trailing dotdot" passed after 0.887 seconds.
+✔ Test "[control] multi cr" passed after 0.888 seconds.
+✔ Test "[inline-table] overwrite 05" passed after 0.887 seconds.
+✔ Test "[integer] double sign nex" passed after 0.885 seconds.
+✔ Test "[table] dot" passed after 0.885 seconds.
+✔ Test "[inline-table] overwrite 09" passed after 0.885 seconds.
+✔ Test "[string] basic multiline quotes" passed after 0.885 seconds.
+✔ Test "[datetime] mday under" passed after 0.885 seconds.
+✔ Test "[local-datetime] hour over" passed after 0.887 seconds.
+✔ Test "[local-date] feb 29" passed after 0.884 seconds.
+✔ Test "[control] only vt" passed after 0.883 seconds.
+✔ Test "[key] multiline key 03" passed after 0.879 seconds.
+✔ Test "[encoding] utf16 bom" passed after 0.879 seconds.
+✔ Test "[integer] incomplete bin" passed after 0.888 seconds.
+✔ Test "[float] leading zero" passed after 0.879 seconds.
+✔ Test "[local-datetime] minute over" passed after 0.878 seconds.
+✔ Test "[integer] invalid oct" passed after 0.869 seconds.
+✔ Test "[datetime] hour over" passed after 0.880 seconds.
+✔ Test "[local-time] minute over" passed after 0.879 seconds.
+✔ Test "[key] bare invalid character 01" passed after 0.869 seconds.
+✔ Test "[string] bad escape 02" passed after 0.869 seconds.
+✔ Suite LeafValueDecodingTests passed after 1.198 seconds.
+✔ Test nestedUnkeyedDecodingContainer() passed after 0.526 seconds.
+✔ Test nestedBooleanAndSpecialFloatArraysParse(_:) with 2 test cases passed after 0.526 seconds.
+✔ Test lenientIntegerDecodingStrategy() passed after 0.526 seconds.
+✔ Test foundationDateComponentsFromLocalDateTimeDecoding() passed after 0.526 seconds.
+✔ Test decodingSnakeCaseKeyStrategy() passed after 0.526 seconds.
+✔ Test superDecoder() passed after 0.526 seconds.
+✔ Test foundationDateComponentsFromLocalTimeDecoding() passed after 0.526 seconds.
+✔ Test optionalScalarArrayMismatchThrowsWithoutTrapping() passed after 0.526 seconds.
+✔ Test tomlIoExample() passed after 0.526 seconds.
+✔ Test mixingContainers() passed after 0.526 seconds.
+✔ Test singleValueContainer() passed after 0.526 seconds.
+✔ Test decodingCustomKeyStrategy() passed after 0.526 seconds.
+✔ Test decodingContainerKeyed() passed after 0.526 seconds.
+✔ Test topLevelTableCannotDecodeAsSingleValue() passed after 0.526 seconds.
+✔ Test basicGeneratedCodables() passed after 0.526 seconds.
+✔ Test foundationDateDecoding() passed after 0.526 seconds.
+✔ Test foundationDateComponentsFromLocalDateDecoding() passed after 0.526 seconds.
+✔ Test optionalFields() passed after 0.526 seconds.
+✔ Test arrayOfStringsParsing() passed after 0.521 seconds.
+✔ Suite DateTimeExactMatchTests passed after 1.199 seconds.
+✔ Suite DateStrategyTests passed after 1.199 seconds.
+✔ Suite DateTimeDescriptionTests passed after 1.199 seconds.
+✔ Suite TOMLValidationTests passed after 1.200 seconds.
+✔ Suite TOMLTableKeyMembershipTests passed after 1.202 seconds.
+✔ Suite TOMLInvalidationTests passed after 1.206 seconds.
+✔ Test twitter() passed after 0.952 seconds.
+✔ Test canada() passed after 4.181 seconds.
+✔ Suite TOMLDecoderTests passed after 4.856 seconds.
+✔ Test run with 751 tests in 8 suites passed after 4.860 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "TOMLDocument Tests" started.
+◇ Test "keys that a strategy makes the same define one table in parts" started.
+◇ Test "a time without seconds may have a fraction, and a leap second is refused" started.
+◇ Test "a decimal integer is also read as a float" started.
+◇ Test "a quoted key keeps its name under a strategy" started.
+◇ Test "a value that is no one word refuses the document" started.
+◇ Test "arrays of tables join, and a table goes to the element above it" started.
+◇ Test "a value at fault throws only when it is asked for" started.
+◇ Test "a date-time keeps its offset and how the text writes it" started.
+◇ Test "a dictionary holds each date and time as its own type and not as an optional" started.
+◇ Test "an error names the line of the value" started.
+◇ Test case passing 1 argument source → "﻿a = 1" to "a value that is no one word refuses the document" started.
+◇ Test case passing 1 argument source → "a = 7:32" to "a value that is no one word refuses the document" started.
+◇ Test case passing 1 argument source → "a = foo." to "a value that is no one word refuses the document" started.
+◇ Test case passing 1 argument source → "a = 2020-01-01x" to "a value that is no one word refuses the document" started.
+◇ Test case passing 1 argument source → "a = 12:13:14.." to "a value that is no one word refuses the document" started.
+◇ Test case passing 1 argument source → "a = _1.2" to "a value that is no one word refuses the document" started.
+◇ Test case passing 3 arguments text → "1979-05-27T07:32:00Z", offset → 0, features → Features(rawValue: 20) to "a date-time keeps its offset and how the text writes it" started.
+◇ Test case passing 3 arguments text → "1979-05-27t07:32:00z", offset → 0, features → Features(rawValue: 10) to "a date-time keeps its offset and how the text writes it" started.
+◇ Test case passing 3 arguments text → "1979-05-27T07:32:00+24:00", offset → 1440, features → Features(rawValue: 4) to "a date-time keeps its offset and how the text writes it" started.
+◇ Test case passing 3 arguments text → "1979-05-27 07:32:00-07:30", offset → -450, features → Features(rawValue: 0) to "a date-time keeps its offset and how the text writes it" started.
+◇ Test case passing 3 arguments text → "1979-05-27T07:32:00-24:00", offset → -1440, features → Features(rawValue: 4) to "a date-time keeps its offset and how the text writes it" started.
+✔ Test "a quoted key keeps its name under a strategy" passed after 0.025 seconds.
+✔ Test "a decimal integer is also read as a float" passed after 0.025 seconds.
+✔ Test "a value that is no one word refuses the document" with 6 test cases passed after 0.025 seconds.
+✔ Test "a time without seconds may have a fraction, and a leap second is refused" passed after 0.025 seconds.
+✔ Test "keys that a strategy makes the same define one table in parts" passed after 0.025 seconds.
+✔ Test "a value at fault throws only when it is asked for" passed after 0.025 seconds.
+✔ Test "arrays of tables join, and a table goes to the element above it" passed after 0.025 seconds.
+✔ Test "an error names the line of the value" passed after 0.024 seconds.
+✔ Test "a dictionary holds each date and time as its own type and not as an optional" passed after 0.025 seconds.
+✔ Test "a date-time keeps its offset and how the text writes it" with 5 test cases passed after 0.026 seconds.
+✔ Suite "TOMLDocument Tests" passed after 0.027 seconds.
+✔ Test run with 10 tests in 1 suite passed after 0.027 seconds.
