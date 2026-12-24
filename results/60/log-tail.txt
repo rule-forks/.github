@@ -1,0 +1,399 @@
+[611 / 802]
+[612 / 802]
+[613 / 802]
+[615 / 802]
+[616 / 802]
+[617 / 802]
+[619 / 802]
+[620 / 802] SwiftSyntaxBuilder
+[622 / 802]
+[622 / 802] SwiftSyntaxBuilder-product
+[623 / 802] SwiftSyntaxBuilder-product
+[624 / 802] SwiftSyntaxBuilder-product
+[627 / 802] SwiftSyntax
+[630 / 802] CustomDump
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Sources/CasePathsCore/Never+CasePathable.swift:24:48: warning: capture of non-Sendable type 'Value.Type' in an isolated closure [#SendableMetatypes]
+22 |   public var never: Case<Never> {
+23 |     @Sendable func absurd<T>(_: Never) -> T {}
+24 |     return Case<Never>(embed: absurd, extract: { (_: Value) in nil })
+   |                                                `- warning: capture of non-Sendable type 'Value.Type' in an isolated closure [#SendableMetatypes]
+25 |   }
+26 | }
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Sources/CasePathsCore/Optional+CasePathable.swift:46:21: warning: capture of non-Sendable type 'Wrapped.Type' in an isolated closure [#SendableMetatypes]
+ 44 |       let casePath = Wrapped.allCasePaths[keyPath: keyPath]
+ 45 |       return AnyCasePath(
+ 46 |         embed: { $0.map(casePath.embed) },
+    |                     `- warning: capture of non-Sendable type 'Wrapped.Type' in an isolated closure [#SendableMetatypes]
+ 47 |         extract: {
+ 48 |           guard case let .some(wrapped) = $0, let member = casePath.extract(from: wrapped)
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Sources/CasePathsCore/Optional+CasePathable.swift:48:43: warning: capture of non-Sendable type 'Wrapped.Type' in an isolated closure [#SendableMetatypes]
+ 46 |         embed: { $0.map(casePath.embed) },
+ 47 |         extract: {
+ 48 |           guard case let .some(wrapped) = $0, let member = casePath.extract(from: wrapped)
+    |                                           `- warning: capture of non-Sendable type 'Wrapped.Type' in an isolated closure [#SendableMetatypes]
+ 49 |           else { return .none }
+ 50 |           return member
+
+[#SendableMetatypes]: <https://docs.swift.org/compiler/documentation/diagnostics/sendable-metatypes>
+[630 / 802] SwiftSyntax
+[631 / 802] SwiftSyntaxBuilder
+[636 / 802] CustomDump
+[641 / 802] CustomDump-product
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Sources/CasePathsCore/CasePathable.swift:105:9: warning: capture of non-Sendable type 'Value.Type' in an isolated closure [#SendableMetatypes]
+103 |     return Case<AppendedValue>(
+104 |       embed: {
+105 |         _embed(Value.allCasePaths[keyPath: keyPath].embed($0))
+    |         `- warning: capture of non-Sendable type 'Value.Type' in an isolated closure [#SendableMetatypes]
+106 |       },
+107 |       extract: {
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Sources/CasePathsCore/CasePathable.swift:108:28: warning: capture of non-Sendable type 'Value.Type' in an isolated closure [#SendableMetatypes]
+106 |       },
+107 |       extract: {
+108 |         _extract(from: $0).flatMap(Value.allCasePaths[keyPath: keyPath].extract)
+    |                            `- warning: capture of non-Sendable type 'Value.Type' in an isolated closure [#SendableMetatypes]
+109 |       }
+110 |     )
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Sources/CasePathsCore/CasePathable.swift:603:9: warning: capture of non-Sendable type 'Value.Type' in an isolated closure [#SendableMetatypes]
+601 |     return AnyCasePath<Root, AppendedValue>(
+602 |       embed: {
+603 |         embed(Value.allCasePaths[keyPath: keyPath].embed($0))
+    |         `- warning: capture of non-Sendable type 'Value.Type' in an isolated closure [#SendableMetatypes]
+604 |       },
+605 |       extract: {
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Sources/CasePathsCore/CasePathable.swift:606:27: warning: capture of non-Sendable type 'Value.Type' in an isolated closure [#SendableMetatypes]
+604 |       },
+605 |       extract: {
+606 |         extract(from: $0).flatMap(
+    |                           `- warning: capture of non-Sendable type 'Value.Type' in an isolated closure [#SendableMetatypes]
+607 |           Value.allCasePaths[keyPath: keyPath].extract(from:)
+608 |         )
+
+[#SendableMetatypes]: <https://docs.swift.org/compiler/documentation/diagnostics/sendable-metatypes>
+[642 / 802] SnapshotTestingCustomDump
+[644 / 803]
+[646 / 807] SwiftIfConfig
+[646 / 807] CustomDump
+[649 / 807] SwiftIfConfig
+[654 / 807]
+[655 / 808] SwiftSyntaxMacros
+[658 / 808] SwiftParser
+[660 / 808] CustomDump
+[662 / 809]
+[664 / 813] SwiftSyntaxMacros
+[666 / 813] SwiftSyntaxMacros
+[668 / 813] SwiftSyntaxMacros
+[674 / 814]
+[677 / 814] SwiftDiagnostics-product
+[680 / 835]
+[682 / 839] SwiftSyntaxMacroExpansion
+[684 / 839]
+[686 / 839]
+[689 / 839] SwiftSyntaxMacroExpansion
+[698 / 839] SwiftSyntaxMacroExpansion
+[701 / 839]
+[702 / 839]
+[702 / 839] SwiftSyntaxMacrosGenericTestSupport
+[704 / 839] SwiftSyntaxMacrosGenericTestSupport
+[705 / 840]
+[708 / 841] SwiftSyntaxMacrosGenericTestSupport
+[710 / 843] SwiftSyntaxMacrosGenericTestSupport
+[713 / 847] SnapshotTestingCustomDump
+[714 / 847] SwiftSyntaxMacrosGenericTestSupport
+[729 / 847] SwiftCompilerPluginMessageHandling
+[730 / 847] SwiftCompilerPluginMessageHandling
+[736 / 847] SwiftCompilerPluginMessageHandling
+[738 / 848]
+[740 / 849] SwiftParserDiagnostics
+[742 / 850]
+[744 / 852] SwiftCompilerPlugin
+[745 / 852] SwiftCompilerPlugin
+[747 / 852] CasePathsCore
+[752 / 852] SwiftCompilerPlugin-product
+[755 / 858] SwiftParserDiagnostics-product
+[756 / 859]
+[759 / 861] CasePathsMacrosSupport
+[760 / 861] CasePathsMacrosSupport
+[761 / 861]
+[764 / 865] CasePathsMacrosSupport
+[765 / 865]
+[767 / 865] SwiftSyntaxMacrosTestSupport
+[784 / 865] SwiftSyntaxMacrosTestSupport-product
+[786 / 865] SwiftSyntaxMacrosTestSupport
+[790 / 867] CasePathsMacros
+[790 / 867] SwiftIfConfig
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Sources/CasePathsMacros/CasePathableMacro.swift:25:1: warning: deprecated default implementation is used to satisfy static method 'expansion(of:providingMembersOf:conformingTo:in:)' required by protocol 'MemberMacro': `MemberMacro` conformance should implement the `expansion` function that takes a `conformingTo` parameter [#DeprecatedDeclaration]
+23 | }
+24 | 
+25 | extension CasePathableMacro: MemberMacro {
+   | `- warning: deprecated default implementation is used to satisfy static method 'expansion(of:providingMembersOf:conformingTo:in:)' required by protocol 'MemberMacro': `MemberMacro` conformance should implement the `expansion` function that takes a `conformingTo` parameter [#DeprecatedDeclaration]
+26 |   public static func expansion(
+27 |     of node: AttributeSyntax,
+
+SwiftSyntaxMacros.MemberMacro.expansion:3:22: note: 'expansion(of:providingMembersOf:conformingTo:in:)' declared here
+1 | protocol MemberMacro {
+2 | @available(*, deprecated, message: "`MemberMacro` conformance should implement the `expansion` function that takes a `conformingTo` parameter")
+3 |   public static func expansion(of node: SwiftSyntax.AttributeSyntax, providingMembersOf declaration: some SwiftSyntax.DeclGroupSyntax, conformingTo protocols: [SwiftSyntax.TypeSyntax], in context: some SwiftSyntaxMacros.MacroExpansionContext) throws -> [SwiftSyntax.DeclSyntax]}
+  |                      `- note: 'expansion(of:providingMembersOf:conformingTo:in:)' declared here
+4 | 
+
+SwiftSyntaxMacros.MemberMacro.expansion:2:13: note: requirement 'expansion(of:providingMembersOf:conformingTo:in:)' declared here
+1 | protocol MemberMacro {
+2 | static func expansion(of node: SwiftSyntax.AttributeSyntax, providingMembersOf declaration: some SwiftSyntax.DeclGroupSyntax, conformingTo protocols: [SwiftSyntax.TypeSyntax], in context: some SwiftSyntaxMacros.MacroExpansionContext) throws -> [SwiftSyntax.DeclSyntax]}
+  |             `- note: requirement 'expansion(of:providingMembersOf:conformingTo:in:)' declared here
+3 | 
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[792 / 870] CasePathsMacros
+[793 / 870] CasePathsMacros
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Sources/CasePathsMacros/CasePathableMacro.swift:25:1: warning: deprecated default implementation is used to satisfy static method 'expansion(of:providingMembersOf:conformingTo:in:)' required by protocol 'MemberMacro': `MemberMacro` conformance should implement the `expansion` function that takes a `conformingTo` parameter [#DeprecatedDeclaration]
+23 | }
+24 | 
+25 | extension CasePathableMacro: MemberMacro {
+   | `- warning: deprecated default implementation is used to satisfy static method 'expansion(of:providingMembersOf:conformingTo:in:)' required by protocol 'MemberMacro': `MemberMacro` conformance should implement the `expansion` function that takes a `conformingTo` parameter [#DeprecatedDeclaration]
+26 |   public static func expansion(
+27 |     of node: AttributeSyntax,
+
+SwiftSyntaxMacros.MemberMacro.expansion:3:22: note: 'expansion(of:providingMembersOf:conformingTo:in:)' declared here
+1 | protocol MemberMacro {
+2 | @available(*, deprecated, message: "`MemberMacro` conformance should implement the `expansion` function that takes a `conformingTo` parameter")
+3 |   public static func expansion(of node: SwiftSyntax.AttributeSyntax, providingMembersOf declaration: some SwiftSyntax.DeclGroupSyntax, conformingTo protocols: [SwiftSyntax.TypeSyntax], in context: some SwiftSyntaxMacros.MacroExpansionContext) throws -> [SwiftSyntax.DeclSyntax]}
+  |                      `- note: 'expansion(of:providingMembersOf:conformingTo:in:)' declared here
+4 | 
+
+SwiftSyntaxMacros.MemberMacro.expansion:2:13: note: requirement 'expansion(of:providingMembersOf:conformingTo:in:)' declared here
+1 | protocol MemberMacro {
+2 | static func expansion(of node: SwiftSyntax.AttributeSyntax, providingMembersOf declaration: some SwiftSyntax.DeclGroupSyntax, conformingTo protocols: [SwiftSyntax.TypeSyntax], in context: some SwiftSyntaxMacros.MacroExpansionContext) throws -> [SwiftSyntax.DeclSyntax]}
+  |             `- note: requirement 'expansion(of:providingMembersOf:conformingTo:in:)' declared here
+3 | 
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[795 / 870] CasePathsMacros
+[801 / 870]
+[803 / 870] SwiftCompilerPluginMessageHandling
+[806 / 874] SwiftSyntaxMacrosGenericTestSupport
+[809 / 874] MacroTesting
+[817 / 874]
+[821 / 874] CasePathsMacrosSupport
+[831 / 875] CasePathsMacrosSupport-product
+[831 / 875] CasePathsMacros
+[834 / 878] CasePathsMacros
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Sources/CasePathsMacros/CasePathableMacro.swift:25:1: warning: deprecated default implementation is used to satisfy static method 'expansion(of:providingMembersOf:conformingTo:in:)' required by protocol 'MemberMacro': `MemberMacro` conformance should implement the `expansion` function that takes a `conformingTo` parameter [#DeprecatedDeclaration]
+23 | }
+24 | 
+25 | extension CasePathableMacro: MemberMacro {
+   | `- warning: deprecated default implementation is used to satisfy static method 'expansion(of:providingMembersOf:conformingTo:in:)' required by protocol 'MemberMacro': `MemberMacro` conformance should implement the `expansion` function that takes a `conformingTo` parameter [#DeprecatedDeclaration]
+26 |   public static func expansion(
+27 |     of node: AttributeSyntax,
+
+SwiftSyntaxMacros.MemberMacro.expansion:3:22: note: 'expansion(of:providingMembersOf:conformingTo:in:)' declared here
+1 | protocol MemberMacro {
+2 | @available(*, deprecated, message: "`MemberMacro` conformance should implement the `expansion` function that takes a `conformingTo` parameter")
+3 |   public static func expansion(of node: SwiftSyntax.AttributeSyntax, providingMembersOf declaration: some SwiftSyntax.DeclGroupSyntax, conformingTo protocols: [SwiftSyntax.TypeSyntax], in context: some SwiftSyntaxMacros.MacroExpansionContext) throws -> [SwiftSyntax.DeclSyntax]}
+  |                      `- note: 'expansion(of:providingMembersOf:conformingTo:in:)' declared here
+4 | 
+
+SwiftSyntaxMacros.MemberMacro.expansion:2:13: note: requirement 'expansion(of:providingMembersOf:conformingTo:in:)' declared here
+1 | protocol MemberMacro {
+2 | static func expansion(of node: SwiftSyntax.AttributeSyntax, providingMembersOf declaration: some SwiftSyntax.DeclGroupSyntax, conformingTo protocols: [SwiftSyntax.TypeSyntax], in context: some SwiftSyntaxMacros.MacroExpansionContext) throws -> [SwiftSyntax.DeclSyntax]}
+  |             `- note: requirement 'expansion(of:providingMembersOf:conformingTo:in:)' declared here
+3 | 
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Sources/CasePathsMacros/CasePathableMacro.swift:25:1: warning: deprecated default implementation is used to satisfy static method 'expansion(of:providingMembersOf:conformingTo:in:)' required by protocol 'MemberMacro': `MemberMacro` conformance should implement the `expansion` function that takes a `conformingTo` parameter [#DeprecatedDeclaration]
+23 | }
+24 | 
+25 | extension CasePathableMacro: MemberMacro {
+   | `- warning: deprecated default implementation is used to satisfy static method 'expansion(of:providingMembersOf:conformingTo:in:)' required by protocol 'MemberMacro': `MemberMacro` conformance should implement the `expansion` function that takes a `conformingTo` parameter [#DeprecatedDeclaration]
+26 |   public static func expansion(
+27 |     of node: AttributeSyntax,
+
+SwiftSyntaxMacros.MemberMacro.expansion:3:22: note: 'expansion(of:providingMembersOf:conformingTo:in:)' declared here
+1 | protocol MemberMacro {
+2 | @available(*, deprecated, message: "`MemberMacro` conformance should implement the `expansion` function that takes a `conformingTo` parameter")
+3 |   public static func expansion(of node: SwiftSyntax.AttributeSyntax, providingMembersOf declaration: some SwiftSyntax.DeclGroupSyntax, conformingTo protocols: [SwiftSyntax.TypeSyntax], in context: some SwiftSyntaxMacros.MacroExpansionContext) throws -> [SwiftSyntax.DeclSyntax]}
+  |                      `- note: 'expansion(of:providingMembersOf:conformingTo:in:)' declared here
+4 | 
+
+SwiftSyntaxMacros.MemberMacro.expansion:2:13: note: requirement 'expansion(of:providingMembersOf:conformingTo:in:)' declared here
+1 | protocol MemberMacro {
+2 | static func expansion(of node: SwiftSyntax.AttributeSyntax, providingMembersOf declaration: some SwiftSyntax.DeclGroupSyntax, conformingTo protocols: [SwiftSyntax.TypeSyntax], in context: some SwiftSyntaxMacros.MacroExpansionContext) throws -> [SwiftSyntax.DeclSyntax]}
+  |             `- note: requirement 'expansion(of:providingMembersOf:conformingTo:in:)' declared here
+3 | 
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[837 / 878] CasePathsMacros
+[838 / 878] CasePathsMacros
+[845 / 880] CasePaths
+[848 / 884] CasePaths
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Sources/CasePaths/EnumReflection.swift:246:2: warning: symbol name 'swift_getTypeByMangledNameInContext' is reserved for the Swift runtime and cannot be directly referenced without causing unpredictable behavior; this will become an error
+244 | }
+245 | 
+246 | @_silgen_name("swift_getTypeByMangledNameInContext")
+    |  `- warning: symbol name 'swift_getTypeByMangledNameInContext' is reserved for the Swift runtime and cannot be directly referenced without causing unpredictable behavior; this will become an error
+247 | private func swift_getTypeByMangledNameInContext(
+248 |   _ name: UnsafePointer<UInt8>,
+[849 / 884] CasePaths
+[851 / 884] CasePaths
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Sources/CasePaths/EnumReflection.swift:246:2: warning: symbol name 'swift_getTypeByMangledNameInContext' is reserved for the Swift runtime and cannot be directly referenced without causing unpredictable behavior; this will become an error
+244 | }
+245 | 
+246 | @_silgen_name("swift_getTypeByMangledNameInContext")
+    |  `- warning: symbol name 'swift_getTypeByMangledNameInContext' is reserved for the Swift runtime and cannot be directly referenced without causing unpredictable behavior; this will become an error
+247 | private func swift_getTypeByMangledNameInContext(
+248 |   _ name: UnsafePointer<UInt8>,
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Sources/CasePaths/Internal/Deprecations.swift:65:20: warning: capture of non-Sendable type 'Root.Type' in an isolated closure [#SendableMetatypes]
+ 63 |   @available(*, deprecated, message: "Use the '\\Optional.Cases.some' case key path, instead")
+ 64 |   public static var some: Self {
+ 65 |     .init(embed: { Root($0) }, extract: { $0.optional })
+    |                    `- warning: capture of non-Sendable type 'Root.Type' in an isolated closure [#SendableMetatypes]
+ 66 |   }
+ 67 | }
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Sources/CasePaths/Internal/Deprecations.swift:65:43: warning: capture of non-Sendable type 'Root.Type' in an isolated closure [#SendableMetatypes]
+ 63 |   @available(*, deprecated, message: "Use the '\\Optional.Cases.some' case key path, instead")
+ 64 |   public static var some: Self {
+ 65 |     .init(embed: { Root($0) }, extract: { $0.optional })
+    |                                           `- warning: capture of non-Sendable type 'Root.Type' in an isolated closure [#SendableMetatypes]
+ 66 |   }
+ 67 | }
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Sources/CasePaths/Internal/Deprecations.swift:334:16: warning: capture of non-Sendable type 'Value.Type' in an isolated closure [#SendableMetatypes]
+332 |   public static var rawValue: Self {
+333 |     .init(
+334 |       embed: { $0.rawValue },
+    |                `- warning: capture of non-Sendable type 'Value.Type' in an isolated closure [#SendableMetatypes]
+335 |       extract: { Value(rawValue: $0) }
+336 |     )
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Sources/CasePaths/Internal/Deprecations.swift:335:18: warning: capture of non-Sendable type 'Value.Type' in an isolated closure [#SendableMetatypes]
+333 |     .init(
+334 |       embed: { $0.rawValue },
+335 |       extract: { Value(rawValue: $0) }
+    |                  `- warning: capture of non-Sendable type 'Value.Type' in an isolated closure [#SendableMetatypes]
+336 |     )
+337 |   }
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Sources/CasePaths/Internal/Deprecations.swift:346:16: warning: capture of non-Sendable type 'Value.Type' in an isolated closure [#SendableMetatypes]
+344 |   public static var description: Self {
+345 |     .init(
+346 |       embed: { $0.description },
+    |                `- warning: capture of non-Sendable type 'Value.Type' in an isolated closure [#SendableMetatypes]
+347 |       extract: { Value($0) }
+348 |     )
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Sources/CasePaths/Internal/Deprecations.swift:347:18: warning: capture of non-Sendable type 'Value.Type' in an isolated closure [#SendableMetatypes]
+345 |     .init(
+346 |       embed: { $0.description },
+347 |       extract: { Value($0) }
+    |                  `- warning: capture of non-Sendable type 'Value.Type' in an isolated closure [#SendableMetatypes]
+348 |     )
+349 |   }
+
+[#SendableMetatypes]: <https://docs.swift.org/compiler/documentation/diagnostics/sendable-metatypes>
+[858 / 903]
+[860 / 903]
+[862 / 903]
+[864 / 903]
+[866 / 903]
+[867 / 903]
+[870 / 903] CasePaths
+[872 / 903] CasePathsTests-product
+[878 / 904]
+[881 / 904] CasePathsMacrosTests-product
+[883 / 904] CasePathsMacrosTests-product
+[887 / 904] CasePathsMacrosTests-product
+[889 / 904] CasePathsTests-product
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/XCTModifyTests.swift:34:7: warning: 'XCTModify(_:case:_:_:file:line:)' is deprecated: Use 'CasePathable.modify' to mutate an expected case, instead. [#DeprecatedDeclaration]
+ 32 | 
+ 33 |       var result = Result<Int, Error>.failure(SomeError())
+ 34 |       XCTModify(&result, case: \.success) {
+    |       `- warning: 'XCTModify(_:case:_:_:file:line:)' is deprecated: Use 'CasePathable.modify' to mutate an expected case, instead. [#DeprecatedDeclaration]
+ 35 |         $0 += 1
+ 36 |       }
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/XCTModifyTests.swift:53:7: warning: 'XCTModify(_:case:_:_:file:line:)' is deprecated: Use 'CasePathable.modify' to mutate an expected case, instead. [#DeprecatedDeclaration]
+ 51 | 
+ 52 |       var result = Optional(Destination.State.alert)
+ 53 |       XCTModify(&result, case: \.some.sheet) {
+    |       `- warning: 'XCTModify(_:case:_:_:file:line:)' is deprecated: Use 'CasePathable.modify' to mutate an expected case, instead. [#DeprecatedDeclaration]
+ 54 |         $0.count += 1
+ 55 |       }
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/XCTModifyTests.swift:72:7: warning: 'XCTModify(_:case:_:_:file:line:)' is deprecated: Use 'CasePathable.modify' to mutate an expected case, instead. [#DeprecatedDeclaration]
+ 70 | 
+ 71 |       var result = Optional<Result<Int, Error>>.none
+ 72 |       XCTModify(&result, case: \.some.success) {
+    |       `- warning: 'XCTModify(_:case:_:_:file:line:)' is deprecated: Use 'CasePathable.modify' to mutate an expected case, instead. [#DeprecatedDeclaration]
+ 73 |         $0 += 1
+ 74 |       }
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/XCTModifyTests.swift:91:7: warning: 'XCTModify(_:case:_:_:file:line:)' is deprecated: Use 'CasePathable.modify' to mutate an expected case, instead. [#DeprecatedDeclaration]
+ 89 | 
+ 90 |       var result = Result<Int, Error>.failure(SomeError())
+ 91 |       XCTModify(&result, case: \.success, "Should be success") {
+    |       `- warning: 'XCTModify(_:case:_:_:file:line:)' is deprecated: Use 'CasePathable.modify' to mutate an expected case, instead. [#DeprecatedDeclaration]
+ 92 |         $0 += 1
+ 93 |       }
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/XCTModifyTests.swift:100:7: warning: 'XCTModify(_:case:_:_:file:line:)' is deprecated: Use 'CasePathable.modify' to mutate an expected case, instead. [#DeprecatedDeclaration]
+ 98 | 
+ 99 |       var result = Result<Int, SomeError>.success(2)
+100 |       XCTModify(&result, case: \.success) {
+    |       `- warning: 'XCTModify(_:case:_:_:file:line:)' is deprecated: Use 'CasePathable.modify' to mutate an expected case, instead. [#DeprecatedDeclaration]
+101 |         $0 += 1
+102 |       }
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/XCTModifyTests.swift:110:7: warning: 'XCTModify(_:case:_:_:file:line:)' is deprecated: Use 'CasePathable.modify' to mutate an expected case, instead. [#DeprecatedDeclaration]
+108 | 
+109 |       var result = Optional(Result<Int, SomeError>.success(2))
+110 |       XCTModify(&result, case: \.some.success) {
+    |       `- warning: 'XCTModify(_:case:_:_:file:line:)' is deprecated: Use 'CasePathable.modify' to mutate an expected case, instead. [#DeprecatedDeclaration]
+111 |         $0 += 1
+112 |       }
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/XCTModifyTests.swift:126:7: warning: 'XCTModify(_:case:_:_:file:line:)' is deprecated: Use 'CasePathable.modify' to mutate an expected case, instead. [#DeprecatedDeclaration]
+124 | 
+125 |       var result = Result<Int, SomeError>.success(2)
+126 |       XCTModify(&result, case: \.success) {
+    |       `- warning: 'XCTModify(_:case:_:_:file:line:)' is deprecated: Use 'CasePathable.modify' to mutate an expected case, instead. [#DeprecatedDeclaration]
+127 |         _ = $0
+128 |       }
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/XCTModifyTests.swift:142:7: warning: 'XCTModify(_:case:_:_:file:line:)' is deprecated: Use 'CasePathable.modify' to mutate an expected case, instead. [#DeprecatedDeclaration]
+140 | 
+141 |       var result = Result<Int, SomeError>.success(2)
+142 |       XCTModify(&result, case: \.success) { _ in
+    |       `- warning: 'XCTModify(_:case:_:_:file:line:)' is deprecated: Use 'CasePathable.modify' to mutate an expected case, instead. [#DeprecatedDeclaration]
+143 |         throw SomeError()
+144 |       }
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/XCTModifyTests.swift:153:9: warning: 'XCTModify(_:case:_:_:file:line:)' is deprecated: Use 'CasePathable.modify' to mutate an expected case, instead. [#DeprecatedDeclaration]
+151 |       var result = Result<Int, SomeError>.success(2)
+152 |       XCTModifyLocals.$isExhaustive.withValue(false) {
+153 |         XCTModify(&result, case: \.success) {
+    |         `- warning: 'XCTModify(_:case:_:_:file:line:)' is deprecated: Use 'CasePathable.modify' to mutate an expected case, instead. [#DeprecatedDeclaration]
+154 |           _ = $0
+155 |         }
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[892 / 908] CasePathsTests-product
+error: SwiftCompile normal arm64 failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+    
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/CasePathableTests.swift:8:5: error: call can throw, but it is not marked with 'try' and the error is not handled
+ 6 |     struct MyError: Equatable, Error {}
+ 7 |     var result = Result<Int, MyError>.success(1)
+ 8 |     result.modify(\.success) { $0 += 1 }
+   |     `- error: call can throw, but it is not marked with 'try' and the error is not handled
+ 9 |     XCTAssertEqual(result, .success(2))
+10 |   }
+Failed frontend command:
+/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -emit-module -experimental-skip-non-inlinable-function-bodies-without-types /Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/.build/out/Intermediates.noindex/swift-case-paths.build/Debug/CasePathsTests-p.build/DerivedSources/test_entry_point.swift /Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/CasePathableTests.swift /Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/CasePathsTests.swift /Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/CaseSetTests.swift /Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/CompileTimeTests.swift /Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/DeprecatedTests.swift /Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/DeprecatedXCTModifyTests.swift /Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/MacroTests.swift /Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/ReflectionTests.swift /Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/XCTModifyTests.swift /Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/XCTUnwrapTests.swift -target arm64-apple-macos14.0 -module-can-import-version Testing 2503 0 -module-can-import-version XCTest 25517 0 -disable-cross-import-overlay-search -swift-module-cross-import Testing /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/Testing.framework/Modules/Testing.swiftcrossimport/AppKit.swiftoverlay -swift-module-cross-import Testing /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/Testing.framework/Modules/Testing.swiftcrossimport/CoreGraphics.swiftoverlay -swift-module-cross-import Testing /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/Testing.framework/Modules/Testing.swiftcrossimport/CoreImage.swiftoverlay -swift-module-cross-import Testing /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/Testing.framework/Modules/Testing.swiftcrossimport/CoreTransferable.swiftoverlay -swift-module-cross-import Testing /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/Testing.framework/Modules/Testing.swiftcrossimport/Foundation.swiftoverlay -load-resolved-plugin \#/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/.build/out/Products/Debug/CasePathsMacros\#CasePathsMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libFoundationMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#FoundationMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libObservationMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#ObservationMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libPreviewsMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#PreviewsMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libSwiftMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#SwiftMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libSwiftUIMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#SwiftUIMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing/libTestingMacros.dylib\#\#TestingMacros -disable-implicit-swift-modules -Xcc -fno-implicit-modules -Xcc -fno-implicit-module-maps -explicit-swift-module-map-file /Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/.build/out/Intermediates.noindex/swift-case-paths.build/Debug/CasePathsTests-p.build/Objects-normal/arm64/CasePathsTests-dependencies-1.json -Xllvm -aarch64-use-tbi -enable-objc-interop -stack-check -sdk /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -I /Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/.build/out/Products/Debug -Isystem /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/.build/out/Products/Debug/PackageFrameworks -F /Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/.build/out/Products/Debug -F /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -module-cache-path /Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -color-diagnostics -Xcc -fcolor-diagnostics -enable-testing -g -debug-info-format\=dwarf -dwarf-version\=4 -swift-version 6 -Onone -D SWIFT_PACKAGE -D DEBUG -D CasePaths2Deprecations -D ThrowingModify -D Xcode -serialize-debugging-options -load-plugin-executable /Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/.build/out/Products/Debug/CasePathsMacros\#CasePathsMacros -enable-experimental-feature DebugDescriptionMacro -empty-abi-descriptor -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -working-directory -Xcc /Users/runner/work/_temp/w/src -enable-anonymous-context-mangled-names -file-compilation-dir /Users/runner/work/_temp/w/src -Xcc -fmodule-map-file\=/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/.build/checkouts/swift-syntax/Sources/_SwiftSyntaxCShims/include/module.modulemap -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/.build/out/SDKStatCaches.noindex/macosx27.3-26C57-a0facfad118c1a7a18f0aad9463f6549008fdbce4333eae4a4cf0161b16a1204.sdkstatcache -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -Xcc -I/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/.build/checkouts/swift-syntax/Sources/_SwiftSyntaxCShims/include -Xcc -I/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/.build/out/Products/Debug/include -Xcc -I/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/.build/out/Intermediates.noindex/swift-case-paths.build/Debug/CasePathsTests-p.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/.build/out/Intermediates.noindex/swift-case-paths.build/Debug/CasePathsTests-p.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/.build/out/Intermediates.noindex/swift-case-paths.build/Debug/CasePathsTests-p.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -no-auto-bridging-header-chaining -module-name CasePathsTests -package-name pointfreeco_swift_case_paths -const-gather-protocols-file /Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/.build/out/Intermediates.noindex/swift-case-paths.build/Debug/CasePathsTests-p.build/Objects-normal/arm64/CasePathsTests_const_extract_protocols.json -disable-clang-spi -clang-target arm64-apple-macos27.3 -target-sdk-version 27.3 -target-sdk-name macosx27.3 -in-process-plugin-server-path /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -emit-module-doc-path /Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/.build/out/Intermediates.noindex/swift-case-paths.build/Debug/CasePathsTests-p.build/Objects-normal/arm64/CasePathsTests.swiftdoc -emit-module-source-info-path /Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/.build/out/Intermediates.noindex/swift-case-paths.build/Debug/CasePathsTests-p.build/Objects-normal/arm64/CasePathsTests.swiftsourceinfo -serialize-diagnostics-path /Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/.build/out/Intermediates.noindex/swift-case-paths.build/Debug/CasePathsTests-p.build/Objects-normal/arm64/CasePathsTests-primary-emit-module.dia -emit-dependencies-path /Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/.build/out/Intermediates.noindex/swift-case-paths.build/Debug/CasePathsTests-p.build/Objects-normal/arm64/CasePathsTests-primary-emit-module.d -parse-as-library -o /Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/.build/out/Intermediates.noindex/swift-case-paths.build/Debug/CasePathsTests-p.build/Objects-normal/arm64/CasePathsTests.swiftmodule -emit-abi-descriptor-path /Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/.build/out/Intermediates.noindex/swift-case-paths.build/Debug/CasePathsTests-p.build/Objects-normal/arm64/CasePathsTests.abi.json
+[893 / 908] CasePathsMacrosTests-product
+error: Build failed
+error: fatalError

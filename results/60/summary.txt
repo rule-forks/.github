@@ -1,0 +1,9 @@
+===== SUMMARY (pkg rule-forks/pointfreeco-swift-case-paths@62b28ae0c444549f8a9ea398fbe3d809937737e8, exit 1) =====
+rule-forks/pointfreeco-swift-case-paths 62b28ae
+----- failed expectations -----
+----- error lines -----
+   |     `- error: call can throw, but it is not marked with 'try' and the error is not handled
+/Users/runner/work/_temp/w/src/pointfreeco-swift-case-paths/Tests/CasePathsTests/CasePathableTests.swift:8:5: error: call can throw, but it is not marked with 'try' and the error is not handled
+error: Build failed
+error: SwiftCompile normal arm64 failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+error: fatalError
