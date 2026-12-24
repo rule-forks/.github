@@ -1,0 +1,399 @@
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCorruptFileErrorConditions]' passed (0.007 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCorruptSymbolicLinkErrorConditions]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCorruptSymbolicLinkErrorConditions]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCRC32Calculation]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCRC32Calculation]' passed (0.268 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCRC32Check]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCRC32Check]' passed (0.003 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCreateArchiveAddCompressedEntry]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCreateArchiveAddCompressedEntry]' passed (0.005 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCreateArchiveAddCompressedEntryToMemory]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCreateArchiveAddCompressedEntryToMemory]' passed (0.004 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCreateArchiveAddDirectory]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCreateArchiveAddDirectory]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCreateArchiveAddEntryErrorConditions]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCreateArchiveAddEntryErrorConditions]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCreateArchiveAddLargeCompressedEntry]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCreateArchiveAddLargeCompressedEntry]' passed (20.283 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCreateArchiveAddLargeUncompressedEntry]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCreateArchiveAddLargeUncompressedEntry]' passed (8.975 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCreateArchiveAddSymbolicLink]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCreateArchiveAddSymbolicLink]' passed (0.004 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCreateArchiveAddUncompressedEntry]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCreateArchiveAddUncompressedEntry]' passed (0.002 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCreateArchiveAddUncompressedEntryToMemory]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCreateArchiveAddUncompressedEntryToMemory]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCreateArchiveAddZeroSizeCompressedEntry]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCreateArchiveAddZeroSizeCompressedEntry]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCreateArchiveAddZeroSizeUncompressedEntry]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCreateArchiveAddZeroSizeUncompressedEntry]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCreateZIP64ArchiveWithLargeSize]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCreateZIP64ArchiveWithLargeSize]' passed (0.005 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCreateZIP64ArchiveWithLargeSizeOfCD]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCreateZIP64ArchiveWithLargeSizeOfCD]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCreateZIP64ArchiveWithTooManyEntries]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testCreateZIP64ArchiveWithTooManyEntries]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testDecodeChunksSmallerThanBufferSize]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testDecodeChunksSmallerThanBufferSize]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testDecodeThrowsWhenProviderSignalsEOFBeforeStreamEnd]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testDecodeThrowsWhenProviderSignalsEOFBeforeStreamEnd]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testDeprecatedContainmentCheck]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testDeprecatedContainmentCheck]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testDetectEntryType]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testDetectEntryType]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testDirectoryCreationHelperMethods]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testDirectoryCreationHelperMethods]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryInvalidAdditionalDataErrorConditions]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryInvalidAdditionalDataErrorConditions]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryInvalidPathEncodingErrorConditions]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryInvalidPathEncodingErrorConditions]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryInvalidSignatureErrorConditions]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryInvalidSignatureErrorConditions]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryInvalidZIP64ExtraFieldErrorConditions]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryInvalidZIP64ExtraFieldErrorConditions]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryIsCompressed]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryIsCompressed]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryMissingDataDescriptorErrorCondition]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryMissingDataDescriptorErrorCondition]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryScanForZIP64Field]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryScanForZIP64Field]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryScanForZIP64FieldErrorConditions]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryScanForZIP64FieldErrorConditions]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryTypeDetectionHeuristics]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryTypeDetectionHeuristics]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryValidDataDescriptor]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryValidDataDescriptor]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryValidZIP64DataDescriptor]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryValidZIP64DataDescriptor]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryWithZIP64ExtraField]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryWithZIP64ExtraField]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryWrongDataLengthErrorConditions]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryWrongDataLengthErrorConditions]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryZIP64ExtraField]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryZIP64ExtraField]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryZIP64FieldContainingFields]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryZIP64FieldContainingFields]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryZIP64FieldIncludingDiskNumberStart]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryZIP64FieldIncludingDiskNumberStart]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryZIP64FieldOnlyHasUncompressedSize]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testEntryZIP64FieldOnlyHasUncompressedSize]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractCompressedDataDescriptorArchive]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractCompressedDataDescriptorArchive]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractCompressedEntryCancelation]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractCompressedEntryCancelation]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractCompressedEntryWithInvalidZIP64Size]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractCompressedEntryWithInvalidZIP64Size]' passed (0.002 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractCompressedFolderEntries]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractCompressedFolderEntries]' passed (0.726 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractCompressedFolderEntriesFromMemory]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractCompressedFolderEntriesFromMemory]' passed (0.720 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractCompressedSymlinkWithSmallBufferSize]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractCompressedSymlinkWithSmallBufferSize]' passed (0.002 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractCompressedZIP64Entries]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractCompressedZIP64Entries]' passed (0.002 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractEncryptedArchiveErrorConditions]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractEncryptedArchiveErrorConditions]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractEntryWithInvalidZIP64DataOffset]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractEntryWithInvalidZIP64DataOffset]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractEntryWithInvalidZIP64Size]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractEntryWithInvalidZIP64Size]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractEntryWithZIP64DataDescriptor]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractEntryWithZIP64DataDescriptor]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractEntryWithZIP64SizeExceedingArchive]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractEntryWithZIP64SizeExceedingArchive]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractErrorConditions]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractErrorConditions]' passed (0.002 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractInvalidBufferSizeErrorConditions]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractInvalidBufferSizeErrorConditions]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractMSDOSArchive]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractMSDOSArchive]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractPreferredEncoding]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractPreferredEncoding]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractStoredFileWithWrongUncompressedSize]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractStoredFileWithWrongUncompressedSize]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractStoredSymlinkWithOversizedLocalHeader]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractStoredSymlinkWithOversizedLocalHeader]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractStoredSymlinkWithWrongUncompressedSize]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractStoredSymlinkWithWrongUncompressedSize]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractStoredZIP64Symlink]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractStoredZIP64Symlink]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractUncompressedDataDescriptorArchive]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractUncompressedDataDescriptorArchive]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractUncompressedEmptyFile]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractUncompressedEmptyFile]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractUncompressedEntryCancelation]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractUncompressedEntryCancelation]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractUncompressedFolderEntries]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractUncompressedFolderEntries]' passed (0.004 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractUncompressedFolderEntriesFromMemory]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractUncompressedFolderEntriesFromMemory]' passed (0.003 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractUncompressedZIP64Entries]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtractUncompressedZIP64Entries]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtraFieldDataReplacingZIP64Field]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testExtraFieldDataReplacingZIP64Field]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testFileAttributeHelperMethods]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testFileAttributeHelperMethods]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testFileModificationDate]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testFileModificationDate]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testFileModificationDateHelperMethods]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testFileModificationDateHelperMethods]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testFilePermissionHelperMethods]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testFilePermissionHelperMethods]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testFileSizeHelperMethods]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testFileSizeHelperMethods]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testFileTypeHelperMethods]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testFileTypeHelperMethods]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testInvalidCompressionMethodErrorConditions]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testInvalidCompressionMethodErrorConditions]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testInvalidPOSIXError]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testInvalidPOSIXError]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testInvalidSymlinkCompressionMethodErrorConditions]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testInvalidSymlinkCompressionMethodErrorConditions]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testIterateEntryWithOverflowingZIP64DataDescriptor]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testIterateEntryWithOverflowingZIP64DataDescriptor]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testIterateZIP64EntryWithDefaultDataDescriptor]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testIterateZIP64EntryWithDefaultDataDescriptor]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testLinuxTestSuiteIncludesAllTests]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testLinuxTestSuiteIncludesAllTests]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testMemoryArchiveErrorConditions]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testMemoryArchiveErrorConditions]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testMemoryArchiveWithInvalidLocalHeaderOffset]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testMemoryArchiveWithInvalidLocalHeaderOffset]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testPathDelimiterTraversalAttack]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testPathDelimiterTraversalAttack]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testPerformanceCRC32]' started.
+/Users/runner/work/_temp/w/src/weichsel-zipfoundation/Tests/ZIPFoundationTests/ZIPFoundationPerformanceTests.swift:121: Test Case '-[ZIPFoundationTests.ZIPFoundationTests testPerformanceCRC32]' measured [Time, seconds] average: 1.827, relative standard deviation: 8.890%, values: [1.708926, 1.652488, 1.789253, 1.700763, 1.662000, 1.736827, 2.054922, 1.874393, 1.950017, 2.138922], performanceMetricID:com.apple.XCTPerformanceMetric_WallClockTime, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.100, maxStandardDeviation: 0.100
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testPerformanceCRC32]' passed (24.461 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testPerformanceReadCompressed]' started.
+/Users/runner/work/_temp/w/src/weichsel-zipfoundation/Tests/ZIPFoundationTests/ZIPFoundationPerformanceTests.swift:105: Test Case '-[ZIPFoundationTests.ZIPFoundationTests testPerformanceReadCompressed]' measured [Time, seconds] average: 2.056, relative standard deviation: 5.700%, values: [1.976461, 1.921749, 1.948557, 2.056469, 1.996100, 2.055182, 2.026871, 2.136899, 2.354874, 2.090087], performanceMetricID:com.apple.XCTPerformanceMetric_WallClockTime, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.100, maxStandardDeviation: 0.100
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testPerformanceReadCompressed]' passed (39.087 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testPerformanceReadUncompressed]' started.
+/Users/runner/work/_temp/w/src/weichsel-zipfoundation/Tests/ZIPFoundationTests/ZIPFoundationPerformanceTests.swift:54: Test Case '-[ZIPFoundationTests.ZIPFoundationTests testPerformanceReadUncompressed]' measured [Time, seconds] average: 1.845, relative standard deviation: 3.294%, values: [1.814098, 1.837034, 1.913160, 1.802488, 1.801772, 1.745087, 1.805314, 1.870314, 1.935878, 1.929582], performanceMetricID:com.apple.XCTPerformanceMetric_WallClockTime, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.100, maxStandardDeviation: 0.100
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testPerformanceReadUncompressed]' passed (24.813 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testPerformanceWriteCompressed]' started.
+/Users/runner/work/_temp/w/src/weichsel-zipfoundation/Tests/ZIPFoundationTests/ZIPFoundationPerformanceTests.swift:72: Test Case '-[ZIPFoundationTests.ZIPFoundationTests testPerformanceWriteCompressed]' measured [Time, seconds] average: 14.772, relative standard deviation: 13.418%, values: [11.389157, 14.097707, 12.635742, 16.194472, 18.467647, 14.537408, 14.813424, 15.203236, 16.998574, 13.378225], performanceMetricID:com.apple.XCTPerformanceMetric_WallClockTime, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.100, maxStandardDeviation: 0.100
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testPerformanceWriteCompressed]' passed (152.033 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testPerformanceWriteUncompressed]' started.
+/Users/runner/work/_temp/w/src/weichsel-zipfoundation/Tests/ZIPFoundationTests/ZIPFoundationPerformanceTests.swift:21: Test Case '-[ZIPFoundationTests.ZIPFoundationTests testPerformanceWriteUncompressed]' measured [Time, seconds] average: 1.829, relative standard deviation: 4.113%, values: [1.816421, 1.763833, 1.894812, 1.770003, 1.736068, 1.772514, 1.824565, 1.960958, 1.948022, 1.798521], performanceMetricID:com.apple.XCTPerformanceMetric_WallClockTime, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.100, maxStandardDeviation: 0.100
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testPerformanceWriteUncompressed]' passed (22.927 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testPOSIXPermissions]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testPOSIXPermissions]' passed (0.003 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testProgressHelpers]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testProgressHelpers]' passed (0.002 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testReadChunkErrorConditions]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testReadChunkErrorConditions]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testReadEntryWithWrongDataDescriptorSizes]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testReadEntryWithWrongDataDescriptorSizes]' passed (0.003 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testReadOnlyFile]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testReadOnlyFile]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testReadOnlySlicedFile]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testReadOnlySlicedFile]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testReadStructureErrorConditions]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testReadStructureErrorConditions]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testReadWriteFile]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testReadWriteFile]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testReadZIP64ArchiveWithLowVersionNeededToExtract]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testReadZIP64ArchiveWithLowVersionNeededToExtract]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveCompressedEntry]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveCompressedEntry]' passed (0.326 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveDataDescriptorCompressedEntry]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveDataDescriptorCompressedEntry]' passed (0.005 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveEntryBeforeStoredSymlinkWithDataDescriptor]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveEntryBeforeStoredSymlinkWithDataDescriptor]' passed (0.004 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveEntryBeforeStoredSymlinkWithWrongSize]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveEntryBeforeStoredSymlinkWithWrongSize]' passed (0.003 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveEntryBeforeUnsignedDataDescriptor]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveEntryBeforeUnsignedDataDescriptor]' passed (0.005 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveEntryBeforeWrongDataDescriptorSize]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveEntryBeforeWrongDataDescriptorSize]' passed (0.005 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveEntryErrorConditions]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveEntryErrorConditions]' passed (0.005 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveEntryFromArchiveWithZIP64EOCD]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveEntryFromArchiveWithZIP64EOCD]' passed (0.005 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveEntryNextToDefaultDataDescriptor]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveEntryNextToDefaultDataDescriptor]' passed (0.006 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveEntryNextToWrongDefaultDataDescriptor]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveEntryNextToWrongDefaultDataDescriptor]' passed (0.005 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveEntryNextToWrongZIP64DataDescriptor]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveEntryNextToWrongZIP64DataDescriptor]' passed (0.003 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveEntryPreservesExtraFields]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveEntryPreservesExtraFields]' passed (0.004 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveEntryProgress]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveEntryProgress]' passed (0.326 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveEntryUpdatesSizeOfCentralDirectory]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveEntryUpdatesSizeOfCentralDirectory]' passed (0.012 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveEntryWithInvalidZIP64Size]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveEntryWithInvalidZIP64Size]' passed (0.003 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveEntryWithReorderedCentralDirectory]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveEntryWithReorderedCentralDirectory]' passed (0.016 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveEntryWithZIP64ExtendedInformation]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveEntryWithZIP64ExtendedInformation]' passed (0.008 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveUncompressedEntry]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveUncompressedEntry]' passed (0.277 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveZIP64EntryFromArchiveWithZIP64EOCD]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveZIP64EntryFromArchiveWithZIP64EOCD]' passed (0.004 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveZIP64EntryPreservesExtraFields]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testRemoveZIP64EntryPreservesExtraFields]' passed (0.003 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testReplaceCurrentArchiveWithArchiveCrossLink]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testReplaceCurrentArchiveWithArchiveCrossLink]' passed (12.133 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testSimpleTraversalAttack]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testSimpleTraversalAttack]' passed (0.025 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testSymlinkContainmentWithUnresolvablePaths]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testSymlinkContainmentWithUnresolvablePaths]' passed (0.011 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testSymlinkModificationDateTransferErrorConditions]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testSymlinkModificationDateTransferErrorConditions]' passed (0.006 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testSymlinkPermissionsTransferErrorConditions]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testSymlinkPermissionsTransferErrorConditions]' passed (0.002 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testTemporaryReplacementDirectoryURL]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testTemporaryReplacementDirectoryURL]' passed (0.752 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipChainedSymlinkTraversal]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipChainedSymlinkTraversal]' passed (0.029 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipCompressedSymlink]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipCompressedSymlink]' passed (0.015 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipCompressedZIP64Item]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipCompressedZIP64Item]' passed (0.613 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipDeferredSymlinkTraversal]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipDeferredSymlinkTraversal]' passed (0.002 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipDirectoryEntryMarkedAsFile]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipDirectoryEntryMarkedAsFile]' passed (0.003 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipEntryIntoDirectoryAlias]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipEntryIntoDirectoryAlias]' passed (0.005 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipEntryPathTraversalThroughSymlink]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipEntryPathTraversalThroughSymlink]' passed (0.002 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipEntryThroughContainedSymlink]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipEntryThroughContainedSymlink]' passed (0.005 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipEntryThroughSymlinkToTildeDirectory]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipEntryThroughSymlinkToTildeDirectory]' passed (0.002 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipEntryThroughUncontainedSymlink]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipEntryThroughUncontainedSymlink]' passed (0.003 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipEntryWithLeadingCombiningMark]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipEntryWithLeadingCombiningMark]' passed (0.002 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipEntryWithoutName]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipEntryWithoutName]' passed (0.002 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipEntryWithParentReference]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipEntryWithParentReference]' passed (0.006 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipEntryWithWrongDataDescriptor]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipEntryWithWrongDataDescriptor]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipIntoSymlinkLoop]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipIntoSymlinkLoop]' passed (0.002 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipItem]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipItem]' passed (0.422 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipItemErrorConditions]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipItemErrorConditions]' passed (0.010 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipItemProgress]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipItemProgress]' passed (0.433 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipItemToRelativeDestination]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipItemToRelativeDestination]' passed (0.390 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipItemWithInvalidZIP64SizeProgress]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipItemWithInvalidZIP64SizeProgress]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipItemWithPreferredEncoding]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipItemWithPreferredEncoding]' passed (0.003 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipItemWithZIP64DataDescriptor]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipItemWithZIP64DataDescriptor]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipSymlink]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipSymlink]' passed (0.003 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipSymlinkToNotYetExistingSymlink]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipSymlinkToNotYetExistingSymlink]' passed (0.003 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipSymlinkWithInvalidDestination]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipSymlinkWithInvalidDestination]' passed (0.031 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipSymlinkWithTildeDestination]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipSymlinkWithTildeDestination]' passed (0.003 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipUncompressedZIP64Item]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipUncompressedZIP64Item]' passed (0.327 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipUncontainedSymlink]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUnzipUncontainedSymlink]' passed (0.004 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUpdateArchiveRemoveUncompressedEntryFromMemory]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUpdateArchiveRemoveUncompressedEntryFromMemory]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUpdatedCentralDirectoryStructureKeepsOtherExtraFields]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUpdatedCentralDirectoryStructureKeepsOtherExtraFields]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUpdatedCentralDirectoryStructureKeepsVersionNeededToExtract]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUpdatedCentralDirectoryStructureKeepsVersionNeededToExtract]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUpdatedCentralDirectoryStructureRemovesUnneededZIP64Field]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUpdatedCentralDirectoryStructureRemovesUnneededZIP64Field]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUpdatedCentralDirectoryStructureWithExceedingExtraFieldLength]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUpdatedCentralDirectoryStructureWithExceedingExtraFieldLength]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUpdatedCentralDirectoryStructureWithZeroZIP64Values]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testUpdatedCentralDirectoryStructureWithZeroZIP64Values]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testWriteChunkErrorConditions]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testWriteChunkErrorConditions]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testWriteEOCDWithTooLargeCentralDirectoryOffset]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testWriteEOCDWithTooLargeCentralDirectoryOffset]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testWriteEOCDWithTooLargeSizeOfCentralDirectory]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testWriteEOCDWithTooLargeSizeOfCentralDirectory]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testWriteEOCDWithTooSmallCentralDirectory]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testWriteEOCDWithTooSmallCentralDirectory]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testWriteLargeChunk]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testWriteLargeChunk]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testWriteLargeChunkErrorConditions]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testWriteLargeChunkErrorConditions]' passed (0.001 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testWriteOnlyFile]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testWriteOnlyFile]' passed (0.000 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testZIP64ArchiveAddEntryProgress]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testZIP64ArchiveAddEntryProgress]' passed (0.011 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testZipCompressedZIP64Item]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testZipCompressedZIP64Item]' passed (0.005 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testZipItem]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testZipItem]' passed (0.008 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testZipItemErrorConditions]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testZipItemErrorConditions]' passed (0.005 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testZipItemProgress]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testZipItemProgress]' passed (0.004 seconds).
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testZipUncompressedZIP64Item]' started.
+Test Case '-[ZIPFoundationTests.ZIPFoundationTests testZipUncompressedZIP64Item]' passed (0.002 seconds).
+Test Suite 'ZIPFoundationTests' passed at 2026-12-24 12:52:06.886.
+	 Executed 190 tests, with 0 failures (0 unexpected) in 311.482 (311.665) seconds
+Test Suite 'ZIPFoundationTests.xctest' passed at 2026-12-24 12:52:06.886.
+	 Executed 190 tests, with 0 failures (0 unexpected) in 311.482 (311.665) seconds
+Test Suite 'All tests' passed at 2026-12-24 12:52:06.886.
+	 Executed 190 tests, with 0 failures (0 unexpected) in 311.482 (311.666) seconds
+Test Suite 'All tests' started at 2026-12-24 12:52:07.330.
+Test Suite 'All tests' passed at 2026-12-24 12:52:07.336.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.006) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "ZIPFoundation Fork Tests" started.
+◇ Test "an archive in memory keeps the kind, permissions and date of its entries" started.
+◇ Test "a stream that is cut off is an error" started.
+◇ Test "a consumer that refuses stops a stream that expands without end" started.
+◇ Test "what is compressed is decompressed in chunks no larger than the buffer" started.
+◇ Test "a checksum goes on from the value of the bytes before" started.
+◇ Test case passing 2 arguments count → 0, bufferSize → 1 to "what is compressed is decompressed in chunks no larger than the buffer" started.
+◇ Test case passing 2 arguments count → 0, bufferSize → 100 to "what is compressed is decompressed in chunks no larger than the buffer" started.
+◇ Test case passing 2 arguments count → 0, bufferSize → 1024 to "what is compressed is decompressed in chunks no larger than the buffer" started.
+◇ Test case passing 2 arguments count → 0, bufferSize → 262144 to "what is compressed is decompressed in chunks no larger than the buffer" started.
+◇ Test case passing 2 arguments count → 1, bufferSize → 1 to "what is compressed is decompressed in chunks no larger than the buffer" started.
+◇ Test case passing 2 arguments count → 1, bufferSize → 100 to "what is compressed is decompressed in chunks no larger than the buffer" started.
+◇ Test case passing 2 arguments count → 1, bufferSize → 1024 to "what is compressed is decompressed in chunks no larger than the buffer" started.
+◇ Test case passing 2 arguments count → 1, bufferSize → 262144 to "what is compressed is decompressed in chunks no larger than the buffer" started.
+◇ Test case passing 2 arguments count → 1023, bufferSize → 1 to "what is compressed is decompressed in chunks no larger than the buffer" started.
+◇ Test case passing 2 arguments count → 1023, bufferSize → 100 to "what is compressed is decompressed in chunks no larger than the buffer" started.
+◇ Test case passing 2 arguments count → 1023, bufferSize → 1024 to "what is compressed is decompressed in chunks no larger than the buffer" started.
+◇ Test case passing 2 arguments count → 1024, bufferSize → 1 to "what is compressed is decompressed in chunks no larger than the buffer" started.
+◇ Test case passing 2 arguments count → 1023, bufferSize → 262144 to "what is compressed is decompressed in chunks no larger than the buffer" started.
+◇ Test case passing 2 arguments count → 1024, bufferSize → 100 to "what is compressed is decompressed in chunks no larger than the buffer" started.
+◇ Test case passing 2 arguments count → 1024, bufferSize → 1024 to "what is compressed is decompressed in chunks no larger than the buffer" started.
+◇ Test case passing 2 arguments count → 1024, bufferSize → 262144 to "what is compressed is decompressed in chunks no larger than the buffer" started.
+◇ Test case passing 2 arguments count → 1025, bufferSize → 1 to "what is compressed is decompressed in chunks no larger than the buffer" started.
+◇ Test case passing 2 arguments count → 1025, bufferSize → 100 to "what is compressed is decompressed in chunks no larger than the buffer" started.
+◇ Test case passing 2 arguments count → 1025, bufferSize → 1024 to "what is compressed is decompressed in chunks no larger than the buffer" started.
+◇ Test case passing 2 arguments count → 1025, bufferSize → 262144 to "what is compressed is decompressed in chunks no larger than the buffer" started.
+◇ Test case passing 2 arguments count → 4096, bufferSize → 1 to "what is compressed is decompressed in chunks no larger than the buffer" started.
+◇ Test case passing 2 arguments count → 4096, bufferSize → 100 to "what is compressed is decompressed in chunks no larger than the buffer" started.
+◇ Test case passing 2 arguments count → 4096, bufferSize → 1024 to "what is compressed is decompressed in chunks no larger than the buffer" started.
+◇ Test case passing 2 arguments count → 4096, bufferSize → 262144 to "what is compressed is decompressed in chunks no larger than the buffer" started.
+◇ Test case passing 2 arguments count → 100000, bufferSize → 1 to "what is compressed is decompressed in chunks no larger than the buffer" started.
+◇ Test case passing 2 arguments count → 100000, bufferSize → 100 to "what is compressed is decompressed in chunks no larger than the buffer" started.
+◇ Test case passing 2 arguments count → 100000, bufferSize → 1024 to "what is compressed is decompressed in chunks no larger than the buffer" started.
+◇ Test case passing 2 arguments count → 100000, bufferSize → 262144 to "what is compressed is decompressed in chunks no larger than the buffer" started.
+✔ Test "an archive in memory keeps the kind, permissions and date of its entries" passed after 0.657 seconds.
+✔ Test "a checksum goes on from the value of the bytes before" passed after 0.657 seconds.
+✔ Test "a stream that is cut off is an error" passed after 0.658 seconds.
+✔ Test "what is compressed is decompressed in chunks no larger than the buffer" with 28 test cases passed after 0.667 seconds.
+✔ Test "a consumer that refuses stops a stream that expands without end" passed after 4.388 seconds.
+✔ Suite "ZIPFoundation Fork Tests" passed after 4.388 seconds.
+✔ Test run with 5 tests in 1 suite passed after 4.389 seconds.

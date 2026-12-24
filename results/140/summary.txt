@@ -1,0 +1,9 @@
+===== SUMMARY (pkg rule-forks/weichsel-zipfoundation@7d5832fa718ac1c36a6b8197870a29342bc3cf0f, exit 0) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.006) seconds
+	 Executed 190 tests, with 0 failures (0 unexpected) in 311.482 (311.665) seconds
+	 Executed 190 tests, with 0 failures (0 unexpected) in 311.482 (311.666) seconds
+rule-forks/weichsel-zipfoundation 7d5832f
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+✔ Test run with 5 tests in 1 suite passed after 4.389 seconds.
+----- failed expectations -----
+----- error lines -----
