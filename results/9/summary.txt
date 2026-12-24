@@ -1,0 +1,25 @@
+===== SUMMARY (pkg rule-forks/pointfreeco-swift-macro-testing@d984cc6a4b3630de5c778472455780d8486e6451, exit 0) =====
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.005 (0.005) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.005 (0.006) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.006 (0.006) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.007 (0.007) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.010 (0.010) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.011 (0.012) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.005 (0.005) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.007 (0.007) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.009 (0.010) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.010 (0.011) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.014 (0.015) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.026 (0.027) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.032 (0.033) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.011 (0.012) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.015 (0.017) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.081 (0.082) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.010 (0.011) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.043 (0.044) seconds
+	 Executed 65 tests, with 0 failures (0 unexpected) in 3.854 (3.871) seconds
+	 Executed 65 tests, with 0 failures (0 unexpected) in 3.854 (3.874) seconds
+rule-forks/pointfreeco-swift-macro-testing d984cc6
+✔ Test run with 4 tests in 2 suites passed after 0.020 seconds.
+----- failed expectations -----
+----- error lines -----
