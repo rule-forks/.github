@@ -1,0 +1,33 @@
+===== SUMMARY (pkg rule-forks/apple-swift-atomics@1954c680853fc50f1ec150545ed60c02b713592e, exit 0) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.003) seconds
+	 Executed 102 tests, with 0 failures (0 unexpected) in 0.018 (0.029) seconds
+	 Executed 102 tests, with 0 failures (0 unexpected) in 0.019 (0.030) seconds
+	 Executed 102 tests, with 0 failures (0 unexpected) in 0.021 (0.033) seconds
+	 Executed 102 tests, with 0 failures (0 unexpected) in 0.021 (0.034) seconds
+	 Executed 102 tests, with 0 failures (0 unexpected) in 0.022 (0.034) seconds
+	 Executed 102 tests, with 0 failures (0 unexpected) in 0.023 (0.037) seconds
+	 Executed 102 tests, with 0 failures (0 unexpected) in 0.025 (0.049) seconds
+	 Executed 102 tests, with 0 failures (0 unexpected) in 0.032 (0.051) seconds
+	 Executed 102 tests, with 0 failures (0 unexpected) in 0.033 (0.049) seconds
+	 Executed 1972 tests, with 0 failures (0 unexpected) in 58.712 (58.982) seconds
+	 Executed 1972 tests, with 0 failures (0 unexpected) in 58.712 (58.984) seconds
+	 Executed 20 tests, with 0 failures (0 unexpected) in 26.768 (26.775) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 1.170 (1.171) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.004 (0.006) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 12.633 (12.634) seconds
+	 Executed 49 tests, with 0 failures (0 unexpected) in 17.715 (17.727) seconds
+	 Executed 52 tests, with 0 failures (0 unexpected) in 0.009 (0.014) seconds
+	 Executed 52 tests, with 0 failures (0 unexpected) in 0.010 (0.016) seconds
+	 Executed 52 tests, with 0 failures (0 unexpected) in 0.011 (0.017) seconds
+	 Executed 52 tests, with 0 failures (0 unexpected) in 0.012 (0.018) seconds
+	 Executed 52 tests, with 0 failures (0 unexpected) in 0.013 (0.019) seconds
+	 Executed 52 tests, with 0 failures (0 unexpected) in 0.013 (0.020) seconds
+	 Executed 52 tests, with 0 failures (0 unexpected) in 0.014 (0.021) seconds
+	 Executed 52 tests, with 0 failures (0 unexpected) in 0.016 (0.025) seconds
+	 Executed 52 tests, with 0 failures (0 unexpected) in 0.018 (0.027) seconds
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+	 Executed 82 tests, with 0 failures (0 unexpected) in 0.015 (0.025) seconds
+rule-forks/apple-swift-atomics 1954c68
+----- failed expectations -----
+----- error lines -----
