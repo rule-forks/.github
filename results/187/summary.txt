@@ -1,0 +1,7 @@
+===== SUMMARY (pkg rule-forks/1024jp-GzipSwift@81a4253052cf7c2e80c7679ba00cdc2a60678aff, exit 0) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+rule-forks/1024jp-GzipSwift 81a4253
+✔ Test run with 11 tests in 2 suites passed after 0.634 seconds.
+✔ Test run with 6 tests in 1 suite passed after 1.262 seconds.
+----- failed expectations -----
+----- error lines -----
