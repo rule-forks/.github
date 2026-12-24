@@ -1,0 +1,310 @@
+rule-forks/mattt-ollama-swift ffacf93
+$ swift package update
+Everything is already up-to-date
+$ env -u MACOS_READ_RULE_CODES -u MACOS_READ_RULE_WORKS swift test --enable-all-traits
+Building for debugging...
+[Computing dependencies]
+[Planning deferred tasks]
+[28 / 52]
+[29 / 53] Ollama
+[33 / 91]
+[36 / 91]
+[38 / 91]
+[39 / 91]
+[41 / 91]
+[44 / 91]
+[46 / 91]
+[48 / 91]
+[51 / 91]
+[52 / 91]
+[54 / 91]
+[57 / 91]
+[60 / 91]
+[62 / 91]
+[63 / 91]
+[67 / 91] Ollama
+[68 / 91] Ollama
+[75 / 91] Ollama
+[81 / 92] OllamaTests-product
+[82 / 98]
+[87 / 98] OllamaTests-product
+[92 / 98] OllamaTests-product
+/Users/runner/work/_temp/w/src/mattt-ollama-swift/Tests/OllamaTests/ClientTests.swift:200:40: warning: 'createModel(name:modelfile:path:)' is deprecated: Ollama no longer accepts a Modelfile here. Use createModel(name:from:system:template:parameters:messages:). [#DeprecatedDeclaration]
+198 | 
+199 |         // Create model
+200 |         var success = try await ollama.createModel(name: name, modelfile: modelfile)
+    |                                        `- warning: 'createModel(name:modelfile:path:)' is deprecated: Ollama no longer accepts a Modelfile here. Use createModel(name:from:system:template:parameters:messages:). [#DeprecatedDeclaration]
+201 |         #expect(success)
+202 | 
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[94 / 98] OllamaTests-product
+[96 / 98] OllamaTests-product
+Build complete! (24.40 sec)
+Test Suite 'All tests' started at 2026-12-24 15:39:15.645.
+Test Suite 'All tests' passed at 2026-12-24 15:39:15.646.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+➜ Suite ClientTests skipped.
+◇ Suite ToolTests started.
+◇ Suite ISO8601WithFractionalSecondsTests started.
+◇ Suite ModelIDInvalidTests started.
+◇ Suite DataExtensionsTests started.
+◇ Suite KeepAliveTests started.
+◇ Suite SystemOneTests started.
+◇ Suite StreamingResponseTests started.
+◇ Suite CreateModelTests started.
+◇ Suite ModelTests started.
+◇ Suite ValueTests started.
+◇ Suite DurationTests started.
+◇ Suite IDTests started.
+◇ Suite CapabilityTests started.
+➜ Test testGenerateWithImage() skipped.
+➜ Test testGenerateStream() skipped.
+◇ Suite "Int value conversions" started.
+➜ Test testGenerateWithFormat() skipped.
+◇ Suite "Bool value conversions" started.
+◇ Suite "Double value conversions" started.
+➜ Test testListRunningModels() skipped.
+◇ Suite "String value conversions" started.
+➜ Test testChatCompletion() skipped.
+➜ Test testChatWithFormat() skipped.
+➜ Test testCreateShowDeleteModel() skipped.
+➜ Test testChatWithoutThinking() skipped.
+➜ Test testChatStreamWithThinking() skipped.
+➜ Test testSystemOne() skipped.
+➜ Test testChatStream() skipped.
+➜ Test testEmbed() skipped.
+➜ Test testVersion() skipped.
+➜ Test testGenerateWithoutThinking() skipped.
+➜ Test testGenerateWithThinking() skipped.
+➜ Test testGenerateStreamWithThinking() skipped.
+➜ Test testBatchEmbed() skipped.
+➜ Test testChatWithToolsMultipleTurns() skipped.
+➜ Test testChatWithTool() skipped.
+➜ Test testListModels() skipped.
+➜ Test testChatWithThinking() skipped.
+◇ Test testColorConversion() started.
+◇ Test testBackwardsCompatibilityWithFullSchema() started.
+◇ Test testBackwardsCompatibilityWithRequiredField() started.
+◇ Test testInputSerialization() started.
+◇ Test verifyToolSchema() started.
+◇ Test testDecodeInvalidDate() started.
+◇ Test testDecodingISO8601WithFractionalSeconds() started.
+◇ Test testDecodingISO8601WithoutFractionalSeconds() started.
+➜ Test testChatStreamWithTool() skipped.
+◇ Test missingModelFailsDecoding(rawValue:) started.
+◇ Test acceptedModelIDsKeepTheirRepresentation(rawValue:) started.
+◇ Test testParseDataURLWithCharset() started.
+◇ Test missingModelFailsInitialization(rawValue:) started.
+◇ Test testParseDataURLBase64Encoded() started.
+◇ Test testParseDataURLImageGifBase64() started.
+◇ Test testIsDataURL() started.
+◇ Test testParseDataURLPlainText() started.
+◇ Test testParseDataURLWithMimeType() started.
+◇ Test testDataURLEncodedDefaultMimeType() started.
+◇ Test testDataURLEncoded() started.
+◇ Test testParseDataURLInvalid() started.
+◇ Test testKeepAliveZeroDurations() started.
+◇ Test testKeepAliveValueConversion() started.
+◇ Test testKeepAliveHashable() started.
+◇ Test testKeepAliveDescription() started.
+◇ Test testKeepAliveConvenienceInitializers() started.
+◇ Test testKeepAliveNegativeDurations() started.
+◇ Test choiceResponseDecoding() started.
+◇ Test noulAndScoreResponseDecoding() started.
+◇ Test requestValueEncoding() started.
+◇ Test contentEncoding() started.
+◇ Test unknownAnswerTypeFailsDecoding() started.
+◇ Test noulQuestionWithCriteriaEncoding() started.
+◇ Test noulQuestionEncoding() started.
+◇ Test choiceQuestionEncoding() started.
+◇ Test questionsRoundTrip() started.
+◇ Test scoreQuestionEncoding() started.
+◇ Test testKeepAliveEquality() started.
+◇ Test emptyResponseRemainsEmpty() started.
+◇ Test invalidJSONIsReported(mode:) started.
+◇ Test reportsProviderErrorAfterPartialResponse(mode:) started.
+◇ Test preservesCompleteResponses(mode:) started.
+◇ Test HTTPErrorRemainsAResponseError() started.
+◇ Test transportFailureIsNotTreatedAsEOF(mode:) started.
+◇ Test sendsModelFromAndStreamFalse() started.
+◇ Test "Object value conversions" started.
+◇ Test "Array value conversions" started.
+◇ Test "Null value conversions" started.
+◇ Suite "Bool conversion in non-strict mode" started.
+Warning: You're passing a full JSON schema to the 'parameters' argument. This usage is deprecated. Pass only the properties object instead.
+Warning: You're passing a full JSON schema to the 'parameters' argument. This usage is deprecated. Pass only the properties object instead.
+Warning: You're passing a full JSON schema to the 'parameters' argument. This usage is deprecated. Pass only the properties object instead.
+◇ Test case passing 1 argument rawValue → ":" to missingModelFailsDecoding(rawValue:) started.
+◇ Test case passing 1 argument rawValue → "" to missingModelFailsDecoding(rawValue:) started.
+◇ Test case passing 1 argument rawValue → "namespace/:" to missingModelFailsDecoding(rawValue:) started.
+◇ Test case passing 1 argument rawValue → "llama3:8b" to acceptedModelIDsKeepTheirRepresentation(rawValue:) started.
+◇ Test case passing 1 argument rawValue → "mistral" to acceptedModelIDsKeepTheirRepresentation(rawValue:) started.
+◇ Test case passing 1 argument rawValue → "namespace/model:tag" to acceptedModelIDsKeepTheirRepresentation(rawValue:) started.
+◇ Test case passing 1 argument rawValue → "" to missingModelFailsInitialization(rawValue:) started.
+◇ Test case passing 1 argument rawValue → "/" to acceptedModelIDsKeepTheirRepresentation(rawValue:) started.
+◇ Test case passing 1 argument rawValue → ":" to missingModelFailsInitialization(rawValue:) started.
+◇ Test case passing 1 argument rawValue → "namespace/model:" to acceptedModelIDsKeepTheirRepresentation(rawValue:) started.
+◇ Test case passing 1 argument rawValue → "namespace/:" to missingModelFailsInitialization(rawValue:) started.
+◇ Test testDurationInitialization() started.
+◇ Test testDurationComparison() started.
+◇ Test case passing 1 argument mode → "bad-tail" to invalidJSONIsReported(mode:) started.
+◇ Test testNegativeDurations() started.
+◇ Test case passing 1 argument mode → "lf" to preservesCompleteResponses(mode:) started.
+◇ Test case passing 1 argument mode → "stream-error" to reportsProviderErrorAfterPartialResponse(mode:) started.
+◇ Test case passing 1 argument mode → "bad-line" to invalidJSONIsReported(mode:) started.
+◇ Test case passing 1 argument mode → "crlf" to preservesCompleteResponses(mode:) started.
+◇ Test case passing 1 argument mode → "eof" to preservesCompleteResponses(mode:) started.
+◇ Test case passing 1 argument mode → "single" to preservesCompleteResponses(mode:) started.
+◇ Test case passing 1 argument mode → "stream-error-eof" to reportsProviderErrorAfterPartialResponse(mode:) started.
+◇ Test case passing 1 argument mode → "chunked" to preservesCompleteResponses(mode:) started.
+◇ Test testLargeDurations() started.
+◇ Test testModelIDEquality() started.
+◇ Test testModelIDPatternMatching() started.
+◇ Test testDurationDescription() started.
+◇ Test testModelIDStringInterpolation() started.
+◇ Test testDurationSorting() started.
+◇ Test testModelIDStringLiteral() started.
+◇ Test testZeroDurations() started.
+◇ Test testModelIDRawValue() started.
+◇ Test testMixedComparisons() started.
+◇ Test testDurationEquality() started.
+◇ Test case passing 1 argument mode → "network-error" to transportFailureIsNotTreatedAsEOF(mode:) started.
+◇ Test testKeepAliveSorting() started.
+◇ Test testCaseInsensitiveModelIDHashing() started.
+◇ Test case passing 1 argument mode → "cancelled" to transportFailureIsNotTreatedAsEOF(mode:) started.
+◇ Test testModelIDEdgeCases() started.
+◇ Test testDurationHashable() started.
+◇ Test testModelIDInitialization() started.
+◇ Test testModelIDHashingPreservesRepresentationAndDistinctIDs() started.
+◇ Test testKeepAliveComparison() started.
+◇ Test testModelIDCodable() started.
+◇ Test testModelIDHashable() started.
+◇ Test testModelIDComparison() started.
+◇ Test testCustomCapability() started.
+◇ Test testCapabilityInitialization() started.
+◇ Test testModelIDDescription() started.
+◇ Test testCapabilityCoding() started.
+◇ Test testCapabilityComparison() started.
+◇ Test testCapabilityCollection() started.
+◇ Test "Int conversion in non-strict mode" started.
+◇ Test "Int conversion in strict mode" started.
+◇ Test "Double conversion in strict mode" started.
+◇ Test "Double conversion in non-strict mode" started.
+◇ Test "Bool conversion in strict mode" started.
+◇ Test "String conversion in strict mode" started.
+◇ Test "String conversion in non-strict mode" started.
+✔ Test testBackwardsCompatibilityWithFullSchema() passed after 0.007 seconds.
+✔ Test testBackwardsCompatibilityWithRequiredField() passed after 0.007 seconds.
+✔ Test testColorConversion() passed after 0.007 seconds.
+✔ Test testInputSerialization() passed after 0.007 seconds.
+✔ Test verifyToolSchema() passed after 0.007 seconds.
+✔ Test testDecodingISO8601WithFractionalSeconds() passed after 0.007 seconds.
+✔ Test testDecodingISO8601WithoutFractionalSeconds() passed after 0.007 seconds.
+✔ Test testDecodeInvalidDate() passed after 0.007 seconds.
+✔ Test missingModelFailsDecoding(rawValue:) with 3 test cases passed after 0.007 seconds.
+✔ Test acceptedModelIDsKeepTheirRepresentation(rawValue:) with 5 test cases passed after 0.007 seconds.
+✔ Test missingModelFailsInitialization(rawValue:) with 3 test cases passed after 0.007 seconds.
+✔ Test testParseDataURLBase64Encoded() passed after 0.007 seconds.
+✔ Test testParseDataURLWithCharset() passed after 0.007 seconds.
+✔ Test testParseDataURLImageGifBase64() passed after 0.007 seconds.
+✔ Test testParseDataURLPlainText() passed after 0.007 seconds.
+✔ Test testDataURLEncodedDefaultMimeType() passed after 0.007 seconds.
+✔ Test testDataURLEncoded() passed after 0.007 seconds.
+✔ Test testParseDataURLWithMimeType() passed after 0.007 seconds.
+✔ Test testParseDataURLInvalid() passed after 0.007 seconds.
+✔ Test testIsDataURL() passed after 0.007 seconds.
+✔ Test testKeepAliveValueConversion() passed after 0.007 seconds.
+✔ Test testKeepAliveZeroDurations() passed after 0.007 seconds.
+✔ Test testKeepAliveConvenienceInitializers() passed after 0.007 seconds.
+✔ Test testKeepAliveNegativeDurations() passed after 0.007 seconds.
+✔ Test testKeepAliveHashable() passed after 0.007 seconds.
+✔ Test testKeepAliveDescription() passed after 0.007 seconds.
+✔ Test choiceResponseDecoding() passed after 0.007 seconds.
+✔ Test contentEncoding() passed after 0.007 seconds.
+✔ Test noulQuestionWithCriteriaEncoding() passed after 0.007 seconds.
+✔ Test noulQuestionEncoding() passed after 0.007 seconds.
+✔ Test choiceQuestionEncoding() passed after 0.007 seconds.
+✔ Test questionsRoundTrip() passed after 0.007 seconds.
+✔ Test scoreQuestionEncoding() passed after 0.007 seconds.
+✔ Test testKeepAliveEquality() passed after 0.007 seconds.
+✔ Test requestValueEncoding() passed after 0.007 seconds.
+✔ Test noulAndScoreResponseDecoding() passed after 0.007 seconds.
+✔ Test "Array value conversions" passed after 0.008 seconds.
+✔ Test "Object value conversions" passed after 0.008 seconds.
+◇ Test "Bool conversion from strings" started.
+✔ Test "Null value conversions" passed after 0.008 seconds.
+◇ Test "Bool conversion from numbers" started.
+✔ Test testDurationComparison() passed after 0.002 seconds.
+✔ Test testDurationInitialization() passed after 0.002 seconds.
+✔ Test testLargeDurations() passed after 0.002 seconds.
+✔ Test testModelIDEquality() passed after 0.002 seconds.
+✔ Test unknownAnswerTypeFailsDecoding() passed after 0.008 seconds.
+✔ Test testModelIDPatternMatching() passed after 0.002 seconds.
+✔ Test testModelIDStringInterpolation() passed after 0.002 seconds.
+✔ Test testDurationDescription() passed after 0.002 seconds.
+✔ Test testNegativeDurations() passed after 0.002 seconds.
+✔ Test testDurationSorting() passed after 0.002 seconds.
+✔ Test testZeroDurations() passed after 0.002 seconds.
+✔ Test testMixedComparisons() passed after 0.002 seconds.
+✔ Test testModelIDRawValue() passed after 0.002 seconds.
+✔ Test testDurationEquality() passed after 0.002 seconds.
+✔ Test testKeepAliveSorting() passed after 0.002 seconds.
+✔ Test testModelIDEdgeCases() passed after 0.002 seconds.
+✔ Test testDurationHashable() passed after 0.002 seconds.
+✔ Test testModelIDInitialization() passed after 0.002 seconds.
+✔ Test testModelIDHashingPreservesRepresentationAndDistinctIDs() passed after 0.002 seconds.
+✔ Test testKeepAliveComparison() passed after 0.002 seconds.
+✔ Test testModelIDCodable() passed after 0.002 seconds.
+✔ Test testModelIDComparison() passed after 0.002 seconds.
+✔ Test testCustomCapability() passed after 0.002 seconds.
+✔ Test testModelIDStringLiteral() passed after 0.002 seconds.
+✔ Test testCapabilityInitialization() passed after 0.002 seconds.
+✔ Test testModelIDHashable() passed after 0.002 seconds.
+✔ Test testModelIDDescription() passed after 0.002 seconds.
+✔ Test testCapabilityCoding() passed after 0.002 seconds.
+✔ Test testCapabilityComparison() passed after 0.002 seconds.
+✔ Test "Int conversion in non-strict mode" passed after 0.002 seconds.
+✔ Test testCapabilityCollection() passed after 0.002 seconds.
+✔ Test "Int conversion in strict mode" passed after 0.002 seconds.
+✔ Test "Double conversion in strict mode" passed after 0.002 seconds.
+✔ Test "Double conversion in non-strict mode" passed after 0.002 seconds.
+✔ Test "Bool conversion in strict mode" passed after 0.002 seconds.
+✔ Test "String conversion in strict mode" passed after 0.002 seconds.
+✔ Test testCaseInsensitiveModelIDHashing() passed after 0.002 seconds.
+✔ Suite ToolTests passed after 0.010 seconds.
+✔ Suite ISO8601WithFractionalSecondsTests passed after 0.010 seconds.
+✔ Test "String conversion in non-strict mode" passed after 0.002 seconds.
+✔ Suite ModelIDInvalidTests passed after 0.010 seconds.
+✔ Suite DataExtensionsTests passed after 0.010 seconds.
+✔ Test "Bool conversion from strings" passed after 0.001 seconds.
+✔ Test "Bool conversion from numbers" passed after 0.001 seconds.
+✔ Suite DurationTests passed after 0.010 seconds.
+✔ Suite SystemOneTests passed after 0.010 seconds.
+✔ Suite CapabilityTests passed after 0.010 seconds.
+✔ Suite "Double value conversions" passed after 0.009 seconds.
+✔ Suite "Int value conversions" passed after 0.009 seconds.
+✔ Suite "String value conversions" passed after 0.009 seconds.
+✔ Suite IDTests passed after 0.010 seconds.
+✔ Suite KeepAliveTests passed after 0.010 seconds.
+✔ Suite "Bool conversion in non-strict mode" passed after 0.009 seconds.
+✔ Suite "Bool value conversions" passed after 0.010 seconds.
+✔ Suite ModelTests passed after 0.010 seconds.
+✔ Suite ValueTests passed after 0.010 seconds.
+✔ Test sendsModelFromAndStreamFalse() passed after 0.021 seconds.
+◇ Test omitsOptionalFieldsWhenNil() started.
+✔ Test omitsOptionalFieldsWhenNil() passed after 0.001 seconds.
+◇ Test returnsFalseWhenServerRejectsRequest() started.
+✔ Test emptyResponseRemainsEmpty() passed after 0.023 seconds.
+✔ Test returnsFalseWhenServerRejectsRequest() passed after 0.001 seconds.
+✔ Suite CreateModelTests passed after 0.024 seconds.
+✔ Test HTTPErrorRemainsAResponseError() passed after 0.026 seconds.
+✔ Test transportFailureIsNotTreatedAsEOF(mode:) with 2 test cases passed after 0.037 seconds.
+✔ Test invalidJSONIsReported(mode:) with 2 test cases passed after 0.042 seconds.
+✔ Test reportsProviderErrorAfterPartialResponse(mode:) with 2 test cases passed after 0.046 seconds.
+✔ Test preservesCompleteResponses(mode:) with 5 test cases passed after 0.058 seconds.
+✔ Suite StreamingResponseTests passed after 0.059 seconds.
+✔ Test run with 110 tests in 19 suites passed after 0.060 seconds.

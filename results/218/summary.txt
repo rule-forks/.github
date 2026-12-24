@@ -1,0 +1,6 @@
+===== SUMMARY (pkg rule-forks/mattt-ollama-swift, exit 0) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+rule-forks/mattt-ollama-swift ffacf93
+✔ Test run with 110 tests in 19 suites passed after 0.060 seconds.
+----- failed expectations -----
+----- error lines -----
