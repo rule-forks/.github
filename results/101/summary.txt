@@ -1,0 +1,8 @@
+===== SUMMARY (pkg rule-codes/numeric@fc8825f6f69cc35c1da6f7dfe941c0363bd20d50, exit 0) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.003) seconds
+rule-codes/numeric fc8825f
+✔ Test run with 178 tests in 48 suites passed after 1.703 seconds.
+✔ Test run with 22 tests in 4 suites passed after 0.002 seconds.
+----- failed expectations -----
+----- error lines -----

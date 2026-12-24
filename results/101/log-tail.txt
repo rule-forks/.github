@@ -1,0 +1,399 @@
+◇ Test "half open range returns nil when start >= end" started.
+◇ Test "half open range returns nil when operand is nil" started.
+◇ Test "width times height overflow returns nil" started.
+◇ Test "addition returns nil when rhs is nil" started.
+◇ Test "closed range returns nil when start > end" started.
+◇ Test "addition returns nil when lhs is nil" started.
+◇ Test "nil propagates through assignments" started.
+◇ Test "unsigned subtraction returns nil on underflow" started.
+◇ Test "subtraction returns nil when operand is nil" started.
+◇ Test "closed range returns nil when operand is nil" started.
+◇ Test "negation of Int.min returns nil" started.
+◇ Test "subtraction returns nil on underflow" started.
+◇ Test "divide assignment by zero returns nil" started.
+◇ Test "multiplication returns nil when operand is nil" started.
+◇ Test "remainder returns nil when operand is nil" started.
+◇ Test "division by zero returns nil" started.
+◇ Test "closed range creates range when valid" started.
+◇ Test "half open range creates range when valid" started.
+◇ Test "addition with non-optional rhs" started.
+◇ Test "remainder succeeds" started.
+◇ Test "addition with non-optional lhs" started.
+◇ Test "multiplication by zero succeeds" started.
+◇ Test "subtract assignment succeeds" started.
+◇ Test "negation of zero succeeds" started.
+◇ Test "remainder assignment succeeds" started.
+◇ Test "divide assignment succeeds" started.
+◇ Test "division succeeds" started.
+◇ Test "add assignment succeeds" started.
+◇ Test "addition succeeds without overflow" started.
+◇ Test "chained assignments" started.
+◇ Test "subtraction succeeds without underflow" started.
+◇ Test "width times height pattern" started.
+◇ Test "addition works with UInt8" started.
+◇ Test "multiply assignment succeeds" started.
+◇ Test "negation succeeds" started.
+◇ Test "closed range succeeds when start equals end" started.
+◇ Test "multiplication succeeds without overflow" started.
+◇ Test "float operations use relaxed scalar arithmetic" started.
+◇ Test "double operations use relaxed scalar arithmetic" started.
+◇ Test "addition returns nil on overflow" started.
+◇ Test "offset calculation with bounds check" started.
+◇ Test case passing 2 arguments significand → 1.25, steps → 2 to "a subnormal halfway between two values rounds to the even one" started.
+◇ Test "a literal divided by a generic scalar stays that scalar" started.
+◇ Test case passing 2 arguments significand → 1.75, steps → 4 to "a subnormal halfway between two values rounds to the even one" started.
+◇ Test "sign count is three" started.
+◇ Test "ternary negative is ordinal zero" started.
+◇ Test "ternary positive is ordinal two" started.
+◇ Test "ternary rejects an out of range ordinal" started.
+◇ Test "sign negative is ordinal one" started.
+◇ Test "ternary zero is ordinal one" started.
+◇ Test "sign rejects an out of range ordinal" started.
+◇ Test "ternary count is three" started.
+◇ Test "sign zero is ordinal two" started.
+◇ Test "sign positive is ordinal zero" started.
+◇ Test "Single and double precision witnesses preserve domains and cancellation" started.
+◇ Test case passing 2 arguments value → 3, sign → .positive to "the sign of a value" started.
+◇ Test case passing 2 arguments lhs → .positive, rhs → .positive to "multiplying signs agrees with multiplying values" started.
+◇ Test case passing 2 arguments value → -3, sign → .negative to "the sign of a value" started.
+◇ Test case passing 2 arguments value → 0, sign → .zero to "the sign of a value" started.
+◇ Test case passing 1 argument sign → .positive to "negating a sign agrees with negating a value" started.
+◇ Test case passing 1 argument sign → .negative to "negating a sign agrees with negating a value" started.
+◇ Test case passing 1 argument sign → .zero to "negating a sign agrees with negating a value" started.
+◇ Test case passing 1 argument ternary → .negative to "negating a ternary negates its value" started.
+◇ Test case passing 1 argument ternary → .zero to "negating a ternary negates its value" started.
+◇ Test case passing 1 argument ternary → .positive to "negating a ternary negates its value" started.
+◇ Test case passing 2 arguments lhs → .negative, rhs → .negative to "multiplying ternaries multiplies their values" started.
+◇ Test case passing 2 arguments lhs → .negative, rhs → .zero to "multiplying ternaries multiplies their values" started.
+◇ Test case passing 2 arguments lhs → .negative, rhs → .positive to "multiplying ternaries multiplies their values" started.
+◇ Test case passing 2 arguments lhs → .zero, rhs → .negative to "multiplying ternaries multiplies their values" started.
+◇ Test case passing 2 arguments lhs → .positive, rhs → .negative to "multiplying signs agrees with multiplying values" started.
+◇ Test case passing 2 arguments lhs → .positive, rhs → .zero to "multiplying signs agrees with multiplying values" started.
+◇ Test case passing 2 arguments lhs → .negative, rhs → .positive to "multiplying signs agrees with multiplying values" started.
+◇ Test case passing 2 arguments lhs → .negative, rhs → .negative to "multiplying signs agrees with multiplying values" started.
+◇ Test case passing 2 arguments lhs → .negative, rhs → .zero to "multiplying signs agrees with multiplying values" started.
+◇ Test case passing 2 arguments lhs → .zero, rhs → .positive to "multiplying signs agrees with multiplying values" started.
+◇ Test case passing 2 arguments lhs → .zero, rhs → .negative to "multiplying signs agrees with multiplying values" started.
+◇ Test case passing 2 arguments lhs → .zero, rhs → .zero to "multiplying signs agrees with multiplying values" started.
+✔ Test "Identical is reflexive for every value including each not a number" passed after 0.025 seconds.
+◇ Test case passing 2 arguments lhs → .zero, rhs → .zero to "multiplying ternaries multiplies their values" started.
+◇ Test case passing 2 arguments lhs → .zero, rhs → .positive to "multiplying ternaries multiplies their values" started.
+◇ Test case passing 2 arguments lhs → .positive, rhs → .negative to "multiplying ternaries multiplies their values" started.
+◇ Test case passing 2 arguments lhs → .positive, rhs → .zero to "multiplying ternaries multiplies their values" started.
+◇ Test case passing 2 arguments lhs → .positive, rhs → .positive to "multiplying ternaries multiplies their values" started.
+✔ Test "Quiet signalling negative and payload carrying not a numbers are all identical" passed after 0.027 seconds.
+✔ Test "Positive zero and negative zero are not identical" passed after 0.027 seconds.
+✔ Test "each function of the accessor has its value" passed after 0.027 seconds.
+✔ Test "A not a number is identical to no number" passed after 0.028 seconds.
+✔ Test "Vectors are identical exactly when every lane is identical" passed after 0.028 seconds.
+✔ Test "each generic function has its value" passed after 0.028 seconds.
+✔ Test "each generic function has its value" passed after 0.029 seconds.
+✔ Test "each function of the accessor has its value" passed after 0.029 seconds.
+✔ Test "Adjacent representable numbers are not identical" passed after 0.029 seconds.
+◇ Test "One operation with Float16 is the operation of Swift" started.
+◇ Test "sum with Float" started.
+◇ Test "sum equals standard addition" started.
+◇ Test "Multiply then add evaluates the product before the sum" started.
+◇ Test "product with one" started.
+◇ Test "sum with negative is subtraction" started.
+◇ Test "sum with zero" started.
+◇ Test "product with Float" started.
+◇ Test "product with zero" started.
+◇ Test "product equals standard multiplication" started.
+◇ Test "Multiply then add supports single precision values" started.
+◇ Test "infinity handling" started.
+◇ Test "NaN handling" started.
+◇ Test "negative zero" started.
+✔ Test "Float and Float16 round the correctly rounded Double once more" passed after 0.029 seconds.
+✔ Test "special values keep their meaning" passed after 0.029 seconds.
+✔ Test "the counts are cardinals" passed after 0.029 seconds.
+✔ Test "the first fall below zero is found to within the last halving" passed after 0.029 seconds.
+✔ Test "a subnormal halfway between two values rounds to the even one" with 2 test cases passed after 0.029 seconds.
+✔ Test "one count may be given alone" passed after 0.029 seconds.
+✔ Test "no steps find nothing and no rounds give the end of the step" passed after 0.029 seconds.
+✔ Test "Smoothstep between equal edges is a step at the edge" passed after 0.029 seconds.
+✔ Test "Smoothstep between edges is smoothstep of the share between them" passed after 0.033 seconds.
+✔ Test "Smoothstep is symmetric about one half" passed after 0.034 seconds.
+✔ Test "Smoothstep is the polynomial s squared times three minus two s" passed after 0.034 seconds.
+✔ Test "Smoothstep holds shares outside zero to one at the ends" passed after 0.034 seconds.
+✔ Test "Smoothstep is zero at zero one at one and one half at one half" passed after 0.034 seconds.
+✔ Test "the sign of a value" with 3 test cases passed after 0.034 seconds.
+✔ Test "multiplying signs agrees with multiplying values" with 9 test cases passed after 0.034 seconds.
+◇ Test "array sum with Float within error bounds" started.
+◇ Test "array sum within error bounds" started.
+◇ Test "sum of squares pattern" started.
+✔ Test "negating a sign agrees with negating a value" with 3 test cases passed after 0.034 seconds.
+✔ Test "generic code calls the error and gamma functions of Float16" passed after 0.034 seconds.
+◇ Test "fast sum basic operation" started.
+◇ Test "fast sum matches two sum when ordered correctly" started.
+◇ Test "exact product has zero tail" started.
+◇ Test "product with Float" started.
+◇ Test "product captures rounding error" started.
+◇ Test "product with zero" started.
+◇ Test "sum is commutative" started.
+◇ Test "exact sum has zero tail" started.
+◇ Test "sum of opposites cancels exactly" started.
+◇ Test "sum captures cancellation error" started.
+◇ Test "product error capture" started.
+◇ Test "compensated sum captures lost precision" started.
+◇ Test "NaN handling" started.
+◇ Test "smallest values" started.
+◇ Test "signed zeros" started.
+◇ Test "infinity handling in sum" started.
+✔ Test "sign Gamma Float negative infinity returns plus without trapping" passed after 0.034 seconds.
+✔ Test "sign Gamma Double positive infinity returns plus" passed after 0.034 seconds.
+✔ Test "sign Gamma Float negative zero returns plus" passed after 0.034 seconds.
+✔ Test "sign Gamma Double magnitude beyond Int range returns plus without trapping" passed after 0.034 seconds.
+✔ Test "sign Gamma Double negative zero returns plus" passed after 0.034 seconds.
+✔ Test "sign Gamma Double non integer parity preserved" passed after 0.034 seconds.
+✔ Test "sign Gamma Double negative infinity returns plus without trapping" passed after 0.034 seconds.
+✔ Test "sign Gamma Float magnitude beyond Int range returns plus without trapping" passed after 0.034 seconds.
+✔ Test "sign Gamma Double NaN returns plus without trapping" passed after 0.034 seconds.
+✔ Test "sign Gamma Float NaN returns plus without trapping" passed after 0.034 seconds.
+✔ Test "sign Gamma Float non integer parity preserved" passed after 0.034 seconds.
+◇ Test "saturating multiply within bounds" started.
+◇ Test "saturating subtract within bounds" started.
+◇ Test "saturating add within bounds" started.
+◇ Test "saturating negate within bounds" started.
+◇ Test "saturating negate of min clamps at max" started.
+◇ Test "saturating subtract clamps at min" started.
+◇ Test "saturating multiply clamps at boundaries" started.
+◇ Test "saturating add clamps at max" started.
+✔ Test "sin And Cos" passed after 0.034 seconds.
+✔ Test "lgamma leaves the C library's global sign alone" passed after 0.034 seconds.
+✔ Test Atan2() passed after 0.034 seconds.
+✔ Test "exp10 gives each power of ten that Double holds exactly" passed after 0.034 seconds.
+✔ Test Hypot() passed after 0.034 seconds.
+✔ Test Log() passed after 0.034 seconds.
+✔ Test "root Float" passed after 0.034 seconds.
+✔ Test "log Gamma Float" passed after 0.034 seconds.
+✔ Test "root Negative Even" passed after 0.034 seconds.
+✔ Test "sign Gamma Positive" passed after 0.034 seconds.
+✔ Test "sign Gamma Negative Non Integers" passed after 0.034 seconds.
+✔ Test "exp, log, sin and cos give the correctly rounded value, the same bits on every platform" passed after 0.037 seconds.
+✔ Test "log Gamma Positive" passed after 0.034 seconds.
+✔ Test "root Negative Odd" passed after 0.034 seconds.
+✔ Test Exp() passed after 0.034 seconds.
+✔ Test Pow() passed after 0.034 seconds.
+✔ Test "root Cube" passed after 0.034 seconds.
+✔ Test Hyperbolic() passed after 0.034 seconds.
+✔ Test "root Fourth" passed after 0.034 seconds.
+✔ Test "root Square" passed after 0.034 seconds.
+✔ Test "sign Gamma Negative Integers" passed after 0.034 seconds.
+✔ Test Sqrt() passed after 0.034 seconds.
+✔ Test "negating a ternary negates its value" with 3 test cases passed after 0.034 seconds.
+✔ Test "multiplying ternaries multiplies their values" with 9 test cases passed after 0.034 seconds.
+✔ Test "generic code calls the error and gamma functions of Float and Double" passed after 0.036 seconds.
+✔ Test "log Gamma And Sign Gamma Consistency" passed after 0.034 seconds.
+✔ Test "each generic function gives the value of the accessor" passed after 0.031 seconds.
+✔ Test "float16 Basic Operations" passed after 0.033 seconds.
+✔ Test "float16 Hypot" passed after 0.033 seconds.
+✔ Test "float16 Root" passed after 0.033 seconds.
+✔ Test "The sign of the gamma function follows the laws of Float and Double" passed after 0.033 seconds.
+✔ Test "float16 Trigonometry" passed after 0.033 seconds.
+✔ Test "Float16 witnesses keep the elementary atom contracts" passed after 0.033 seconds.
+✔ Test "sign value pairs a sign with a payload" passed after 0.032 seconds.
+✔ Test "ternary value pairs a ternary digit with a payload" passed after 0.032 seconds.
+✔ Test "image buffer size calculation" passed after 0.032 seconds.
+✔ Test "division returns nil when operand is nil" passed after 0.032 seconds.
+✔ Test "remainder by zero returns nil" passed after 0.032 seconds.
+✔ Test "addition returns nil when both nil" passed after 0.032 seconds.
+✔ Test "Int.min divided by -1 returns nil" passed after 0.032 seconds.
+✔ Test "multiplication returns nil on overflow" passed after 0.032 seconds.
+✔ Test "add assignment returns nil on overflow" passed after 0.032 seconds.
+✔ Test "addition with UInt8 returns nil on overflow" passed after 0.032 seconds.
+✔ Test "negation of nil returns nil" passed after 0.032 seconds.
+✔ Test "half open range returns nil when start >= end" passed after 0.032 seconds.
+✔ Test "half open range returns nil when operand is nil" passed after 0.032 seconds.
+✔ Test "width times height overflow returns nil" passed after 0.032 seconds.
+✔ Test "addition returns nil when rhs is nil" passed after 0.032 seconds.
+✔ Test "closed range returns nil when start > end" passed after 0.032 seconds.
+✔ Test "addition returns nil when lhs is nil" passed after 0.032 seconds.
+✔ Test "nil propagates through assignments" passed after 0.037 seconds.
+✔ Test "unsigned subtraction returns nil on underflow" passed after 0.037 seconds.
+✔ Test "subtraction returns nil when operand is nil" passed after 0.037 seconds.
+✔ Test "closed range returns nil when operand is nil" passed after 0.037 seconds.
+✔ Test "negation of Int.min returns nil" passed after 0.037 seconds.
+✔ Test "subtraction returns nil on underflow" passed after 0.037 seconds.
+✔ Test "divide assignment by zero returns nil" passed after 0.037 seconds.
+✔ Test "multiplication returns nil when operand is nil" passed after 0.037 seconds.
+✔ Test "remainder returns nil when operand is nil" passed after 0.037 seconds.
+✔ Test "division by zero returns nil" passed after 0.037 seconds.
+✔ Test "closed range creates range when valid" passed after 0.037 seconds.
+✔ Test "half open range creates range when valid" passed after 0.037 seconds.
+✔ Test "addition with non-optional rhs" passed after 0.037 seconds.
+✔ Test "remainder succeeds" passed after 0.037 seconds.
+✔ Test "addition with non-optional lhs" passed after 0.037 seconds.
+✔ Test "multiplication by zero succeeds" passed after 0.037 seconds.
+✔ Test "subtract assignment succeeds" passed after 0.037 seconds.
+✔ Test "negation of zero succeeds" passed after 0.037 seconds.
+✔ Test "remainder assignment succeeds" passed after 0.037 seconds.
+✔ Test "divide assignment succeeds" passed after 0.037 seconds.
+✔ Test "division succeeds" passed after 0.037 seconds.
+✔ Test "add assignment succeeds" passed after 0.037 seconds.
+✔ Test "addition succeeds without overflow" passed after 0.037 seconds.
+✔ Test "chained assignments" passed after 0.037 seconds.
+✔ Test "subtraction succeeds without underflow" passed after 0.037 seconds.
+✔ Test "width times height pattern" passed after 0.037 seconds.
+✔ Test "addition works with UInt8" passed after 0.037 seconds.
+✔ Test "multiply assignment succeeds" passed after 0.037 seconds.
+✔ Test "negation succeeds" passed after 0.037 seconds.
+✔ Test "closed range succeeds when start equals end" passed after 0.037 seconds.
+✔ Test "multiplication succeeds without overflow" passed after 0.037 seconds.
+✔ Test "float operations use relaxed scalar arithmetic" passed after 0.037 seconds.
+✔ Test "double operations use relaxed scalar arithmetic" passed after 0.037 seconds.
+✔ Test "addition returns nil on overflow" passed after 0.038 seconds.
+✔ Test "offset calculation with bounds check" passed after 0.036 seconds.
+✔ Test "a literal divided by a generic scalar stays that scalar" passed after 0.036 seconds.
+✔ Test "sign count is three" passed after 0.035 seconds.
+✔ Test "ternary negative is ordinal zero" passed after 0.035 seconds.
+✔ Test "ternary positive is ordinal two" passed after 0.035 seconds.
+✔ Test "ternary rejects an out of range ordinal" passed after 0.035 seconds.
+✔ Test "sign negative is ordinal one" passed after 0.035 seconds.
+✔ Test "ternary zero is ordinal one" passed after 0.035 seconds.
+✔ Test "sign rejects an out of range ordinal" passed after 0.027 seconds.
+✔ Test "ternary count is three" passed after 0.027 seconds.
+✔ Test "sign zero is ordinal two" passed after 0.027 seconds.
+✔ Test "sign positive is ordinal zero" passed after 0.027 seconds.
+✔ Test "Single and double precision witnesses preserve domains and cancellation" passed after 0.027 seconds.
+✔ Suite "Identical Tests" passed after 0.050 seconds.
+✔ Suite "Swift.Double+Numeric.Transcendental Tests" passed after 0.049 seconds.
+✔ Suite "Swift.Float+Numeric.Transcendental Tests" passed after 0.049 seconds.
+✔ Test "One operation with Float16 is the operation of Swift" passed after 0.018 seconds.
+✔ Test "sum with Float" passed after 0.018 seconds.
+✔ Test "sum equals standard addition" passed after 0.018 seconds.
+✔ Test "Multiply then add evaluates the product before the sum" passed after 0.018 seconds.
+✔ Test "product with one" passed after 0.018 seconds.
+✔ Test "sum with negative is subtraction" passed after 0.018 seconds.
+✔ Test "sum with zero" passed after 0.018 seconds.
+✔ Test "product with Float" passed after 0.018 seconds.
+✔ Test "product with zero" passed after 0.018 seconds.
+✔ Test "product equals standard multiplication" passed after 0.018 seconds.
+✔ Test "Multiply then add supports single precision values" passed after 0.018 seconds.
+✔ Test "infinity handling" passed after 0.018 seconds.
+✔ Test "NaN handling" passed after 0.018 seconds.
+✔ Test "negative zero" passed after 0.018 seconds.
+✔ Suite "Numeric.Crossing Tests" passed after 0.049 seconds.
+✔ Suite "Numeric.Math.Exponential Tests" passed after 0.050 seconds.
+✔ Suite "Smoothstep Tests" passed after 0.049 seconds.
+✔ Suite "Numeric.Sign Tests" passed after 0.049 seconds.
+✔ Test "array sum with Float within error bounds" passed after 0.012 seconds.
+✔ Test "array sum within error bounds" passed after 0.012 seconds.
+✔ Test "sum of squares pattern" passed after 0.012 seconds.
+✔ Suite "Numeric.Transcendental Tests" passed after 0.049 seconds.
+✔ Test "fast sum basic operation" passed after 0.012 seconds.
+✔ Test "fast sum matches two sum when ordered correctly" passed after 0.012 seconds.
+✔ Test "exact product has zero tail" passed after 0.012 seconds.
+✔ Test "product with Float" passed after 0.012 seconds.
+✔ Test "product captures rounding error" passed after 0.012 seconds.
+✔ Test "product with zero" passed after 0.012 seconds.
+✔ Test "sum is commutative" passed after 0.012 seconds.
+✔ Test "exact sum has zero tail" passed after 0.012 seconds.
+✔ Test "sum of opposites cancels exactly" passed after 0.012 seconds.
+✔ Test "sum captures cancellation error" passed after 0.012 seconds.
+✔ Test "product error capture" passed after 0.012 seconds.
+✔ Test "compensated sum captures lost precision" passed after 0.012 seconds.
+✔ Test "NaN handling" passed after 0.011 seconds.
+✔ Test "smallest values" passed after 0.011 seconds.
+✔ Test "signed zeros" passed after 0.011 seconds.
+✔ Test "infinity handling in sum" passed after 0.011 seconds.
+✔ Suite "Gamma Tests" passed after 0.050 seconds.
+✔ Test "saturating multiply within bounds" passed after 0.011 seconds.
+✔ Test "saturating subtract within bounds" passed after 0.011 seconds.
+✔ Test "saturating add within bounds" passed after 0.011 seconds.
+✔ Test "saturating negate within bounds" passed after 0.011 seconds.
+✔ Test "saturating negate of min clamps at max" passed after 0.011 seconds.
+✔ Test "saturating subtract clamps at min" passed after 0.011 seconds.
+✔ Test "saturating multiply clamps at boundaries" passed after 0.011 seconds.
+✔ Test "saturating add clamps at max" passed after 0.011 seconds.
+✔ Suite "Elementary Tests" passed after 0.050 seconds.
+✔ Suite "Numeric.Math.Accessor where T == Double Tests" passed after 0.050 seconds.
+✔ Suite "Numeric.Ternary Tests" passed after 0.050 seconds.
+✔ Suite "Numeric Pair" passed after 0.050 seconds.
+✔ Suite "Integration tests" passed after 0.050 seconds.
+✔ Suite "Edge Case" passed after 0.050 seconds.
+✔ Suite "Unit tests" passed after 0.050 seconds.
+✔ Suite "Complex numbers use relaxed scalar arithmetic" passed after 0.050 seconds.
+✔ Suite "Traits do not change what a dependent sees" passed after 0.050 seconds.
+✔ Suite Unit passed after 0.049 seconds.
+✔ Suite "The compatibility backend supplies the elementary atom contracts" passed after 0.049 seconds.
+✔ Suite "Numeric Pair Tests" passed after 0.051 seconds.
+✔ Suite "Optionator Tests" passed after 0.051 seconds.
+✔ Suite "Unit tests" passed after 0.048 seconds.
+✔ Suite "Edge cases" passed after 0.048 seconds.
+✔ Suite "Traits Tests" passed after 0.051 seconds.
+✔ Suite "Enumerable Tests" passed after 0.051 seconds.
+✔ Suite "Numeric Elementary Contract Tests" passed after 0.051 seconds.
+✔ Suite "Integration tests" passed after 0.047 seconds.
+✔ Suite "Unit tests" passed after 0.047 seconds.
+✔ Suite "Integration tests" passed after 0.047 seconds.
+✔ Suite "Edge cases" passed after 0.047 seconds.
+✔ Suite "Unit tests" passed after 0.047 seconds.
+✔ Suite "Edge cases" passed after 0.047 seconds.
+✔ Suite "Relaxed arithmetic may change the order of operations and never one alone" passed after 0.050 seconds.
+✔ Suite "Augmented arithmetic forwards to the owning operations" passed after 0.050 seconds.
+✔ Suite "Saturating arithmetic clamps at storage boundaries" passed after 0.050 seconds.
+✔ Suite "Relaxed Tests" passed after 0.051 seconds.
+✔ Suite "Augmented Tests" passed after 0.051 seconds.
+✔ Suite "Saturating Tests" passed after 0.051 seconds.
+✔ Test "the quick path of each function gives exactly what the exact path gives" passed after 1.645 seconds.
+✔ Suite "Rounding Tests" passed after 1.648 seconds.
+✔ Test "each function of the accessor gives the nearest result, that of Double" passed after 1.692 seconds.
+✔ Suite "Swift.Float16+Numeric.Transcendental Tests" passed after 1.700 seconds.
+✔ Test run with 178 tests in 48 suites passed after 1.703 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Rotation Tests" started.
+◇ Suite "Edge Case" started.
+✔ Suite "Edge Case" passed after 0.001 seconds.
+◇ Suite Integration started.
+✔ Suite Integration passed after 0.001 seconds.
+◇ Test "Inverted instance property works" started.
+◇ Suite Unit started.
+◇ Test "Equal rotations are equal" started.
+◇ Test "Static inverted returns inverse rotation" started.
+✔ Suite Unit passed after 0.001 seconds.
+◇ Test "Angle property returns correct value" started.
+◇ Test "Angle property can be set" started.
+◇ Test "Phase zero is the identity" started.
+◇ Test "Static concatenate with identity returns original" started.
+◇ Test "Rotated by angle works" started.
+◇ Test "Static concatenate composes rotations" started.
+◇ Test "Initialize from degrees" started.
+◇ Test "Half turn is 180 degrees" started.
+◇ Test "Three quarter turn is -90 degrees" started.
+◇ Test "Static inverted of identity is identity" started.
+◇ Test "Initialize from cos and sin" started.
+◇ Test "Phase matches the rotation by its angle" started.
+◇ Test "Initialize from angle" started.
+◇ Test "Concatenating instance method works" started.
+◇ Test "Composition with inverse yields identity" started.
+◇ Test "Rotated by degrees works" started.
+◇ Test "Different rotations are not equal" started.
+◇ Test "Identity is correctly initialized" started.
+◇ Test "Quarter turn is 90 degrees" started.
+✔ Test "Angle property returns correct value" passed after 0.001 seconds.
+✔ Test "Equal rotations are equal" passed after 0.001 seconds.
+✔ Test "Inverted instance property works" passed after 0.001 seconds.
+✔ Test "Angle property can be set" passed after 0.001 seconds.
+✔ Test "Phase zero is the identity" passed after 0.001 seconds.
+✔ Test "Static inverted returns inverse rotation" passed after 0.001 seconds.
+✔ Test "Static concatenate with identity returns original" passed after 0.001 seconds.
+✔ Test "Rotated by angle works" passed after 0.001 seconds.
+✔ Test "Initialize from degrees" passed after 0.001 seconds.
+✔ Test "Half turn is 180 degrees" passed after 0.001 seconds.
+✔ Test "Three quarter turn is -90 degrees" passed after 0.001 seconds.
+✔ Test "Initialize from cos and sin" passed after 0.001 seconds.
+✔ Test "Static inverted of identity is identity" passed after 0.001 seconds.
+✔ Test "Phase matches the rotation by its angle" passed after 0.001 seconds.
+✔ Test "Composition with inverse yields identity" passed after 0.001 seconds.
+✔ Test "Initialize from angle" passed after 0.001 seconds.
+✔ Test "Concatenating instance method works" passed after 0.001 seconds.
+✔ Test "Rotated by degrees works" passed after 0.001 seconds.
+✔ Test "Different rotations are not equal" passed after 0.001 seconds.
+✔ Test "Static concatenate composes rotations" passed after 0.001 seconds.
+✔ Test "Quarter turn is 90 degrees" passed after 0.001 seconds.
+✔ Test "Identity is correctly initialized" passed after 0.001 seconds.
+✔ Suite "Rotation Tests" passed after 0.001 seconds.
+✔ Test run with 22 tests in 4 suites passed after 0.002 seconds.
