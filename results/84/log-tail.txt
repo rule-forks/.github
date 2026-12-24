@@ -1,0 +1,399 @@
+[2503 / 3150] ISO 9899 String
+[2506 / 3158] Clock
+[2508 / 3158] Clock
+[2514 / 3158] Clock-product
+[2525 / 3158] Buffer Ring
+[2531 / 3158] Buffer Slots-product
+[2532 / 3158] Buffer Ring-product
+[2533 / 3158] Buffer Ring
+[2535 / 3158] Buffer Linear
+[2536 / 3158] Buffer Sharing
+[2537 / 3158] Buffer Sharing
+[2540 / 3159] Bit Vector
+[2543 / 3163] Stack
+[2552 / 3163] Affine
+[2558 / 3165] Storage
+[2562 / 3167] Buffer Sharing
+[2564 / 3175] Heap
+[2567 / 3183] Stack Atomic
+[2580 / 3183] Heap
+[2588 / 3183] Buffer Sharing
+[2591 / 3183] Buffer Sharing
+[2598 / 3183] Heap-product
+[2602 / 3183] Buffer Sharing
+[2605 / 3183] Clock Concurrency
+[2607 / 3185] Buffer Sharing-product
+[2609 / 3186] Buffer
+[2613 / 3194] Hash Table
+[2614 / 3198] Heap Bucket
+[2616 / 3198] Fixed
+[2630 / 3198] Fixed
+[2633 / 3198] Heap Bucket
+[2640 / 3198] Fixed
+[2644 / 3200] Array
+[2644 / 3200] String
+[2648 / 3200] ISO 9899
+[2651 / 3206] Executor
+[2652 / 3210] Array
+[2653 / 3214] Executor
+[2656 / 3219] Queue
+[2663 / 3219] Time
+[2670 / 3219] Hash Table Indexed
+[2677 / 3219] Queue
+[2685 / 3219] Hash Table Indexed-product
+[2687 / 3219] Set
+[2689 / 3219] Set
+[2690 / 3219] Executor-product
+[2692 / 3219] Hash Table Indexed
+[2695 / 3219] Executor
+[2697 / 3222] Dictionary
+[2700 / 3226] Set
+[2703 / 3234] Set
+[2705 / 3234] Set
+[2724 / 3234] Dictionary
+[2727 / 3234] Set
+[2731 / 3234] Deque-product
+[2736 / 3236] ISO 9899 String
+[2740 / 3244] Set Ordered
+[2755 / 3244] Deque
+[2758 / 3244] Set Ordered
+[2761 / 3244] Deque Stealing-product
+[2767 / 3245] Hash Table
+[2771 / 3245]
+[2778 / 3245]
+[2780 / 3245] Graph
+[2784 / 3249] Graph
+[2790 / 3250] Machine
+[2791 / 3250] Graph
+[2793 / 3250] Machine
+[2797 / 3254] Machine
+[2798 / 3254] Machine
+[2804 / 3255]
+[2804 / 3255] Machine
+[2806 / 3255] Parser
+[2810 / 3261] Parser
+[2812 / 3261] Parser
+[2814 / 3261] Parser
+[2819 / 3262]
+[2819 / 3262] Parser
+[2821 / 3262] Binary
+[2825 / 3266] Binary
+[2832 / 3268] Path
+[2835 / 3272] Path
+[2837 / 3276] Coder
+[2838 / 3276] Path
+[2847 / 3276] Coder
+[2853 / 3276] Coder
+[2856 / 3277] Binary Parser
+[2858 / 3277]
+[2859 / 3278]
+[2863 / 3282] Coder
+[2864 / 3288] Coder
+[2866 / 3288] Binary Parser
+[2868 / 3288] Binary Parser
+[2873 / 3288] Binary Parser
+[2876 / 3288] ASCII
+[2879 / 3288] ASCII
+[2884 / 3288] ASCII-product
+[2886 / 3289] Path-product
+[2888 / 3293] Terminal
+[2889 / 3293] Terminal
+[2890 / 3293] Terminal
+[2892 / 3293] Terminal
+[2899 / 3295] IETF RFC 791
+[2901 / 3295] Binary Parser-product
+[2902 / 3295] ISO 9945
+[2906 / 3306] ISO 9945
+[2908 / 3306] ISO 9945
+[2915 / 3306] IETF RFC 791
+[2916 / 3306] ISO 9945
+[2923 / 3306] ISO 9945-product
+[2924 / 3306] ISO 9945 Kernel Clock
+[2926 / 3306] ISO 9945
+[2927 / 3306] ISO 9945
+[2930 / 3322] ISO 9945 Kernel Thread
+[2932 / 3330] POSIX
+[2935 / 3330] POSIX
+[2946 / 3334] ISO 9945 Kernel Thread
+[2947 / 3334] ISO 9945 Kernel System
+[2949 / 3339] ISO 9945 Kernel Thread
+[2950 / 3343] ISO 9945 Kernel Signal
+[2957 / 3347] ISO 9945 Kernel Process
+[2958 / 3347] ISO 9945 Kernel System
+[2960 / 3352] ISO 9945 Kernel System
+[2966 / 3352] ISO 9945 Kernel Identity
+[2967 / 3352] ISO 9945 Kernel Signal
+[2969 / 3356] ISO 9945 Kernel Signal
+[2975 / 3360] ISO 9945 Kernel Environment
+[2976 / 3364] ISO 9945 Kernel Identity
+[2979 / 3368] ISO 9945 Kernel Poll
+[2985 / 3372] Apple Darwin Kernel Process
+[2985 / 3372] ISO 9945 Kernel Directory
+[2987 / 3376] Apple Darwin Kernel Process
+[2995 / 3384] ISO 9945 Kernel Clock
+[2999 / 3388] ISO 9945 Kernel Directory
+[3008 / 3388] ISO 9945 Kernel Process
+[3022 / 3388] ISO 9945 Kernel Clock
+[3048 / 3388] ISO 9945 Kernel File
+[3054 / 3388] POSIX-product
+[3057 / 3388] POSIX
+[3060 / 3388] Apple Darwin Kernel Event
+[3067 / 3388] POSIX Kernel Thread
+[3069 / 3388] ISO 9945 Kernel Time
+[3070 / 3388] ISO 9945 Kernel Terminal-product
+[3072 / 3388] ISO 9945 Kernel Thread
+[3074 / 3388] ISO 9945 Kernel System
+[3076 / 3388] ISO 9945 Kernel Terminal
+[3078 / 3388] ISO 9945 Kernel System-product
+[3079 / 3388] POSIX Kernel System
+[3082 / 3388] POSIX Kernel Signal
+[3083 / 3388] POSIX Kernel Signal
+[3086 / 3388] ISO 9945 Kernel Process
+[3087 / 3388] POSIX Kernel Process
+[3090 / 3388] ISO 9945 Kernel Poll
+[3091 / 3388] ISO 9945 Kernel Poll-product
+[3094 / 3388] ISO 9945 Kernel Memory-product
+[3096 / 3388] ISO 9945 Kernel Memory
+[3097 / 3388] ISO 9945 Kernel Identity-product
+[3100 / 3388] ISO 9945 Kernel Environment
+[3102 / 3388] ISO 9945 Kernel File
+[3102 / 3388] ISO 9945 Kernel Environment-product
+[3105 / 3388] ISO 9945 Kernel File
+[3107 / 3388] ISO 9945 Kernel File
+[3109 / 3388] ISO 9945 Kernel Lock
+[3111 / 3388] ISO 9945 Kernel Environment
+[3115 / 3388] Apple Darwin Kernel Process
+[3116 / 3388] ISO 9945 Kernel Clock
+[3117 / 3388] ISO 9945 Kernel Clock
+[3119 / 3388] Apple Darwin Kernel Event
+[3120 / 3388] Apple Darwin Kernel Process
+[3121 / 3388] Apple Darwin Kernel Event-product
+[3122 / 3389]
+[3124 / 3395] POSIX Loader
+[3127 / 3399] IETF RFC 768
+[3141 / 3402] POSIX Loader
+[3151 / 3402] POSIX Kernel Thread
+[3153 / 3402] POSIX Kernel Thread-product
+[3155 / 3402] POSIX Kernel Thread-product
+[3158 / 3404] POSIX Kernel Signal
+[3159 / 3404] IETF RFC 768
+[3161 / 3407] POSIX Kernel Signal
+[3163 / 3411] POSIX Kernel System
+[3165 / 3411] POSIX Kernel System
+[3179 / 3411]
+[3183 / 3414] POSIX Kernel File
+[3185 / 3422] POSIX Kernel Process
+[3186 / 3422] POSIX Kernel Identity
+[3199 / 3426] POSIX Kernel Process
+[3200 / 3426] POSIX Kernel Process-product
+[3208 / 3426] POSIX Kernel Identity
+[3210 / 3426] POSIX Kernel Process
+[3212 / 3426] POSIX Kernel File
+[3214 / 3426] POSIX Kernel Identity
+[3215 / 3426] POSIX Kernel Identity
+[3215 / 3426] POSIX Kernel File-product
+[3218 / 3429] ISO 9945 Kernel Lock
+[3220 / 3437] POSIX Kernel Environment
+[3224 / 3441] POSIX Kernel Descriptor
+[3239 / 3441] ISO 9945 Kernel Lock
+[3248 / 3441] POSIX Kernel Environment
+[3251 / 3441] ISO 9945 Kernel Directory
+[3255 / 3442] ISO 9945 Kernel Terminal
+[3260 / 3442] ISO 9945 Kernel Poll
+[3263 / 3442] ISO 9945 Kernel File
+[3266 / 3442] ISO 9945 Kernel Clock
+[3268 / 3442] Apple Darwin Kernel Event
+[3274 / 3446] ISO 9945 Kernel Socket Address
+[3275 / 3446]
+[3277 / 3450] POSIX Kernel Poll
+[3279 / 3454] POSIX Kernel Terminal
+[3281 / 3457] POSIX Kernel Poll
+[3282 / 3461] POSIX Kernel Directory
+[3301 / 3465] POSIX Kernel Terminal-product
+[3308 / 3465] POSIX Kernel Poll
+[3317 / 3465] POSIX Kernel Terminal-product
+[3319 / 3465] POSIX Kernel Terminal
+[3320 / 3465] POSIX Kernel Terminal
+[3324 / 3465] POSIX Kernel Memory
+[3325 / 3465] POSIX Kernel Memory-product
+[3329 / 3465]
+[3331 / 3467]
+[3333 / 3467] POSIX Loader
+[3336 / 3467] POSIX Kernel Signal
+[3342 / 3471] POSIX Kernel System
+[3346 / 3475] POSIX Kernel Lock
+[3349 / 3475] POSIX Kernel Lock
+[3350 / 3475] POSIX Kernel Lock
+[3362 / 3475] POSIX Kernel Lock-product
+[3362 / 3475] ISO 9945 Kernel Socket
+[3367 / 3476] POSIX Kernel Environment-product
+[3370 / 3477] ISO 9945 Kernel Lock-product
+[3372 / 3477] ISO 9945 Kernel Socket
+[3375 / 3481] POSIX Kernel Socket
+[3380 / 3486] POSIX Kernel Socket
+[3385 / 3486] POSIX Kernel Socket
+[3386 / 3486] POSIX Kernel Socket-product
+[3390 / 3486] Apple Darwin Kernel
+[3394 / 3486] Apple Darwin Kernel
+[3396 / 3487]
+[3396 / 3487] Apple Darwin Kernel System
+[3399 / 3491] Apple Darwin Kernel System
+[3401 / 3491] Apple Darwin Kernel System
+[3408 / 3492]
+[3408 / 3492] Darwin Kernel
+[3411 / 3496] Darwin Kernel
+[3412 / 3496] Darwin Kernel
+[3413 / 3496] Darwin Kernel
+[3418 / 3496]
+[3420 / 3497] Apple Darwin Kernel
+[3424 / 3497] Darwin Kernel
+[3428 / 3501] Kernel
+[3429 / 3501] Kernel
+[3438 / 3503]
+[3439 / 3504]
+[3443 / 3516] Kernel System
+[3444 / 3516] Synchronizer
+[3456 / 3516] Synchronizer
+[3459 / 3516] Kernel System
+[3460 / 3516] Kernel Event
+[3463 / 3516] Kernel Event
+[3463 / 3516] Synchronizer
+[3464 / 3516] Kernel Event
+[3466 / 3516] Kernel System
+[3473 / 3517] Kernel-product
+[3475 / 3518] Kernel System
+[3478 / 3526] Kernel Completion
+[3480 / 3526] Kernel Thread
+[3484 / 3526] Kernel Completion
+[3484 / 3526] Kernel Thread
+[3485 / 3526] Kernel Thread
+[3493 / 3526] Kernel Completion
+[3500 / 3527] Kernel Completion
+[3502 / 3527] Thread
+[3506 / 3531] Thread
+[3507 / 3531] Thread
+[3515 / 3532] Thread
+[3515 / 3532] Process
+[3519 / 3536] Process
+[3520 / 3536] Process
+[3526 / 3537] Keychain Process
+[3530 / 3551]
+[3534 / 3551]
+[3538 / 3551] Process
+[3542 / 3551] Process
+[3542 / 3551] Keychain Process
+[3551 / 3551] Keychain Process-product
+Build complete! (147.24 sec)
+Test Suite 'All tests' started at 2026-12-24 11:59:32.854.
+Test Suite 'All tests' passed at 2026-12-24 11:59:32.858.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.004) seconds
+Test Suite 'All tests' started at 2026-12-24 11:59:33.010.
+Test Suite 'All tests' passed at 2026-12-24 11:59:33.012.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.003) seconds
+Test Suite 'All tests' started at 2026-12-24 11:59:33.167.
+Test Suite 'All tests' passed at 2026-12-24 11:59:33.171.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.004) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Keychain Tests" started.
+◇ Test "an error tells a cancelled request and a missing entitlement apart" started.
+◇ Test "an item keeps its service and account" started.
+◇ Test "an error tells a failed request from a cancelled one" started.
+◇ Test "an error carries Security's status" started.
+◇ Test "an access is bound to this unlocked device unless told otherwise" started.
+◇ Test "an item has the default scope and accessibility unless given" started.
+◇ Test "a device that cannot meet a requirement says what it lacks" started.
+◇ Test "an item without an account has none" started.
+◇ Test case passing 2 arguments code → -5, unavailable → .passcode to "a device that cannot meet a requirement says what it lacks" started.
+◇ Test case passing 2 arguments code → -6, unavailable → .biometry to "a device that cannot meet a requirement says what it lacks" started.
+◇ Test case passing 2 arguments code → -7, unavailable → .enrollment to "a device that cannot meet a requirement says what it lacks" started.
+◇ Test case passing 2 arguments code → -8, unavailable → .lockout to "a device that cannot meet a requirement says what it lacks" started.
+✔ Test "an item keeps its service and account" passed after 0.001 seconds.
+✔ Test "an error tells a failed request from a cancelled one" passed after 0.001 seconds.
+✔ Test "an error tells a cancelled request and a missing entitlement apart" passed after 0.001 seconds.
+✔ Test "an error carries Security's status" passed after 0.001 seconds.
+✔ Test "an item without an account has none" passed after 0.001 seconds.
+✔ Test "an access is bound to this unlocked device unless told otherwise" passed after 0.001 seconds.
+✔ Test "an item has the default scope and accessibility unless given" passed after 0.001 seconds.
+◇ Test case passing 2 arguments code → -1004, unavailable → .other(-1004) to "a device that cannot meet a requirement says what it lacks" started.
+✔ Test "a device that cannot meet a requirement says what it lacks" with 5 test cases passed after 0.001 seconds.
+✔ Suite "Keychain Tests" passed after 0.001 seconds.
+✔ Test run with 8 tests in 1 suite passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Keychain.Item.Guarded Tests" started.
+◇ Test "each requirement has its flags and the system accepts them" started.
+◇ Suite "Keychain.Item Tests" started.
+◇ Suite "Keychain.Service Tests" started.
+◇ Test "a presence check asks for no value and so never asks the user" started.
+◇ Test "a write sets the value and the access control and no accessibility" started.
+◇ Test "a read asks for the value with the authentication it was given" started.
+◇ Test case passing 2 arguments requirement → .presence, flags → SecAccessControlCreateFlags(rawValue: 1) to "each requirement has its flags and the system accepts them" started.
+◇ Test case passing 2 arguments requirement → .passcode, flags → SecAccessControlCreateFlags(rawValue: 16) to "each requirement has its flags and the system accepts them" started.
+◇ Test "an item with an account searches by both" started.
+◇ Test "the reasons are Security's own statuses" started.
+◇ Test "an item without an account searches by service alone" started.
+◇ Test "text and bytes come back from the login keychain" started.
+◇ Test "a protected query holds the group and synchronization it was given and no accessibility" started.
+◇ Test "a standard query names no scope" started.
+◇ Test "an empty value comes back empty" started.
+◇ Test "a write without an accessibility leaves it to the system" started.
+◇ Test "a write sets the value and the accessibility" started.
+◇ Test "a scope of one accessibility searches for that and adds with it" started.
+◇ Test "an unsigned process misses the entitlement for an access group" started.
+◇ Test "a service lists and removes its own accounts only" started.
+◇ Test "a list asks for attributes and for the authentication it was given" started.
+◇ Test "a service searches by its name and scope and no account" started.
+◇ Test case passing 2 arguments requirement → .biometry(Keychain.Keychain.Access.Biometry.current), flags → SecAccessControlCreateFlags(rawValue: 8) to "each requirement has its flags and the system accepts them" started.
+◇ Test case passing 2 arguments requirement → .biometry(Keychain.Keychain.Access.Biometry.enrolled), flags → SecAccessControlCreateFlags(rawValue: 2) to "each requirement has its flags and the system accepts them" started.
+◇ Test case passing 2 arguments requirement → .either(Keychain.Keychain.Access.Biometry.enrolled), flags → SecAccessControlCreateFlags(rawValue: 16402) to "each requirement has its flags and the system accepts them" started.
+◇ Test case passing 2 arguments requirement → .either(Keychain.Keychain.Access.Biometry.current), flags → SecAccessControlCreateFlags(rawValue: 16408) to "each requirement has its flags and the system accepts them" started.
+◇ Test case passing 2 arguments requirement → .both(Keychain.Keychain.Access.Biometry.enrolled), flags → SecAccessControlCreateFlags(rawValue: 32786) to "each requirement has its flags and the system accepts them" started.
+◇ Test case passing 2 arguments requirement → .both(Keychain.Keychain.Access.Biometry.current), flags → SecAccessControlCreateFlags(rawValue: 32792) to "each requirement has its flags and the system accepts them" started.
+✔ Test "a read asks for the value with the authentication it was given" passed after 0.002 seconds.
+✔ Test "a presence check asks for no value and so never asks the user" passed after 0.002 seconds.
+✔ Test "a write sets the value and the access control and no accessibility" passed after 0.002 seconds.
+◇ Test case passing 2 arguments group → nil, synchronized → true to "a protected query holds the group and synchronization it was given and no accessibility" started.
+◇ Test case passing 2 arguments group → nil, synchronized → false to "a protected query holds the group and synchronization it was given and no accessibility" started.
+◇ Test case passing 2 arguments group → "invented.group", synchronized → false to "a protected query holds the group and synchronization it was given and no accessibility" started.
+◇ Test case passing 2 arguments group → "invented.group", synchronized → true to "a protected query holds the group and synchronization it was given and no accessibility" started.
+◇ Test case passing 2 arguments accessibility → .unlocked, attribute → "ak" to "a write sets the value and the accessibility" started.
+◇ Test case passing 2 arguments accessibility → .unlockedThisDevice, attribute → "aku" to "a write sets the value and the accessibility" started.
+◇ Test case passing 2 arguments accessibility → .firstUnlock, attribute → "ck" to "a write sets the value and the accessibility" started.
+◇ Test case passing 2 arguments accessibility → .firstUnlockThisDevice, attribute → "cku" to "a write sets the value and the accessibility" started.
+◇ Test case passing 2 arguments accessibility → .passcodeThisDevice, attribute → "akpu" to "a write sets the value and the accessibility" started.
+✔ Test "each requirement has its flags and the system accepts them" with 8 test cases passed after 0.098 seconds.
+✔ Test "an item with an account searches by both" passed after 0.096 seconds.
+✔ Test "the reasons are Security's own statuses" passed after 0.096 seconds.
+✔ Test "an item without an account searches by service alone" passed after 0.096 seconds.
+✔ Test "a standard query names no scope" passed after 0.096 seconds.
+✔ Test "a protected query holds the group and synchronization it was given and no accessibility" with 4 test cases passed after 0.096 seconds.
+✔ Test "a write without an accessibility leaves it to the system" passed after 0.096 seconds.
+✔ Test "a write sets the value and the accessibility" with 5 test cases passed after 0.095 seconds.
+✔ Test "a scope of one accessibility searches for that and adds with it" passed after 0.095 seconds.
+✔ Test "an unsigned process misses the entitlement for an access group" passed after 0.095 seconds.
+✔ Test "an empty value comes back empty" passed after 0.096 seconds.
+✔ Test "a service searches by its name and scope and no account" passed after 0.095 seconds.
+✔ Test "a list asks for attributes and for the authentication it was given" passed after 0.095 seconds.
+✔ Suite "Keychain.Item.Guarded Tests" passed after 0.098 seconds.
+✔ Test "text and bytes come back from the login keychain" passed after 0.111 seconds.
+✔ Suite "Keychain.Item Tests" passed after 0.114 seconds.
+✔ Test "a service lists and removes its own accounts only" passed after 0.119 seconds.
+✔ Suite "Keychain.Service Tests" passed after 0.121 seconds.
+✔ Test run with 18 tests in 3 suites passed after 0.122 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Keychain.Authentication Tests" started.
+◇ Test "an authentication past its lifetime asks again" started.
+◇ Test "biometry with a passcode needs both to be available" started.
+◇ Test "an authentication without a lifetime lasts and tells each read its own reason" started.
+◇ Test "reads within the lifetime share one authentication that tells the reason" started.
+✔ Test "biometry with a passcode needs both to be available" passed after 0.025 seconds.
+✔ Test "reads within the lifetime share one authentication that tells the reason" passed after 0.025 seconds.
+✔ Test "an authentication past its lifetime asks again" passed after 0.025 seconds.
+✔ Test "an authentication without a lifetime lasts and tells each read its own reason" passed after 0.025 seconds.
+✔ Suite "Keychain.Authentication Tests" passed after 0.026 seconds.
+✔ Test run with 4 tests in 1 suite passed after 0.026 seconds.

@@ -1,0 +1,9 @@
+===== SUMMARY (pkg rule-codes/keychain@774a653eccfda992f1a26b5daae717633c6f974f, exit 0) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.003) seconds
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.004) seconds
+rule-codes/keychain 774a653
+✔ Test run with 18 tests in 3 suites passed after 0.122 seconds.
+✔ Test run with 4 tests in 1 suite passed after 0.026 seconds.
+✔ Test run with 8 tests in 1 suite passed after 0.001 seconds.
+----- failed expectations -----
+----- error lines -----
