@@ -1,0 +1,399 @@
+[2923 / 3182] Apple Darwin Kernel Event-product
+[2926 / 3185] POSIX Kernel Thread
+[2927 / 3189] POSIX Loader
+[2929 / 3192] POSIX Kernel Thread
+[2930 / 3192] POSIX Loader
+[2943 / 3195] POSIX Loader-product
+[2946 / 3195] POSIX Kernel Thread
+[2955 / 3195] POSIX Kernel System
+[2957 / 3195] Apple Darwin Kernel Event
+[2960 / 3196] POSIX Kernel System-product
+[2963 / 3200] Test Apple
+[2964 / 3204] POSIX Kernel Terminal
+[2965 / 3208] POSIX Kernel Signal
+[2966 / 3212] POSIX Kernel Terminal
+[2967 / 3222] POSIX Kernel Terminal
+[2982 / 3222] POSIX Kernel Process
+[2984 / 3222] POSIX Kernel Process
+[2990 / 3223] Apple Darwin Loader
+[2992 / 3227]
+[2994 / 3227] POSIX Kernel Terminal
+[2995 / 3227]
+[2997 / 3227] POSIX Kernel Terminal
+[3001 / 3227] Apple Darwin Loader
+[3007 / 3227] Test Apple
+[3008 / 3227] Test Apple
+[3011 / 3227] Test Apple
+[3013 / 3227] Test Apple
+[3018 / 3227] Test Apple
+[3019 / 3227] POSIX Kernel Process
+[3025 / 3227] Apple Darwin Loader
+[3025 / 3227] POSIX Kernel Process-product
+[3027 / 3227] Apple Darwin Loader-product
+[3028 / 3232] POSIX Kernel Memory
+[3031 / 3232] POSIX Kernel Environment
+[3033 / 3240] POSIX Kernel Memory
+[3036 / 3248] POSIX Kernel Identity
+[3037 / 3248] POSIX Kernel Identity
+[3048 / 3248] Source Standard Library Integration
+[3055 / 3248] POSIX Kernel File
+[3064 / 3252] POSIX Kernel Identity
+[3067 / 3252] POSIX Kernel Directory
+[3076 / 3252] POSIX Kernel Identity
+[3077 / 3252] POSIX Kernel Identity-product
+[3079 / 3252] POSIX Kernel File-product
+[3081 / 3252] POSIX Kernel Environment-product
+[3085 / 3252] POSIX Kernel Environment
+[3087 / 3252] Apple Darwin Loader
+[3091 / 3255]
+[3094 / 3266] ISO 9945 Kernel Lock
+[3098 / 3266] ISO 9945 Kernel Lock
+[3104 / 3266] ISO 9945 Kernel Lock
+[3106 / 3266] POSIX Kernel Poll
+[3120 / 3266] POSIX Kernel Poll-product
+[3121 / 3266] POSIX Kernel Poll-product
+[3122 / 3267] POSIX Kernel Lock
+[3126 / 3269] Terminal
+[3129 / 3277] Loader
+[3133 / 3277] POSIX Kernel Lock
+[3138 / 3277] IETF RFC 791
+[3140 / 3277] POSIX Kernel Lock
+[3143 / 3277] Loader
+[3151 / 3277] ISO 9945 Kernel Socket-product
+[3152 / 3277] ISO 9945 Kernel Socket-product
+[3153 / 3278] Loader
+[3157 / 3318]
+[3158 / 3335]
+[3161 / 3335] POSIX Kernel Socket
+[3167 / 3335]
+[3173 / 3339]
+[3175 / 3339]
+[3177 / 3339]
+[3180 / 3339] Apple Darwin Kernel
+[3187 / 3339]
+[3189 / 3339]
+[3192 / 3339]
+[3194 / 3339]
+[3197 / 3339]
+[3198 / 3339] POSIX Kernel Socket
+[3199 / 3339] POSIX Kernel Socket-product
+[3203 / 3339] POSIX
+[3206 / 3339] ISO 9945 Kernel System
+[3207 / 3339] ISO 9945 Kernel Signal
+[3209 / 3339] ISO 9945 Kernel Signal
+[3212 / 3339] ISO 9945 Kernel File
+[3214 / 3339] ISO 9945 Kernel Directory
+[3217 / 3339] ISO 9945 Kernel Clock
+[3218 / 3339]
+[3221 / 3339]
+[3222 / 3339]
+[3223 / 3339]
+[3225 / 3339]
+[3228 / 3339]
+[3230 / 3339] Apple Darwin Kernel-product
+[3231 / 3339]
+[3233 / 3339]
+[3234 / 3339] Apple Darwin Kernel-product
+[3235 / 3339] POSIX
+[3238 / 3339]
+[3240 / 3339] POSIX Kernel Thread
+[3243 / 3339] Test
+[3245 / 3339] ISO 9945 Kernel Poll-product
+[3247 / 3339] POSIX Kernel Terminal-product
+[3248 / 3340] POSIX Kernel System
+[3252 / 3340] ISO 9945 Kernel Environment-product
+[3256 / 3344] POSIX Kernel Directory
+[3261 / 3344] Apple Darwin Kernel System
+[3268 / 3344]
+[3268 / 3344] Apple Darwin Kernel System
+[3271 / 3345] POSIX Kernel Memory-product
+[3274 / 3345]
+[3277 / 3345] Apple Darwin Kernel System
+[3277 / 3345] Darwin Kernel
+[3281 / 3349] IssueReportingTestSupport
+[3284 / 3349] IssueReportingTestSupport
+[3285 / 3349] IssueReportingTestSupport
+[3292 / 3349] IssueReportingTestSupport
+[3300 / 3350] Darwin Kernel
+[3300 / 3350] Kernel Loader
+[3304 / 3355] Kernel Loader
+[3305 / 3355] Kernel Loader
+[3306 / 3355] Kernel Loader
+[3314 / 3356] IssueReporting
+[3317 / 3365]
+[3319 / 3365]
+[3322 / 3365] IssueReporting
+[3323 / 3365] IssueReporting
+[3324 / 3365] IssueReporting
+[3325 / 3365] IssueReporting
+[3333 / 3365] IssueReporting
+[3338 / 3366] IssueReportingTestsNoSupport-product
+[3339 / 3366]
+[3345 / 3367] IssueReportingTests-product
+[3345 / 3367] IssueReportingTestsNoSupport-product
+[3348 / 3370] IssueReportingTestsNoSupport-product
+[3351 / 3377] IssueReportingTestsNoSupport-product
+[3355 / 3377]
+[3358 / 3377]
+[3361 / 3377] IssueReportingTests-product
+[3363 / 3377] IssueReportingTests-product
+[3368 / 3377] IssueReportingTests-product
+[3369 / 3377] IssueReportingTestsNoSupport-product
+[3371 / 3377] IssueReportingTests-product
+[3373 / 3377] IssueReportingTests-product
+Build complete! (133.69 sec)
+Test Suite 'All tests' started at 2026-12-24 11:39:10.522.
+Test Suite 'All tests' passed at 2026-12-24 11:39:10.524.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+Test Suite 'All tests' started at 2026-12-24 11:39:10.711.
+Test Suite 'IssueReportingTests.xctest' started at 2026-12-24 11:39:10.713.
+Test Suite 'HostAppCallStackTests' started at 2026-12-24 11:39:10.713.
+Test Case '-[IssueReportingTests.HostAppCallStackTests testIsAbleToDetectAsyncTest]' started.
+Test Case '-[IssueReportingTests.HostAppCallStackTests testIsAbleToDetectAsyncTest]' passed (0.021 seconds).
+Test Case '-[IssueReportingTests.HostAppCallStackTests testIsAbleToDetectAsyncThrowingTest]' started.
+Test Case '-[IssueReportingTests.HostAppCallStackTests testIsAbleToDetectAsyncThrowingTest]' passed (0.007 seconds).
+Test Case '-[IssueReportingTests.HostAppCallStackTests testIsAbleToDetectTest]' started.
+Test Case '-[IssueReportingTests.HostAppCallStackTests testIsAbleToDetectTest]' passed (0.011 seconds).
+Test Case '-[IssueReportingTests.HostAppCallStackTests testIsAbleToDetectThrowingTest]' started.
+Test Case '-[IssueReportingTests.HostAppCallStackTests testIsAbleToDetectThrowingTest]' passed (0.003 seconds).
+Test Suite 'HostAppCallStackTests' passed at 2026-12-24 11:39:10.755.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.040 (0.042) seconds
+Test Suite 'XCTestTests' started at 2026-12-24 11:39:10.755.
+Test Case '-[IssueReportingTests.XCTestTests test_withKnownIssue]' started.
+XCTExpectFailure: matcher accepted Assertion Failure at XCTestTests.swift:39: failed - Something went wrong
+XCTestTests.swift:39: Expected failure in -[IssueReportingTests.XCTestTests test_withKnownIssue]: failed - Something went wrong
+Test Case '-[IssueReportingTests.XCTestTests test_withKnownIssue]' passed (1.979 seconds).
+Test Case '-[IssueReportingTests.XCTestTests test_withKnownIssue_Throwing]' started.
+XCTExpectFailure: matcher accepted Assertion Failure at XCTestTests.swift:50: failed - Caught error: Failure()
+XCTestTests.swift:50: Expected failure in -[IssueReportingTests.XCTestTests test_withKnownIssue_Throwing]: failed - Caught error: Failure()
+Test Case '-[IssueReportingTests.XCTestTests test_withKnownIssue_Throwing]' passed (0.001 seconds).
+Test Case '-[IssueReportingTests.XCTestTests test_withKnownIssue_XCTFail]' started.
+XCTExpectFailure: matcher accepted Assertion Failure at XCTestTests.swift:45: failed
+XCTestTests.swift:45: Expected failure in -[IssueReportingTests.XCTestTests test_withKnownIssue_XCTFail]: failed
+Test Case '-[IssueReportingTests.XCTestTests test_withKnownIssue_XCTFail]' passed (0.001 seconds).
+Test Case '-[IssueReportingTests.XCTestTests testIsTesting]' started.
+Test Case '-[IssueReportingTests.XCTestTests testIsTesting]' passed (0.000 seconds).
+Test Case '-[IssueReportingTests.XCTestTests testOverrideIssueContext]' started.
+XCTExpectFailure: matcher accepted Assertion Failure at XCTestTests.swift:55: failed - Something went wrong
+XCTestTests.swift:55: Expected failure in -[IssueReportingTests.XCTestTests testOverrideIssueContext]: failed - Something went wrong
+Test Case '-[IssueReportingTests.XCTestTests testOverrideIssueContext]' passed (0.001 seconds).
+Test Case '-[IssueReportingTests.XCTestTests testReportIssue_CustomMessage]' started.
+XCTExpectFailure: matcher accepted Assertion Failure at XCTestTests.swift:31: failed - Something went wrong
+XCTestTests.swift:31: Expected failure in -[IssueReportingTests.XCTestTests testReportIssue_CustomMessage]: failed - Something went wrong
+Test Case '-[IssueReportingTests.XCTestTests testReportIssue_CustomMessage]' passed (0.001 seconds).
+Test Case '-[IssueReportingTests.XCTestTests testReportIssue_NoMessage]' started.
+XCTExpectFailure: matcher accepted Assertion Failure at XCTestTests.swift:23: failed
+XCTestTests.swift:23: Expected failure in -[IssueReportingTests.XCTestTests testReportIssue_NoMessage]: failed
+Test Case '-[IssueReportingTests.XCTestTests testReportIssue_NoMessage]' passed (0.000 seconds).
+Test Case '-[IssueReportingTests.XCTestTests testTestContext]' started.
+Test Case '-[IssueReportingTests.XCTestTests testTestContext]' passed (0.000 seconds).
+Test Suite 'XCTestTests' passed at 2026-12-24 11:39:12.739.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 1.983 (1.984) seconds
+Test Suite 'IssueReportingTests.xctest' passed at 2026-12-24 11:39:12.739.
+	 Executed 12 tests, with 0 failures (0 unexpected) in 2.023 (2.026) seconds
+Test Suite 'All tests' passed at 2026-12-24 11:39:12.739.
+	 Executed 12 tests, with 0 failures (0 unexpected) in 2.023 (2.028) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite WithKnownIssueTests started.
+◇ Test asyncAwaitAfterThrows() started.
+◇ Test asyncAwaitAfter() started.
+◇ Test asyncAwaitBefore() started.
+◇ Test sync() started.
+◇ Test asyncAwaitBeforeThrows() started.
+◇ Test syncThrows() started.
+━ Test sync() recorded a known issue at WithExpectedIssueTests.swift:8:20: Issue recorded
+↳ Oops!
+━ Test asyncAwaitAfter() recorded a known issue at WithExpectedIssueTests.swift:28:20: Issue recorded
+↳ Oops!
+━ Test asyncAwaitAfterThrows() recorded a known issue at WithExpectedIssueTests.swift:43:20: Issue recorded
+↳ Oops!
+━ Test sync() passed after 0.016 seconds with 1 known issue.
+━ Test asyncAwaitBeforeThrows() recorded a known issue at WithExpectedIssueTests.swift:36:20: Issue recorded
+↳ Oops!
+━ Test asyncAwaitAfterThrows() recorded a known issue at WithExpectedIssueTests.swift:42:29: Caught error: SomeError()
+━ Test asyncAwaitBeforeThrows() recorded a known issue at WithExpectedIssueTests.swift:34:29: Caught error: SomeError()
+━ Test asyncAwaitAfter() passed after 0.018 seconds with 1 known issue.
+━ Test asyncAwaitAfterThrows() passed after 0.018 seconds with 2 known issues.
+━ Test asyncAwaitBeforeThrows() passed after 0.018 seconds with 2 known issues.
+━ Test syncThrows() recorded a known issue at WithExpectedIssueTests.swift:14:20: Issue recorded
+↳ Oops!
+━ Test syncThrows() recorded a known issue at WithExpectedIssueTests.swift:13:23: Caught error: SomeError()
+━ Test syncThrows() passed after 0.019 seconds with 2 known issues.
+━ Test asyncAwaitBefore() recorded a known issue at WithExpectedIssueTests.swift:22:20: Issue recorded
+↳ Oops!
+━ Test asyncAwaitBefore() passed after 0.019 seconds with 1 known issue.
+━ Suite WithKnownIssueTests passed after 0.020 seconds with 9 known issues.
+━ Test run with 6 tests in 1 suite passed after 0.020 seconds with 9 known issues.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite WithErrorReportingTests started.
+◇ Suite ExpectReportsIssueTests started.
+◇ Suite UnimplementedTests started.
+◇ Suite SwiftTestingTests started.
+◇ Test squashOptionalSync() started.
+◇ Test overload() started.
+◇ Test cancellation() started.
+◇ Test squashOptionalAsync() started.
+◇ Test expectedAsyncIssue() started.
+◇ Test basics() started.
+◇ Test expectedIssue() started.
+◇ Test unexpectedAsyncIssue() started.
+◇ Test unexpectedIssue() started.
+◇ Test unimplemented_NonVoidReturning() started.
+◇ Test throwing() started.
+◇ Test mainActor() started.
+◇ Test unimplemented_ThrowingFunction() started.
+◇ Test unimplemented_VoidToVoid() started.
+◇ Test unimplemented_ReturningVoid() started.
+━ Test overload() recorded a known issue at WithErrorReportingTests.swift:27:34: Caught error: SomeError()
+━ Test squashOptionalSync() recorded a known issue at WithErrorReportingTests.swift:45:42: Caught error: SomeError()
+━ Test basics() recorded a known issue at WithErrorReportingTests.swift:9:28: Caught error: SomeError()
+◇ Test _withKnownIssue_NoMessage_NoIssue_Async() started.
+◇ Test _withKnownIssue_reportIssue_Async() started.
+━ Test overload() recorded a known issue at WithErrorReportingTests.swift:35:33: Caught error: SomeError()
+↳ Failed
+━ Test basics() recorded a known issue at WithErrorReportingTests.swift:17:27: Caught error: SomeError()
+↳ Failed
+◇ Test reportIssue_NoMessage() started.
+◇ Test emptyMessage_asyncThrows() started.
+◇ Test _withKnownIssue_CustomMessage_NoIssue() started.
+◇ Test _withKnownIssue_IsIntermittent_Async() started.
+◇ Test reportIssue_CustomMessage() started.
+◇ Test _withKnownIssue_reportIssue() started.
+◇ Test reportError_NoMessage() started.
+◇ Test _withKnownIssue_IsIntermittent() started.
+◇ Test _withKnownIssue_throw() started.
+◇ Test reportIssue_CustomMessage_WarningSeverity() started.
+◇ Test overrideIssueContext() started.
+◇ Test "non-default reporter does not fail test when issue reported" started.
+◇ Test context() started.
+◇ Test severityIsForwardedToReporter() started.
+◇ Test reportError_CustomMessage() started.
+◇ Test _withKnownIssue_issueRecord() started.
+◇ Test emptyMessage_throws() started.
+◇ Test _withKnownIssue_NoMessage_NoIssue() started.
+◇ Test _withKnownIssue_CustomMessage_NoIssue_Async() started.
+◇ Test emptyMessage_async() started.
+◇ Test emptyMessage() started.
+◇ Test emptyReporters() started.
+━ Test unimplemented_ThrowingFunction() recorded a known issue at UnimplementedTests.swift:76:66: Issue recorded
+↳ Unimplemented …
+  
+    Defined in 'Model' at:
+      IssueReportingTests/UnimplementedTests.swift:76
+  
+    Invoked with:
+      ()
+━ Test throwing() recorded a known issue at UnimplementedTests.swift:101:81: Issue recorded
+↳ Unimplemented …
+  
+    Defined in 'Model' at:
+      IssueReportingTests/UnimplementedTests.swift:101
+  
+    Invoked with:
+      ()
+━ Test unimplemented_NonVoidReturning() recorded a known issue at UnimplementedTests.swift:54:58: Issue recorded
+↳ Unimplemented …
+  
+    Defined in 'Model' at:
+      IssueReportingTests/UnimplementedTests.swift:54
+  
+    Invoked with:
+      ()
+━ Test unimplemented_VoidToVoid() recorded a known issue at UnimplementedTests.swift:32:59: Issue recorded
+↳ Unimplemented …
+  
+    Defined in 'Model' at:
+      IssueReportingTests/UnimplementedTests.swift:32
+  
+    Invoked with:
+      ()
+━ Test unimplemented_ThrowingFunction() recorded a known issue at UnimplementedTests.swift:80:26: Caught error: UnimplementedFailure(description: "")
+━ Test squashOptionalSync() passed after 0.008 seconds with 1 known issue.
+━ Test throwing() recorded a known issue at UnimplementedTests.swift:106:28: Caught error: UnimplementedFailure(description: "")
+━ Test mainActor() recorded a known issue at UnimplementedTests.swift:130:92: Issue recorded
+↳ Unimplemented …
+  
+    Defined in 'Model' at:
+      IssueReportingTests/UnimplementedTests.swift:130
+  
+    Invoked with:
+      ()
+━ Test unimplemented_ReturningVoid() recorded a known issue at UnimplementedTests.swift:10:62: Issue recorded
+↳ Unimplemented …
+  
+    Defined in 'Model' at:
+      IssueReportingTests/UnimplementedTests.swift:10
+  
+    Invoked with:
+      42
+━ Test mainActor() recorded a known issue at UnimplementedTests.swift:135:28: Caught error: UnimplementedFailure(description: "")
+━ Test overload() passed after 0.008 seconds with 2 known issues.
+━ Test reportIssue_NoMessage() recorded a known issue at SwiftTestingTests.swift:20:20: Issue recorded
+━ Test basics() passed after 0.008 seconds with 2 known issues.
+━ Test reportIssue_CustomMessage() recorded a known issue at SwiftTestingTests.swift:37:20: Issue recorded
+↳ Something went wrong
+✔ Test expectedIssue() passed after 0.008 seconds.
+━ Test _withKnownIssue_CustomMessage_NoIssue() recorded a known issue at SwiftTestingTests.swift:111:24: Known issue was not recorded
+↳ This didn't fail
+━ Test _withKnownIssue_reportIssue() recorded a known issue at SwiftTestingTests.swift:69:20: Issue recorded
+━ Test _withKnownIssue_throw() recorded a known issue at SwiftTestingTests.swift:87:23: Caught error: Failure()
+━ Test reportError_NoMessage() recorded a known issue at SwiftTestingTests.swift:29:20: Caught error: Failure()
+━ Test overrideIssueContext() recorded a known issue at SwiftTestingTests.swift:143:85: Issue recorded
+↳ Something went wrong
+━ Test reportError_CustomMessage() recorded a known issue at SwiftTestingTests.swift:51:20: Caught error: Failure()
+↳ Something went wrong
+━ Test _withKnownIssue_issueRecord() recorded a known issue at SwiftTestingTests.swift:82:21: Issue recorded
+━ Test emptyMessage_throws() recorded a known issue at SwiftTestingTests.swift:171:20: Issue recorded
+━ Test emptyMessage() recorded a known issue at SwiftTestingTests.swift:156:20: Issue recorded
+✔ Test unexpectedIssue() passed after 0.008 seconds.
+━ Test _withKnownIssue_NoMessage_NoIssue() recorded a known issue at SwiftTestingTests.swift:92:25: Known issue was not recorded
+━ Test unimplemented_NonVoidReturning() passed after 0.007 seconds with 1 known issue.
+━ Test unimplemented_VoidToVoid() passed after 0.007 seconds with 1 known issue.
+━ Test unimplemented_ThrowingFunction() passed after 0.007 seconds with 2 known issues.
+━ Test throwing() passed after 0.007 seconds with 2 known issues.
+━ Test squashOptionalAsync() recorded a known issue at WithErrorReportingTests.swift:55:48: Caught error: SomeError()
+━ Test reportIssue_NoMessage() passed after 0.003 seconds with 1 known issue.
+━ Test unimplemented_ReturningVoid() passed after 0.007 seconds with 1 known issue.
+━ Test _withKnownIssue_CustomMessage_NoIssue() passed after 0.003 seconds with 1 known issue.
+━ Test reportIssue_CustomMessage() passed after 0.003 seconds with 1 known issue.
+✔ Test _withKnownIssue_IsIntermittent() passed after 0.003 seconds.
+━ Test _withKnownIssue_reportIssue() passed after 0.003 seconds with 1 known issue.
+━ Test _withKnownIssue_throw() passed after 0.003 seconds with 1 known issue.
+━ Test reportError_NoMessage() passed after 0.003 seconds with 1 known issue.
+✔ Test "non-default reporter does not fail test when issue reported" passed after 0.003 seconds.
+✔ Test reportIssue_CustomMessage_WarningSeverity() passed after 0.003 seconds.
+━ Test overrideIssueContext() passed after 0.003 seconds with 1 known issue.
+✔ Test severityIsForwardedToReporter() passed after 0.003 seconds.
+━ Test _withKnownIssue_issueRecord() passed after 0.003 seconds with 1 known issue.
+━ Test emptyMessage_throws() passed after 0.003 seconds with 1 known issue.
+✔ Test context() passed after 0.003 seconds.
+━ Test reportError_CustomMessage() passed after 0.003 seconds with 1 known issue.
+━ Test emptyMessage() passed after 0.003 seconds with 1 known issue.
+✔ Test cancellation() passed after 0.009 seconds.
+✔ Test expectedAsyncIssue() passed after 0.009 seconds.
+✔ Test emptyReporters() passed after 0.003 seconds.
+━ Test _withKnownIssue_NoMessage_NoIssue() passed after 0.003 seconds with 1 known issue.
+━ Test mainActor() passed after 0.008 seconds with 2 known issues.
+━ Test _withKnownIssue_NoMessage_NoIssue_Async() recorded a known issue at SwiftTestingTests.swift:101:31: Known issue was not recorded
+━ Test _withKnownIssue_reportIssue_Async() recorded a known issue at SwiftTestingTests.swift:76:20: Issue recorded
+━ Test emptyMessage_asyncThrows() recorded a known issue at SwiftTestingTests.swift:179:20: Issue recorded
+━ Test squashOptionalAsync() passed after 0.009 seconds with 1 known issue.
+✔ Test unexpectedAsyncIssue() passed after 0.009 seconds.
+━ Test emptyMessage_async() recorded a known issue at SwiftTestingTests.swift:164:20: Issue recorded
+━ Test _withKnownIssue_CustomMessage_NoIssue_Async() recorded a known issue at SwiftTestingTests.swift:121:30: Known issue was not recorded
+↳ This didn't fail
+━ Test emptyMessage_asyncThrows() passed after 0.004 seconds with 1 known issue.
+━ Test _withKnownIssue_reportIssue_Async() passed after 0.004 seconds with 1 known issue.
+━ Test _withKnownIssue_NoMessage_NoIssue_Async() passed after 0.004 seconds with 1 known issue.
+✔ Test _withKnownIssue_IsIntermittent_Async() passed after 0.004 seconds.
+━ Test emptyMessage_async() passed after 0.003 seconds with 1 known issue.
+━ Suite WithErrorReportingTests passed after 0.010 seconds with 6 known issues.
+━ Suite UnimplementedTests passed after 0.010 seconds with 9 known issues.
+━ Test _withKnownIssue_CustomMessage_NoIssue_Async() passed after 0.003 seconds with 1 known issue.
+✔ Suite ExpectReportsIssueTests passed after 0.010 seconds.
+━ Suite SwiftTestingTests passed after 0.010 seconds with 17 known issues.
+━ Test run with 39 tests in 4 suites passed after 0.010 seconds with 32 known issues.
