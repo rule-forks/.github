@@ -1,0 +1,28 @@
+===== SUMMARY (pkg rule-forks/tadija-aexml@f3e5d2a68988a1c3f8575afb91c2668f34d66c18, exit 1) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.003) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 2.308 (2.309) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 2.308 (2.311) seconds
+rule-forks/tadija-aexml f3e5d2a
+✔ Test run with 39 tests in 1 suite passed after 0.273 seconds.
+✘ Test "a fault is the one Foundation reports" recorded an issue with 1 argument text → " " at Document Reading Tests.swift:125:9: Expectation failed: Self.read(Data(text.utf8)) == Self.reference(Data(text.utf8))
+✘ Test "a fault is the one Foundation reports" recorded an issue with 1 argument text → "<a>" at Document Reading Tests.swift:125:9: Expectation failed: Self.read(Data(text.utf8)) == Self.reference(Data(text.utf8))
+✘ Test "a fault is the one Foundation reports" recorded an issue with 1 argument text → "x" at Document Reading Tests.swift:125:9: Expectation failed: Self.read(Data(text.utf8)) == Self.reference(Data(text.utf8))
+✘ Test "a fault is the one Foundation reports" with 24 test cases failed after 0.076 seconds with 3 issues.
+✘ Test run with 8 tests in 1 suite failed after 0.078 seconds with 3 issues.
+----- failed expectations -----
+✘ Test "a fault is the one Foundation reports" recorded an issue with 1 argument text → " " at Document Reading Tests.swift:125:9: Expectation failed: Self.read(Data(text.utf8)) == Self.reference(Data(text.utf8))
+↳ Self.read(Data(text.utf8)) == Self.reference(Data(text.utf8)) → false
+↳   Self.read(Data(text.utf8)) → "AEXML.AEXMLError 2"
+↳   Self.reference(Data(text.utf8)) → ""
+✘ Test "a fault is the one Foundation reports" recorded an issue with 1 argument text → "x" at Document Reading Tests.swift:125:9: Expectation failed: Self.read(Data(text.utf8)) == Self.reference(Data(text.utf8))
+✘ Test "a fault is the one Foundation reports" recorded an issue with 1 argument text → "x" at Document Reading Tests.swift:125:9: Expectation failed: Self.read(Data(text.utf8)) == Self.reference(Data(text.utf8))
+↳ Self.read(Data(text.utf8)) == Self.reference(Data(text.utf8)) → false
+↳   Self.read(Data(text.utf8)) → "AEXML.AEXMLError 2"
+↳   Self.reference(Data(text.utf8)) → ""
+◇ Test case passing 1 argument text → "<a>&u;</a>" to "a fault is the one Foundation reports" started.
+✘ Test "a fault is the one Foundation reports" recorded an issue with 1 argument text → "<a>" at Document Reading Tests.swift:125:9: Expectation failed: Self.read(Data(text.utf8)) == Self.reference(Data(text.utf8))
+↳ Self.read(Data(text.utf8)) == Self.reference(Data(text.utf8)) → false
+↳   Self.read(Data(text.utf8)) → "AEXML.AEXMLError 2"
+↳   Self.reference(Data(text.utf8)) → ""
+◇ Test case passing 1 argument text → "<a></a>" to "a fault is the one Foundation reports" started.
+----- error lines -----
