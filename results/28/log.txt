@@ -1,0 +1,6 @@
+rule-forks/pointfreeco-swift-snapshot-testing 215338d
+lint --fix on rule-forks/pointfreeco-swift-snapshot-testing@215338d9cb1590e9a17e0ed450e8897da462e8b5: exit 1, 0 files changed
+rule codes fork surface: rule-forks/pointfreeco-swift-snapshot-testing@215338d9cb15 against https://github.com/pointfreeco/swift-snapshot-testing 1.19.7: 160 upstream symbols, 0 missing, 6 different, 0 relationships missing, 6 added, 0 SPI
+rule codes fork surface: rule-forks/pointfreeco-swift-snapshot-testing: 12 gaps not listed in the README, 0 listed without a gap, 0 README differences not checked
+rule codes fork surface: the gaps are in /Users/runner/work/_temp/w/out/surface.jsonl
+rule codes fork surface exit 1

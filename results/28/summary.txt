@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/pointfreeco-swift-snapshot-testing@215338d9cb1590e9a17e0ed450e8897da462e8b5, exit 1) =====
+lint --fix on rule-forks/pointfreeco-swift-snapshot-testing@215338d9cb1590e9a17e0ed450e8897da462e8b5: exit 1, 0 files changed
+rule codes fork surface exit 1
+rule-forks/pointfreeco-swift-snapshot-testing 215338d
+----- failed expectations -----
+----- error lines -----
