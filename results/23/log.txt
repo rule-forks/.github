@@ -1,0 +1,7 @@
+rule-forks/pointfreeco-swift-issue-reporting 2243ca3
+lint --fix on rule-forks/pointfreeco-swift-issue-reporting@2243ca33cbb97b3e7e4e3c46b825b92eea565110: exit 0, 0 files changed
+rule codes fork surface: rule-forks/pointfreeco-swift-issue-reporting@2243ca33cbb9 against https://github.com/pointfreeco/swift-issue-reporting 2.1.2: 66 upstream symbols, 0 missing, 0 different, 0 relationships missing, 0 added, 0 SPI
+README line 49: not checked: - `IssueReportingTestSupport` is a static library here; Point-Free's is a dynamic one. With a dynamic one, SwiftPM's default build system builds the rule.codes packages beneath it as dynamic libraries too, and those do not link ([rule-codes/toolchain-issues#98](https://github.com/rule-codes/toolchain-issues/issues/98)). It becomes dynamic again when that is fixed.
+rule codes fork surface: rule-forks/pointfreeco-swift-issue-reporting: 0 gaps not listed in the README, 0 listed without a gap, 1 README differences not checked
+rule codes fork surface: the gaps are in /Users/runner/work/_temp/w/out/surface.jsonl
+rule codes fork surface exit 0
