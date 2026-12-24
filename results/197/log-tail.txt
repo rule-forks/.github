@@ -1,0 +1,399 @@
+[1998 / 2788] Cyclic
+[2002 / 2788] Rounding
+[2003 / 2788] Axis-product
+[2004 / 2789]
+[2006 / 2791] Collection
+[2009 / 2795] Shear
+[2010 / 2799] Quantizer
+[2011 / 2799] Shear
+[2020 / 2803] Shear
+[2027 / 2803] Shear-product
+[2030 / 2803] Vector
+[2033 / 2803] Collection
+[2034 / 2803] Collection
+[2040 / 2804] Cyclic
+[2042 / 2809] Space
+[2043 / 2809] Vector
+[2045 / 2809] Vector
+[2050 / 2809] Vector
+[2051 / 2809] Vector-product
+[2052 / 2813] Vector-product
+[2053 / 2813] Vector-product
+[2055 / 2813] Vector
+[2056 / 2813] Coordinate
+[2064 / 2814]
+[2065 / 2814]
+[2067 / 2814] Interval
+[2069 / 2814]
+[2072 / 2818] Division
+[2073 / 2818] Division
+[2080 / 2819] Parity
+[2083 / 2823] Ratio
+[2084 / 2823] Space
+[2093 / 2823] Link-product
+[2096 / 2823] Division
+[2099 / 2825] Coordinate
+[2103 / 2837] Affine
+[2106 / 2837] Coordinate
+[2119 / 2837] Coordinate
+[2122 / 2837] Byte
+[2130 / 2837] Byte-product
+[2132 / 2837] Async Promise
+[2137 / 2840] Bit Vector
+[2137 / 2840] Ratio
+[2141 / 2848] Time
+[2142 / 2852] Bit Vector
+[2143 / 2852] Text
+[2156 / 2852] Time-product
+[2158 / 2852] Bit Vector
+[2161 / 2852] Bit Vector
+[2166 / 2852] Bit Vector
+[2168 / 2852] Text
+[2170 / 2852] Time
+[2171 / 2853] Space-product
+[2172 / 2854] Byte
+[2175 / 2858] Clock
+[2177 / 2863] Memory
+[2179 / 2863] Clock
+[2180 / 2863] Clock
+[2182 / 2863] Clock
+[2183 / 2863] Clock
+[2194 / 2863] Memory-product
+[2198 / 2864]
+[2200 / 2869] Storage
+[2201 / 2869] String
+[2203 / 2869] String
+[2208 / 2869] String
+[2209 / 2870] Storage
+[2210 / 2873] Storage
+[2210 / 2873] String
+[2211 / 2873] String-product
+[2212 / 2873] String-product
+[2214 / 2873] String-product
+[2222 / 2874] Storage
+[2226 / 2880] Storage-product
+[2235 / 2880] Buffer
+[2237 / 2888] Memory Inline
+[2239 / 2888] Memory Inline
+[2240 / 2888] Memory Inline
+[2242 / 2888] Memory Inline
+[2246 / 2888] Memory Inline
+[2258 / 2888] Buffer
+[2261 / 2889] Memory
+[2264 / 2889]
+[2268 / 2890] String
+[2270 / 2890] String
+[2275 / 2894] Memory Small
+[2277 / 2897] Memory Small
+[2290 / 2897] Buffer Storage
+[2291 / 2897] Buffer Storage
+[2296 / 2900] Memory Small
+[2299 / 2908] Buffer Ring
+[2300 / 2912] Buffer Linear
+[2302 / 2912] Buffer Slots
+[2308 / 2912] Buffer Slots
+[2309 / 2912] Buffer Slots-product
+[2318 / 2912] Buffer Ring
+[2319 / 2912] Buffer Ring
+[2320 / 2912] Buffer Ring
+[2321 / 2912] Buffer Ring
+[2326 / 2912] Buffer Ring
+[2327 / 2912] Buffer Sharing
+[2330 / 2913]
+[2333 / 2917] Stack
+[2334 / 2917] Stack
+[2341 / 2917] Coordinate-product
+[2343 / 2918] Stack-product
+[2347 / 2921] Fixed
+[2348 / 2921] Buffer Sharing
+[2349 / 2925] Heap
+[2351 / 2933] Fixed
+[2353 / 2937] Heap
+[2373 / 2937] Heap
+[2375 / 2937] Buffer Sharing
+[2381 / 2937] Hash Table-product
+[2382 / 2937] Hash Table-product
+[2385 / 2937] Fixed-product
+[2386 / 2937] Fixed-product
+[2387 / 2937] Fixed-product
+[2389 / 2937] Fixed
+[2390 / 2937] Buffer Sharing-product
+[2393 / 2937] Buffer Slots
+[2394 / 2937]
+[2397 / 2940] Hash Table Indexed
+[2399 / 2948] Array
+[2400 / 2948] Queue
+[2401 / 2952] Hash Table Indexed
+[2401 / 2952] Array
+[2415 / 2952] Array
+[2415 / 2952] Queue-product
+[2416 / 2952] Queue-product
+[2421 / 2952] Hash Table Indexed
+[2427 / 2952] Buffer Sharing
+[2427 / 2952] Hash Table Indexed
+[2428 / 2952] Hash Table Indexed-product
+[2429 / 2952] Hash Table Indexed-product
+[2433 / 2953] Buffer Ring-product
+[2436 / 2953] Array
+[2440 / 2953] Array
+[2441 / 2953] Set
+[2445 / 2957] Set
+[2451 / 2957]
+[2452 / 2958] Set
+[2454 / 2958] Set Ordered
+[2458 / 2962] Set Ordered
+[2465 / 2963] Set Ordered
+[2467 / 2963] Graph
+[2471 / 2967] Graph
+[2472 / 2967] Graph
+[2478 / 2968] Graph
+[2480 / 2969] Machine
+[2484 / 2972] Machine
+[2491 / 2973] Parser
+[2495 / 2979] Parser
+[2497 / 2979] Parser
+[2499 / 2979] Parser
+[2505 / 2979] Parser-product
+[2508 / 2980] Parser
+[2508 / 2980] Binary
+[2512 / 2984] Binary
+[2513 / 2984] Binary
+[2518 / 2984] Binary
+[2523 / 2987] Binary Parser
+[2523 / 2987] Binary
+[2526 / 2995] Binary Parser
+[2527 / 2999] Coder
+[2528 / 2999] Path
+[2540 / 2999] Path-product
+[2542 / 2999] Coder
+[2543 / 2999] Coder
+[2544 / 2999] Coder
+[2549 / 2999] Source
+[2550 / 2999] Coder-product
+[2551 / 2999] Coder
+[2553 / 2999] Coder-product
+[2555 / 2999] Coder
+[2556 / 3000]
+[2557 / 3001]
+[2559 / 3005] Source
+[2561 / 3011] Source
+[2562 / 3011] Source
+[2563 / 3011] Source
+[2568 / 3011] Source
+[2570 / 3011] Source-product
+[2571 / 3011] Source-product
+[2573 / 3011] Source
+[2573 / 3011] Source-product
+[2575 / 3011] ASCII
+[2577 / 3011] ASCII
+[2583 / 3013] Log
+[2584 / 3017] Terminal
+[2585 / 3017] Terminal
+[2587 / 3021] Terminal
+[2588 / 3021] Terminal
+[2600 / 3021] Terminal-product
+[2601 / 3021] Terminal-product
+[2602 / 3021] Terminal-product
+[2606 / 3021] Binary-product
+[2611 / 3024] Logging
+[2611 / 3024] Path
+[2615 / 3035] ISO 9945
+[2616 / 3039] Logging
+[2617 / 3039] IETF RFC 791
+[2630 / 3039] Logging
+[2631 / 3039] Logging
+[2632 / 3039] Logging
+[2638 / 3039] Logging
+[2639 / 3039] Logging-product
+[2640 / 3039] Logging-product
+[2642 / 3039] Logging
+[2642 / 3039] Logging-product
+[2643 / 3039] ISO 9945-product
+[2645 / 3039] IETF RFC 791-product
+[2646 / 3039] IETF RFC 791-product
+[2649 / 3041] ISO 9945 Kernel Time
+[2649 / 3045] ISO 9945 Kernel Time
+[2651 / 3049] ISO 9945 Kernel Time
+[2664 / 3049] Path-product
+[2665 / 3049] Path-product
+[2666 / 3049] POSIX Loader
+[2669 / 3049] Source
+[2671 / 3049] ISO 9945 Kernel Time-product
+[2672 / 3049] ISO 9945 Kernel Time
+[2677 / 3061] ISO 9945 Kernel Signal
+[2680 / 3074] ISO 9945 Kernel System
+[2683 / 3078] ISO 9945 Kernel Thread
+[2689 / 3083] ISO 9945 Kernel Memory
+[2690 / 3083] ISO 9945 Kernel System
+[2704 / 3087] ISO 9945 Kernel File
+[2706 / 3095] ISO 9945 Kernel Identity
+[2707 / 3095] ISO 9945 Kernel Poll
+[2710 / 3103] ISO 9945 Kernel Poll
+[2717 / 3103] ISO 9945 Kernel Identity
+<module-includes>:1:9: note: in file included from <module-includes>:1:
+1 | #import "shim.h"
+  |         `- note: in file included from <module-includes>:1:
+2 | 
+
+1 warning generated.
+/Users/runner/work/_temp/w/src/swift-server-swift-service-lifecycle/.build/checkouts/iso-9945/Sources/ISO 9945 Process Shims/include/shim.h:156:5: warning: pointer is missing a nullability type specifier (_Nonnull, _Nullable, or _Null_unspecified)
+154 | // The posix_spawn actions come first: the handle is also a `posix_spawn_file_actions_t *`.
+155 | struct swift_spawn_actions {
+156 |     posix_spawn_file_actions_t actions;
+    |     |- warning: pointer is missing a nullability type specifier (_Nonnull, _Nullable, or _Null_unspecified)
+    |     |- note: insert '_Nullable' if the pointer may be null
+    |     `- note: insert '_Nonnull' if the pointer should never be null
+157 |     struct swift_spawn_operation * _Nullable operations;
+158 |     size_t count;
+[2725 / 3111] ISO 9945 Kernel Clock
+[2726 / 3111] ISO 9945 Kernel Clock
+[2729 / 3111] ISO 9945 Kernel Process
+[2756 / 3111] ISO 9945 Kernel Clock
+[2767 / 3111] ISO 9945 Kernel Thread-product
+[2776 / 3111] ISO 9945 Kernel Terminal
+[2778 / 3111] ISO 9945 Kernel System
+[2779 / 3111] ISO 9945 Kernel Thread
+[2780 / 3111] ISO 9945 Kernel Terminal-product
+[2782 / 3111] ISO 9945 Kernel System-product
+[2784 / 3111] ISO 9945 Kernel System-product
+[2786 / 3111] ISO 9945 Kernel Signal-product
+[2788 / 3111] ISO 9945 Kernel Signal
+[2788 / 3111] POSIX Kernel Signal
+[2790 / 3111] ISO 9945 Kernel Poll
+[2792 / 3111] ISO 9945 Kernel Process
+[2793 / 3111] ISO 9945 Kernel Poll-product
+[2794 / 3111] ISO 9945 Kernel Poll-product
+[2795 / 3111] ISO 9945 Kernel Poll-product
+[2799 / 3111] ISO 9945 Kernel Process
+[2800 / 3111] ISO 9945 Kernel Memory-product
+[2802 / 3111] ISO 9945 Kernel Memory
+[2804 / 3111] ISO 9945 Kernel Memory
+[2804 / 3111] POSIX Kernel Identity
+[2806 / 3111] ISO 9945 Kernel File-product
+[2807 / 3111] POSIX Kernel File
+[2809 / 3111] ISO 9945 Kernel Environment-product
+[2813 / 3111] POSIX Kernel Environment
+[2816 / 3111] ISO 9945 Kernel Directory
+[2817 / 3111] ISO 9945 Kernel Lock
+[2819 / 3113] Apple Darwin Kernel Event
+[2819 / 3113] Source
+[2820 / 3117] Source
+[2824 / 3121] IETF RFC 768
+[2837 / 3121] IETF RFC 768-product
+[2838 / 3121] ISO 9945 Kernel Socket Address
+[2839 / 3121] ISO 9945 Kernel Socket Address
+[2841 / 3121] Apple Darwin Kernel Event-product
+[2844 / 3126] POSIX Loader
+[2852 / 3126] POSIX Loader
+[2857 / 3128] Log
+[2860 / 3134] POSIX Kernel Thread
+[2862 / 3134] POSIX Kernel System
+[2875 / 3134] POSIX Kernel System
+[2879 / 3139] POSIX Kernel Signal
+[2882 / 3147] POSIX Kernel Identity
+[2885 / 3151] POSIX Kernel Signal
+[2891 / 3155] POSIX Kernel Identity
+[2904 / 3155] POSIX Kernel System-product
+[2906 / 3159] POSIX Kernel File
+[2907 / 3159] POSIX Kernel Descriptor
+[2908 / 3159] POSIX Kernel Descriptor
+[2910 / 3159] POSIX Kernel Descriptor
+[2923 / 3159] POSIX Kernel Signal
+[2925 / 3159] POSIX Kernel Process
+[2927 / 3159] POSIX Kernel Identity
+[2927 / 3159] POSIX Kernel Process-product
+[2931 / 3159] POSIX Kernel File
+[2932 / 3159] POSIX Kernel File-product
+[2934 / 3159] POSIX Kernel File
+[2935 / 3159] POSIX Kernel Terminal
+[2939 / 3162] ISO 9945 Kernel Lock
+[2940 / 3162] POSIX Kernel File
+[2945 / 3174] ISO 9945 Kernel Lock
+[2947 / 3174] POSIX Kernel Environment
+[2960 / 3174] POSIX Kernel Environment-product
+[2969 / 3174] POSIX Kernel Environment
+[2971 / 3174] ISO 9945 Kernel Lock
+[2972 / 3174] ISO 9945 Kernel Socket Address
+[2975 / 3175]
+[2976 / 3176]
+[2979 / 3184] POSIX Kernel Poll
+[2982 / 3184] POSIX Kernel Terminal
+[2989 / 3184] POSIX Kernel Poll
+[2995 / 3188] POSIX Kernel Poll
+[2999 / 3188] POSIX Kernel Memory
+[3002 / 3188] POSIX Kernel Memory
+[3005 / 3188] POSIX Kernel Memory
+[3014 / 3192] POSIX Kernel Lock
+[3016 / 3200] Kernel Signal
+[3019 / 3208] POSIX Kernel Lock
+[3033 / 3208] Kernel Signal
+[3037 / 3208] POSIX Kernel Lock
+[3049 / 3208] ISO 9945 Kernel Socket
+[3052 / 3208] POSIX Kernel Directory-product
+[3055 / 3208] Kernel Signal
+[3056 / 3208] Kernel Signal-product
+[3058 / 3208] ISO 9945 Kernel Socket-product
+[3058 / 3208] POSIX Kernel Socket
+[3060 / 3210] Logging-product
+[3063 / 3214] POSIX Kernel Socket
+[3064 / 3219]
+[3072 / 3219] POSIX Kernel Socket
+[3075 / 3219] POSIX Kernel Socket-product
+[3079 / 3219] Apple Darwin Kernel
+[3083 / 3219] Apple Darwin Kernel
+[3085 / 3219] Terminal
+[3087 / 3220]
+[3089 / 3220] POSIX
+[3092 / 3220] ISO 9945 Kernel System
+[3095 / 3220] ISO 9945 Kernel Poll
+[3097 / 3220] ISO 9945 Kernel Identity
+[3101 / 3220] ISO 9945 Kernel Clock
+[3102 / 3220] Apple Darwin Kernel Event
+[3105 / 3224] Apple Darwin Kernel System
+[3106 / 3224] Apple Darwin Kernel System
+[3107 / 3224] Apple Darwin Kernel System
+[3116 / 3225] POSIX Kernel Thread
+[3119 / 3225] Darwin Kernel
+[3122 / 3225] ISO 9945 Kernel Lock
+[3125 / 3225] POSIX Kernel Environment
+[3125 / 3225] POSIX Kernel Signal-product
+[3127 / 3225] POSIX Kernel Poll
+[3129 / 3225] POSIX Kernel Directory
+[3130 / 3225]
+[3132 / 3225] POSIX Kernel Lock
+[3134 / 3225] Apple Darwin Kernel
+[3134 / 3225] Darwin Kernel
+[3137 / 3229] Darwin Kernel
+[3138 / 3229] Darwin Kernel
+[3139 / 3229] Darwin Kernel
+[3148 / 3230]
+[3149 / 3230]
+[3150 / 3230]
+[3150 / 3230] Kernel
+[3154 / 3234] Kernel
+[3155 / 3234] Kernel
+[3161 / 3235] Kernel
+[3163 / 3235] Kernel
+[3163 / 3235] UnixSignals
+[3167 / 3243]
+<module-includes>:1:9: note: in file included from <module-includes>:1:
+1 | #import "shim.h"
+  |         `- note: in file included from <module-includes>:1:
+2 | 
+
+1 error generated.
+/Users/runner/work/_temp/w/src/swift-server-swift-service-lifecycle/.build/checkouts/iso-9945/Sources/ISO 9945 Process Shims/include/shim.h:156:5: error: pointer is missing a nullability type specifier (_Nonnull, _Nullable, or _Null_unspecified)
+154 | // The posix_spawn actions come first: the handle is also a `posix_spawn_file_actions_t *`.
+155 | struct swift_spawn_actions {
+156 |     posix_spawn_file_actions_t actions;
+    |     |- error: pointer is missing a nullability type specifier (_Nonnull, _Nullable, or _Null_unspecified)
+    |     |- note: insert '_Nullable' if the pointer may be null
+    |     `- note: insert '_Nonnull' if the pointer should never be null
+157 |     struct swift_spawn_operation * _Nullable operations;
+158 |     size_t count;
+
+<unknown>:0: error: failed to emit precompiled module '/Users/runner/work/_temp/w/src/swift-server-swift-service-lifecycle/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules/ISO_9945_Process_Shims-2TO2NUZ3ECAE3GVETBXTG8EQP.pcm' for module map '/Users/runner/work/_temp/w/src/swift-server-swift-service-lifecycle/.build/checkouts/iso-9945/Sources/ISO 9945 Process Shims/include/module.modulemap'
+Failed frontend command:
+/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -emit-pcm -module-name ISO_9945_Process_Shims -o /Users/runner/work/_temp/w/src/swift-server-swift-service-lifecycle/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules/ISO_9945_Process_Shims-2TO2NUZ3ECAE3GVETBXTG8EQP.pcm -direct-clang-cc1-module-build /Users/runner/work/_temp/w/src/swift-server-swift-service-lifecycle/.build/checkouts/iso-9945/Sources/ISO\ 9945\ Process\ Shims/include/module.modulemap -sdk /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -target arm64-apple-macos27.0 -clang-target arm64-apple-macos27.3 -Xcc -cc1 -Xcc -fansi-escape-codes -Xcc -ferror-limit -Xcc 19 -Xcc -fcolor-diagnostics -Xcc -Wdeprecated-objc-isa-usage -Xcc -Werror\=deprecated-objc-isa-usage -Xcc -Werror\=implicit-function-declaration -Xcc -Werror -Xcc -Wno-elaborated-enum-base -Xcc -Wno-error\=allocator-wrappers -Xcc -fmodule-map-file\=/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk/usr/include/Darwin.modulemap -Xcc -fmodule-map-file\=/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk/usr/include/DarwinFoundation2.modulemap -Xcc -fmodule-map-file\=/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk/usr/include/DarwinFoundation3.modulemap -Xcc -fmodule-map-file\=/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk/usr/include/DarwinFoundation1.modulemap -Xcc -disable-free -Xcc -finclude-tree-preserve-pch-path -Xcc -emit-module -Xcc -x -Xcc objective-c -Xcc /Users/runner/work/_temp/w/src/swift-server-swift-service-lifecycle/.build/checkouts/iso-9945/Sources/ISO\ 9945\ Process\ Shims/include/module.modulemap -Xcc -target-abi -Xcc darwinpcs -Xcc -target-cpu -Xcc apple-m1 -Xcc -target-feature -Xcc +v8.5a -Xcc -target-feature -Xcc +aes -Xcc -target-feature -Xcc +altnzcv -Xcc -target-feature -Xcc +ccdp -Xcc -target-feature -Xcc +ccpp -Xcc -target-feature -Xcc +complxnum -Xcc -target-feature -Xcc +crc -Xcc -target-feature -Xcc +dotprod -Xcc -target-feature -Xcc +flagm -Xcc -target-feature -Xcc +fp-armv8 -Xcc -target-feature -Xcc +fp16fml -Xcc -target-feature -Xcc +fptoint -Xcc -target-feature -Xcc +fullfp16 -Xcc -target-feature -Xcc +jsconv -Xcc -target-feature -Xcc +lse -Xcc -target-feature -Xcc +neon -Xcc -target-feature -Xcc +pauth -Xcc -target-feature -Xcc +perfmon -Xcc -target-feature -Xcc +predres -Xcc -target-feature -Xcc +ras -Xcc -target-feature -Xcc +rcpc -Xcc -target-feature -Xcc +rdm -Xcc -target-feature -Xcc +sb -Xcc -target-feature -Xcc +sha2 -Xcc -target-feature -Xcc +sha3 -Xcc -target-feature -Xcc +specrestrict -Xcc -target-feature -Xcc +ssbs -Xcc -triple -Xcc arm64-apple-macosx27.3.0 -Xcc -target-linker-version -Xcc 27033.1 -Xcc -target-sdk-version\=27.3 -Xcc -fmodules-validate-system-headers -Xcc -fno-modules-prune-non-affecting-module-map-files -Xcc -fno-modulemap-allow-subdirectory-search -Xcc -isysroot -Xcc /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -Xcc -resource-dir -Xcc /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/clang -Xcc -fmodule-format\=obj -Xcc -fmodule-file\=Darwin\=/Users/runner/work/_temp/w/src/swift-server-swift-service-lifecycle/.build/out/SDKExplicitPrecompiledModules/Darwin-3AX0GH5QPU799S6B27CUGDHMN.pcm -Xcc -fmodule-file\=_DarwinFoundation1\=/Users/runner/work/_temp/w/src/swift-server-swift-service-lifecycle/.build/out/SDKExplicitPrecompiledModules/_DarwinFoundation1-457YAWDY7P30PQ86O9LYMV8VC.pcm -Xcc -fmodule-file\=_DarwinFoundation2\=/Users/runner/work/_temp/w/src/swift-server-swift-service-lifecycle/.build/out/SDKExplicitPrecompiledModules/_DarwinFoundation2-EFDB5V21NEMUD6FDL31R4SAPL.pcm -Xcc -fmodule-file\=_DarwinFoundation3\=/Users/runner/work/_temp/w/src/swift-server-swift-service-lifecycle/.build/out/SDKExplicitPrecompiledModules/_DarwinFoundation3-DAQUONU0T04K5KICMWLBWD9E9.pcm -Xcc -isystem -Xcc /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/clang/include -Xcc -internal-externc-isystem -Xcc /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk/usr/include -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/w/src/swift-server-swift-service-lifecycle/.build/out/SDKStatCaches.noindex/macosx27.3-26C57-a0facfad118c1a7a18f0aad9463f6549008fdbce4333eae4a4cf0161b16a1204.sdkstatcache -Xcc -fapinotes-swift-version\=6 -Xcc -iapinotes-modules -Xcc /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk/usr/lib/swift/apinotes -Xcc -iapinotes-modules -Xcc /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/apinotes -Xcc -std\=gnu11 -Xcc -fexperimental-late-parse-attributes -Xcc -fapinotes-modules -Xcc -fexperimental-bounds-safety-attributes -Xcc -fexceptions -Xcc -fskip-odr-check-in-gmf -Xcc -fmodules -Xcc -fmodule-name\=ISO_9945_Process_Shims -Xcc -fmodules-search-all -Xcc -fno-implicit-modules -Xcc -fretain-comments-from-system-headers -Xcc -fobjc-exceptions -Xcc -fmax-type-align\=16 -Xcc -fstack-check -Xcc -fmodule-feature -Xcc swift -Xcc -fno-odr-hash-protocols -Xcc -pic-level -Xcc 2 -Xcc -disable-objc-default-synthesize-properties -Xcc -stack-protector -Xcc 1 -Xcc -fbracket-depth -Xcc 256 -Xcc -fexperimental-max-bitint-width\=128 -Xcc -fobjc-runtime\=macosx-27.3.0 -Xcc -fobjc-arc -Xcc -fobjc-runtime-has-weak -Xcc -fobjc-weak -Xcc -fgnuc-version\=4.2.1 -Xcc -fblocks -Xcc -fno-convergent-functions -Xcc -ffp-contract\=off -Xcc -fclang-abi-compat\=4.0 -Xcc -fno-experimental-relative-c++-abi-vtables -Xcc -fno-file-reproducible -Xcc -clang-vendor-feature\=+disableNonDependentMemberExprInCurrentInstantiation -Xcc -clang-vendor-feature\=+enableAggressiveVLAFolding -Xcc -clang-vendor-feature\=+revert09abecef7bbf -Xcc -clang-vendor-feature\=+thisNoAlignAttr -Xcc -clang-vendor-feature\=+thisNoNullAttr -Xcc -clang-vendor-feature\=+disableAtImportPrivateFrameworkInImplementationError -Xcc -O0 -Xcc -fcommon -Xcc -fdwarf2-cfi-asm -Xcc -fno-sanitize-address-use-odr-indicator -Xcc -fno-sanitize-memory-param-retval -Xcc -fmerge-all-constants -Xcc -fno-verbose-asm -Xcc -fregister-global-dtors-with-atexit -Xcc -fno-use-init-array -Xcc -funique-basic-block-section-names -Xcc -gno-structor-decl-linkage-names -Xcc -dwarf-version\=5 -Xcc -debugger-tuning\=lldb -Xcc -llvm-verify-each -Xcc -dwarf-ext-refs -Xcc -no-struct-path-tbaa -Xcc -fexperimental-assignment-tracking\=disabled -Xcc -no-enable-noundef-analysis -Xcc -stack-protector-buffer-size -Xcc 0 -Xcc -debug-info-kind\=standalone -Xcc -fno-loop-interchange -Xcc -save-temps\=obj -Xcc -fdiagnostics-hotness-threshold\=0 -Xcc -fdiagnostics-misexpect-tolerance\=0 -Xcc -D -Xcc DEBUG\=1 -Xcc -D -Xcc SWIFT_CLASS_EXTRA\= -Xcc -D -Xcc SWIFT_PACKAGE -Xcc -D -Xcc SWIFT_SDK_OVERLAY2_SCENEKIT_EPOCH\=3 -Xcc -D -Xcc SWIFT_SDK_OVERLAY_APPKIT_EPOCH\=2 -Xcc -D -Xcc SWIFT_SDK_OVERLAY_COREGRAPHICS_EPOCH\=0 -Xcc -D -Xcc SWIFT_SDK_OVERLAY_COREIMAGE_EPOCH\=2 -Xcc -D -Xcc SWIFT_SDK_OVERLAY_DISPATCH_EPOCH\=2 -Xcc -D -Xcc SWIFT_SDK_OVERLAY_FOUNDATION_EPOCH\=8 -Xcc -D -Xcc SWIFT_SDK_OVERLAY_GAMEPLAYKIT_EPOCH\=1 -Xcc -D -Xcc SWIFT_SDK_OVERLAY_PTHREAD_EPOCH\=1 -Xcc -D -Xcc SWIFT_SDK_OVERLAY_SPRITEKIT_EPOCH\=1 -Xcc -D -Xcc SWIFT_SDK_OVERLAY_UIKIT_EPOCH\=2 -Xcc -D -Xcc _ISO646_H_ -Xcc -D -Xcc _LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -Xcc -D -Xcc __ISO646_H -Xcc -D -Xcc __SWIFT_ATTR_SUPPORTS_SENDABLE_DECLS\=1 -Xcc -D -Xcc __SWIFT_ATTR_SUPPORTS_SENDING\=1 -Xcc -D -Xcc __SWIFT_COMPILER_VERSION\=6004004003006 -Xcc -D -Xcc __swift__\=60404 -Xcc -fdefine-target-os-macros -Xcc -module-file-deps\=direct -Xcc -fdepfile-entry\=/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk/SDKSettings.json
+error: Build failed
+error: fatalError

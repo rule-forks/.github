@@ -1,0 +1,10 @@
+===== SUMMARY (pkg rule-forks/swift-server-swift-service-lifecycle@fac8b3f9307d3c601d25706e21c3abd1bb83eedd, exit 1) =====
+<unknown>:0: error: failed to emit precompiled module '/Users/runner/work/_temp/w/src/swift-server-swift-service-lifecycle/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules/ISO_9945_Process_Shims-2TO2NUZ3ECAE3GVETBXTG8EQP.pcm' for module map '/Users/runner/work/_temp/w/src/swift-server-swift-service-lifecycle/.build/checkouts/iso-9945/Sources/ISO 9945 Process Shims/include/module.modulemap'
+rule-forks/swift-server-swift-service-lifecycle fac8b3f
+----- failed expectations -----
+----- error lines -----
+    |     |- error: pointer is missing a nullability type specifier (_Nonnull, _Nullable, or _Null_unspecified)
+/Users/runner/work/_temp/w/src/swift-server-swift-service-lifecycle/.build/checkouts/iso-9945/Sources/ISO 9945 Process Shims/include/shim.h:156:5: error: pointer is missing a nullability type specifier (_Nonnull, _Nullable, or _Null_unspecified)
+<unknown>:0: error: failed to emit precompiled module '/Users/runner/work/_temp/w/src/swift-server-swift-service-lifecycle/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules/ISO_9945_Process_Shims-2TO2NUZ3ECAE3GVETBXTG8EQP.pcm' for module map '/Users/runner/work/_temp/w/src/swift-serve
+error: Build failed
+error: fatalError
