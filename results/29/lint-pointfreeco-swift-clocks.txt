@@ -1,0 +1,9 @@
+rule codes lint: https://github.com/pointfreeco/swift-clocks 1.1.2 states no one list of default traits
+ratchet: no rule has more findings than at b3c6257
+Fork Tests/ImmediateClock Tests.swift:4:8: note: [swift-linter test run trait] [test run trait]: `.timeLimit` counts whole minutes of wall time and hides a slow test. The run's own limits stop a test that hangs. Remove it.
+Fork Tests/TestClock Tests.swift:10:8: note: [swift-linter test run trait] [test run trait]: `.timeLimit` counts whole minutes of wall time and hides a slow test. The run's own limits stop a test that hangs. Remove it.
+rule codes lint: rule-forks/pointfreeco-swift-clocks@94bdb0c1ba22: measure: the fork's own code is 78 declarations in 380 lines that are not a typealias, a re-export or a one-call forwarder
+rule codes lint: rule-forks/pointfreeco-swift-clocks@94bdb0c1ba22, working tree: 0 errors, 0 warnings, 2 notes, 0 rules over their limit; Quality · source would pass (exit 0)
+target import edge: /var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/rule-source-repair-c595941c61367bf006f02f0331436aaa/pointfreeco-swift-clocks: could not read the manifest of clock, pointfreeco-swift-concurrency-extras, pointfreeco-swift-issue-reporting (no sibling checkout, no .build/checkouts); imports of this package are not checked
+target import edge: /Users/runner/work/_temp/w/src/pointfreeco-swift-clocks: could not read the manifest of clock, pointfreeco-swift-concurrency-extras, pointfreeco-swift-issue-reporting (no sibling checkout, no .build/checkouts); imports of this package are not checked
+target import edge: /var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/rule-source-baseline-ab57b895faf05c45e32fc1c982691236: could not read the manifest of clock, pointfreeco-swift-concurrency-extras, pointfreeco-swift-issue-reporting (no sibling checkout, no .build/checkouts); imports of this package are not checked

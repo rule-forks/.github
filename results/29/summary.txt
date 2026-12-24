@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/pointfreeco-swift-clocks@94bdb0c1ba2221209653c5938633efc10d02cdd0, exit 0) =====
+lint --fix on rule-forks/pointfreeco-swift-clocks@94bdb0c1ba2221209653c5938633efc10d02cdd0: exit 0, 0 files changed
+rule codes fork surface exit 0
+rule-forks/pointfreeco-swift-clocks 94bdb0c
+----- failed expectations -----
+----- error lines -----
