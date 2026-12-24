@@ -1,0 +1,26 @@
+===== SUMMARY (pkg rule-forks/swiftyjson-swiftyjson@6d173b2ec6c332a64e3b6685b2730c73b150fbb7, exit 1) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.009 (0.012) seconds
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.018 (0.020) seconds
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.417 (0.419) seconds
+	 Executed 14 tests, with 0 failures (0 unexpected) in 0.004 (0.005) seconds
+	 Executed 146 tests, with 0 failures (0 unexpected) in 8.927 (8.952) seconds
+	 Executed 146 tests, with 0 failures (0 unexpected) in 8.927 (8.953) seconds
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.004 (0.006) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+	 Executed 21 tests, with 0 failures (0 unexpected) in 0.004 (0.007) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 8.449 (8.451) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.006 (0.008) seconds
+rule-forks/swiftyjson-swiftyjson 6d173b2
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+----- failed expectations -----
+----- error lines -----
+◇ Test case passing 1 argument octets → [192, error: Process '/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/libexec/swift/pm/swiftpm-testing-helper --test-bundle-path /Users/runner/work/_temp/w/src/swiftyjson-swiftyjson/.build/out/Products/

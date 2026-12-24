@@ -1,0 +1,399 @@
+86 hello
+246 hello
+289 hello
+389 hello
+604 hello
+672 hello
+404 hello
+65 hello
+242 hello
+750 hello
+691 hello
+498 hello
+303 hello
+184 hello
+997 hello
+254 hello
+570 hello
+541 hello
+160 hello
+569 hello
+911 hello
+965 hello
+182 hello
+89 hello
+778 hello
+923 hello
+67 hello
+585 hello
+60 hello
+512 hello
+46 hello
+606 hello
+224 hello
+214 hello
+311 hello
+56 hello
+752 hello
+337 hello
+558 hello
+847 hello
+316 hello
+441 hello
+138 hello
+534 hello
+450 hello
+24 hello
+277 hello
+309 hello
+443 hello
+260 hello
+295 hello
+116 hello
+769 hello
+785 hello
+680 hello
+155 hello
+888 hello
+973 hello
+925 hello
+185 hello
+643 hello
+3 hello
+315 hello
+223 hello
+464 hello
+787 hello
+395 hello
+489 hello
+875 hello
+861 hello
+803 hello
+986 hello
+616 hello
+90 hello
+618 hello
+998 hello
+392 hello
+421 hello
+325 hello
+108 hello
+640 hello
+117 hello
+885 hello
+1 hello
+180 hello
+378 hello
+120 hello
+350 hello
+652 hello
+103 hello
+25 hello
+472 hello
+789 hello
+101 hello
+339 hello
+143 hello
+175 hello
+26 hello
+579 hello
+536 hello
+812 hello
+501 hello
+559 hello
+515 hello
+491 hello
+177 hello
+757 hello
+513 hello
+359 hello
+387 hello
+896 hello
+979 hello
+628 hello
+1000 hello
+51 hello
+257 hello
+942 hello
+952 hello
+401 hello
+792 hello
+614 hello
+487 hello
+922 hello
+371 hello
+142 hello
+259 hello
+876 hello
+197 hello
+633 hello
+856 hello
+953 hello
+59 hello
+848 hello
+446 hello
+485 hello
+991 hello
+91 hello
+196 hello
+839 hello
+540 hello
+963 hello
+35 hello
+756 hello
+903 hello
+557 hello
+296 hello
+783 hello
+796 hello
+929 hello
+816 hello
+344 hello
+668 hello
+736 hello
+951 hello
+467 hello
+256 hello
+744 hello
+620 hello
+660 hello
+209 hello
+907 hello
+457 hello
+432 hello
+355 hello
+632 hello
+340 hello
+677 hello
+241 hello
+580 hello
+370 hello
+518 hello
+697 hello
+625 hello
+886 hello
+20 hello
+205 hello
+759 hello
+940 hello
+745 hello
+600 hello
+989 hello
+480 hello
+386 hello
+123 hello
+212 hello
+130 hello
+191 hello
+477 hello
+592 hello
+97 hello
+50 hello
+987 hello
+753 hello
+533 hello
+773 hello
+768 hello
+163 hello
+397 hello
+504 hello
+819 hello
+930 hello
+261 hello
+977 hello
+850 hello
+362 hello
+22 hello
+111 hello
+324 hello
+631 hello
+914 hello
+795 hello
+170 hello
+49 hello
+814 hello
+527 hello
+749 hello
+427 hello
+310 hello
+732 hello
+346 hello
+524 hello
+219 hello
+342 hello
+868 hello
+852 hello
+910 hello
+34 hello
+291 hello
+511 hello
+983 hello
+760 hello
+236 hello
+76 hello
+187 hello
+104 hello
+465 hello
+775 hello
+815 hello
+567 hello
+945 hello
+43 hello
+220 hello
+727 hello
+829 hello
+434 he/Users/runner/work/_temp/w/src/swiftyjson-swiftyjson/Tests/SwiftJSONTests/SequenceTypeTests.swift:234: Test Case '-[SwiftJSONTests.SequenceTypeTests testDictionaryIteratingPerformance]' measured [Time, seconds] average: 0.004, relative standard deviation: 48.476%, values: [0.006384, 0.006132, 0.006006, 0.004438, 0.002339, 0.002244, 0.002253, 0.002234, 0.002243, 0.002261], performanceMetricID:com.apple.XCTPerformanceMetric_WallClockTime, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.100, maxStandardDeviation: 0.100
+Test Case '-[SwiftJSONTests.SequenceTypeTests testDictionaryIteratingPerformance]' passed (0.411 seconds).
+Test Case '-[SwiftJSONTests.SequenceTypeTests testDictionaryWithNull]' started.
+Test Case '-[SwiftJSONTests.SequenceTypeTests testDictionaryWithNull]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.SequenceTypeTests testJSONFile]' started.
+Test Case '-[SwiftJSONTests.SequenceTypeTests testJSONFile]' passed (0.002 seconds).
+Test Suite 'SequenceTypeTests' passed at 2026-12-24 09:46:40.716.
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.417 (0.419) seconds
+Test Suite 'StringTests' started at 2026-12-24 09:46:40.716.
+Test Case '-[SwiftJSONTests.StringTests testBool]' started.
+Test Case '-[SwiftJSONTests.StringTests testBool]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.StringTests testBoolWith1]' started.
+Test Case '-[SwiftJSONTests.StringTests testBoolWith1]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.StringTests testBoolWithT]' started.
+Test Case '-[SwiftJSONTests.StringTests testBoolWithT]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.StringTests testBoolWithY]' started.
+Test Case '-[SwiftJSONTests.StringTests testBoolWithY]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.StringTests testBoolWithYes]' started.
+Test Case '-[SwiftJSONTests.StringTests testBoolWithYes]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.StringTests testString]' started.
+Test Case '-[SwiftJSONTests.StringTests testString]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.StringTests testUrl]' started.
+Test Case '-[SwiftJSONTests.StringTests testUrl]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.StringTests testUrlPercentEscapes]' started.
+Test Case '-[SwiftJSONTests.StringTests testUrlPercentEscapes]' passed (0.000 seconds).
+Test Suite 'StringTests' passed at 2026-12-24 09:46:40.718.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+Test Suite 'SubscriptTests' started at 2026-12-24 09:46:40.718.
+Test Case '-[SwiftJSONTests.SubscriptTests testArrayAllBool]' started.
+Test Case '-[SwiftJSONTests.SubscriptTests testArrayAllBool]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.SubscriptTests testArrayAllDictionary]' started.
+Test Case '-[SwiftJSONTests.SubscriptTests testArrayAllDictionary]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.SubscriptTests testArrayAllNumber]' started.
+Test Case '-[SwiftJSONTests.SubscriptTests testArrayAllNumber]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.SubscriptTests testArrayAllString]' started.
+Test Case '-[SwiftJSONTests.SubscriptTests testArrayAllString]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.SubscriptTests testArrayWithNull]' started.
+Test Case '-[SwiftJSONTests.SubscriptTests testArrayWithNull]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.SubscriptTests testDictionaryAllArray]' started.
+Test Case '-[SwiftJSONTests.SubscriptTests testDictionaryAllArray]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.SubscriptTests testDictionaryAllBool]' started.
+Test Case '-[SwiftJSONTests.SubscriptTests testDictionaryAllBool]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.SubscriptTests testDictionaryAllNumber]' started.
+Test Case '-[SwiftJSONTests.SubscriptTests testDictionaryAllNumber]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.SubscriptTests testDictionaryAllString]' started.
+Test Case '-[SwiftJSONTests.SubscriptTests testDictionaryAllString]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.SubscriptTests testDictionaryWithNull]' started.
+Test Case '-[SwiftJSONTests.SubscriptTests testDictionaryWithNull]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.SubscriptTests testErrorNotExist]' started.
+Test Case '-[SwiftJSONTests.SubscriptTests testErrorNotExist]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.SubscriptTests testErrorWrongType]' started.
+Test Case '-[SwiftJSONTests.SubscriptTests testErrorWrongType]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.SubscriptTests testMultilevelGetter]' started.
+Test Case '-[SwiftJSONTests.SubscriptTests testMultilevelGetter]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.SubscriptTests testMultilevelSetter1]' started.
+Test Case '-[SwiftJSONTests.SubscriptTests testMultilevelSetter1]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.SubscriptTests testMultilevelSetter2]' started.
+Test Case '-[SwiftJSONTests.SubscriptTests testMultilevelSetter2]' passed (0.000 seconds).
+Test Case '-[SwiftJSONTests.SubscriptTests testOutOfBounds]' started.
+Test Case '-[SwiftJSONTests.SubscriptTests testOutOfBounds]' passed (0.000 seconds).
+Test Suite 'SubscriptTests' passed at 2026-12-24 09:46:40.724.
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.004 (0.006) seconds
+Test Suite 'SwiftJSONTests.xctest' passed at 2026-12-24 09:46:40.724.
+	 Executed 146 tests, with 0 failures (0 unexpected) in 8.927 (8.952) seconds
+Test Suite 'All tests' passed at 2026-12-24 09:46:40.724.
+	 Executed 146 tests, with 0 failures (0 unexpected) in 8.927 (8.953) seconds
+llo
+692 hello
+619 hello
+765 hello
+87 hello
+429 hello
+802 hello
+734 hello
+275 hello
+16 hello
+216 hello
+304 hello
+828 hello
+879 hello
+85 hello
+226 hello
+366 hello
+486 hello
+949 hello
+708 hello
+870 hello
+483 hello
+58 hello
+669 hello
+363 hello
+463 hello
+132 hello
+959 hello
+431 hello
+360 hello
+430 hello
+867 hello
+293 hello
+396 hello
+707 hello
+810 hello
+999 hello
+589 hello
+832 hello
+334 hello
+409 hello
+322 hello
+822 hello
+919 hello
+414 hello
+637 hello
+96 hello
+139 hello
+772 hello
+920 hello
+593 hello
+278 hello
+356 hello
+897 hello
+452 hello
+908 hello
+551 hello
+824 hello
+755 hello
+673 hello
+678 hello
+9 hello
+52 hello
+666 hello
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "JSON Reading" started.
+◇ Test "octets that are no UTF-8 fail as in Foundation" started.
+◇ Test "a number is the one Foundation reads" started.
+◇ Test "nesting ends where Foundation ends it" started.
+◇ Test "an option reads the text by that option" started.
+◇ Test "a text reads as Foundation reads it" started.
+◇ Test "another encoding reads as Foundation reads it" started.
+◇ Test case passing 1 argument octets → [255] to "octets that are no UTF-8 fail as in Foundation" started.
+◇ Test case passing 1 argument octets → [192, error: Process '/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/libexec/swift/pm/swiftpm-testing-helper --test-bundle-path /Users/runner/work/_temp/w/src/swiftyjson-swiftyjson/.build/out/Products/Debug/SwiftyJSON Fork Tests.xctest/Contents/MacOS/SwiftyJSON Fork Tests --enable-all-traits /Users/runner/work/_temp/w/src/swiftyjson-swiftyjson/.build/out/Products/Debug/SwiftyJSON Fork Tests.xctest/Contents/MacOS/SwiftyJSON Fork Tests --testing-library swift-testing' exited with unexpected signal code 10
+128] to "octets that are no UTF-8 fail as in Foundation" started.
+◇ Test case passing 1 argument octets → [237, 160, 128] to "octets that are no UTF-8 fail as in Foundation" started.
+◇ Test case passing 1 argument number → "0" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument number → "-0" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument number → "-0.0" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument number → "1" to "a number is the one Foundation reads" started.
+◇ Test case passing 1 argument depth → 511 to "nesting ends where Foundation ends it" started.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+Note: Some test targets reported failures:
+  - SwiftyJSON Fork Tests (Swift Testing)
