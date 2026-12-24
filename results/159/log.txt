@@ -1,0 +1,6 @@
+rule-forks/apple-swift-openapi-runtime 92c16c0
+lint --fix on rule-forks/apple-swift-openapi-runtime@92c16c03c9e8052bf63a3ac1d6687611c8541c8c: exit 1, 61 files changed
+rule codes fork surface: rule-forks/apple-swift-openapi-runtime@92c16c03c9e8 against https://github.com/apple/swift-openapi-runtime 1.13.4: 430 upstream symbols, 0 missing, 1 different, 0 relationships missing, 0 added, 2 SPI
+rule codes fork surface: rule-forks/apple-swift-openapi-runtime: 3 gaps not listed in the README, 0 listed without a gap, 0 README differences not checked
+rule codes fork surface: the gaps are in /Users/runner/work/_temp/w/out/surface.jsonl
+rule codes fork surface exit 1
