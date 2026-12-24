@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/apple-swift-protobuf@db3df96d0dafdefd0e8769166feb410ef8262c94, exit 0) =====
+lint --fix on rule-forks/apple-swift-protobuf@db3df96d0dafdefd0e8769166feb410ef8262c94: exit 1, 63 files changed
+rule codes fork surface exit 0
+rule-forks/apple-swift-protobuf db3df96d
+----- failed expectations -----
+----- error lines -----
