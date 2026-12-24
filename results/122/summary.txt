@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/apple-swift-distributed-tracing@3b84bd72ee118468dcee0a0c8b81ec1bbfbe4e56, exit 0) =====
+lint --fix on rule-forks/apple-swift-distributed-tracing@3b84bd72ee118468dcee0a0c8b81ec1bbfbe4e56: exit 1, 9 files changed
+rule codes fork surface exit 0
+rule-forks/apple-swift-distributed-tracing 3b84bd7
+----- failed expectations -----
+----- error lines -----
