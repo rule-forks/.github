@@ -1,0 +1,399 @@
+[1064 / 1628] Property-product
+[1072 / 1628] Hash-product
+[1082 / 1633] Subtraction
+[1091 / 1635] Optic-product
+[1096 / 1643] Tagged-product
+[1100 / 1643] Rational
+[1108 / 1643] Hash
+[1115 / 1643] Cardinal-product
+[1117 / 1643] Rational
+[1118 / 1644]
+[1121 / 1648] Search
+[1122 / 1648] Search
+[1124 / 1648] Cardinal
+[1130 / 1649]
+[1134 / 1650] Magnitude-product
+[1137 / 1650] Repetition
+[1140 / 1654] Repetition
+[1144 / 1658] Repetition
+[1151 / 1658] Repetition-product
+[1153 / 1658] Difference
+[1161 / 1660] Iterator
+[1163 / 1664] Ordinal
+[1165 / 1668] Ordinal
+[1168 / 1668] Ordinal
+[1175 / 1668] Ordinal
+[1180 / 1668] Ordinal
+[1181 / 1668] Ordinal-product
+[1186 / 1671] Scale
+[1188 / 1671] Iterator
+[1193 / 1683] Sequence
+[1207 / 1683] Sequence
+[1208 / 1683] Sequence
+[1209 / 1683] Sequence
+[1216 / 1683] Sequence
+[1217 / 1683] Sequence-product
+[1219 / 1683] Index
+[1220 / 1683]
+[1222 / 1684]
+[1227 / 1690] Store
+[1229 / 1698] Cursor
+[1234 / 1698] Store
+[1249 / 1698] Store-product
+[1250 / 1698] Store-product
+[1251 / 1698] Span-product
+[1255 / 1698] Cursor
+[1259 / 1700] Difference
+[1262 / 1700]
+[1266 / 1709] Indexed
+[1268 / 1713] Finite
+[1270 / 1713] Sequence
+[1282 / 1713] Finite
+[1291 / 1713] Indexed-product
+[1292 / 1713] Finite-product
+[1294 / 1713] Cyclic
+[1297 / 1713] Indexed
+[1299 / 1714]
+[1304 / 1720] Parity
+[1305 / 1724] Parity
+[1314 / 1728] Parity-product
+[1326 / 1728] Bit Pattern
+[1331 / 1728] Bit Pattern
+[1332 / 1728] Bit Pattern-product
+[1334 / 1728]
+[1337 / 1730] Bit Pattern
+[1338 / 1731]
+[1341 / 1739] Rounding
+[1343 / 1743] Link
+[1345 / 1743] Link
+[1358 / 1743] Huffman
+[1365 / 1743] Link-product
+[1368 / 1743] Rounding
+[1370 / 1743] Division
+[1374 / 1743] Finite
+[1379 / 1743] Link
+[1382 / 1746] Axis
+[1386 / 1754] Division
+[1390 / 1758] Division
+[1394 / 1758] Division
+[1396 / 1758] Axis
+[1404 / 1758] Division
+[1407 / 1758] Collection
+[1412 / 1758] Axis
+[1413 / 1758] Collection-product
+[1414 / 1758] Collection-product
+[1419 / 1761] Byte
+[1421 / 1769] Shear
+[1423 / 1773] Byte
+[1427 / 1773] Shear
+[1437 / 1773] Shear-product
+[1441 / 1773] Byte
+[1449 / 1773] Ratio-product
+[1450 / 1773] Ratio-product
+[1452 / 1774]
+[1454 / 1775] Order
+[1458 / 1783] Stream
+[1460 / 1783] Vector
+[1462 / 1783] Vector
+[1475 / 1783] Stream-product
+[1481 / 1784]
+[1484 / 1786] Collection
+[1487 / 1796] Memory
+[1488 / 1800] Bit Vector
+[1490 / 1804] Coordinate
+[1491 / 1804] Memory
+[1505 / 1804] CRC
+[1510 / 1804] Memory-product
+[1518 / 1804] Huffman-product
+[1520 / 1804] Coordinate-product
+[1523 / 1804] Coordinate
+[1527 / 1804] Bit Vector-product
+[1529 / 1804] CRC
+[1531 / 1806] Memory Inline
+[1533 / 1810] Storage
+[1535 / 1814] Storage
+[1549 / 1814] Storage-product
+[1550 / 1814] Storage-product
+[1553 / 1815]
+[1558 / 1816]
+[1562 / 1820] Memory Small
+[1565 / 1824] Byte
+[1576 / 1824] Buffer
+[1582 / 1825] Stream
+[1587 / 1825] Memory Inline
+[1591 / 1830] Buffer Storage
+[1594 / 1833] Buffer Storage
+[1602 / 1833] Affine
+[1610 / 1837] Buffer Storage
+[1616 / 1838] Shear
+[1622 / 1838]
+[1624 / 1840] Buffer Slots
+[1625 / 1844] Buffer Linear
+[1628 / 1852] Buffer Slots
+[1638 / 1852] Buffer Linear
+[1641 / 1852] Time-product
+[1643 / 1852] Buffer Slots
+[1645 / 1852] Buffer Slots
+[1650 / 1852] Calendar
+[1651 / 1852] Buffer Slots-product
+[1653 / 1852] Buffer Linear
+[1655 / 1852] Buffer Slots
+[1657 / 1852] Time
+[1658 / 1852]
+[1660 / 1853]
+[1661 / 1854]
+[1665 / 1862] Heap
+[1667 / 1862] Heap
+[1668 / 1862] Stack
+[1677 / 1862] Buffer Linear
+[1686 / 1865] Buffer Sharing
+[1687 / 1869] Hash Table
+[1688 / 1873] Calendar
+[1689 / 1877] Stack-product
+[1697 / 1877] Heap-product
+[1700 / 1877] Buffer Sharing
+[1713 / 1877] Hash Table-product
+[1717 / 1877] Hash Table
+[1720 / 1878] Vector
+[1725 / 1880] Affine
+[1727 / 1884] Fixed
+[1730 / 1892] Hash Table Indexed
+[1732 / 1892] Queue
+[1744 / 1892] Queue-product
+[1749 / 1892] Hash Table Indexed
+[1754 / 1892] Hash Table Indexed
+[1757 / 1893] Affine
+[1759 / 1894] Buffer-product
+[1764 / 1898] Calendar Gregorian
+[1766 / 1902] Array
+[1767 / 1902] Calendar Gregorian
+[1770 / 1902] Calendar Gregorian
+[1776 / 1902] Array
+[1782 / 1902] Calendar Gregorian-product
+[1784 / 1903]
+[1787 / 1903]
+[1793 / 1907] Stack
+[1797 / 1907] Set
+[1805 / 1908]
+[1810 / 1908] Hash Table Indexed
+[1815 / 1912] Set Ordered
+[1822 / 1913] Set Ordered
+[1828 / 1917] Graph
+[1832 / 1917] Graph
+[1835 / 1918] Graph
+[1837 / 1918] Machine
+[1841 / 1922] Machine
+[1842 / 1922] Machine
+[1848 / 1923]
+[1848 / 1923] Machine
+[1850 / 1923] Parser
+[1854 / 1929] Parser
+[1855 / 1929] Parser
+[1856 / 1929] Parser
+[1858 / 1929] Parser
+[1863 / 1930]
+[1863 / 1930] Parser
+[1865 / 1930] Binary
+[1869 / 1934] Binary
+[1876 / 1935] Binary
+[1880 / 1939] IETF RFC 1951
+[1889 / 1940]
+[1892 / 1944] ISO 21320
+[1894 / 1944] ISO 21320
+[1901 / 1944] ISO 21320
+[1902 / 1945]
+[1902 / 1945] ISO 21320
+[1904 / 1945] ZIPFoundation
+[1908 / 1967]
+[1910 / 1967]
+[1911 / 1967]
+[1912 / 1967]
+[1913 / 1967]
+[1914 / 1967]
+[1916 / 1967]
+[1919 / 1967]
+[1920 / 1967]
+[1921 / 1967]
+[1922 / 1967]
+[1926 / 1967] ZIPFoundation
+error: SwiftCompile normal arm64 /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Archive.MemoryFile.swift failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+    builtin-SwiftPerFileCompile Archive.MemoryFile.swift
+[1927 / 1967] ZIPFoundation
+/Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Archive.MemoryFile.swift:34:38: error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+ 32 |                 #if os(macOS) || os(iOS) || os(tvOS) || os(visionOS) || os(watchOS)
+ 33 |                     guard
+ 34 |                         let result = mode.isWritable
+    |                                      `- error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+ 35 |                             ? funopen(cookie.toOpaque(), readStub, writeStub, seekStub, closeStub)
+    |                               |       |      |           |         |          |         |- note: argument #4 in call to global function 'funopen' has unsafe type '(@convention(c) (UnsafeMutableRawPointer?) -> Int32)?'
+    |                               |       |      |           |         |          |         `- note: reference to global function 'closeStub' involves unsafe type 'UnsafeMutableRawPointer'
+    |                               |       |      |           |         |          |- note: argument #3 in call to global function 'funopen' has unsafe type '(@convention(c) (UnsafeMutableRawPointer?, fpos_t, Int32) -> fpos_t)?' (aka 'Optional<@convention(c) (Optional<UnsafeMutableRawPointer>, Int64, Int32) -> Int64>')
+    |                               |       |      |           |         |          `- note: reference to global function 'seekStub' involves unsafe type 'UnsafeMutableRawPointer'
+    |                               |       |      |           |         |- note: argument #2 in call to global function 'funopen' has unsafe type '(@convention(c) (UnsafeMutableRawPointer?, UnsafePointer<CChar>?, Int32) -> Int32)?' (aka 'Optional<@convention(c) (Optional<UnsafeMutableRawPointer>, Optional<UnsafePointer<Int8>>, Int32) -> Int32>')
+    |                               |       |      |           |         `- note: reference to global function 'writeStub' involves unsafe type 'UnsafeMutableRawPointer'
+    |                               |       |      |           |- note: argument #1 in call to global function 'funopen' has unsafe type '(@convention(c) (UnsafeMutableRawPointer?, UnsafeMutablePointer<CChar>?, Int32) -> Int32)?' (aka 'Optional<@convention(c) (Optional<UnsafeMutableRawPointer>, Optional<UnsafeMutablePointer<Int8>>, Int32) -> Int32>')
+    |                               |       |      |           `- note: reference to global function 'readStub' involves unsafe type 'UnsafeMutableRawPointer'
+    |                               |       |      |- note: argument #0 in call to global function 'funopen' has unsafe type 'UnsafeRawPointer?'
+    |                               |       |      `- note: reference to instance method 'toOpaque()' involves unsafe type 'UnsafeMutableRawPointer'
+    |                               |       |- note: argument 'self' in call to instance method 'toOpaque' has unsafe type 'Unmanaged<Archive.MemoryFile>'
+    |                               |       `- note: reference to let 'cookie' involves unsafe type 'Unmanaged<Archive.MemoryFile>'
+    |                               `- note: reference to global function 'funopen' involves unsafe type 'UnsafeMutablePointer<FILE>' (aka 'UnsafeMutablePointer<__sFILE>')
+ 36 |                             : funopen(cookie.toOpaque(), readStub, nil, seekStub, closeStub)
+    |                               |       |      |           |              |         |- note: argument #4 in call to global function 'funopen' has unsafe type '(@convention(c) (UnsafeMutableRawPointer?) -> Int32)?'
+    |                               |       |      |           |              |         `- note: reference to global function 'closeStub' involves unsafe type 'UnsafeMutableRawPointer'
+    |                               |       |      |           |              |- note: argument #3 in call to global function 'funopen' has unsafe type '(@convention(c) (UnsafeMutableRawPointer?, fpos_t, Int32) -> fpos_t)?' (aka 'Optional<@convention(c) (Optional<UnsafeMutableRawPointer>, Int64, Int32) -> Int64>')
+    |                               |       |      |           |              `- note: reference to global function 'seekStub' involves unsafe type 'UnsafeMutableRawPointer'
+    |                               |       |      |           |- note: argument #1 in call to global function 'funopen' has unsafe type '(@convention(c) (UnsafeMutableRawPointer?, UnsafeMutablePointer<CChar>?, Int32) -> Int32)?' (aka 'Optional<@convention(c) (Optional<UnsafeMutableRawPointer>, Optional<UnsafeMutablePointer<Int8>>, Int32) -> Int32>')
+    |                               |       |      |           `- note: reference to global function 'readStub' involves unsafe type 'UnsafeMutableRawPointer'
+    |                               |       |      |- note: argument #0 in call to global function 'funopen' has unsafe type 'UnsafeRawPointer?'
+    |                               |       |      `- note: reference to instance method 'toOpaque()' involves unsafe type 'UnsafeMutableRawPointer'
+    |                               |       |- note: argument 'self' in call to instance method 'toOpaque' has unsafe type 'Unmanaged<Archive.MemoryFile>'
+    |                               |       `- note: reference to let 'cookie' involves unsafe type 'Unmanaged<Archive.MemoryFile>'
+    |                               `- note: reference to global function 'funopen' involves unsafe type 'UnsafeMutablePointer<FILE>' (aka 'UnsafeMutablePointer<__sFILE>')
+ 37 |                     else { throw MemoryFileError.invalidMemoryFile }
+ 38 |                 #else
+
+/Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Archive.MemoryFile.swift:117:23: error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+115 |             _ count: Int32
+116 |         ) -> Int32 {
+117 |             guard let cookie, let bytePtr else { return 0 }
+    |                       |- error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+    |                       `- note: reference to parameter 'cookie' involves unsafe type 'UnsafeMutableRawPointer'
+118 |             return Int32(
+119 |                 fileFromCookie(cookie: cookie).readData(
+
+/Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Archive.MemoryFile.swift:117:35: error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+115 |             _ count: Int32
+116 |         ) -> Int32 {
+117 |             guard let cookie, let bytePtr else { return 0 }
+    |                                   |- error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+    |                                   `- note: reference to parameter 'bytePtr' involves unsafe type 'UnsafeMutablePointer<Int8>'
+118 |             return Int32(
+119 |                 fileFromCookie(cookie: cookie).readData(
+
+/Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Archive.MemoryFile.swift:118:20: error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+116 |         ) -> Int32 {
+117 |             guard let cookie, let bytePtr else { return 0 }
+118 |             return Int32(
+    |                    `- error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+119 |                 fileFromCookie(cookie: cookie).readData(
+    |                                        |       `- note: reference to instance method 'readData(buffer:)' involves unsafe type 'UnsafeMutableRawBufferPointer'
+    |                                        |- note: argument 'cookie' in call to global function 'fileFromCookie' has unsafe type 'UnsafeRawPointer'
+    |                                        `- note: reference to let 'cookie' involves unsafe type 'UnsafeMutableRawPointer'
+120 |                     buffer: UnsafeMutableRawBufferPointer(start: bytePtr, count: Int(count))
+    |                             |                                    |- note: argument 'start' in call to initializer 'init' has unsafe type 'UnsafeMutableRawPointer?'
+    |                             |                                    `- note: reference to let 'bytePtr' involves unsafe type 'UnsafeMutablePointer<Int8>'
+    |                             |- note: argument 'buffer' in call to instance method 'readData' has unsafe type 'UnsafeMutableRawBufferPointer'
+    |                             |- note: argument 'self' in call to initializer 'init' has unsafe type 'UnsafeMutableRawBufferPointer.Type'
+    |                             |- note: reference to unsafe type 'UnsafeMutableRawBufferPointer'
+    |                             `- note: reference to initializer 'init(start:count:)' involves unsafe type 'UnsafeMutableRawPointer'
+121 |                 )
+122 |             )
+
+/Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Archive.MemoryFile.swift:130:23: error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+128 |             _ count: Int32
+129 |         ) -> Int32 {
+130 |             guard let cookie, let bytePtr else { return 0 }
+    |                       |- error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+    |                       `- note: reference to parameter 'cookie' involves unsafe type 'UnsafeMutableRawPointer'
+131 |             return Int32(
+132 |                 fileFromCookie(cookie: cookie).writeData(
+
+/Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Archive.MemoryFile.swift:130:35: error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+128 |             _ count: Int32
+129 |         ) -> Int32 {
+130 |             guard let cookie, let bytePtr else { return 0 }
+    |                                   |- error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+    |                                   `- note: reference to parameter 'bytePtr' involves unsafe type 'UnsafePointer<Int8>'
+131 |             return Int32(
+132 |                 fileFromCookie(cookie: cookie).writeData(
+
+/Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Archive.MemoryFile.swift:131:20: error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+129 |         ) -> Int32 {
+130 |             guard let cookie, let bytePtr else { return 0 }
+131 |             return Int32(
+    |                    `- error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+132 |                 fileFromCookie(cookie: cookie).writeData(
+    |                                        |       `- note: reference to instance method 'writeData(buffer:)' involves unsafe type 'UnsafeRawBufferPointer'
+    |                                        |- note: argument 'cookie' in call to global function 'fileFromCookie' has unsafe type 'UnsafeRawPointer'
+    |                                        `- note: reference to let 'cookie' involves unsafe type 'UnsafeMutableRawPointer'
+133 |                     buffer: UnsafeRawBufferPointer(start: bytePtr, count: Int(count))
+    |                             |                             |- note: argument 'start' in call to initializer 'init' has unsafe type 'UnsafeRawPointer?'
+    |                             |                             `- note: reference to let 'bytePtr' involves unsafe type 'UnsafePointer<Int8>'
+    |                             |- note: argument 'buffer' in call to instance method 'writeData' has unsafe type 'UnsafeRawBufferPointer'
+    |                             |- note: argument 'self' in call to initializer 'init' has unsafe type 'UnsafeRawBufferPointer.Type'
+    |                             |- note: reference to unsafe type 'UnsafeRawBufferPointer'
+    |                             `- note: reference to initializer 'init(start:count:)' involves unsafe type 'UnsafeRawPointer'
+134 |                 )
+135 |             )
+
+/Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Archive.MemoryFile.swift:143:23: error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+141 |             _ whence: Int32
+142 |         ) -> fpos_t {
+143 |             guard let cookie else { return 0 }
+    |                       |- error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+    |                       `- note: reference to parameter 'cookie' involves unsafe type 'UnsafeMutableRawPointer'
+144 |             return fpos_t(fileFromCookie(cookie: cookie).seek(offset: Int(offset), whence: whence))
+145 |         }
+
+/Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Archive.MemoryFile.swift:144:20: error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+142 |         ) -> fpos_t {
+143 |             guard let cookie else { return 0 }
+144 |             return fpos_t(fileFromCookie(cookie: cookie).seek(offset: Int(offset), whence: whence))
+    |                    |                             |- note: argument 'cookie' in call to global function 'fileFromCookie' has unsafe type 'UnsafeRawPointer'
+    |                    |                             `- note: reference to let 'cookie' involves unsafe type 'UnsafeMutableRawPointer'
+    |                    `- error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+145 |         }
+146 | 
+
+[#StrictMemorySafety]: <https://docs.swift.org/compiler/documentation/diagnostics/strict-memory-safety>
+Failed frontend command:
+/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -c -primary-file /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/DerivedSources/resource_bundle_accessor.swift -primary-file /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Archive+Deprecated.swift -primary-file /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Archive+Progress.swift -primary-file /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Archive+Reading.swift -primary-file /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Archive+ReadingDeprecated.swift -primary-file /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Archive+WritingDeprecated.swift -primary-file /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Archive.BackingConfiguration.swift -primary-file /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Archive.MemoryFile.swift -primary-file /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Archive.ModifyOperation.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Archive.ZIP64EndOfCentralDirectory.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Archive.scanForEndOfCentralDirectoryRecord.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Archive.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/CompressionMethod.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Data.compress.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/DataSerializable.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Date.Constants.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Entry+Serialization.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Entry.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/ExtensibleDataField.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/FileManager+ZIPDeprecated.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/FileManager.attributes.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/POSIXError.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Shims.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/String+ZIP.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/UInt32.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/URL.rootFS.swift -supplementary-output-file-map /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/supplementaryOutputs-144 -target arm64-apple-macos27.0 -module-can-import-version CoreFoundation 2412 5027.2.9 -module-can-import-version Darwin 428.60.2 0 -module-can-import-version ObjectiveC 973.2 0 -disable-cross-import-overlay-search -swift-module-cross-import Darwin /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/Darwin.swiftcrossimport/xlocale.swiftoverlay -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libFoundationMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#FoundationMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libObservationMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#ObservationMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libSwiftMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#SwiftMacros -disable-implicit-swift-modules -Xcc -fno-implicit-modules -Xcc -fno-implicit-module-maps -explicit-swift-module-map-file /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/ZIPFoundation-dependencies-1.json -Xllvm -aarch64-use-tbi -enable-objc-interop -stack-check -sdk /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -I /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Products/Debug -Isystem /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Products/Debug/PackageFrameworks -F /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Products/Debug -F /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -module-cache-path /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -color-diagnostics -Xcc -fcolor-diagnostics -enable-testing -g -debug-info-format\=dwarf -dwarf-version\=5 -warnings-as-errors -warnings-as-errors -swift-version 6 -Onone -D SWIFT_PACKAGE -D DEBUG -D SWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE -D Xcode -serialize-debugging-options -enable-upcoming-feature ExistentialAny -enable-upcoming-feature InternalImportsByDefault -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-upcoming-feature InferIsolatedConformances -enable-experimental-feature Lifetimes -enable-experimental-feature DebugDescriptionMacro -strict-memory-safety -empty-abi-descriptor -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -working-directory -Xcc /Users/runner/work/_temp/w/src -enable-anonymous-context-mangled-names -file-compilation-dir /Users/runner/work/_temp/w/src -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/SDKStatCaches.noindex/macosx27.3-26C57-a0facfad118c1a7a18f0aad9463f6549008fdbce4333eae4a4cf0161b16a1204.sdkstatcache -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -Xcc -I/Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Products/Debug/include -Xcc -I/Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -no-auto-bridging-header-chaining -module-name ZIPFoundation -package-name weichsel_zipfoundation -const-gather-protocols-file /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/ZIPFoundation_const_extract_protocols.json -disable-clang-spi -clang-target arm64-apple-macos27.3 -target-sdk-version 27.3 -target-sdk-name macosx27.3 -in-process-plugin-server-path /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -parse-as-library -o /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/resource_bundle_accessor.o -o /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/Archive+Deprecated.o -o /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/Archive+Progress.o -o /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/Archive+Reading.o -o /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/Archive+ReadingDeprecated.o -o /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/Archive+WritingDeprecated.o -o /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/Archive.BackingConfiguration.o -o /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/Archive.MemoryFile.o -o /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/Archive.ModifyOperation.o -debug-module-path /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/ZIPFoundation.swiftmodule -index-unit-output-path /weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/resource_bundle_accessor.o -index-unit-output-path /weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/Archive+Deprecated.o -index-unit-output-path /weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/Archive+Progress.o -index-unit-output-path /weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/Archive+Reading.o -index-unit-output-path /weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/Archive+ReadingDeprecated.o -index-unit-output-path /weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/Archive+WritingDeprecated.o -index-unit-output-path /weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/Archive.BackingConfiguration.o -index-unit-output-path /weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/Archive.MemoryFile.o -index-unit-output-path /weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/Archive.ModifyOperation.o -index-store-path /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out -index-system-modules
+error: SwiftCompile normal arm64 /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/FileManager.attributes.swift failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+    builtin-SwiftPerFileCompile FileManager.attributes.swift
+error: SwiftCompile normal arm64 /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/URL.rootFS.swift failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+    builtin-SwiftPerFileCompile URL.rootFS.swift
+/Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/FileManager.attributes.swift:203:44: error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+201 |     #if os(macOS) || os(iOS) || os(tvOS) || os(visionOS) || os(watchOS)
+202 |         func setSymlinkPermissions(_ posixPermissions: NSNumber, ofItemAtURL url: URL) throws {
+203 |             let fileSystemRepresentation = self.fileSystemRepresentation(withPath: url.path)
+    |                                            |    `- note: reference to instance method 'fileSystemRepresentation(withPath:)' involves unsafe type 'UnsafePointer<CChar>' (aka 'UnsafePointer<Int8>')
+    |                                            `- error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+204 |             let modeT = posixPermissions.uint16Value
+205 |             guard lchmod(fileSystemRepresentation, mode_t(modeT)) == 0 else {
+
+/Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/FileManager.attributes.swift:205:19: error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+203 |             let fileSystemRepresentation = self.fileSystemRepresentation(withPath: url.path)
+204 |             let modeT = posixPermissions.uint16Value
+205 |             guard lchmod(fileSystemRepresentation, mode_t(modeT)) == 0 else {
+    |                   |      |- note: argument #0 in call to global function 'lchmod' has unsafe type 'UnsafePointer<CChar>?' (aka 'Optional<UnsafePointer<Int8>>')
+    |                   |      `- note: reference to let 'fileSystemRepresentation' involves unsafe type 'UnsafePointer<CChar>' (aka 'UnsafePointer<Int8>')
+    |                   `- error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+206 |                 throw POSIXError(errno, path: url.path)
+207 |             }
+
+/Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/URL.rootFS.swift:150:23: error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+148 |                 var candidate = stat()
+149 |                 var directory = stat()
+150 |                 guard lstat(candidatePath, &candidate) == 0, lstat(directoryPath, &directory) == 0,
+    |                       |     |              `- note: argument #1 in call to global function 'lstat' has unsafe type 'UnsafeMutablePointer<stat>?'
+    |                       |     `- note: argument #0 in call to global function 'lstat' has unsafe type 'UnsafePointer<CChar>?' (aka 'Optional<UnsafePointer<Int8>>')
+    |                       `- error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+151 |                     (candidate.st_mode & S_IFMT) == S_IFDIR, (directory.st_mode & S_IFMT) == S_IFDIR,
+152 |                     candidate.st_dev == directory.st_dev, candidate.st_ino == directory.st_ino
+
+/Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/URL.rootFS.swift:150:62: error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+148 |                 var candidate = stat()
+149 |                 var directory = stat()
+150 |                 guard lstat(candidatePath, &candidate) == 0, lstat(directoryPath, &directory) == 0,
+    |                                                              |     |              `- note: argument #1 in call to global function 'lstat' has unsafe type 'UnsafeMutablePointer<stat>?'
+    |                                                              |     `- note: argument #0 in call to global function 'lstat' has unsafe type 'UnsafePointer<CChar>?' (aka 'Optional<UnsafePointer<Int8>>')
+    |                                                              `- error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+151 |                     (candidate.st_mode & S_IFMT) == S_IFDIR, (directory.st_mode & S_IFMT) == S_IFDIR,
+152 |                     candidate.st_dev == directory.st_dev, candidate.st_ino == directory.st_ino
+
+[#StrictMemorySafety]: <https://docs.swift.org/compiler/documentation/diagnostics/strict-memory-safety>
+Failed frontend command:
+/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -c /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/DerivedSources/resource_bundle_accessor.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Archive+Deprecated.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Archive+Progress.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Archive+Reading.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Archive+ReadingDeprecated.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Archive+WritingDeprecated.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Archive.BackingConfiguration.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Archive.MemoryFile.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Archive.ModifyOperation.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Archive.ZIP64EndOfCentralDirectory.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Archive.scanForEndOfCentralDirectoryRecord.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Archive.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/CompressionMethod.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Data.compress.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/DataSerializable.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Date.Constants.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Entry+Serialization.swift /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Entry.swift -primary-file /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/ExtensibleDataField.swift -primary-file /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/FileManager+ZIPDeprecated.swift -primary-file /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/FileManager.attributes.swift -primary-file /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/POSIXError.swift -primary-file /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/Shims.swift -primary-file /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/String+ZIP.swift -primary-file /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/UInt32.swift -primary-file /Users/runner/work/_temp/w/src/weichsel-zipfoundation/Sources/ZIPFoundation/URL.rootFS.swift -supplementary-output-file-map /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/supplementaryOutputs-146 -target arm64-apple-macos27.0 -module-can-import-version CoreFoundation 2412 5027.2.9 -module-can-import-version Darwin 428.60.2 0 -module-can-import-version ObjectiveC 973.2 0 -disable-cross-import-overlay-search -swift-module-cross-import Darwin /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/Darwin.swiftcrossimport/xlocale.swiftoverlay -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libFoundationMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#FoundationMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libObservationMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#ObservationMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libSwiftMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#SwiftMacros -disable-implicit-swift-modules -Xcc -fno-implicit-modules -Xcc -fno-implicit-module-maps -explicit-swift-module-map-file /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/ZIPFoundation-dependencies-1.json -Xllvm -aarch64-use-tbi -enable-objc-interop -stack-check -sdk /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -I /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Products/Debug -Isystem /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Products/Debug/PackageFrameworks -F /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Products/Debug -F /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -module-cache-path /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -color-diagnostics -Xcc -fcolor-diagnostics -enable-testing -g -debug-info-format\=dwarf -dwarf-version\=5 -warnings-as-errors -warnings-as-errors -swift-version 6 -Onone -D SWIFT_PACKAGE -D DEBUG -D SWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE -D Xcode -serialize-debugging-options -enable-upcoming-feature ExistentialAny -enable-upcoming-feature InternalImportsByDefault -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-upcoming-feature InferIsolatedConformances -enable-experimental-feature Lifetimes -enable-experimental-feature DebugDescriptionMacro -strict-memory-safety -empty-abi-descriptor -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -working-directory -Xcc /Users/runner/work/_temp/w/src -enable-anonymous-context-mangled-names -file-compilation-dir /Users/runner/work/_temp/w/src -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/SDKStatCaches.noindex/macosx27.3-26C57-a0facfad118c1a7a18f0aad9463f6549008fdbce4333eae4a4cf0161b16a1204.sdkstatcache -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -Xcc -I/Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Products/Debug/include -Xcc -I/Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -no-auto-bridging-header-chaining -module-name ZIPFoundation -package-name weichsel_zipfoundation -const-gather-protocols-file /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/ZIPFoundation_const_extract_protocols.json -disable-clang-spi -clang-target arm64-apple-macos27.3 -target-sdk-version 27.3 -target-sdk-name macosx27.3 -in-process-plugin-server-path /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -parse-as-library -o /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/ExtensibleDataField.o -o /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/FileManager+ZIPDeprecated.o -o /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/FileManager.attributes.o -o /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/POSIXError.o -o /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/Shims.o -o /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/String+ZIP.o -o /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/UInt32.o -o /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/URL.rootFS.o -debug-module-path /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out/Intermediates.noindex/weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/ZIPFoundation.swiftmodule -index-unit-output-path /weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/ExtensibleDataField.o -index-unit-output-path /weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/FileManager+ZIPDeprecated.o -index-unit-output-path /weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/FileManager.attributes.o -index-unit-output-path /weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/POSIXError.o -index-unit-output-path /weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/Shims.o -index-unit-output-path /weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/String+ZIP.o -index-unit-output-path /weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/UInt32.o -index-unit-output-path /weichsel-zipfoundation.build/Debug/ZIPFoundation-t.build/Objects-normal/arm64/URL.rootFS.o -index-store-path /Users/runner/work/_temp/w/src/weichsel-zipfoundation/.build/out -index-system-modules
+error: Build failed
+error: fatalError
