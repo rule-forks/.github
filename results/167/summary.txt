@@ -1,0 +1,12 @@
+===== SUMMARY (pkg rule-forks/jpsim-Yams@65eff567cc8e4d9e6aa2f6cb761128f5729ec6c4, exit 1) =====
+rule-forks/jpsim-Yams 65eff56
+----- failed expectations -----
+----- error lines -----
+    |                      |- error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+    |                `- error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+/Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/NodeRepresentable.swift:106:16: error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+/Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/NodeRepresentable.swift:114:16: error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+/Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/NodeRepresentable.swift:291:22: error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+error: Build failed
+error: SwiftCompile normal arm64 /Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/NodeRepresentable.swift failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+error: fatalError

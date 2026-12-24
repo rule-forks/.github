@@ -1,0 +1,399 @@
+Working copy of https://github.com/rule-codes/machine resolved at main (7f1d3a4)
+Creating working copy for https://github.com/rule-codes/error
+Working copy of https://github.com/rule-codes/error resolved at main (637e3de)
+Creating working copy for https://github.com/rule-codes/rational
+Working copy of https://github.com/rule-codes/rational resolved at main (6cdc244)
+Creating working copy for https://github.com/rule-codes/subtraction
+Working copy of https://github.com/rule-codes/subtraction resolved at main (52e12ad)
+Creating working copy for https://github.com/rule-codes/sequence
+Working copy of https://github.com/rule-codes/sequence resolved at main (7f92606)
+Creating working copy for https://github.com/rule-codes/set
+Working copy of https://github.com/rule-codes/set resolved at main (870620e)
+Creating working copy for https://github.com/rule-codes/rounding
+Working copy of https://github.com/rule-codes/rounding resolved at main (0119867)
+Creating working copy for https://github.com/rule-codes/serializer
+Working copy of https://github.com/rule-codes/serializer resolved at main (3b6edaf)
+Creating working copy for https://github.com/rule-codes/buffer
+Working copy of https://github.com/rule-codes/buffer resolved at main (90839a2)
+Creating working copy for https://github.com/rule-codes/pair
+Working copy of https://github.com/rule-codes/pair resolved at main (15a7e0a)
+Creating working copy for https://github.com/rule-codes/byte
+Working copy of https://github.com/rule-codes/byte resolved at main (1216d4f)
+Creating working copy for https://github.com/rule-codes/division
+Working copy of https://github.com/rule-codes/division resolved at main (43212d1)
+Creating working copy for https://github.com/rule-codes/hash
+Working copy of https://github.com/rule-codes/hash resolved at main (9413259)
+Creating working copy for https://github.com/rule-codes/index
+Working copy of https://github.com/rule-codes/index resolved at main (1de8fac)
+Creating working copy for https://github.com/rule-codes/ascii
+Working copy of https://github.com/rule-codes/ascii resolved at main (746bc96)
+Creating working copy for https://github.com/rule-codes/binary
+Working copy of https://github.com/rule-codes/binary resolved at main (31fa127)
+Creating working copy for https://github.com/rule-codes/algebra
+Working copy of https://github.com/rule-codes/algebra resolved at main (f4a0aa5)
+Creating working copy for https://github.com/rule-codes/product
+Working copy of https://github.com/rule-codes/product resolved at main (09cdd31)
+Creating working copy for https://github.com/rule-codes/text
+Working copy of https://github.com/rule-codes/text resolved at main (83a644d)
+Creating working copy for https://github.com/rule-codes/storage
+Working copy of https://github.com/rule-codes/storage resolved at main (1b67e55)
+Creating working copy for https://github.com/rule-codes/contramap
+Working copy of https://github.com/rule-codes/contramap resolved at main (0296407)
+Creating working copy for https://github.com/rule-codes/checkpoint
+Working copy of https://github.com/rule-codes/checkpoint resolved at main (e341806)
+Creating working copy for https://github.com/rule-codes/order
+Working copy of https://github.com/rule-codes/order resolved at main (beb3e0a)
+Creating working copy for https://github.com/rule-codes/ratio
+Working copy of https://github.com/rule-codes/ratio resolved at main (1fd5886)
+Creating working copy for https://github.com/rule-codes/predicate
+Working copy of https://github.com/rule-codes/predicate resolved at main (9d30b9e)
+Creating working copy for https://github.com/rule-codes/queue
+Working copy of https://github.com/rule-codes/queue resolved at main (8c397b8)
+Creating working copy for https://github.com/rule-codes/parity
+Working copy of https://github.com/rule-codes/parity resolved at main (320471f)
+Creating working copy for https://github.com/rule-codes/fixed
+Working copy of https://github.com/rule-codes/fixed resolved at main (8a54c85)
+Creating working copy for https://github.com/rule-codes/lazy
+Working copy of https://github.com/rule-codes/lazy resolved at main (7e31cc9)
+Creating working copy for https://github.com/rule-codes/link
+Working copy of https://github.com/rule-codes/link resolved at main (db8619a)
+Creating working copy for https://github.com/rule-codes/magnitude
+Working copy of https://github.com/rule-codes/magnitude resolved at main (8b50419)
+Creating working copy for https://github.com/rule-codes/array
+Working copy of https://github.com/rule-codes/array resolved at main (d1c3799)
+Creating working copy for https://github.com/rule-codes/tagged
+Working copy of https://github.com/rule-codes/tagged resolved at main (95e1cf6)
+Creating working copy for https://github.com/rule-codes/cardinal
+Working copy of https://github.com/rule-codes/cardinal resolved at main (b3ce48c)
+Creating working copy for https://github.com/rule-codes/empty
+Working copy of https://github.com/rule-codes/empty resolved at main (7a5204d)
+Creating working copy for https://github.com/rule-codes/standard-library-extensions
+Working copy of https://github.com/rule-codes/standard-library-extensions resolved at main (507f967)
+Creating working copy for https://github.com/rule-codes/difference
+Working copy of https://github.com/rule-codes/difference resolved at main (f3936aa)
+Creating working copy for https://github.com/rule-codes/polarity
+Working copy of https://github.com/rule-codes/polarity resolved at main (b3c976c)
+Creating working copy for https://github.com/rule-codes/bit
+Working copy of https://github.com/rule-codes/bit resolved at main (06ce23f)
+Creating working copy for https://github.com/rule-codes/either
+Working copy of https://github.com/rule-codes/either resolved at main (0818555)
+Creating working copy for https://github.com/rule-codes/yaml
+Working copy of https://github.com/rule-codes/yaml resolved at main (6eb4dc7)
+Creating working copy for https://github.com/swiftlang/swift-syntax.git
+Working copy of https://github.com/swiftlang/swift-syntax.git resolved at 604.0.0
+Creating working copy for https://github.com/rule-codes/coder
+Working copy of https://github.com/rule-codes/coder resolved at main (22fc4b9)
+Creating working copy for https://github.com/rule-codes/parser
+Working copy of https://github.com/rule-codes/parser resolved at main (d3001bd)
+Creating working copy for https://github.com/rule-codes/carrier
+Working copy of https://github.com/rule-codes/carrier resolved at main (2f3ae34)
+Creating working copy for https://github.com/rule-codes/shear
+Working copy of https://github.com/rule-codes/shear resolved at main (ee38460)
+Creating working copy for https://github.com/rule-codes/cyclic
+Working copy of https://github.com/rule-codes/cyclic resolved at main (03b6410)
+$ env -u MACOS_READ_RULE_CODES -u MACOS_READ_RULE_WORKS swift test --enable-all-traits
+Building for debugging...
+[Computing dependencies]
+[Provisioning 1 / 192]
+[Constructing description]
+[Pre-planning 1 / 3071]
+[Planning 1 / 3071]
+[Planning 1106 / 3071]
+[Planning 1950 / 3071]
+[Planning 2814 / 3071]
+[Planning deferred tasks]
+[Constructing 1 / 7285]
+[Constructing 3885 / 7285]
+[Constructing 6506 / 7285]
+[Starting]
+[7 / 1407] YAML-product
+[83 / 1407] Standard Library Extensions Span
+[213 / 1407] Predicate
+[358 / 1407] Indexed
+[503 / 1407] Buffer
+[612 / 1407]
+[615 / 1407] jpsim-Yams_YamsTests
+[615 / 1407]
+[619 / 1429] Serializer
+[626 / 1451] Integer
+[633 / 1473] Carrier
+[637 / 1485] Algebra
+[639 / 1497]
+[643 / 1497] Serializer
+[664 / 1497] Operation
+[679 / 1497] Pair
+[701 / 1497] Logic
+[715 / 1497] FlatMap
+[735 / 1497] Empty
+[757 / 1497] Checkpoint
+[784 / 1497] Always
+[796 / 1497] Standard Library Extensions Span-product
+[798 / 1497] Standard Library Extensions Span-product
+[802 / 1497] Serializer-product
+[806 / 1497] Product-product
+[809 / 1497] Serializer
+[813 / 1497] Operation-product
+[819 / 1497] Map-product
+[824 / 1497] Lazy
+[826 / 1497] Integer-product
+[828 / 1497] FlatMap-product
+[830 / 1497] FlatMap-product
+[832 / 1497] Error-product
+[836 / 1497] Either-product
+[841 / 1497] Checkpoint
+[847 / 1497] Bit
+[848 / 1497] Bit
+[856 / 1497] Algebra-product
+[858 / 1497] Always
+[864 / 1497] Pair
+[868 / 1497] Algebra
+[880 / 1497] Always
+[886 / 1503] Polarity
+[890 / 1507] Polarity
+[903 / 1507] Optic
+[904 / 1507] Optic-product
+[909 / 1530] Predicate
+[914 / 1530] Predicate
+[923 / 1530] Predicate-product
+[932 / 1535]
+[942 / 1535]
+[950 / 1540] Addition
+[956 / 1540] Addition
+[964 / 1545] Subtraction
+[968 / 1545] Subtraction
+[977 / 1545] Tagged
+[984 / 1546]
+[987 / 1551] Ownership
+[989 / 1555] Ownership
+[996 / 1555] Magnitude
+[1000 / 1555] Magnitude
+[1005 / 1555] Ownership-product
+[1007 / 1555] Ownership-product
+[1008 / 1556] Tagged
+[1014 / 1561] Hash
+[1017 / 1561] Hash
+[1019 / 1565] Hash
+[1025 / 1565] Property
+[1026 / 1565] Property
+[1036 / 1566] Ownership
+[1039 / 1567] Rational
+[1042 / 1571] Rational
+[1043 / 1575] Cardinal
+[1045 / 1575] Rational
+[1046 / 1575] Rational
+[1051 / 1575] Rational
+[1055 / 1575] Cardinal
+[1064 / 1578] Difference
+[1064 / 1578] Rational
+[1068 / 1586] Search
+[1071 / 1590] Repetition
+[1073 / 1590] Repetition
+[1085 / 1590] Search-product
+[1088 / 1590] Difference
+[1098 / 1590] Search
+[1099 / 1591]
+[1100 / 1592]
+[1104 / 1600] Ordinal
+[1105 / 1600] Iterator
+[1118 / 1600] Ordinal
+[1120 / 1600] Ordinal-product
+[1124 / 1602]
+[1128 / 1608] Scale
+[1131 / 1620] Index
+[1146 / 1620] Index
+[1158 / 1620] Sequence-product
+[1159 / 1620] Sequence-product
+[1160 / 1620] Sequence-product
+[1161 / 1620] Scale-product
+[1162 / 1620] Scale-product
+[1163 / 1620] Scale-product
+[1167 / 1620] Index
+[1168 / 1620] Index-product
+[1172 / 1622]
+[1174 / 1623]
+[1178 / 1635] Indexed
+[1181 / 1635] Span
+[1194 / 1635] Indexed
+[1200 / 1635] Span-product
+[1202 / 1635] Indexed
+[1206 / 1635] Indexed-product
+[1208 / 1637] Cardinal
+[1213 / 1645] Cursor
+[1217 / 1645] Cursor
+[1224 / 1645] Finite
+[1234 / 1645]
+[1238 / 1651] Parity
+[1247 / 1655] Parity
+[1258 / 1655]
+[1260 / 1657]
+[1263 / 1658] Cursor
+[1266 / 1666] Cyclic
+[1268 / 1670] Order
+[1281 / 1670] Order
+[1289 / 1670] Interval-product
+[1291 / 1670] Order
+[1293 / 1670] Interval-product
+[1294 / 1670] Cyclic-product
+[1298 / 1671] Scale
+[1301 / 1671]
+[1305 / 1675] Rounding
+[1313 / 1676] Sequence-product
+[1317 / 1681] Rounding
+[1320 / 1685] Division
+[1333 / 1685] Division-product
+[1337 / 1686] Store
+[1340 / 1686] Indexed
+[1343 / 1690] Cyclic
+[1346 / 1690] Ratio
+[1354 / 1690] Ratio
+[1356 / 1692] Store
+[1358 / 1700] Span
+[1366 / 1700] Collection
+[1370 / 1700] Collection
+[1375 / 1700] Collection
+[1376 / 1700] Collection-product
+[1378 / 1701]
+[1388 / 1705] Shear
+[1396 / 1706] Parity
+[1400 / 1707]
+[1403 / 1708]
+[1406 / 1716] Byte
+[1408 / 1720] Byte
+[1422 / 1720] Vector-product
+[1425 / 1720] Byte-product
+[1435 / 1720] Bit Vector-product
+[1437 / 1722] Byte
+[1440 / 1722]
+[1443 / 1727] Text
+[1444 / 1732] Memory
+[1446 / 1736] Text
+[1455 / 1736] Buffer
+[1462 / 1736] Memory
+[1470 / 1736] Token
+[1471 / 1736] Token
+[1472 / 1736] Memory-product
+[1477 / 1739] Affine
+[1479 / 1742] Bit Vector
+[1490 / 1750] Token
+[1492 / 1750] Token
+[1502 / 1750] Storage
+[1506 / 1750] Storage
+[1511 / 1751]
+[1516 / 1751]
+[1520 / 1756] Memory Inline
+[1529 / 1759] Buffer Storage
+[1541 / 1760] Buffer Storage
+[1544 / 1760] Memory Small
+[1548 / 1764] Memory Small
+[1558 / 1767] Memory Small
+[1561 / 1775] Memory Small
+[1565 / 1779] Buffer Slots
+[1566 / 1779] Buffer Slots
+[1571 / 1779] Buffer Slots
+[1581 / 1779] Buffer Ring
+[1582 / 1779] Buffer Ring
+[1584 / 1779] Buffer Ring
+[1589 / 1779] Buffer Ring
+[1592 / 1780] Memory Small
+[1595 / 1785] Stack
+[1599 / 1789] Stack
+[1607 / 1789] Heap
+[1618 / 1789] Buffer Linear
+[1620 / 1791] Buffer Linear
+[1622 / 1792]
+[1626 / 1804] Buffer Sharing
+[1628 / 1804] Fixed
+[1643 / 1804] Buffer Sharing
+[1644 / 1804] Buffer Sharing
+[1652 / 1804] Buffer Sharing-product
+[1655 / 1805] Buffer Slots-product
+[1658 / 1810] Queue
+[1660 / 1814] Hash Table Indexed
+[1662 / 1814] Queue
+[1668 / 1814] Queue
+[1678 / 1814] Hash Table Indexed
+[1680 / 1816] Buffer Ring-product
+[1683 / 1824] Array
+[1685 / 1824] Set
+[1693 / 1824] Set-product
+[1698 / 1824] Array
+[1706 / 1824] Hash Table
+[1710 / 1825] Queue
+[1713 / 1825] Set Ordered
+[1717 / 1829] Set Ordered
+[1724 / 1830] Set Ordered
+[1730 / 1834] Graph
+[1737 / 1835] Machine
+[1741 / 1839] Machine
+[1749 / 1839] Machine
+[1750 / 1840] Machine
+[1752 / 1840] Parser
+[1756 / 1846] Parser
+[1758 / 1846] Parser
+[1760 / 1846] Parser
+[1765 / 1847]
+[1765 / 1847] Binary
+[1768 / 1851] Binary
+[1770 / 1851] Binary
+[1772 / 1851] Parser
+[1778 / 1852]
+[1780 / 1852] Coder
+[1784 / 1856] Coder
+[1791 / 1857]
+[1793 / 1857] ASCII
+[1797 / 1863] ASCII
+[1798 / 1863] ASCII
+[1801 / 1863] ASCII
+[1806 / 1864] Lexer
+[1810 / 1868] Lexer
+[1813 / 1868] ASCII
+[1819 / 1869] ASCII
+[1821 / 1869] YAML
+[1825 / 1873] YAML
+[1826 / 1873] YAML
+[1832 / 1874]
+[1832 / 1874] YAML
+[1834 / 1874] Yams
+[1840 / 1896]
+[1841 / 1896]
+[1843 / 1896]
+[1846 / 1896]
+[1849 / 1896]
+[1851 / 1896]
+[1852 / 1896]
+[1856 / 1896] Yams
+error: SwiftCompile normal arm64 /Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/NodeRepresentable.swift failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+    builtin-SwiftPerFileCompile NodeRepresentable.swift
+/Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/NodeRepresentable.swift:106:16: error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+104 | 
+105 |         let dateWithoutMillisecond = Date(timeIntervalSinceReferenceDate: integral)
+106 |         return iso8601WithoutZFormatter.string(from: dateWithoutMillisecond) + String(format: ".%03d", millisecond).trimmingCharacters(in: characterSetZero) + "Z"
+    |                |                                                               `- note: reference to unsafe initializer 'init(format:_:)'
+    |                `- error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+107 |     }
+108 | 
+
+/Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/NodeRepresentable.swift:114:16: error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+112 | 
+113 |         let dateWithoutNanosecond = Date(timeIntervalSinceReferenceDate: integral)
+114 |         return iso8601WithoutZFormatter.string(from: dateWithoutNanosecond) + String(format: ".%09d", nanosecond).trimmingCharacters(in: characterSetZero) + "Z"
+    |                |                                                              `- note: reference to unsafe initializer 'init(format:_:)'
+    |                `- error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+115 |     }
+116 | }
+
+/Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/NodeRepresentable.swift:291:22: error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+289 | extension FloatingPoint where Self: CVarArg & LosslessStringConvertible {
+290 |     fileprivate var formattedStringForCodable: String {
+291 |         let string = String(format: "%.*g", DBL_DECIMAL_DIG, self)
+    |                      |- error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+    |                      `- note: reference to unsafe initializer 'init(format:_:)'
+292 |         guard !string.lazy.suffix(5).contains("e") else { return string }
+293 | 
+
+[#StrictMemorySafety]: <https://docs.swift.org/compiler/documentation/diagnostics/strict-memory-safety>
+Failed frontend command:
+/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -c /Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/AliasDereferencingStrategy.swift /Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/Anchor.swift /Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/BasicAliasDereferencingStrategy.swift /Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/Constructor.swift /Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/Decoder.swift /Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/DocumentAliasDereferencingStrategy.swift /Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/Emitter.Layout.Scalar.swift /Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/Emitter.Layout.swift /Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/Emitter.swift /Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/Mark.swift -primary-file /Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/Node.Alias.swift -primary-file /Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/Node.Mapping.swift -primary-file /Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/Node.Scalar.swift -primary-file /Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/Node.Sequence.swift -primary-file /Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/Node.swift -primary-file /Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/NodeRepresentable.swift -primary-file /Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/Optional.swift -primary-file /Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/Parser.Source.Fault.swift -primary-file /Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/Parser.Source.swift -primary-file /Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/Parser.swift /Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/RedundancyAliasingStrategy.swift /Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/Resolver.swift /Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/String.swift /Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/Tag.swift /Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/YAMLEncoder.swift /Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/YamlAnchorCoding.swift /Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/YamlAnchorProviding.swift /Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/YamlError.swift /Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/YamlTagCoding.swift /Users/runner/work/_temp/w/src/jpsim-Yams/Sources/Yams/YamlTagProviding.swift -supplementary-output-file-map /Users/runner/work/_temp/w/src/jpsim-Yams/.build/out/Intermediates.noindex/jpsim-Yams.build/Debug/Yams-t.build/Objects-normal/arm64/supplementaryOutputs-144 -target arm64-apple-macos27.0 -module-can-import-version Combine 3023 0 -disable-cross-import-overlay-search -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libFoundationMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#FoundationMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libObservationMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#ObservationMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libSwiftMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#SwiftMacros -disable-implicit-swift-modules -Xcc -fno-implicit-modules -Xcc -fno-implicit-module-maps -explicit-swift-module-map-file /Users/runner/work/_temp/w/src/jpsim-Yams/.build/out/Intermediates.noindex/jpsim-Yams.build/Debug/Yams-t.build/Objects-normal/arm64/Yams-dependencies-1.json -Xllvm -aarch64-use-tbi -enable-objc-interop -stack-check -sdk /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -I /Users/runner/work/_temp/w/src/jpsim-Yams/.build/out/Products/Debug -Isystem /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /Users/runner/work/_temp/w/src/jpsim-Yams/.build/out/Products/Debug/PackageFrameworks -F /Users/runner/work/_temp/w/src/jpsim-Yams/.build/out/Products/Debug -F /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -module-cache-path /Users/runner/work/_temp/w/src/jpsim-Yams/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -color-diagnostics -Xcc -fcolor-diagnostics -enable-testing -g -debug-info-format\=dwarf -dwarf-version\=5 -warnings-as-errors -warnings-as-errors -swift-version 6 -Onone -D SWIFT_PACKAGE -D DEBUG -D SWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -D Xcode -serialize-debugging-options -enable-upcoming-feature ExistentialAny -enable-upcoming-feature InternalImportsByDefault -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-upcoming-feature InferIsolatedConformances -enable-experimental-feature Lifetimes -enable-experimental-feature DebugDescriptionMacro -strict-memory-safety -empty-abi-descriptor -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/w/src/jpsim-Yams/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -working-directory -Xcc /Users/runner/work/_temp/w/src -enable-anonymous-context-mangled-names -file-compilation-dir /Users/runner/work/_temp/w/src -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/w/src/jpsim-Yams/.build/out/SDKStatCaches.noindex/macosx27.3-26C57-a0facfad118c1a7a18f0aad9463f6549008fdbce4333eae4a4cf0161b16a1204.sdkstatcache -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -Xcc -I/Users/runner/work/_temp/w/src/jpsim-Yams/.build/out/Products/Debug/include -Xcc -I/Users/runner/work/_temp/w/src/jpsim-Yams/.build/out/Intermediates.noindex/jpsim-Yams.build/Debug/Yams-t.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/w/src/jpsim-Yams/.build/out/Intermediates.noindex/jpsim-Yams.build/Debug/Yams-t.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/w/src/jpsim-Yams/.build/out/Intermediates.noindex/jpsim-Yams.build/Debug/Yams-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -no-auto-bridging-header-chaining -module-name Yams -package-name jpsim_yams -const-gather-protocols-file /Users/runner/work/_temp/w/src/jpsim-Yams/.build/out/Intermediates.noindex/jpsim-Yams.build/Debug/Yams-t.build/Objects-normal/arm64/Yams_const_extract_protocols.json -disable-clang-spi -clang-target arm64-apple-macos27.3 -target-sdk-version 27.3 -target-sdk-name macosx27.3 -in-process-plugin-server-path /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -parse-as-library -o /Users/runner/work/_temp/w/src/jpsim-Yams/.build/out/Intermediates.noindex/jpsim-Yams.build/Debug/Yams-t.build/Objects-normal/arm64/Node.Alias.o -o /Users/runner/work/_temp/w/src/jpsim-Yams/.build/out/Intermediates.noindex/jpsim-Yams.build/Debug/Yams-t.build/Objects-normal/arm64/Node.Mapping.o -o /Users/runner/work/_temp/w/src/jpsim-Yams/.build/out/Intermediates.noindex/jpsim-Yams.build/Debug/Yams-t.build/Objects-normal/arm64/Node.Scalar.o -o /Users/runner/work/_temp/w/src/jpsim-Yams/.build/out/Intermediates.noindex/jpsim-Yams.build/Debug/Yams-t.build/Objects-normal/arm64/Node.Sequence.o -o /Users/runner/work/_temp/w/src/jpsim-Yams/.build/out/Intermediates.noindex/jpsim-Yams.build/Debug/Yams-t.build/Objects-normal/arm64/Node.o -o /Users/runner/work/_temp/w/src/jpsim-Yams/.build/out/Intermediates.noindex/jpsim-Yams.build/Debug/Yams-t.build/Objects-normal/arm64/NodeRepresentable.o -o /Users/runner/work/_temp/w/src/jpsim-Yams/.build/out/Intermediates.noindex/jpsim-Yams.build/Debug/Yams-t.build/Objects-normal/arm64/Optional.o -o /Users/runner/work/_temp/w/src/jpsim-Yams/.build/out/Intermediates.noindex/jpsim-Yams.build/Debug/Yams-t.build/Objects-normal/arm64/Parser.Source.Fault.o -o /Users/runner/work/_temp/w/src/jpsim-Yams/.build/out/Intermediates.noindex/jpsim-Yams.build/Debug/Yams-t.build/Objects-normal/arm64/Parser.Source.o -o /Users/runner/work/_temp/w/src/jpsim-Yams/.build/out/Intermediates.noindex/jpsim-Yams.build/Debug/Yams-t.build/Objects-normal/arm64/Parser.o -debug-module-path /Users/runner/work/_temp/w/src/jpsim-Yams/.build/out/Intermediates.noindex/jpsim-Yams.build/Debug/Yams-t.build/Objects-normal/arm64/Yams.swiftmodule -index-unit-output-path /jpsim-Yams.build/Debug/Yams-t.build/Objects-normal/arm64/Node.Alias.o -index-unit-output-path /jpsim-Yams.build/Debug/Yams-t.build/Objects-normal/arm64/Node.Mapping.o -index-unit-output-path /jpsim-Yams.build/Debug/Yams-t.build/Objects-normal/arm64/Node.Scalar.o -index-unit-output-path /jpsim-Yams.build/Debug/Yams-t.build/Objects-normal/arm64/Node.Sequence.o -index-unit-output-path /jpsim-Yams.build/Debug/Yams-t.build/Objects-normal/arm64/Node.o -index-unit-output-path /jpsim-Yams.build/Debug/Yams-t.build/Objects-normal/arm64/NodeRepresentable.o -index-unit-output-path /jpsim-Yams.build/Debug/Yams-t.build/Objects-normal/arm64/Optional.o -index-unit-output-path /jpsim-Yams.build/Debug/Yams-t.build/Objects-normal/arm64/Parser.Source.Fault.o -index-unit-output-path /jpsim-Yams.build/Debug/Yams-t.build/Objects-normal/arm64/Parser.Source.o -index-unit-output-path /jpsim-Yams.build/Debug/Yams-t.build/Objects-normal/arm64/Parser.o -index-store-path /Users/runner/work/_temp/w/src/jpsim-Yams/.build/out -index-system-modules
+[1857 / 1896] Yams
+error: Build failed
+error: fatalError
