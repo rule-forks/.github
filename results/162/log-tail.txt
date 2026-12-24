@@ -1,0 +1,399 @@
+Test Case '-[SwiftAlgorithmsTests.IntersperseTests testIndexTraversals]' passed (0.004 seconds).
+Test Case '-[SwiftAlgorithmsTests.IntersperseTests testInterspersedMap]' started.
+Test Case '-[SwiftAlgorithmsTests.IntersperseTests testInterspersedMap]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.IntersperseTests testInterspersedMapIndexTraversals]' started.
+Test Case '-[SwiftAlgorithmsTests.IntersperseTests testInterspersedMapIndexTraversals]' passed (0.014 seconds).
+Test Case '-[SwiftAlgorithmsTests.IntersperseTests testInterspersedMapLazy]' started.
+Test Case '-[SwiftAlgorithmsTests.IntersperseTests testInterspersedMapLazy]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.IntersperseTests testIntersperseLazy]' started.
+Test Case '-[SwiftAlgorithmsTests.IntersperseTests testIntersperseLazy]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.IntersperseTests testSequence]' started.
+Test Case '-[SwiftAlgorithmsTests.IntersperseTests testSequence]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.IntersperseTests testSequenceEmpty]' started.
+Test Case '-[SwiftAlgorithmsTests.IntersperseTests testSequenceEmpty]' passed (0.002 seconds).
+Test Case '-[SwiftAlgorithmsTests.IntersperseTests testString]' started.
+Test Case '-[SwiftAlgorithmsTests.IntersperseTests testString]' passed (0.002 seconds).
+Test Case '-[SwiftAlgorithmsTests.IntersperseTests testStringEmpty]' started.
+Test Case '-[SwiftAlgorithmsTests.IntersperseTests testStringEmpty]' passed (0.001 seconds).
+Test Suite 'IntersperseTests' passed at 2026-12-24 13:11:49.005.
+	 Executed 13 tests, with 0 failures (0 unexpected) in 0.026 (0.030) seconds
+Test Suite 'JoinedTests' started at 2026-12-24 13:11:49.005.
+Test Case '-[SwiftAlgorithmsTests.JoinedTests testJoined]' started.
+Test Case '-[SwiftAlgorithmsTests.JoinedTests testJoined]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.JoinedTests testJoinedByElement]' started.
+Test Case '-[SwiftAlgorithmsTests.JoinedTests testJoinedByElement]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.JoinedTests testJoinedByElementClosure]' started.
+Test Case '-[SwiftAlgorithmsTests.JoinedTests testJoinedByElementClosure]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.JoinedTests testJoinedByIndexTraversals]' started.
+Test Case '-[SwiftAlgorithmsTests.JoinedTests testJoinedByIndexTraversals]' passed (0.066 seconds).
+Test Case '-[SwiftAlgorithmsTests.JoinedTests testJoinedBySequence]' started.
+Test Case '-[SwiftAlgorithmsTests.JoinedTests testJoinedBySequence]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.JoinedTests testJoinedBySequenceClosure]' started.
+Test Case '-[SwiftAlgorithmsTests.JoinedTests testJoinedBySequenceClosure]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.JoinedTests testJoinedIndexTraversals]' started.
+Test Case '-[SwiftAlgorithmsTests.JoinedTests testJoinedIndexTraversals]' passed (0.005 seconds).
+Test Case '-[SwiftAlgorithmsTests.JoinedTests testJoinedLazy]' started.
+Test Case '-[SwiftAlgorithmsTests.JoinedTests testJoinedLazy]' passed (0.000 seconds).
+Test Suite 'JoinedTests' passed at 2026-12-24 13:11:49.085.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.076 (0.080) seconds
+Test Suite 'KeyedTests' started at 2026-12-24 13:11:49.085.
+Test Case '-[SwiftAlgorithmsTests.KeyedTests testEmpty]' started.
+Test Case '-[SwiftAlgorithmsTests.KeyedTests testEmpty]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.KeyedTests testNonUniqueKeys]' started.
+Test Case '-[SwiftAlgorithmsTests.KeyedTests testNonUniqueKeys]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.KeyedTests testNonUniqueKeysWithMergeFunction]' started.
+Test Case '-[SwiftAlgorithmsTests.KeyedTests testNonUniqueKeysWithMergeFunction]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.KeyedTests testThrowingFromCombineFunction]' started.
+Test Case '-[SwiftAlgorithmsTests.KeyedTests testThrowingFromCombineFunction]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.KeyedTests testThrowingFromKeyFunction]' started.
+Test Case '-[SwiftAlgorithmsTests.KeyedTests testThrowingFromKeyFunction]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.KeyedTests testUniqueKeys]' started.
+Test Case '-[SwiftAlgorithmsTests.KeyedTests testUniqueKeys]' passed (0.000 seconds).
+Test Suite 'KeyedTests' passed at 2026-12-24 13:11:49.087.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+Test Suite 'MinAndMaxTests' started at 2026-12-24 13:11:49.087.
+Test Case '-[SwiftAlgorithmsTests.MinAndMaxTests testEmpty]' started.
+Test Case '-[SwiftAlgorithmsTests.MinAndMaxTests testEmpty]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.MinAndMaxTests testPredicate]' started.
+Test Case '-[SwiftAlgorithmsTests.MinAndMaxTests testPredicate]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.MinAndMaxTests testRampDown]' started.
+Test Case '-[SwiftAlgorithmsTests.MinAndMaxTests testRampDown]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.MinAndMaxTests testRampUp]' started.
+Test Case '-[SwiftAlgorithmsTests.MinAndMaxTests testRampUp]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.MinAndMaxTests testSingleElement]' started.
+Test Case '-[SwiftAlgorithmsTests.MinAndMaxTests testSingleElement]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.MinAndMaxTests testSingleValueMultipleElements]' started.
+Test Case '-[SwiftAlgorithmsTests.MinAndMaxTests testSingleValueMultipleElements]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.MinAndMaxTests testStability]' started.
+Test Case '-[SwiftAlgorithmsTests.MinAndMaxTests testStability]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.MinAndMaxTests testUpsAndDowns]' started.
+Test Case '-[SwiftAlgorithmsTests.MinAndMaxTests testUpsAndDowns]' passed (0.000 seconds).
+Test Suite 'MinAndMaxTests' passed at 2026-12-24 13:11:49.091.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
+Test Suite 'PartitionTests' started at 2026-12-24 13:11:49.091.
+Test Case '-[SwiftAlgorithmsTests.PartitionTests testPartitionedExample]' started.
+Test Case '-[SwiftAlgorithmsTests.PartitionTests testPartitionedExample]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.PartitionTests testPartitionedWithEmptyInput]' started.
+Test Case '-[SwiftAlgorithmsTests.PartitionTests testPartitionedWithEmptyInput]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.PartitionTests testPartitionedWithPredicate]' started.
+Test Case '-[SwiftAlgorithmsTests.PartitionTests testPartitionedWithPredicate]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.PartitionTests testPartitioningIndex]' started.
+Test Case '-[SwiftAlgorithmsTests.PartitionTests testPartitioningIndex]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.PartitionTests testPartitioningIndexWithEmptyInput]' started.
+Test Case '-[SwiftAlgorithmsTests.PartitionTests testPartitioningIndexWithEmptyInput]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.PartitionTests testPartitioningIndexWithOneEmptyPartition]' started.
+Test Case '-[SwiftAlgorithmsTests.PartitionTests testPartitioningIndexWithOneEmptyPartition]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.PartitionTests testPartitionWithSubrangeBidirectionalCollection]' started.
+Test Case '-[SwiftAlgorithmsTests.PartitionTests testPartitionWithSubrangeBidirectionalCollection]' passed (0.008 seconds).
+Test Case '-[SwiftAlgorithmsTests.PartitionTests testPartitionWithSubrangeMutableCollection]' started.
+Test Case '-[SwiftAlgorithmsTests.PartitionTests testPartitionWithSubrangeMutableCollection]' passed (0.030 seconds).
+Test Case '-[SwiftAlgorithmsTests.PartitionTests testStablePartition]' started.
+Test Case '-[SwiftAlgorithmsTests.PartitionTests testStablePartition]' passed (0.058 seconds).
+Test Case '-[SwiftAlgorithmsTests.PartitionTests testStablePartitionWithSubrange]' started.
+Test Case '-[SwiftAlgorithmsTests.PartitionTests testStablePartitionWithSubrange]' passed (0.014 seconds).
+Test Suite 'PartitionTests' passed at 2026-12-24 13:11:49.205.
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.112 (0.114) seconds
+Test Suite 'PermutationsTests' started at 2026-12-24 13:11:49.205.
+Test Case '-[SwiftAlgorithmsTests.PermutationsTests testDocumentationExample1]' started.
+Test Case '-[SwiftAlgorithmsTests.PermutationsTests testDocumentationExample1]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.PermutationsTests testDocumentationExample2]' started.
+Test Case '-[SwiftAlgorithmsTests.PermutationsTests testDocumentationExample2]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.PermutationsTests testDocumentationExample3]' started.
+Test Case '-[SwiftAlgorithmsTests.PermutationsTests testDocumentationExample3]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.PermutationsTests testDocumentationExample4]' started.
+Test Case '-[SwiftAlgorithmsTests.PermutationsTests testDocumentationExample4]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.PermutationsTests testDocumentationExample5]' started.
+Test Case '-[SwiftAlgorithmsTests.PermutationsTests testDocumentationExample5]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.PermutationsTests testDocumentationExample6]' started.
+Test Case '-[SwiftAlgorithmsTests.PermutationsTests testDocumentationExample6]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.PermutationsTests testEmpty]' started.
+Test Case '-[SwiftAlgorithmsTests.PermutationsTests testEmpty]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.PermutationsTests testNextPermutation]' started.
+Test Case '-[SwiftAlgorithmsTests.PermutationsTests testNextPermutation]' passed (0.007 seconds).
+Test Case '-[SwiftAlgorithmsTests.PermutationsTests testPermutations]' started.
+Test Case '-[SwiftAlgorithmsTests.PermutationsTests testPermutations]' passed (0.019 seconds).
+Test Case '-[SwiftAlgorithmsTests.PermutationsTests testPermutationsLazy]' started.
+Test Case '-[SwiftAlgorithmsTests.PermutationsTests testPermutationsLazy]' passed (0.000 seconds).
+Test Suite 'PermutationsTests' passed at 2026-12-24 13:11:49.239.
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.030 (0.033) seconds
+Test Suite 'ProductTests' started at 2026-12-24 13:11:49.239.
+Test Case '-[SwiftAlgorithmsTests.ProductTests testProduct]' started.
+Test Case '-[SwiftAlgorithmsTests.ProductTests testProduct]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.ProductTests testProductDistanceFromTo]' started.
+Test Case '-[SwiftAlgorithmsTests.ProductTests testProductDistanceFromTo]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.ProductTests testProductIndexTraversals]' started.
+Test Case '-[SwiftAlgorithmsTests.ProductTests testProductIndexTraversals]' passed (0.008 seconds).
+Test Case '-[SwiftAlgorithmsTests.ProductTests testProductReversed]' started.
+Test Case '-[SwiftAlgorithmsTests.ProductTests testProductReversed]' passed (0.000 seconds).
+Test Suite 'ProductTests' passed at 2026-12-24 13:11:49.249.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.010 (0.011) seconds
+Test Suite 'RandomSampleTests' started at 2026-12-24 13:11:49.249.
+Test Case '-[SwiftAlgorithmsTests.RandomSampleTests testRandomSampleCollection]' started.
+Test Case '-[SwiftAlgorithmsTests.RandomSampleTests testRandomSampleCollection]' passed (0.873 seconds).
+Test Case '-[SwiftAlgorithmsTests.RandomSampleTests testRandomSampleEdgeCases]' started.
+Test Case '-[SwiftAlgorithmsTests.RandomSampleTests testRandomSampleEdgeCases]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.RandomSampleTests testRandomSampleRandomEdgeCasesInternal]' started.
+Test Case '-[SwiftAlgorithmsTests.RandomSampleTests testRandomSampleRandomEdgeCasesInternal]' passed (0.006 seconds).
+Test Case '-[SwiftAlgorithmsTests.RandomSampleTests testRandomSampleRepeatable]' started.
+Test Case '-[SwiftAlgorithmsTests.RandomSampleTests testRandomSampleRepeatable]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.RandomSampleTests testRandomSampleSequence]' started.
+Test Case '-[SwiftAlgorithmsTests.RandomSampleTests testRandomSampleSequence]' passed (0.730 seconds).
+Test Case '-[SwiftAlgorithmsTests.RandomSampleTests testRandomStableSampleCollection]' started.
+Test Case '-[SwiftAlgorithmsTests.RandomSampleTests testRandomStableSampleCollection]' passed (0.615 seconds).
+Test Suite 'RandomSampleTests' passed at 2026-12-24 13:11:51.478.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 2.226 (2.228) seconds
+Test Suite 'ReductionsTests' started at 2026-12-24 13:11:51.478.
+Test Case '-[SwiftAlgorithmsTests.ReductionsTests testExclusiveEager]' started.
+Test Case '-[SwiftAlgorithmsTests.ReductionsTests testExclusiveEager]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.ReductionsTests testExclusiveIndexTraversals]' started.
+Test Case '-[SwiftAlgorithmsTests.ReductionsTests testExclusiveIndexTraversals]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.ReductionsTests testExclusiveLazy]' started.
+Test Case '-[SwiftAlgorithmsTests.ReductionsTests testExclusiveLazy]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.ReductionsTests testInclusiveEager]' started.
+Test Case '-[SwiftAlgorithmsTests.ReductionsTests testInclusiveEager]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.ReductionsTests testInclusiveIndexTraversals]' started.
+Test Case '-[SwiftAlgorithmsTests.ReductionsTests testInclusiveIndexTraversals]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.ReductionsTests testInclusiveLazy]' started.
+Test Case '-[SwiftAlgorithmsTests.ReductionsTests testInclusiveLazy]' passed (0.000 seconds).
+Test Suite 'ReductionsTests' passed at 2026-12-24 13:11:51.482.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
+Test Suite 'RotateTests' started at 2026-12-24 13:11:51.482.
+Test Case '-[SwiftAlgorithmsTests.RotateTests testReverse]' started.
+Test Case '-[SwiftAlgorithmsTests.RotateTests testReverse]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.RotateTests testRotate]' started.
+Test Case '-[SwiftAlgorithmsTests.RotateTests testRotate]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.RotateTests testRotateEmptySubrange]' started.
+Test Case '-[SwiftAlgorithmsTests.RotateTests testRotateEmptySubrange]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.RotateTests testRotateExample]' started.
+Test Case '-[SwiftAlgorithmsTests.RotateTests testRotateExample]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.RotateTests testRotateFullRange]' started.
+Test Case '-[SwiftAlgorithmsTests.RotateTests testRotateFullRange]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.RotateTests testRotateSubrange]' started.
+Test Case '-[SwiftAlgorithmsTests.RotateTests testRotateSubrange]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.RotateTests testRotateSubrangeOnEmptyCollection]' started.
+Test Case '-[SwiftAlgorithmsTests.RotateTests testRotateSubrangeOnEmptyCollection]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.RotateTests testUnderscoreReverse]' started.
+Test Case '-[SwiftAlgorithmsTests.RotateTests testUnderscoreReverse]' passed (0.000 seconds).
+Test Suite 'RotateTests' passed at 2026-12-24 13:11:51.486.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
+Test Suite 'SortedPrefixTests' started at 2026-12-24 13:11:51.486.
+Test Case '-[SwiftAlgorithmsTests.SortedPrefixTests testEmpty]' started.
+Test Case '-[SwiftAlgorithmsTests.SortedPrefixTests testEmpty]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.SortedPrefixTests testMaxCount]' started.
+Test Case '-[SwiftAlgorithmsTests.SortedPrefixTests testMaxCount]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.SortedPrefixTests testMaxCountWithHugeInput]' started.
+Test Case '-[SwiftAlgorithmsTests.SortedPrefixTests testMaxCountWithHugeInput]' passed (0.006 seconds).
+Test Case '-[SwiftAlgorithmsTests.SortedPrefixTests testMinCount]' started.
+Test Case '-[SwiftAlgorithmsTests.SortedPrefixTests testMinCount]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.SortedPrefixTests testMinCountWithHugeInput]' started.
+Test Case '-[SwiftAlgorithmsTests.SortedPrefixTests testMinCountWithHugeInput]' passed (0.006 seconds).
+Test Case '-[SwiftAlgorithmsTests.SortedPrefixTests testMinMaxSequences]' started.
+Test Case '-[SwiftAlgorithmsTests.SortedPrefixTests testMinMaxSequences]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.SortedPrefixTests testMinMaxWithHugeCount]' started.
+Test Case '-[SwiftAlgorithmsTests.SortedPrefixTests testMinMaxWithHugeCount]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.SortedPrefixTests testSortedPrefixComparable]' started.
+Test Case '-[SwiftAlgorithmsTests.SortedPrefixTests testSortedPrefixComparable]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.SortedPrefixTests testStability]' started.
+Test Case '-[SwiftAlgorithmsTests.SortedPrefixTests testStability]' passed (0.001 seconds).
+Test Suite 'SortedPrefixTests' passed at 2026-12-24 13:11:51.502.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.015 (0.016) seconds
+Test Suite 'SplitTests' started at 2026-12-24 13:11:51.502.
+Test Case '-[SwiftAlgorithmsTests.SplitTests testAllEEEEESSSS]' started.
+Test Case '-[SwiftAlgorithmsTests.SplitTests testAllEEEEESSSS]' passed (0.015 seconds).
+Test Case '-[SwiftAlgorithmsTests.SplitTests testAllEEEESSS]' started.
+Test Case '-[SwiftAlgorithmsTests.SplitTests testAllEEEESSS]' passed (0.003 seconds).
+Test Case '-[SwiftAlgorithmsTests.SplitTests testAllEEEESSSS]' started.
+Test Case '-[SwiftAlgorithmsTests.SplitTests testAllEEEESSSS]' passed (0.013 seconds).
+Test Case '-[SwiftAlgorithmsTests.SplitTests testAllEEES]' started.
+Test Case '-[SwiftAlgorithmsTests.SplitTests testAllEEES]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.SplitTests testAllEEESS]' started.
+Test Case '-[SwiftAlgorithmsTests.SplitTests testAllEEESS]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.SplitTests testAllEEESSSS]' started.
+Test Case '-[SwiftAlgorithmsTests.SplitTests testAllEEESSSS]' passed (0.004 seconds).
+Test Case '-[SwiftAlgorithmsTests.SplitTests testAllEEESSSSSS]' started.
+Test Case '-[SwiftAlgorithmsTests.SplitTests testAllEEESSSSSS]' passed (0.019 seconds).
+Test Case '-[SwiftAlgorithmsTests.SplitTests testAllEES]' started.
+Test Case '-[SwiftAlgorithmsTests.SplitTests testAllEES]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.SplitTests testAllEESS]' started.
+Test Case '-[SwiftAlgorithmsTests.SplitTests testAllEESS]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.SplitTests testAllEESSS]' started.
+Test Case '-[SwiftAlgorithmsTests.SplitTests testAllEESSS]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.SplitTests testAllESS]' started.
+Test Case '-[SwiftAlgorithmsTests.SplitTests testAllESS]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.SplitTests testAllESSS]' started.
+Test Case '-[SwiftAlgorithmsTests.SplitTests testAllESSS]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.SplitTests testCollectionDocExample]' started.
+Test Case '-[SwiftAlgorithmsTests.SplitTests testCollectionDocExample]' passed (0.003 seconds).
+Test Case '-[SwiftAlgorithmsTests.SplitTests testE]' started.
+Test Case '-[SwiftAlgorithmsTests.SplitTests testE]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.SplitTests testEE]' started.
+Test Case '-[SwiftAlgorithmsTests.SplitTests testEE]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.SplitTests testEEE]' started.
+Test Case '-[SwiftAlgorithmsTests.SplitTests testEEE]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.SplitTests testEEEE]' started.
+Test Case '-[SwiftAlgorithmsTests.SplitTests testEEEE]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.SplitTests testEmpty]' started.
+Test Case '-[SwiftAlgorithmsTests.SplitTests testEmpty]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.SplitTests testES]' started.
+Test Case '-[SwiftAlgorithmsTests.SplitTests testES]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.SplitTests testLaziness]' started.
+Test Case '-[SwiftAlgorithmsTests.SplitTests testLaziness]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.SplitTests testS]' started.
+Test Case '-[SwiftAlgorithmsTests.SplitTests testS]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.SplitTests testSE]' started.
+Test Case '-[SwiftAlgorithmsTests.SplitTests testSE]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.SplitTests testSequenceDocExamples]' started.
+Test Case '-[SwiftAlgorithmsTests.SplitTests testSequenceDocExamples]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.SplitTests testSplitFilenameComponents]' started.
+Test Case '-[SwiftAlgorithmsTests.SplitTests testSplitFilenameComponents]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.SplitTests testSS]' started.
+Test Case '-[SwiftAlgorithmsTests.SplitTests testSS]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.SplitTests testSSS]' started.
+Test Case '-[SwiftAlgorithmsTests.SplitTests testSSS]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.SplitTests testSSSS]' started.
+Test Case '-[SwiftAlgorithmsTests.SplitTests testSSSS]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.SplitTests testVintagePatterns]' started.
+Test Case '-[SwiftAlgorithmsTests.SplitTests testVintagePatterns]' passed (0.001 seconds).
+Test Suite 'SplitTests' passed at 2026-12-24 13:11:51.575.
+	 Executed 28 tests, with 0 failures (0 unexpected) in 0.068 (0.074) seconds
+Test Suite 'StridingTests' started at 2026-12-24 13:11:51.575.
+Test Case '-[SwiftAlgorithmsTests.StridingTests testCount]' started.
+Test Case '-[SwiftAlgorithmsTests.StridingTests testCount]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.StridingTests testIndexTraversals]' started.
+Test Case '-[SwiftAlgorithmsTests.StridingTests testIndexTraversals]' passed (0.023 seconds).
+Test Case '-[SwiftAlgorithmsTests.StridingTests testLazy]' started.
+Test Case '-[SwiftAlgorithmsTests.StridingTests testLazy]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.StridingTests testOffsetBy]' started.
+Test Case '-[SwiftAlgorithmsTests.StridingTests testOffsetBy]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.StridingTests testOffsetByEndIndex]' started.
+Test Case '-[SwiftAlgorithmsTests.StridingTests testOffsetByEndIndex]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.StridingTests testStride]' started.
+Test Case '-[SwiftAlgorithmsTests.StridingTests testStride]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.StridingTests testStrideIndexes]' started.
+Test Case '-[SwiftAlgorithmsTests.StridingTests testStrideIndexes]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.StridingTests testStrideLast]' started.
+Test Case '-[SwiftAlgorithmsTests.StridingTests testStrideLast]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.StridingTests testStrideReversed]' started.
+Test Case '-[SwiftAlgorithmsTests.StridingTests testStrideReversed]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.StridingTests testStrideString]' started.
+Test Case '-[SwiftAlgorithmsTests.StridingTests testStrideString]' passed (0.000 seconds).
+Test Suite 'StridingTests' passed at 2026-12-24 13:11:51.608.
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.029 (0.033) seconds
+Test Suite 'SuffixTests' started at 2026-12-24 13:11:51.608.
+Test Case '-[SwiftAlgorithmsTests.SuffixTests testEndOfPrefix]' started.
+Test Case '-[SwiftAlgorithmsTests.SuffixTests testEndOfPrefix]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.SuffixTests testStartOfSuffix]' started.
+Test Case '-[SwiftAlgorithmsTests.SuffixTests testStartOfSuffix]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.SuffixTests testSuffix]' started.
+Test Case '-[SwiftAlgorithmsTests.SuffixTests testSuffix]' passed (0.000 seconds).
+Test Suite 'SuffixTests' passed at 2026-12-24 13:11:51.609.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'TrimTests' started at 2026-12-24 13:11:51.609.
+Test Case '-[SwiftAlgorithmsTests.TrimTests testBothEndsMatch]' started.
+Test Case '-[SwiftAlgorithmsTests.TrimTests testBothEndsMatch]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.TrimTests testEmpty]' started.
+Test Case '-[SwiftAlgorithmsTests.TrimTests testEmpty]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.TrimTests testEverythingButOneMatches]' started.
+Test Case '-[SwiftAlgorithmsTests.TrimTests testEverythingButOneMatches]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.TrimTests testEverythingMatches]' started.
+Test Case '-[SwiftAlgorithmsTests.TrimTests testEverythingMatches]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.TrimTests testNoHeadMatch]' started.
+Test Case '-[SwiftAlgorithmsTests.TrimTests testNoHeadMatch]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.TrimTests testNoMatch]' started.
+Test Case '-[SwiftAlgorithmsTests.TrimTests testNoMatch]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.TrimTests testNoTailMatch]' started.
+Test Case '-[SwiftAlgorithmsTests.TrimTests testNoTailMatch]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.TrimTests testTrimmingPrefix]' started.
+Test Case '-[SwiftAlgorithmsTests.TrimTests testTrimmingPrefix]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.TrimTests testTrimmingSuffix]' started.
+Test Case '-[SwiftAlgorithmsTests.TrimTests testTrimmingSuffix]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.TrimTests testTrimNoAmbiguity]' started.
+Test Case '-[SwiftAlgorithmsTests.TrimTests testTrimNoAmbiguity]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.TrimTests testTrimPrefixNoAmbiguity]' started.
+Test Case '-[SwiftAlgorithmsTests.TrimTests testTrimPrefixNoAmbiguity]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.TrimTests testTrimPrefixRangeReplaceable]' started.
+Test Case '-[SwiftAlgorithmsTests.TrimTests testTrimPrefixRangeReplaceable]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.TrimTests testTrimRangeReplaceable]' started.
+Test Case '-[SwiftAlgorithmsTests.TrimTests testTrimRangeReplaceable]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.TrimTests testTrimSuffixNoAmbiguity]' started.
+Test Case '-[SwiftAlgorithmsTests.TrimTests testTrimSuffixNoAmbiguity]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.TrimTests testTrimSuffixRangeReplaceable]' started.
+Test Case '-[SwiftAlgorithmsTests.TrimTests testTrimSuffixRangeReplaceable]' passed (0.000 seconds).
+Test Suite 'TrimTests' passed at 2026-12-24 13:11:51.615.
+	 Executed 15 tests, with 0 failures (0 unexpected) in 0.003 (0.006) seconds
+Test Suite 'UniquePermutationsTests' started at 2026-12-24 13:11:51.615.
+Test Case '-[SwiftAlgorithmsTests.UniquePermutationsTests testEmpty]' started.
+Test Case '-[SwiftAlgorithmsTests.UniquePermutationsTests testEmpty]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.UniquePermutationsTests testFirstUnique]' started.
+Test Case '-[SwiftAlgorithmsTests.UniquePermutationsTests testFirstUnique]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.UniquePermutationsTests testLaziness]' started.
+Test Case '-[SwiftAlgorithmsTests.UniquePermutationsTests testLaziness]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.UniquePermutationsTests testRanges]' started.
+Test Case '-[SwiftAlgorithmsTests.UniquePermutationsTests testRanges]' passed (0.004 seconds).
+Test Case '-[SwiftAlgorithmsTests.UniquePermutationsTests testSingleCounts]' started.
+Test Case '-[SwiftAlgorithmsTests.UniquePermutationsTests testSingleCounts]' passed (0.001 seconds).
+Test Suite 'UniquePermutationsTests' passed at 2026-12-24 13:11:51.622.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.007 (0.007) seconds
+Test Suite 'UniqueTests' started at 2026-12-24 13:11:51.622.
+Test Case '-[SwiftAlgorithmsTests.UniqueTests testLazyUniqueOn]' started.
+Test Case '-[SwiftAlgorithmsTests.UniqueTests testLazyUniqueOn]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.UniqueTests testUnique]' started.
+Test Case '-[SwiftAlgorithmsTests.UniqueTests testUnique]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.UniqueTests testUniqueOn]' started.
+Test Case '-[SwiftAlgorithmsTests.UniqueTests testUniqueOn]' passed (0.001 seconds).
+Test Suite 'UniqueTests' passed at 2026-12-24 13:11:51.624.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+Test Suite 'WindowsTests' started at 2026-12-24 13:11:51.624.
+Test Case '-[SwiftAlgorithmsTests.WindowsTests testWindowsCount]' started.
+Test Case '-[SwiftAlgorithmsTests.WindowsTests testWindowsCount]' passed (0.001 seconds).
+Test Case '-[SwiftAlgorithmsTests.WindowsTests testWindowsIndexAfterAndBefore]' started.
+Test Case '-[SwiftAlgorithmsTests.WindowsTests testWindowsIndexAfterAndBefore]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.WindowsTests testWindowsIndexTraversals]' started.
+Test Case '-[SwiftAlgorithmsTests.WindowsTests testWindowsIndexTraversals]' passed (0.003 seconds).
+Test Case '-[SwiftAlgorithmsTests.WindowsTests testWindowsLazy]' started.
+Test Case '-[SwiftAlgorithmsTests.WindowsTests testWindowsLazy]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.WindowsTests testWindowsOfInt]' started.
+Test Case '-[SwiftAlgorithmsTests.WindowsTests testWindowsOfInt]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.WindowsTests testWindowsOfRange]' started.
+Test Case '-[SwiftAlgorithmsTests.WindowsTests testWindowsOfRange]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.WindowsTests testWindowsOfString]' started.
+Test Case '-[SwiftAlgorithmsTests.WindowsTests testWindowsOfString]' passed (0.000 seconds).
+Test Case '-[SwiftAlgorithmsTests.WindowsTests testWindowsSecondAndLast]' started.
+Test Case '-[SwiftAlgorithmsTests.WindowsTests testWindowsSecondAndLast]' passed (0.000 seconds).
+Test Suite 'WindowsTests' passed at 2026-12-24 13:11:51.632.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.006 (0.008) seconds
+Test Suite 'SwiftAlgorithmsTests.xctest' passed at 2026-12-24 13:11:51.632.
+	 Executed 212 tests, with 0 failures (0 unexpected) in 3.268 (3.316) seconds
+Test Suite 'All tests' passed at 2026-12-24 13:11:51.632.
+	 Executed 212 tests, with 0 failures (0 unexpected) in 3.268 (3.317) seconds
+Test Suite 'All tests' started at 2026-12-24 13:11:51.948.
+Test Suite 'All tests' passed at 2026-12-24 13:11:51.950.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Algorithms Tests" started.
+◇ Test "unique permutations come in the order of each value's first place" started.
+◇ Test "a seeded generator draws the samples it draws with the original" started.
+◇ Test "an endless cycle and an endless first factor are walked as far as asked" started.
+◇ Test "pieces of a split are keys of their own" started.
+◇ Test "partition of a bidirectional collection keeps the original's order" started.
+◇ Test "a closure that throws gives its error and leaves every element" started.
+◇ Test "a trailing closure reaches the original's function" started.
+◇ Test case passing 1 argument text → "-" to "pieces of a split are keys of their own" started.
+◇ Test case passing 1 argument text → "" to "pieces of a split are keys of their own" started.
+◇ Test case passing 1 argument text → "a-b" to "pieces of a split are keys of their own" started.
+◇ Test case passing 1 argument text → "-a--b-" to "pieces of a split are keys of their own" started.
+✔ Test "partition of a bidirectional collection keeps the original's order" passed after 0.005 seconds.
+✔ Test "a seeded generator draws the samples it draws with the original" passed after 0.005 seconds.
+✔ Test "unique permutations come in the order of each value's first place" passed after 0.005 seconds.
+✔ Test "an endless cycle and an endless first factor are walked as far as asked" passed after 0.005 seconds.
+✔ Test "a closure that throws gives its error and leaves every element" passed after 0.005 seconds.
+✔ Test "a trailing closure reaches the original's function" passed after 0.005 seconds.
+✔ Test "pieces of a split are keys of their own" with 4 test cases passed after 0.006 seconds.
+✔ Suite "Algorithms Tests" passed after 0.006 seconds.
+✔ Test run with 7 tests in 1 suite passed after 0.006 seconds.

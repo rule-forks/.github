@@ -1,0 +1,33 @@
+===== SUMMARY (pkg rule-forks/apple-swift-algorithms@925c5c32b394910ff4d445f2cc919a224e85e938, exit 0) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.029 (0.033) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.030 (0.033) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.112 (0.114) seconds
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.028 (0.030) seconds
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.029 (0.031) seconds
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.453 (0.455) seconds
+	 Executed 13 tests, with 0 failures (0 unexpected) in 0.026 (0.030) seconds
+	 Executed 15 tests, with 0 failures (0 unexpected) in 0.003 (0.006) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+	 Executed 212 tests, with 0 failures (0 unexpected) in 3.268 (3.316) seconds
+	 Executed 212 tests, with 0 failures (0 unexpected) in 3.268 (3.317) seconds
+	 Executed 28 tests, with 0 failures (0 unexpected) in 0.068 (0.074) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.129 (0.130) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.010 (0.011) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.005 (0.005) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.007 (0.007) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 2.226 (2.228) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.006 (0.008) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.076 (0.080) seconds
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.015 (0.016) seconds
+rule-forks/apple-swift-algorithms 925c5c3
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+----- failed expectations -----
+----- error lines -----
