@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/pointfreeco-swift-macro-testing@4718586b7ab9a876e3260d8ded23c84a1eeedf1f, exit 0) =====
+lint --fix on rule-forks/pointfreeco-swift-macro-testing@4718586b7ab9a876e3260d8ded23c84a1eeedf1f: exit 0, 0 files changed
+rule codes fork surface exit 0
+rule-forks/pointfreeco-swift-macro-testing 4718586
+----- failed expectations -----
+----- error lines -----
