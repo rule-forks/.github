@@ -1,0 +1,6 @@
+rule-forks/swiftcsv-SwiftCSV 0177f6d
+lint --fix on rule-forks/swiftcsv-SwiftCSV@0177f6dee14dae8f3480593b65ae9abf3ae9982e: exit 1, 17 files changed
+rule codes fork surface: rule-forks/swiftcsv-SwiftCSV@0177f6dee14d against https://github.com/swiftcsv/SwiftCSV 0.10.0: 58 upstream symbols, 0 missing, 0 different, 0 relationships missing, 2 added, 0 SPI
+rule codes fork surface: rule-forks/swiftcsv-SwiftCSV: 2 gaps not listed in the README, 0 listed without a gap, 0 README differences not checked
+rule codes fork surface: the gaps are in /Users/runner/work/_temp/w/out/surface.jsonl
+rule codes fork surface exit 0

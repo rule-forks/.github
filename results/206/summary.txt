@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/swiftcsv-SwiftCSV@0177f6dee14dae8f3480593b65ae9abf3ae9982e, exit 0) =====
+lint --fix on rule-forks/swiftcsv-SwiftCSV@0177f6dee14dae8f3480593b65ae9abf3ae9982e: exit 1, 17 files changed
+rule codes fork surface exit 0
+rule-forks/swiftcsv-SwiftCSV 0177f6d
+----- failed expectations -----
+----- error lines -----
