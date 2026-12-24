@@ -1,0 +1,4 @@
+rule-forks/attaswift-BigInt a3f5367
+lint --fix on rule-forks/attaswift-BigInt@a3f53673a541f58300f3511a12678e0cee3fd1d6: exit 0, 0 files changed
+rule codes fork surface: /Users/runner/work/_temp/w/src/attaswift-BigInt: not compared: the compiler wrote no symbol graphs of the fork (/Users/runner/work/_temp/w/src/attaswift-BigInt/Sources/BigUInt.swift:517:63: error: 'mantissaParts' is inaccessible due to 'fileprivate' protection level); see /Users/runner/work/_temp/w/surface/rule-forks-attaswift-BigInt/logs/fork.log
+rule codes fork surface exit 2

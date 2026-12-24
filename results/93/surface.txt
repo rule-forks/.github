@@ -1,0 +1,1 @@
+rule codes fork surface: /Users/runner/work/_temp/w/src/attaswift-BigInt: not compared: the compiler wrote no symbol graphs of the fork (/Users/runner/work/_temp/w/src/attaswift-BigInt/Sources/BigUInt.swift:517:63: error: 'mantissaParts' is inaccessible due to 'fileprivate' protection level); see /Users/runner/work/_temp/w/surface/rule-forks-attaswift-BigInt/logs/fork.log
