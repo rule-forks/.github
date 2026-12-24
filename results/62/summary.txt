@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/swiftyjson-swiftyjson@6d173b2ec6c332a64e3b6685b2730c73b150fbb7, exit 0) =====
+lint --fix on rule-forks/swiftyjson-swiftyjson@6d173b2ec6c332a64e3b6685b2730c73b150fbb7: exit 0, 0 files changed
+rule codes fork surface exit 0
+rule-forks/swiftyjson-swiftyjson 6d173b2
+----- failed expectations -----
+----- error lines -----
