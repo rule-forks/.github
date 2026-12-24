@@ -1,0 +1,7 @@
+===== SUMMARY (pkg rule-forks/square-Valet@ed7b5217bce3aa5d98422f5dafda4bfa5254916e, exit 0) =====
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.017 (0.019) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.017 (0.021) seconds
+rule-forks/square-Valet ed7b521
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+----- failed expectations -----
+----- error lines -----

@@ -1,0 +1,77 @@
+rule-forks/square-Valet ed7b521
+$ swift package update
+Fetching https://github.com/square/Valet
+[1/6170] Fetching valet
+Fetched https://github.com/square/Valet (0.92s)
+Computing version for https://github.com/square/Valet
+Computed https://github.com/square/Valet at 5.1.1 (1.54s)
+Creating working copy for https://github.com/square/Valet
+Working copy of https://github.com/square/Valet resolved at 5.1.1
+$ env -u MACOS_READ_RULE_CODES -u MACOS_READ_RULE_WORKS swift test --enable-all-traits
+Building for debugging...
+[Computing dependencies]
+[Pre-planning 1 / 99]
+[Planning deferred tasks]
+[23 / 64] AppTests-product
+[33 / 64]
+[34 / 65] Valet
+[38 / 106]
+[43 / 106]
+[44 / 106]
+[46 / 106]
+[52 / 106]
+[54 / 106]
+[57 / 106]
+[58 / 106]
+[60 / 106]
+[61 / 106]
+[63 / 106]
+[67 / 106]
+[68 / 106]
+[69 / 106]
+[70 / 106]
+[71 / 106]
+[75 / 106] Valet
+[76 / 106] Valet
+[84 / 107] Valet
+[84 / 107] App
+[86 / 109] App
+[96 / 109] App
+[99 / 110] AppTests-product
+[103 / 144]
+[105 / 144]
+[107 / 144]
+[109 / 144]
+[112 / 144]
+[115 / 144]
+[117 / 144]
+[119 / 144]
+[121 / 144]
+[123 / 144]
+[126 / 144]
+[127 / 144]
+[129 / 144]
+[130 / 144]
+[133 / 144] AppTests-product
+[138 / 144] AppTests-product
+[140 / 144] AppTests-product
+[141 / 144] AppTests-product
+[142 / 144] AppTests-product
+Build complete! (39.96 sec)
+Test Suite 'All tests' started at 2026-12-24 12:44:43.977.
+Test Suite 'AppTests.xctest' started at 2026-12-24 12:44:43.979.
+Test Suite 'SessionTests' started at 2026-12-24 12:44:43.979.
+Test Case '-[AppTests.SessionTests test_oneObjectPerConfiguration]' started.
+Test Case '-[AppTests.SessionTests test_oneObjectPerConfiguration]' passed (0.003 seconds).
+Test Case '-[AppTests.SessionTests test_unsignedProcessLacksTheEntitlement]' started.
+Test Case '-[AppTests.SessionTests test_unsignedProcessLacksTheEntitlement]' passed (0.014 seconds).
+Test Suite 'SessionTests' passed at 2026-12-24 12:44:43.998.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.017 (0.019) seconds
+Test Suite 'AppTests.xctest' passed at 2026-12-24 12:44:43.998.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.017 (0.019) seconds
+Test Suite 'All tests' passed at 2026-12-24 12:44:43.998.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.017 (0.021) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
