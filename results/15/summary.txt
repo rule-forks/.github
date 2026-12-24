@@ -1,0 +1,7 @@
+===== SUMMARY (fork-surface rule-forks/pointfreeco-swift-dependencies@a976aed1bdeb661ce59a5f01cc8ab086068f82b8, exit 2) =====
+lint --fix on rule-forks/pointfreeco-swift-dependencies@a976aed1bdeb661ce59a5f01cc8ab086068f82b8: exit 0, 0 files changed
+rule codes fork surface exit 2
+rule-forks/pointfreeco-swift-dependencies a976aed
+----- failed expectations -----
+----- error lines -----
+rule codes fork surface: /Users/runner/work/_temp/w/src/pointfreeco-swift-dependencies: not compared: the compiler wrote no SPI symbol graph of the upstream's Dependencies (<unknown>:0: error: missing required modules: 'Swift', 'SwiftOnoneSupport', '_Concurrency', '_StringProcessing', '_SwiftConcurr
