@@ -1,0 +1,9 @@
+===== SUMMARY (pkg rule-forks/scinfu-SwiftSoup@3e18dbb164a5511b36069af834569d5bcc143ce8, exit 1) =====
+rule-forks/scinfu-SwiftSoup 3e18dbb
+----- failed expectations -----
+----- error lines -----
+    |                |- error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+/Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/String.swift:476:16: error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+error: Build failed
+error: SwiftCompile normal arm64 /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/String.swift failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+error: fatalError

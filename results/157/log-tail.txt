@@ -1,0 +1,399 @@
+[2244 / 2942]
+[2246 / 2946] Vector
+[2248 / 2950] WHATWG Encoding
+[2251 / 2950] Vector
+[2256 / 2950] WHATWG Encoding
+[2257 / 2950] WHATWG Encoding
+[2259 / 2950] WHATWG Encoding
+[2264 / 2951] WHATWG Encoding
+[2268 / 2955] WHATWG Encoding
+[2270 / 2955] Buffer
+[2276 / 2955] WHATWG Encoding-product
+[2277 / 2955] Buffer-product
+[2279 / 2956] Store
+[2280 / 2960] Indexed
+[2281 / 2960] Ellipse
+[2284 / 2960] Ellipse
+[2289 / 2960] Ellipse
+[2291 / 2961]
+[2294 / 2967] Boundary
+[2296 / 2976] Boundary
+[2309 / 2976] Text
+[2311 / 2976] Text
+[2313 / 2976] Text
+[2320 / 2976] Memory
+[2321 / 2976] Memory-product
+[2322 / 2976] Storage
+[2323 / 2976] Storage
+[2324 / 2976] Boundary
+[2326 / 2976] Boundary-product
+[2328 / 2981] Matrix
+[2329 / 2981] Inset
+[2330 / 2984] Size
+[2331 / 2988] Matrix
+[2332 / 2991] Displacement
+[2334 / 2995] Inset
+[2341 / 2995] Displacement
+[2348 / 2995] Matrix
+[2361 / 2999] Size
+[2364 / 2999] Coordinate
+[2365 / 2999] Matrix
+[2372 / 2999] Matrix-product
+[2373 / 2999] Matrix-product
+[2375 / 2999] Inset-product
+[2377 / 2999] Displacement
+[2379 / 2999] Coordinate
+[2381 / 2999] Displacement-product
+[2384 / 2999] Arc
+[2387 / 3000] Affine
+[2389 / 3001] Store-product
+[2392 / 3008] Affine
+[2394 / 3008] Token
+[2407 / 3008] Token-product
+[2408 / 3008] Token-product
+[2412 / 3010] Indexed-product
+[2415 / 3018] Memory Inline
+[2415 / 3018] Storage
+[2425 / 3018] Memory Inline
+[2432 / 3018] Memory Inline
+[2432 / 3018] Order
+[2435 / 3018] Memory Small
+[2439 / 3019] Axis
+[2442 / 3021] Time
+[2444 / 3028] Linear
+[2445 / 3028] Translation
+[2446 / 3032] Linear
+[2460 / 3032] Time
+[2467 / 3032] Translation-product
+[2469 / 3032] Time-product
+[2470 / 3032] Time-product
+[2471 / 3032] Time-product
+[2473 / 3033] Segment
+[2476 / 3038] Segment
+[2478 / 3042] Segment
+[2478 / 3042] Point
+[2492 / 3042] Segment-product
+[2495 / 3042] Segment
+[2499 / 3044] Memory Small
+[2500 / 3044] Point
+[2502 / 3048] Polygon
+[2503 / 3052] Memory Small
+[2506 / 3052] Polygon
+[2513 / 3052] Memory Small
+[2518 / 3052] Polygon-product
+[2520 / 3052] Polygon-product
+[2522 / 3053] Parity-product
+[2524 / 3053] Link-product
+[2528 / 3057] Orthotope
+[2530 / 3057] Orthotope
+[2540 / 3059] Buffer Storage
+[2540 / 3059] Quantizer
+[2543 / 3066] Calendar
+[2546 / 3066] Buffer Storage
+[2557 / 3066] Calendar
+[2558 / 3066] Calendar-product
+[2559 / 3066] Calendar-product
+[2561 / 3067]
+[2564 / 3067] Space
+[2566 / 3067]
+[2568 / 3071] Buffer Slots
+[2569 / 3075] Geometry
+[2570 / 3079] Calendar Gregorian
+[2571 / 3083] Buffer Slots
+[2572 / 3083] Calendar Gregorian
+[2585 / 3083] Buffer Linear
+[2586 / 3087] Buffer Ring
+[2587 / 3091] Buffer Linear
+[2588 / 3091] Buffer Ring
+[2601 / 3091] Geometry
+[2602 / 3091] Geometry
+[2603 / 3091] Geometry
+[2604 / 3091] Geometry
+[2609 / 3091] Geometry
+[2610 / 3091] Geometry-product
+[2611 / 3091] Calendar Gregorian
+[2613 / 3091] Geometry-product
+[2614 / 3091] Calendar Gregorian-product
+[2615 / 3091] Calendar Gregorian-product
+[2616 / 3091] Buffer Slots-product
+[2620 / 3091] Buffer Ring
+[2621 / 3091] Buffer Ring-product
+[2622 / 3091] Buffer Ring-product
+[2624 / 3091] Buffer Sharing
+[2627 / 3091] Facet
+[2628 / 3092]
+[2630 / 3096] Stack
+[2631 / 3096] Stack
+[2633 / 3096] Stack
+[2641 / 3099] Fixed
+[2643 / 3103] Buffer Sharing
+[2644 / 3107] Fixed
+[2645 / 3107] Heap
+[2653 / 3111] Heap
+[2654 / 3111] Fixed
+[2667 / 3111] Heap
+[2667 / 3111] Heap-product
+[2668 / 3111] Heap-product
+[2671 / 3111] Fixed-product
+[2673 / 3111] Fixed
+[2674 / 3111] Buffer Sharing-product
+[2675 / 3111] Buffer Sharing-product
+[2676 / 3112] Ratio
+[2680 / 3114] Queue
+[2681 / 3114] Memory
+[2683 / 3118] Array
+[2684 / 3122] Queue
+[2685 / 3126] Array
+[2686 / 3126] Hash Table
+[2697 / 3126] Hash Table
+[2700 / 3126] Array
+[2702 / 3126] Vector
+[2707 / 3126] Array
+[2708 / 3126] Hash Table-product
+[2710 / 3126] Queue
+[2711 / 3126] Queue
+[2711 / 3126] Hash Table-product
+[2712 / 3126] Boundary
+[2714 / 3126] Boundary
+[2716 / 3126] Hash Table
+[2717 / 3126] Array-product
+[2723 / 3126] Matrix
+[2727 / 3126]
+[2731 / 3127] Displacement-product
+[2735 / 3127] Point
+[2737 / 3127] Orthotope
+[2741 / 3131] Hash Table Indexed
+[2742 / 3131] Hash Table Indexed
+[2747 / 3131] Hash Table Indexed
+[2751 / 3131] Buffer Storage
+[2753 / 3132]
+[2758 / 3136] Set
+[2760 / 3136] Set
+[2768 / 3137] Buffer Ring-product
+[2771 / 3137] Hash Table
+[2774 / 3137] Hash Table Indexed
+[2778 / 3141] Set Ordered
+[2779 / 3141] Set Ordered
+[2780 / 3141] Set Ordered
+[2781 / 3141] Set Ordered
+[2790 / 3142]
+[2790 / 3142] Graph
+[2793 / 3146] Graph
+[2795 / 3146] Graph
+[2796 / 3146] Graph
+[2801 / 3147]
+[2803 / 3147] Graph
+[2803 / 3147] Machine
+[2806 / 3151] Machine
+[2809 / 3151] Machine
+[2814 / 3152]
+[2816 / 3152] Machine
+[2816 / 3152] Parser
+[2819 / 3158] Parser
+[2820 / 3158] Parser
+[2822 / 3158] Parser
+[2827 / 3158] Parser
+[2828 / 3158] Parser-product
+[2829 / 3159] Binary
+[2831 / 3163] Binary
+[2833 / 3163] Parser
+[2834 / 3163] Parser
+[2837 / 3163] Binary
+[2842 / 3164]
+[2847 / 3169] Coder
+[2850 / 3169] Formatter
+[2855 / 3173] Formatter
+[2856 / 3173] Formatter-product
+[2857 / 3173] Formatter-product
+[2865 / 3173] Coder-product
+[2866 / 3173] Coder-product
+[2867 / 3174]
+[2869 / 3174] Coder
+[2871 / 3175]
+[2873 / 3179] Binary Parser
+[2874 / 3185] ASCII
+[2875 / 3185] Binary Parser
+[2876 / 3185] Binary Parser
+[2877 / 3185] Binary Parser
+[2888 / 3185] Binary Parser-product
+[2889 / 3185] Binary Parser-product
+[2891 / 3185] Binary Parser
+[2893 / 3185] ASCII
+[2894 / 3185] ASCII
+[2897 / 3190] ISO 8601
+[2899 / 3194] ISO 639
+[2901 / 3198] Lexer
+[2903 / 3202] Lexer
+[2910 / 3206] ISO 8601
+[2923 / 3206] Lexer
+[2926 / 3210] ISO 3166
+[2931 / 3210] Lexer
+[2932 / 3210] Lexer-product
+[2941 / 3210] ISO 8601-product
+[2942 / 3210] ISO 8601-product
+[2943 / 3210] ISO 8601-product
+[2944 / 3210] ISO 8601-1
+[2946 / 3210] ISO 3166
+[2948 / 3210] ISO 3166
+[2950 / 3210] ISO 639
+[2951 / 3210] ISO 3166-product
+[2952 / 3210] ISO 3166-product
+[2954 / 3210] ISO 3166
+[2958 / 3217] IETF RFC 791
+[2959 / 3217] IETF RFC 6838
+[2960 / 3221] INCITS 4
+[2961 / 3229] IETF RFC 6838
+[2965 / 3229] IETF RFC 6838
+[2976 / 3229] IETF RFC 4291
+[2977 / 3233] IETF RFC 4648
+[2978 / 3233] IETF RFC 791
+[2979 / 3237] IETF RFC 4291
+[2986 / 3237] IETF RFC 3987
+[2993 / 3241] IETF RFC 1035
+[2994 / 3241] IETF RFC 3987
+[3007 / 3241] INCITS 4-product
+[3009 / 3245] IETF RFC 1035
+[3009 / 3245] INCITS 4-product
+[3010 / 3245] INCITS 4-product
+[3013 / 3245] IETF RFC 1035
+[3015 / 3245] INCITS 4
+[3022 / 3245] WHATWG Encoding
+[3025 / 3245] WHATWG Encoding
+[3026 / 3245] IETF RFC 6838
+[3028 / 3245] IETF RFC 6838
+[3030 / 3245] IETF RFC 791
+[3031 / 3245] IETF RFC 4291
+[3032 / 3245] IETF RFC 4291-product
+[3034 / 3245] IETF RFC 4648
+[3035 / 3245] IETF RFC 4648
+[3035 / 3245] IETF RFC 5952
+[3038 / 3245] IETF RFC 3987
+[3039 / 3245] IETF RFC 1035-product
+[3040 / 3245] IETF RFC 1035-product
+[3042 / 3245] IETF RFC 3987
+[3043 / 3246]
+[3044 / 3247]
+[3047 / 3253] W3C XML
+[3055 / 3253] ISO 8601-1
+[3056 / 3253] W3C XML
+[3057 / 3253] W3C XML
+[3059 / 3253]
+[3065 / 3254] WHATWG DOM Forest
+[3067 / 3256] ISO 3166-1
+[3068 / 3256] ISO 3166-1
+[3076 / 3259] IETF RFC 1123
+[3078 / 3259] W3C XML
+[3082 / 3271] IANA Media Types
+[3095 / 3271] IETF RFC 5952
+[3099 / 3271] IETF RFC 5952
+[3101 / 3271] IANA Media Types
+[3107 / 3271] IETF RFC 5952-product
+[3110 / 3271] IANA Media Types
+[3112 / 3273]
+[3116 / 3278] WHATWG DOM Forest
+[3117 / 3282] WHATWG DOM Forest
+[3119 / 3286] IETF RFC 5646
+[3121 / 3286] WHATWG DOM Forest
+[3122 / 3286] WHATWG DOM Forest
+[3129 / 3286] WHATWG DOM Forest
+[3136 / 3286] IETF RFC 5322
+[3144 / 3286] IETF RFC 5322-product
+[3146 / 3286] IETF RFC 5646
+[3146 / 3287] IETF RFC 5321
+[3148 / 3288] IETF RFC 4007
+[3148 / 3288] IETF RFC 2045
+[3151 / 3296] IETF RFC 5321
+[3153 / 3296] IETF RFC 5321
+[3154 / 3296] IETF RFC 4007
+[3167 / 3296] IETF RFC 5321-product
+[3168 / 3296] IETF RFC 5321-product
+[3169 / 3297] IETF RFC 6531
+[3170 / 3297]
+[3172 / 3298] ASCII-product
+[3173 / 3302] Lexer
+[3177 / 3306] ISO 3166
+[3181 / 3306] ISO 15924
+[3183 / 3306] IETF RFC 791
+[3185 / 3306] IETF RFC 6531
+[3190 / 3306] IETF RFC 6531-product
+[3191 / 3306] IETF RFC 6531-product
+[3200 / 3306] IETF RFC 4648
+[3202 / 3306] IETF RFC 4648
+[3205 / 3306] IETF RFC 6531
+[3207 / 3307]
+[3209 / 3311] IETF RFC 3987
+[3210 / 3311] IETF RFC 2045
+[3214 / 3311] IETF RFC 2045
+[3218 / 3311] IETF RFC 2045
+[3225 / 3312] IANA Media Types
+[3229 / 3312]
+[3233 / 3312] IETF RFC 2045
+[3234 / 3312] WHATWG HTML
+[3238 / 3339] WHATWG HTML
+[3239 / 3339] WHATWG HTML
+[3240 / 3339] WHATWG HTML
+[3241 / 3339] WHATWG HTML
+[3243 / 3339] WHATWG HTML
+[3245 / 3339] WHATWG HTML
+[3248 / 3339] WHATWG HTML
+[3254 / 3339] WHATWG HTML
+[3255 / 3339] WHATWG HTML-product
+[3256 / 3339] WHATWG HTML-product
+[3257 / 3339] WHATWG HTML-product
+[3259 / 3339] WHATWG HTML
+[3260 / 3339] WHATWG HTML
+[3262 / 3339] WHATWG HTML
+[3263 / 3339] WHATWG HTML
+[3264 / 3339] WHATWG HTML
+[3265 / 3339] WHATWG HTML
+[3266 / 3339] WHATWG HTML
+[3267 / 3339] WHATWG HTML Tokenizer
+[3268 / 3340]
+[3272 / 3344] WHATWG HTML Tokenizer
+[3273 / 3344] WHATWG HTML
+[3275 / 3344] WHATWG HTML Tokenizer
+[3281 / 3345]
+[3283 / 3349] WHATWG HTML Tree
+[3284 / 3349] WHATWG HTML Tree
+[3286 / 3349] WHATWG HTML Tree
+[3291 / 3349] WHATWG HTML Tree
+[3292 / 3350]
+[3296 / 3357]
+[3299 / 3357] SwiftSoupAdapter
+[3301 / 3357] SwiftSoupAdapter
+[3311 / 3358] WHATWG HTML Tokenizer
+[3314 / 3358] SwiftSoupAdapter
+[3317 / 3359] SwiftSoupAdapter Tests-product
+[3318 / 3365]
+[3319 / 3365]
+[3320 / 3365]
+[3323 / 3365] SwiftSoupAdapter Tests-product
+[3326 / 3385] SwiftSoupAdapter Tests-product
+[3331 / 3385]
+[3333 / 3385]
+[3337 / 3385]
+[3338 / 3385]
+[3340 / 3385]
+[3343 / 3385]
+[3344 / 3385]
+[3345 / 3385]
+[3346 / 3385]
+[3349 / 3385] SwiftSoup
+[3349 / 3385] SwiftSoupAdapter Tests-product
+error: SwiftCompile normal arm64 /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/String.swift failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+    builtin-SwiftPerFileCompile String.swift
+/Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/String.swift:476:16: error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+474 |     @inline(__always)
+475 |     static func toHexString(n: Int) -> String {
+476 |         return String(format: "%2x", n)
+    |                |- error: expression uses unsafe constructs but is not marked with 'unsafe' [#StrictMemorySafety]
+    |                `- note: reference to unsafe initializer 'init(format:_:)'
+477 |     }
+478 | 
+
+[#StrictMemorySafety]: <https://docs.swift.org/compiler/documentation/diagnostics/strict-memory-safety>
+Failed frontend command:
+/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -c /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/Attribute.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/AttributeMutationTracking.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/Attributes.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/BinarySearch.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/BooleanAttribute.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/ByteSlice.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/CharacterExt.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/CharacterReader.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/Cleaner.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/Collector.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/CombiningEvaluator.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/Comment.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/CssSelector.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/DataNode.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/DebugTrace.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/Document.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/DocumentType.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/Element.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/ElementQuery.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/Elements.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/Entities.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/Evaluator.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/Exception.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/FormElement.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/HtmlTreeBuilder+Foreign.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/HtmlTreeBuilder+Template.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/HtmlTreeBuilder.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/HtmlTreeBuilderState.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/LRUCache.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/Node.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/NodeTraversor.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/NodeVisitor.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/OrderedSet.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/ParseError.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/ParseErrorList.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/ParseSettings.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/Parser.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/ParsingStrings.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/Pattern.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/Profiler.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/QueryParser.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/QueryParserCache.swift /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/SelectorEvalContext.swift -primary-file /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/SelectorQueryKey.swift -primary-file /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/SourceRange.swift -primary-file /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/StreamReader.swift -primary-file /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/String.swift -primary-file /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/StringBuilder.swift -primary-file /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/StringUtil.swift -primary-file /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/StructuralEvaluator.swift -primary-file /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/SwiftSoup.swift -primary-file /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/Tag.swift -primary-file /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/TextNode.swift -primary-file /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/Token.swift -primary-file /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/TokenQueue.swift -primary-file /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/Tokeniser.swift -primary-file /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/TokeniserState.swift -primary-file /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/TreeBuilder.swift -primary-file /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/UTF8Arrays.swift -primary-file /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/UnicodeScalar.swift -primary-file /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/Validate.swift -primary-file /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/Whitelist.swift -primary-file /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/XmlDeclaration.swift -primary-file /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/XmlTreeBuilder.swift -supplementary-output-file-map /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Intermediates.noindex/scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/supplementaryOutputs-284 -target arm64-apple-macos27.0 -module-can-import-version Darwin 428.60.2 0 -module-can-import-version ObjectiveC 973.2 0 -disable-cross-import-overlay-search -swift-module-cross-import Darwin /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/Darwin.swiftcrossimport/xlocale.swiftoverlay -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libFoundationMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#FoundationMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libObservationMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#ObservationMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libSwiftMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#SwiftMacros -disable-implicit-swift-modules -Xcc -fno-implicit-modules -Xcc -fno-implicit-module-maps -explicit-swift-module-map-file /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Intermediates.noindex/scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/SwiftSoup-dependencies-1.json -Xllvm -aarch64-use-tbi -enable-objc-interop -stack-check -sdk /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -I /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Products/Debug -Isystem /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Products/Debug/PackageFrameworks -F /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Products/Debug -F /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -module-cache-path /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -color-diagnostics -Xcc -fcolor-diagnostics -enable-testing -g -debug-info-format\=dwarf -dwarf-version\=5 -warnings-as-errors -warnings-as-errors -swift-version 6 -Onone -D SWIFT_PACKAGE -D DEBUG -D SWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -D Xcode -serialize-debugging-options -enable-upcoming-feature ExistentialAny -enable-upcoming-feature InternalImportsByDefault -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-upcoming-feature InferIsolatedConformances -enable-experimental-feature Lifetimes -enable-experimental-feature DebugDescriptionMacro -strict-memory-safety -empty-abi-descriptor -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -working-directory -Xcc /Users/runner/work/_temp/w/src -enable-anonymous-context-mangled-names -file-compilation-dir /Users/runner/work/_temp/w/src -Xcc -fmodule-map-file\=/Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Intermediates.noindex/GeneratedModuleMaps/Trigonometry\ Shims.modulemap -Xcc -fmodule-map-file\=/Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Intermediates.noindex/GeneratedModuleMaps/Exponential\ Shims.modulemap -Xcc -fmodule-map-file\=/Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Intermediates.noindex/GeneratedModuleMaps/Numeric\ Shims.modulemap -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/SDKStatCaches.noindex/macosx27.3-26C57-a0facfad118c1a7a18f0aad9463f6549008fdbce4333eae4a4cf0161b16a1204.sdkstatcache -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -Xcc -I/Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/checkouts/trigonometry/Sources/Trigonometry\ Shims/include -Xcc -I/Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/checkouts/exponential/Sources/Exponential\ Shims/include -Xcc -I/Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/checkouts/numeric/Sources/Numeric\ Shims/include -Xcc -I/Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Products/Debug/include -Xcc -I/Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Intermediates.noindex/scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Intermediates.noindex/scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Intermediates.noindex/scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -no-auto-bridging-header-chaining -module-name SwiftSoup -package-name scinfu_swiftsoup -const-gather-protocols-file /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Intermediates.noindex/scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/SwiftSoup_const_extract_protocols.json -disable-clang-spi -clang-target arm64-apple-macos27.3 -target-sdk-version 27.3 -target-sdk-name macosx27.3 -in-process-plugin-server-path /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -parse-as-library -o /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Intermediates.noindex/scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/SelectorQueryKey.o -o /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Intermediates.noindex/scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/SourceRange.o -o /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Intermediates.noindex/scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/StreamReader.o -o /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Intermediates.noindex/scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/String.o -o /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Intermediates.noindex/scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/StringBuilder.o -o /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Intermediates.noindex/scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/StringUtil.o -o /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Intermediates.noindex/scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/StructuralEvaluator.o -o /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Intermediates.noindex/scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/SwiftSoup.o -o /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Intermediates.noindex/scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/Tag.o -o /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Intermediates.noindex/scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/TextNode.o -o /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Intermediates.noindex/scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/Token.o -o /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Intermediates.noindex/scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/TokenQueue.o -o /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Intermediates.noindex/scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/Tokeniser.o -o /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Intermediates.noindex/scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/TokeniserState.o -o /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Intermediates.noindex/scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/TreeBuilder.o -o /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Intermediates.noindex/scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/UTF8Arrays.o -o /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Intermediates.noindex/scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/UnicodeScalar.o -o /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Intermediates.noindex/scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/Validate.o -o /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Intermediates.noindex/scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/Whitelist.o -o /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Intermediates.noindex/scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/XmlDeclaration.o -o /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Intermediates.noindex/scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/XmlTreeBuilder.o -debug-module-path /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out/Intermediates.noindex/scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/SwiftSoup.swiftmodule -index-unit-output-path /scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/SelectorQueryKey.o -index-unit-output-path /scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/SourceRange.o -index-unit-output-path /scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/StreamReader.o -index-unit-output-path /scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/String.o -index-unit-output-path /scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/StringBuilder.o -index-unit-output-path /scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/StringUtil.o -index-unit-output-path /scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/StructuralEvaluator.o -index-unit-output-path /scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/SwiftSoup.o -index-unit-output-path /scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/Tag.o -index-unit-output-path /scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/TextNode.o -index-unit-output-path /scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/Token.o -index-unit-output-path /scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/TokenQueue.o -index-unit-output-path /scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/Tokeniser.o -index-unit-output-path /scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/TokeniserState.o -index-unit-output-path /scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/TreeBuilder.o -index-unit-output-path /scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/UTF8Arrays.o -index-unit-output-path /scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/UnicodeScalar.o -index-unit-output-path /scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/Validate.o -index-unit-output-path /scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/Whitelist.o -index-unit-output-path /scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/XmlDeclaration.o -index-unit-output-path /scinfu-SwiftSoup.build/Debug/SwiftSoup-t.build/Objects-normal/arm64/XmlTreeBuilder.o -index-store-path /Users/runner/work/_temp/w/src/scinfu-SwiftSoup/.build/out -index-system-modules
+[3352 / 3385] SwiftSoup
+error: Build failed
+error: fatalError
