@@ -1,0 +1,399 @@
+Test Case '-[YamsTests.EncoderTests testNodeTypeMismatch]' passed (0.002 seconds).
+Test Case '-[YamsTests.EncoderTests testNumberInString]' started.
+Test Case '-[YamsTests.EncoderTests testNumberInString]' passed (0.001 seconds).
+Test Case '-[YamsTests.EncoderTests testSuperEncoderCodingPaths]' started.
+Test Case '-[YamsTests.EncoderTests testSuperEncoderCodingPaths]' passed (0.001 seconds).
+Test Case '-[YamsTests.EncoderTests testValuesInKeyedContainer]' started.
+Test Case '-[YamsTests.EncoderTests testValuesInKeyedContainer]' passed (0.005 seconds).
+Test Case '-[YamsTests.EncoderTests testValuesInSingleValueContainer]' started.
+Test Case '-[YamsTests.EncoderTests testValuesInSingleValueContainer]' passed (0.011 seconds).
+Test Case '-[YamsTests.EncoderTests testValuesInUnkeyedContainer]' started.
+Test Case '-[YamsTests.EncoderTests testValuesInUnkeyedContainer]' passed (0.002 seconds).
+Test Suite 'EncoderTests' passed at 2026-12-24 13:37:43.327.
+	 Executed 31 tests, with 0 failures (0 unexpected) in 0.052 (0.056) seconds
+Test Suite 'MarkTests' started at 2026-12-24 13:37:43.327.
+Test Case '-[YamsTests.MarkTests testLocatableDeprecationMessageForSwiftLint]' started.
+Test Case '-[YamsTests.MarkTests testLocatableDeprecationMessageForSwiftLint]' passed (0.001 seconds).
+Test Case '-[YamsTests.MarkTests testMappingMarkIsCorrect]' started.
+Test Case '-[YamsTests.MarkTests testMappingMarkIsCorrect]' passed (0.000 seconds).
+Test Suite 'MarkTests' passed at 2026-12-24 13:37:43.329.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+Test Suite 'NodeDecoderTests' started at 2026-12-24 13:37:43.329.
+Test Case '-[YamsTests.NodeDecoderTests testAliasCannotReferToAPreviousDocument]' started.
+Test Case '-[YamsTests.NodeDecoderTests testAliasCannotReferToAPreviousDocument]' passed (0.003 seconds).
+Test Case '-[YamsTests.NodeDecoderTests testDecodeAllDistinguishesEmptyStreamAndNullDocument]' started.
+Test Case '-[YamsTests.NodeDecoderTests testDecodeAllDistinguishesEmptyStreamAndNullDocument]' passed (0.002 seconds).
+Test Case '-[YamsTests.NodeDecoderTests testDecodeAllDocuments]' started.
+Test Case '-[YamsTests.NodeDecoderTests testDecodeAllDocuments]' passed (0.001 seconds).
+Test Case '-[YamsTests.NodeDecoderTests testDecodeAllReportsErrorsAfterAValidDocument]' started.
+Test Case '-[YamsTests.NodeDecoderTests testDecodeAllReportsErrorsAfterAValidDocument]' passed (0.001 seconds).
+Test Case '-[YamsTests.NodeDecoderTests testDecodeAllResolvesAliasesInTheirOwnDocument]' started.
+Test Case '-[YamsTests.NodeDecoderTests testDecodeAllResolvesAliasesInTheirOwnDocument]' passed (0.001 seconds).
+Test Case '-[YamsTests.NodeDecoderTests testDecodeAllScopesAliasDereferencingStrategyToEachDocument]' started.
+Test Case '-[YamsTests.NodeDecoderTests testDecodeAllScopesAliasDereferencingStrategyToEachDocument]' passed (0.001 seconds).
+Test Case '-[YamsTests.NodeDecoderTests testDecodeBools]' started.
+Test Case '-[YamsTests.NodeDecoderTests testDecodeBools]' passed (0.001 seconds).
+Test Case '-[YamsTests.NodeDecoderTests testMultiLevelPartialDecode]' started.
+Test Case '-[YamsTests.NodeDecoderTests testMultiLevelPartialDecode]' passed (0.001 seconds).
+Test Suite 'NodeDecoderTests' passed at 2026-12-24 13:37:43.343.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.012 (0.014) seconds
+Test Suite 'NodeInternalHelpersTests' started at 2026-12-24 13:37:43.343.
+Test Case '-[YamsTests.NodeInternalHelpersTests testIsScalar]' started.
+Test Case '-[YamsTests.NodeInternalHelpersTests testIsScalar]' passed (0.000 seconds).
+Test Suite 'NodeInternalHelpersTests' passed at 2026-12-24 13:37:43.343.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'NodeTests' started at 2026-12-24 13:37:43.343.
+Test Case '-[YamsTests.NodeTests testAlias_nil]' started.
+Test Case '-[YamsTests.NodeTests testAlias_nil]' passed (0.000 seconds).
+Test Case '-[YamsTests.NodeTests testAlias_read_write]' started.
+Test Case '-[YamsTests.NodeTests testAlias_read_write]' passed (0.000 seconds).
+Test Case '-[YamsTests.NodeTests testArray]' started.
+Test Case '-[YamsTests.NodeTests testArray]' passed (0.001 seconds).
+Test Case '-[YamsTests.NodeTests testComposeDeeplyNestedNodesOnSmallStack]' started.
+Test Case '-[YamsTests.NodeTests testComposeDeeplyNestedNodesOnSmallStack]' passed (0.024 seconds).
+Test Case '-[YamsTests.NodeTests testExpressibleByArrayLiteral]' started.
+Test Case '-[YamsTests.NodeTests testExpressibleByArrayLiteral]' passed (0.000 seconds).
+Test Case '-[YamsTests.NodeTests testExpressibleByDictionaryLiteral]' started.
+Test Case '-[YamsTests.NodeTests testExpressibleByDictionaryLiteral]' passed (0.000 seconds).
+Test Case '-[YamsTests.NodeTests testExpressibleByFloatLiteral]' started.
+Test Case '-[YamsTests.NodeTests testExpressibleByFloatLiteral]' passed (0.000 seconds).
+Test Case '-[YamsTests.NodeTests testExpressibleByIntegerLiteral]' started.
+Test Case '-[YamsTests.NodeTests testExpressibleByIntegerLiteral]' passed (0.000 seconds).
+Test Case '-[YamsTests.NodeTests testExpressibleByStringLiteral]' started.
+Test Case '-[YamsTests.NodeTests testExpressibleByStringLiteral]' passed (0.000 seconds).
+Test Case '-[YamsTests.NodeTests testMappingBehavesLikeADictionary]' started.
+Test Case '-[YamsTests.NodeTests testMappingBehavesLikeADictionary]' passed (0.001 seconds).
+Test Case '-[YamsTests.NodeTests testScalar]' started.
+Test Case '-[YamsTests.NodeTests testScalar]' passed (0.000 seconds).
+Test Case '-[YamsTests.NodeTests testSequenceBehavesLikeAnArray]' started.
+Test Case '-[YamsTests.NodeTests testSequenceBehavesLikeAnArray]' passed (0.000 seconds).
+Test Case '-[YamsTests.NodeTests testSubscriptMapping]' started.
+Test Case '-[YamsTests.NodeTests testSubscriptMapping]' passed (0.000 seconds).
+Test Case '-[YamsTests.NodeTests testSubscriptSequence]' started.
+Test Case '-[YamsTests.NodeTests testSubscriptSequence]' passed (0.000 seconds).
+Test Case '-[YamsTests.NodeTests testSubscriptWithNonDefaultResolver]' started.
+Test Case '-[YamsTests.NodeTests testSubscriptWithNonDefaultResolver]' passed (0.000 seconds).
+Test Case '-[YamsTests.NodeTests testTypedAccessorProperties]' started.
+Test Case '-[YamsTests.NodeTests testTypedAccessorProperties]' passed (0.000 seconds).
+Test Suite 'NodeTests' passed at 2026-12-24 13:37:43.374.
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.029 (0.031) seconds
+Test Suite 'PerformanceTests' started at 2026-12-24 13:37:43.374.
+Test Case '-[YamsTests.PerformanceTests testUsingComposeWithUTF16]' started.
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingComposeWithUTF16]' measured [Disk Logical Writes, kB] average: 0.000, relative standard deviation: 0.000%, values: [0.000000, 0.000000, 0.000000, 0.000000, 0.000000], performanceMetricID:com.apple.dt.XCTMetric_Disk.logical_writes, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingComposeWithUTF16]' measured [Clock Monotonic Time, s] average: 0.117, relative standard deviation: 23.196%, values: [0.147518, 0.083515, 0.087639, 0.121691, 0.144217], performanceMetricID:com.apple.dt.XCTMetric_Clock.time.monotonic, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingComposeWithUTF16]' measured [CPU Time, s] average: 0.113, relative standard deviation: 20.519%, values: [0.145103, 0.084162, 0.088799, 0.122402, 0.125825], performanceMetricID:com.apple.dt.XCTMetric_CPU.time, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingComposeWithUTF16]' measured [Memory Physical, kB] average: 22.938, relative standard deviation: 72.843%, values: [49.152000, 16.384000, 0.000000, 16.384000, 32.768000], performanceMetricID:com.apple.dt.XCTMetric_Memory.physical, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingComposeWithUTF16]' measured [CPU Instructions Retired, kI] average: 0.000, relative standard deviation: 0.000%, values: [0.000000, 0.000000, 0.000000, 0.000000, 0.000000], performanceMetricID:com.apple.dt.XCTMetric_CPU.instructions_retired, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingComposeWithUTF16]' measured [Memory Peak Physical, kB] average: 27484.698, relative standard deviation: 0.097%, values: [27445.376000, 27478.144000, 27478.144000, 27494.528000, 27527.296000], performanceMetricID:com.apple.dt.XCTMetric_Memory.physical_peak, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingComposeWithUTF16]' measured [CPU Cycles, kC] average: 0.000, relative standard deviation: 0.000%, values: [0.000000, 0.000000, 0.000000, 0.000000, 0.000000], performanceMetricID:com.apple.dt.XCTMetric_CPU.cycles, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+Test Case '-[YamsTests.PerformanceTests testUsingComposeWithUTF16]' passed (3.923 seconds).
+Test Case '-[YamsTests.PerformanceTests testUsingComposeWithUTF8]' started.
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingComposeWithUTF8]' measured [Disk Logical Writes, kB] average: 0.000, relative standard deviation: 0.000%, values: [0.000000, 0.000000, 0.000000, 0.000000, 0.000000], performanceMetricID:com.apple.dt.XCTMetric_Disk.logical_writes, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingComposeWithUTF8]' measured [Clock Monotonic Time, s] average: 0.143, relative standard deviation: 19.848%, values: [0.136892, 0.123301, 0.179852, 0.171682, 0.105026], performanceMetricID:com.apple.dt.XCTMetric_Clock.time.monotonic, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingComposeWithUTF8]' measured [CPU Time, s] average: 0.119, relative standard deviation: 12.878%, values: [0.130687, 0.113412, 0.142616, 0.111917, 0.098770], performanceMetricID:com.apple.dt.XCTMetric_CPU.time, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingComposeWithUTF8]' measured [Memory Physical, kB] average: 6.554, relative standard deviation: 122.474%, values: [0.000000, 0.000000, 16.384000, 0.000000, 16.384000], performanceMetricID:com.apple.dt.XCTMetric_Memory.physical, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingComposeWithUTF8]' measured [CPU Instructions Retired, kI] average: 0.000, relative standard deviation: 0.000%, values: [0.000000, 0.000000, 0.000000, 0.000000, 0.000000], performanceMetricID:com.apple.dt.XCTMetric_CPU.instructions_retired, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingComposeWithUTF8]' measured [Memory Peak Physical, kB] average: 73481.331, relative standard deviation: 0.017%, values: [73468.224000, 73468.224000, 73484.608000, 73484.608000, 73500.992000], performanceMetricID:com.apple.dt.XCTMetric_Memory.physical_peak, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingComposeWithUTF8]' measured [CPU Cycles, kC] average: 0.000, relative standard deviation: 0.000%, values: [0.000000, 0.000000, 0.000000, 0.000000, 0.000000], performanceMetricID:com.apple.dt.XCTMetric_CPU.cycles, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+Test Case '-[YamsTests.PerformanceTests testUsingComposeWithUTF8]' passed (0.869 seconds).
+Test Case '-[YamsTests.PerformanceTests testUsingLoadWithUTF16]' started.
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingLoadWithUTF16]' measured [Disk Logical Writes, kB] average: 0.000, relative standard deviation: 0.000%, values: [0.000000, 0.000000, 0.000000, 0.000000, 0.000000], performanceMetricID:com.apple.dt.XCTMetric_Disk.logical_writes, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingLoadWithUTF16]' measured [Clock Monotonic Time, s] average: 0.130, relative standard deviation: 15.775%, values: [0.129184, 0.143599, 0.160302, 0.112273, 0.103918], performanceMetricID:com.apple.dt.XCTMetric_Clock.time.monotonic, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingLoadWithUTF16]' measured [CPU Time, s] average: 0.114, relative standard deviation: 9.189%, values: [0.120945, 0.122807, 0.123886, 0.106834, 0.097327], performanceMetricID:com.apple.dt.XCTMetric_CPU.time, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingLoadWithUTF16]' measured [Memory Physical, kB] average: 3.277, relative standard deviation: 200.000%, values: [0.000000, 0.000000, 16.384000, 0.000000, 0.000000], performanceMetricID:com.apple.dt.XCTMetric_Memory.physical, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingLoadWithUTF16]' measured [CPU Instructions Retired, kI] average: 0.000, relative standard deviation: 0.000%, values: [0.000000, 0.000000, 0.000000, 0.000000, 0.000000], performanceMetricID:com.apple.dt.XCTMetric_CPU.instructions_retired, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingLoadWithUTF16]' measured [Memory Peak Physical, kB] average: 73576.358, relative standard deviation: 0.011%, values: [73566.528000, 73566.528000, 73582.912000, 73582.912000, 73582.912000], performanceMetricID:com.apple.dt.XCTMetric_Memory.physical_peak, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingLoadWithUTF16]' measured [CPU Cycles, kC] average: 0.000, relative standard deviation: 0.000%, values: [0.000000, 0.000000, 0.000000, 0.000000, 0.000000], performanceMetricID:com.apple.dt.XCTMetric_CPU.cycles, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+Test Case '-[YamsTests.PerformanceTests testUsingLoadWithUTF16]' passed (0.825 seconds).
+Test Case '-[YamsTests.PerformanceTests testUsingLoadWithUTF8]' started.
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingLoadWithUTF8]' measured [Disk Logical Writes, kB] average: 0.000, relative standard deviation: 0.000%, values: [0.000000, 0.000000, 0.000000, 0.000000, 0.000000], performanceMetricID:com.apple.dt.XCTMetric_Disk.logical_writes, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingLoadWithUTF8]' measured [Clock Monotonic Time, s] average: 0.140, relative standard deviation: 9.542%, values: [0.153980, 0.122623, 0.152511, 0.126069, 0.147163], performanceMetricID:com.apple.dt.XCTMetric_Clock.time.monotonic, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingLoadWithUTF8]' measured [CPU Time, s] average: 0.120, relative standard deviation: 9.846%, values: [0.113157, 0.109249, 0.123479, 0.111211, 0.141038], performanceMetricID:com.apple.dt.XCTMetric_CPU.time, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingLoadWithUTF8]' measured [Memory Physical, kB] average: 0.000, relative standard deviation: 0.000%, values: [0.000000, 0.000000, 0.000000, 0.000000, 0.000000], performanceMetricID:com.apple.dt.XCTMetric_Memory.physical, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingLoadWithUTF8]' measured [CPU Instructions Retired, kI] average: 0.000, relative standard deviation: 0.000%, values: [0.000000, 0.000000, 0.000000, 0.000000, 0.000000], performanceMetricID:com.apple.dt.XCTMetric_CPU.instructions_retired, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingLoadWithUTF8]' measured [Memory Peak Physical, kB] average: 73605.850, relative standard deviation: 0.011%, values: [73599.296000, 73599.296000, 73599.296000, 73615.680000, 73615.680000], performanceMetricID:com.apple.dt.XCTMetric_Memory.physical_peak, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingLoadWithUTF8]' measured [CPU Cycles, kC] average: 0.000, relative standard deviation: 0.000%, values: [0.000000, 0.000000, 0.000000, 0.000000, 0.000000], performanceMetricID:com.apple.dt.XCTMetric_CPU.cycles, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+Test Case '-[YamsTests.PerformanceTests testUsingLoadWithUTF8]' passed (0.986 seconds).
+Test Case '-[YamsTests.PerformanceTests testUsingSwiftDecodableWithUTF16]' started.
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingSwiftDecodableWithUTF16]' measured [Disk Logical Writes, kB] average: 0.000, relative standard deviation: 0.000%, values: [0.000000, 0.000000, 0.000000, 0.000000, 0.000000], performanceMetricID:com.apple.dt.XCTMetric_Disk.logical_writes, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingSwiftDecodableWithUTF16]' measured [Clock Monotonic Time, s] average: 0.162, relative standard deviation: 36.748%, values: [0.137232, 0.138849, 0.123135, 0.130383, 0.280617], performanceMetricID:com.apple.dt.XCTMetric_Clock.time.monotonic, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingSwiftDecodableWithUTF16]' measured [CPU Time, s] average: 0.118, relative standard deviation: 2.793%, values: [0.123519, 0.117550, 0.115628, 0.114097, 0.119707], performanceMetricID:com.apple.dt.XCTMetric_CPU.time, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingSwiftDecodableWithUTF16]' measured [Memory Physical, kB] average: 0.000, relative standard deviation: 0.000%, values: [0.000000, 0.000000, 0.000000, 0.000000, 0.000000], performanceMetricID:com.apple.dt.XCTMetric_Memory.physical, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingSwiftDecodableWithUTF16]' measured [CPU Instructions Retired, kI] average: 0.000, relative standard deviation: 0.000%, values: [0.000000, 0.000000, 0.000000, 0.000000, 0.000000], performanceMetricID:com.apple.dt.XCTMetric_CPU.instructions_retired, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingSwiftDecodableWithUTF16]' measured [Memory Peak Physical, kB] average: 73622.234, relative standard deviation: 0.011%, values: [73615.680000, 73615.680000, 73615.680000, 73632.064000, 73632.064000], performanceMetricID:com.apple.dt.XCTMetric_Memory.physical_peak, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingSwiftDecodableWithUTF16]' measured [CPU Cycles, kC] average: 0.000, relative standard deviation: 0.000%, values: [0.000000, 0.000000, 0.000000, 0.000000, 0.000000], performanceMetricID:com.apple.dt.XCTMetric_CPU.cycles, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+Test Case '-[YamsTests.PerformanceTests testUsingSwiftDecodableWithUTF16]' passed (0.973 seconds).
+Test Case '-[YamsTests.PerformanceTests testUsingSwiftDecodableWithUTF8]' started.
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingSwiftDecodableWithUTF8]' measured [Disk Logical Writes, kB] average: 0.000, relative standard deviation: 0.000%, values: [0.000000, 0.000000, 0.000000, 0.000000, 0.000000], performanceMetricID:com.apple.dt.XCTMetric_Disk.logical_writes, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingSwiftDecodableWithUTF8]' measured [Clock Monotonic Time, s] average: 0.165, relative standard deviation: 27.485%, values: [0.124693, 0.250654, 0.151949, 0.164156, 0.131732], performanceMetricID:com.apple.dt.XCTMetric_Clock.time.monotonic, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingSwiftDecodableWithUTF8]' measured [CPU Time, s] average: 0.124, relative standard deviation: 5.950%, values: [0.115488, 0.125921, 0.135742, 0.126384, 0.116740], performanceMetricID:com.apple.dt.XCTMetric_CPU.time, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingSwiftDecodableWithUTF8]' measured [Memory Physical, kB] average: 3.277, relative standard deviation: 200.000%, values: [0.000000, 0.000000, 0.000000, 16.384000, 0.000000], performanceMetricID:com.apple.dt.XCTMetric_Memory.physical, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingSwiftDecodableWithUTF8]' measured [CPU Instructions Retired, kI] average: 0.000, relative standard deviation: 0.000%, values: [0.000000, 0.000000, 0.000000, 0.000000, 0.000000], performanceMetricID:com.apple.dt.XCTMetric_CPU.instructions_retired, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingSwiftDecodableWithUTF8]' measured [Memory Peak Physical, kB] average: 73638.618, relative standard deviation: 0.011%, values: [73632.064000, 73632.064000, 73632.064000, 73648.448000, 73648.448000], performanceMetricID:com.apple.dt.XCTMetric_Memory.physical_peak, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+/Users/runner/work/_temp/w/src/jpsim-Yams/Tests/YamsTests/PerformanceTests.swift:140: Test Case '-[YamsTests.PerformanceTests testUsingSwiftDecodableWithUTF8]' measured [CPU Cycles, kC] average: 0.000, relative standard deviation: 0.000%, values: [0.000000, 0.000000, 0.000000, 0.000000, 0.000000], performanceMetricID:com.apple.dt.XCTMetric_CPU.cycles, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+Test Case '-[YamsTests.PerformanceTests testUsingSwiftDecodableWithUTF8]' passed (1.005 seconds).
+Test Suite 'PerformanceTests' passed at 2026-12-24 13:37:51.955.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 8.580 (8.581) seconds
+Test Suite 'RepresenterTests' started at 2026-12-24 13:37:51.955.
+Test Case '-[YamsTests.RepresenterTests testArray]' started.
+Test Case '-[YamsTests.RepresenterTests testArray]' passed (0.001 seconds).
+Test Case '-[YamsTests.RepresenterTests testBool]' started.
+Test Case '-[YamsTests.RepresenterTests testBool]' passed (0.001 seconds).
+Test Case '-[YamsTests.RepresenterTests testData]' started.
+Test Case '-[YamsTests.RepresenterTests testData]' passed (0.000 seconds).
+Test Case '-[YamsTests.RepresenterTests testDate]' started.
+Test Case '-[YamsTests.RepresenterTests testDate]' passed (0.001 seconds).
+Test Case '-[YamsTests.RepresenterTests testDictionary]' started.
+Test Case '-[YamsTests.RepresenterTests testDictionary]' passed (0.000 seconds).
+Test Case '-[YamsTests.RepresenterTests testDouble]' started.
+Test Case '-[YamsTests.RepresenterTests testDouble]' passed (0.000 seconds).
+Test Case '-[YamsTests.RepresenterTests testEmptyDictionary]' started.
+Test Case '-[YamsTests.RepresenterTests testEmptyDictionary]' passed (0.000 seconds).
+Test Case '-[YamsTests.RepresenterTests testFloat]' started.
+Test Case '-[YamsTests.RepresenterTests testFloat]' passed (0.001 seconds).
+Test Case '-[YamsTests.RepresenterTests testInteger]' started.
+Test Case '-[YamsTests.RepresenterTests testInteger]' passed (0.001 seconds).
+Test Case '-[YamsTests.RepresenterTests testOptional]' started.
+Test Case '-[YamsTests.RepresenterTests testOptional]' passed (0.002 seconds).
+Test Case '-[YamsTests.RepresenterTests testString]' started.
+Test Case '-[YamsTests.RepresenterTests testString]' passed (0.001 seconds).
+Test Case '-[YamsTests.RepresenterTests testUUID]' started.
+Test Case '-[YamsTests.RepresenterTests testUUID]' passed (0.000 seconds).
+Test Suite 'RepresenterTests' passed at 2026-12-24 13:37:51.967.
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.009 (0.011) seconds
+Test Suite 'ResolverTests' started at 2026-12-24 13:37:51.967.
+Test Case '-[YamsTests.ResolverTests testBasic]' started.
+Test Case '-[YamsTests.ResolverTests testBasic]' passed (0.001 seconds).
+Test Case '-[YamsTests.ResolverTests testCustomize]' started.
+Test Case '-[YamsTests.ResolverTests testCustomize]' passed (0.001 seconds).
+Test Case '-[YamsTests.ResolverTests testDefault]' started.
+Test Case '-[YamsTests.ResolverTests testDefault]' passed (0.000 seconds).
+Test Suite 'ResolverTests' passed at 2026-12-24 13:37:51.969.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+Test Suite 'SpecTests' started at 2026-12-24 13:37:51.969.
+Test Case '-[YamsTests.SpecTests testEmptyString]' started.
+Test Case '-[YamsTests.SpecTests testEmptyString]' passed (0.000 seconds).
+Test Case '-[YamsTests.SpecTests testMultibyteCharacters]' started.
+Test Case '-[YamsTests.SpecTests testMultibyteCharacters]' passed (0.001 seconds).
+Test Case '-[YamsTests.SpecTests testSpecExample2_10_NodeForSammySosaAppearsTwiceInThisDocument]' started.
+Test Case '-[YamsTests.SpecTests testSpecExample2_10_NodeForSammySosaAppearsTwiceInThisDocument]' passed (0.001 seconds).
+Test Case '-[YamsTests.SpecTests testSpecExample2_11_MappingBetweenSequences]' started.
+Test Case '-[YamsTests.SpecTests testSpecExample2_11_MappingBetweenSequences]' passed (0.000 seconds).
+Test Case '-[YamsTests.SpecTests testSpecExample2_12_CompactNestedMapping]' started.
+Test Case '-[YamsTests.SpecTests testSpecExample2_12_CompactNestedMapping]' passed (0.002 seconds).
+Test Case '-[YamsTests.SpecTests testSpecExample2_13_Inliterals_NewlinesArePreserved]' started.
+Test Case '-[YamsTests.SpecTests testSpecExample2_13_Inliterals_NewlinesArePreserved]' passed (0.001 seconds).
+Test Case '-[YamsTests.SpecTests testSpecExample2_14_InTheFoldedScalars_NewlinesBecomeSpaces]' started.
+Test Case '-[YamsTests.SpecTests testSpecExample2_14_InTheFoldedScalars_NewlinesBecomeSpaces]' passed (0.001 seconds).
+Test Case '-[YamsTests.SpecTests testSpecExample2_15_InTheFoldedScalars_NewlinesBecomeSpaces]' started.
+Test Case '-[YamsTests.SpecTests testSpecExample2_15_InTheFoldedScalars_NewlinesBecomeSpaces]' passed (0.001 seconds).
+Test Case '-[YamsTests.SpecTests testSpecExample2_16_IndentationDeterminesScope]' started.
+Test Case '-[YamsTests.SpecTests testSpecExample2_16_IndentationDeterminesScope]' passed (0.001 seconds).
+Test Case '-[YamsTests.SpecTests testSpecExample2_17_QuotedScalars]' started.
+Test Case '-[YamsTests.SpecTests testSpecExample2_17_QuotedScalars]' passed (0.001 seconds).
+Test Case '-[YamsTests.SpecTests testSpecExample2_18_MultiLineFlowScalars]' started.
+Test Case '-[YamsTests.SpecTests testSpecExample2_18_MultiLineFlowScalars]' passed (0.001 seconds).
+Test Case '-[YamsTests.SpecTests testSpecExample2_19_Integers]' started.
+Test Case '-[YamsTests.SpecTests testSpecExample2_19_Integers]' passed (0.001 seconds).
+Test Case '-[YamsTests.SpecTests testSpecExample2_1_SequenceOfScalars]' started.
+Test Case '-[YamsTests.SpecTests testSpecExample2_1_SequenceOfScalars]' passed (0.002 seconds).
+Test Case '-[YamsTests.SpecTests testSpecExample2_20_FloatingPoint]' started.
+Test Case '-[YamsTests.SpecTests testSpecExample2_20_FloatingPoint]' passed (0.003 seconds).
+Test Case '-[YamsTests.SpecTests testSpecExample2_23_VariousExplicitTags]' started.
+Test Case '-[YamsTests.SpecTests testSpecExample2_23_VariousExplicitTags]' passed (0.001 seconds).
+Test Case '-[YamsTests.SpecTests testSpecExample2_27_Invoice]' started.
+Test Case '-[YamsTests.SpecTests testSpecExample2_27_Invoice]' passed (0.007 seconds).
+Test Case '-[YamsTests.SpecTests testSpecExample2_28_LogFile]' started.
+Test Case '-[YamsTests.SpecTests testSpecExample2_28_LogFile]' passed (0.003 seconds).
+Test Case '-[YamsTests.SpecTests testSpecExample2_2_MappingScalarsToScalars]' started.
+Test Case '-[YamsTests.SpecTests testSpecExample2_2_MappingScalarsToScalars]' passed (0.001 seconds).
+Test Case '-[YamsTests.SpecTests testSpecExample2_3_MappingScalarsToSequences]' started.
+Test Case '-[YamsTests.SpecTests testSpecExample2_3_MappingScalarsToSequences]' passed (0.001 seconds).
+Test Case '-[YamsTests.SpecTests testSpecExample2_4_SequenceOfMappings]' started.
+Test Case '-[YamsTests.SpecTests testSpecExample2_4_SequenceOfMappings]' passed (0.002 seconds).
+Test Case '-[YamsTests.SpecTests testSpecExample2_5_SequenceOfSequences]' started.
+Test Case '-[YamsTests.SpecTests testSpecExample2_5_SequenceOfSequences]' passed (0.001 seconds).
+Test Case '-[YamsTests.SpecTests testSpecExample2_6_MappingOfMappings]' started.
+Test Case '-[YamsTests.SpecTests testSpecExample2_6_MappingOfMappings]' passed (0.002 seconds).
+Test Case '-[YamsTests.SpecTests testSpecExample2_7_TwoDocumentsInAStream]' started.
+Test Case '-[YamsTests.SpecTests testSpecExample2_7_TwoDocumentsInAStream]' passed (0.001 seconds).
+Test Case '-[YamsTests.SpecTests testSpecExample2_8_PlayByPlayFeedFromAGame]' started.
+Test Case '-[YamsTests.SpecTests testSpecExample2_8_PlayByPlayFeedFromAGame]' passed (0.002 seconds).
+Test Case '-[YamsTests.SpecTests testSpecExample2_9_SingleDocumentWithTwoComments]' started.
+Test Case '-[YamsTests.SpecTests testSpecExample2_9_SingleDocumentWithTwoComments]' passed (0.004 seconds).
+Test Suite 'SpecTests' passed at 2026-12-24 13:37:52.014.
+	 Executed 25 tests, with 0 failures (0 unexpected) in 0.040 (0.045) seconds
+Test Suite 'StringTests' started at 2026-12-24 13:37:52.014.
+Test Case '-[YamsTests.StringTests testConfirmBehaviorOfStandardLibraryAPI]' started.
+Test Case '-[YamsTests.StringTests testConfirmBehaviorOfStandardLibraryAPI]' passed (0.000 seconds).
+Test Case '-[YamsTests.StringTests testLineNumberColumnAndContentsAtOffset]' started.
+Test Case '-[YamsTests.StringTests testLineNumberColumnAndContentsAtOffset]' passed (0.000 seconds).
+Test Case '-[YamsTests.StringTests testSubstringAtLine]' started.
+Test Case '-[YamsTests.StringTests testSubstringAtLine]' passed (0.001 seconds).
+Test Suite 'StringTests' passed at 2026-12-24 13:37:52.016.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'TagCodingTests' started at 2026-12-24 13:37:52.016.
+Test Case '-[YamsTests.TagCodingTests testStringTypeTagName_valueNotPresent]' started.
+Test Case '-[YamsTests.TagCodingTests testStringTypeTagName_valueNotPresent]' passed (0.003 seconds).
+Test Case '-[YamsTests.TagCodingTests testStringTypeTagName_valuePresent]' started.
+Test Case '-[YamsTests.TagCodingTests testStringTypeTagName_valuePresent]' passed (0.003 seconds).
+Test Case '-[YamsTests.TagCodingTests testStringTypeTagName_withTagPresent_valueNil]' started.
+Test Case '-[YamsTests.TagCodingTests testStringTypeTagName_withTagPresent_valueNil]' passed (0.001 seconds).
+Test Case '-[YamsTests.TagCodingTests testYamlTagProviding_valuePresent]' started.
+Test Case '-[YamsTests.TagCodingTests testYamlTagProviding_valuePresent]' passed (0.004 seconds).
+Test Suite 'TagCodingTests' passed at 2026-12-24 13:37:52.026.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.009 (0.010) seconds
+Test Suite 'TagTolerancesTests' started at 2026-12-24 13:37:52.026.
+Test Case '-[YamsTests.TagTolerancesTests testTagDecoding_undeclaredBehavior_1]' started.
+Test Case '-[YamsTests.TagTolerancesTests testTagDecoding_undeclaredBehavior_1]' passed (0.001 seconds).
+Test Case '-[YamsTests.TagTolerancesTests testTagDecoding_undeclaredBehavior_2]' started.
+Test Case '-[YamsTests.TagTolerancesTests testTagDecoding_undeclaredBehavior_2]' passed (0.001 seconds).
+Test Case '-[YamsTests.TagTolerancesTests testTagDecoding_undeclaredBehavior_3]' started.
+Test Case '-[YamsTests.TagTolerancesTests testTagDecoding_undeclaredBehavior_3]' passed (0.001 seconds).
+Test Case '-[YamsTests.TagTolerancesTests testTagDecoding_undeclaredBehavior_6]' started.
+Test Case '-[YamsTests.TagTolerancesTests testTagDecoding_undeclaredBehavior_6]' passed (0.001 seconds).
+Test Case '-[YamsTests.TagTolerancesTests testTagDecoding_undeclaredBehavior_8]' started.
+Test Case '-[YamsTests.TagTolerancesTests testTagDecoding_undeclaredBehavior_8]' passed (0.002 seconds).
+Test Case '-[YamsTests.TagTolerancesTests testTagEncoding_undeclaredBehavior_4]' started.
+Test Case '-[YamsTests.TagTolerancesTests testTagEncoding_undeclaredBehavior_4]' passed (0.001 seconds).
+Test Case '-[YamsTests.TagTolerancesTests testTagEncoding_undeclaredBehavior_7]' started.
+Test Case '-[YamsTests.TagTolerancesTests testTagEncoding_undeclaredBehavior_7]' passed (0.001 seconds).
+Test Case '-[YamsTests.TagTolerancesTests testTagEncoding_undeclaredBehavior]' started.
+Test Case '-[YamsTests.TagTolerancesTests testTagEncoding_undeclaredBehavior]' passed (0.000 seconds).
+Test Suite 'TagTolerancesTests' passed at 2026-12-24 13:37:52.036.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.008 (0.010) seconds
+Test Suite 'TagWithAnchorCodingTests' started at 2026-12-24 13:37:52.036.
+Test Case '-[YamsTests.TagWithAnchorCodingTests testEncoderAutoAlias_Hashable_commonTagAndAnchor]' started.
+Test Case '-[YamsTests.TagWithAnchorCodingTests testEncoderAutoAlias_Hashable_commonTagAndAnchor]' passed (0.003 seconds).
+Test Case '-[YamsTests.TagWithAnchorCodingTests testEncoderAutoAlias_Hashable_distinctValues_commonTag]' started.
+Test Case '-[YamsTests.TagWithAnchorCodingTests testEncoderAutoAlias_Hashable_distinctValues_commonTag]' passed (0.005 seconds).
+Test Case '-[YamsTests.TagWithAnchorCodingTests testEncoderAutoAlias_Hashable_duplicateValue_commonTag]' started.
+Test Case '-[YamsTests.TagWithAnchorCodingTests testEncoderAutoAlias_Hashable_duplicateValue_commonTag]' passed (0.002 seconds).
+Test Case '-[YamsTests.TagWithAnchorCodingTests testEncoderAutoAlias_Hashable_uniqueTag]' started.
+Test Case '-[YamsTests.TagWithAnchorCodingTests testEncoderAutoAlias_Hashable_uniqueTag]' passed (0.002 seconds).
+Test Case '-[YamsTests.TagWithAnchorCodingTests testEncoderAutoAlias_StrictEncodable_distinctValues_commonTag]' started.
+Test Case '-[YamsTests.TagWithAnchorCodingTests testEncoderAutoAlias_StrictEncodable_distinctValues_commonTag]' passed (0.004 seconds).
+Test Suite 'TagWithAnchorCodingTests' passed at 2026-12-24 13:37:52.053.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.015 (0.017) seconds
+Test Suite 'TopLevelDecoderTests' started at 2026-12-24 13:37:52.053.
+Test Case '-[YamsTests.TopLevelDecoderTests testDecodeFromYAMLDecoder]' started.
+Test Case '-[YamsTests.TopLevelDecoderTests testDecodeFromYAMLDecoder]' passed (0.002 seconds).
+Test Case '-[YamsTests.TopLevelDecoderTests testDecodeOptionalTypes]' started.
+Test Case '-[YamsTests.TopLevelDecoderTests testDecodeOptionalTypes]' passed (0.002 seconds).
+Test Suite 'TopLevelDecoderTests' passed at 2026-12-24 13:37:52.057.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.004 (0.004) seconds
+Test Suite 'YamlErrorTests' started at 2026-12-24 13:37:52.057.
+Test Case '-[YamsTests.YamlErrorTests testDuplicatedKeysCannotBeParsed_MultipleDuplicates]' started.
+Test Case '-[YamsTests.YamlErrorTests testDuplicatedKeysCannotBeParsed_MultipleDuplicates]' passed (0.002 seconds).
+Test Case '-[YamsTests.YamlErrorTests testDuplicateKeysCannotBeParsed]' started.
+Test Case '-[YamsTests.YamlErrorTests testDuplicateKeysCannotBeParsed]' passed (0.002 seconds).
+Test Case '-[YamsTests.YamlErrorTests testNextRootThrowsOnInvalidYaml]' started.
+Test Case '-[YamsTests.YamlErrorTests testNextRootThrowsOnInvalidYaml]' passed (0.000 seconds).
+Test Case '-[YamsTests.YamlErrorTests testScannerErrorMayHaveNullContext]' started.
+Test Case '-[YamsTests.YamlErrorTests testScannerErrorMayHaveNullContext]' passed (0.001 seconds).
+Test Case '-[YamsTests.YamlErrorTests testSingleRootThrowsOnInvalidYaml]' started.
+Test Case '-[YamsTests.YamlErrorTests testSingleRootThrowsOnInvalidYaml]' passed (0.001 seconds).
+Test Case '-[YamsTests.YamlErrorTests testSingleRootThrowsOnMultipleDocuments]' started.
+Test Case '-[YamsTests.YamlErrorTests testSingleRootThrowsOnMultipleDocuments]' passed (0.000 seconds).
+Test Case '-[YamsTests.YamlErrorTests testUndefinedAliasCausesError]' started.
+Test Case '-[YamsTests.YamlErrorTests testUndefinedAliasCausesError]' passed (0.000 seconds).
+Test Case '-[YamsTests.YamlErrorTests testYamlErrorDataCouldNotBeDecoded]' started.
+Test Case '-[YamsTests.YamlErrorTests testYamlErrorDataCouldNotBeDecoded]' passed (0.012 seconds).
+Test Case '-[YamsTests.YamlErrorTests testYamlErrorEmitter]' started.
+Test Case '-[YamsTests.YamlErrorTests testYamlErrorEmitter]' passed (0.000 seconds).
+Test Case '-[YamsTests.YamlErrorTests testYamlErrorParser]' started.
+Test Case '-[YamsTests.YamlErrorTests testYamlErrorParser]' passed (0.001 seconds).
+Test Case '-[YamsTests.YamlErrorTests testYamlErrorReader]' started.
+Test Case '-[YamsTests.YamlErrorTests testYamlErrorReader]' passed (0.000 seconds).
+Test Case '-[YamsTests.YamlErrorTests testYamlErrorScanner]' started.
+Test Case '-[YamsTests.YamlErrorTests testYamlErrorScanner]' passed (0.000 seconds).
+Test Suite 'YamlErrorTests' passed at 2026-12-24 13:37:52.081.
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.021 (0.024) seconds
+Test Suite 'YamsTests.xctest' passed at 2026-12-24 13:37:52.081.
+	 Executed 218 tests, with 0 failures (0 unexpected) in 8.912 (8.955) seconds
+Test Suite 'All tests' passed at 2026-12-24 13:37:52.081.
+	 Executed 218 tests, with 0 failures (0 unexpected) in 8.912 (8.958) seconds
+Test Suite 'All tests' started at 2026-12-24 13:37:52.456.
+Test Suite 'All tests' passed at 2026-12-24 13:37:52.458.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.002 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Emitter Tests" started.
+◇ Suite "Parser Tests" started.
+◇ Test "long key takes a question mark" started.
+◇ Test "text that ends in blank lines ends its document" started.
+◇ Test "anchor with another character is refused" started.
+◇ Test "a fraction of a second keeps its leading zeros and drops its trailing ones" started.
+◇ Test "mark of a node is that of its anchor and tag" started.
+◇ Test "line breaks at the first space past the width" started.
+◇ Test "anchor lives as long as its parser" started.
+◇ Test "canonical form names each tag" started.
+◇ Test "flow lines stand at any indentation and a comment needs no space" started.
+◇ Test "fault has the words and the place of the original" started.
+◇ Test "document before a fault is given first" started.
+◇ Test "anchor ends before a colon" started.
+◇ Test "collections nest a thousand deep" started.
+◇ Test case passing 1 argument yaml → "a: [b,
+c
+]
+" to "flow lines stand at any indentation and a comment needs no space" started.
+◇ Test case passing 1 argument yaml → "a: [
+  b, c
+]# note
+" to "flow lines stand at any indentation and a comment needs no space" started.
+◇ Test case passing 1 argument yaml → "a: 
+  - b
+  - "c"# note
+" to "flow lines stand at any indentation and a comment needs no space" started.
+◇ Test case passing 2 arguments yaml → "a: 1
+ b: 2
+", text → "2:3: error: scanner: mapping values are not allowed in this context" to "fault has the words and the place of the original" started.
+◇ Test case passing 2 arguments yaml → "a:
+  b: 1
+ c: 2
+", text → "3:2: error: parser: while parsing a block mapping in line 1, column 1
+did not find expected key" to "fault has the words and the place of the original" started.
+◇ Test case passing 2 arguments yaml → "- a
+b: 1
+", text → "2:1: error: parser: while parsing a block collection in line 1, column 1
+did not find expected '-' indicator" to "fault has the words and the place of the original" started.
+◇ Test case passing 2 arguments yaml → "a: 1
+b
+", text → "3:1: error: scanner: while scanning a simple key in line 2, column 1
+could not find expected ':'" to "fault has the words and the place of the original" started.
+◇ Test case passing 1 argument depth → 1000 to "collections nest a thousand deep" started.
+◇ Test case passing 2 arguments yaml → "a: [b
+", text → "2:1: error: parser: while parsing a flow sequence in line 1, column 4
+did not find expected ',' or ']'" to "fault has the words and the place of the original" started.
+◇ Test case passing 1 argument depth → 1001 to "collections nest a thousand deep" started.
+◇ Test case passing 2 arguments yaml → "a: "\q"
+", text → "1:5: error: scanner: while parsing a quoted scalar in line 1, column 4
+found unknown escape character" to "fault has the words and the place of the original" started.
+◇ Test case passing 2 arguments yaml → "a: @b
+", text → "1:4: error: scanner: while scanning for the next token in line 1, column 4
+found character that cannot start any token" to "fault has the words and the place of the original" started.
+◇ Test case passing 2 arguments yaml → "%A b
+---
+", text → "1:3: error: scanner: while scanning a directive in line 1, column 1
+found unknown directive name" to "fault has the words and the place of the original" started.
+✔ Test "text that ends in blank lines ends its document" passed after 0.019 seconds.
+✔ Test "long key takes a question mark" passed after 0.019 seconds.
+✔ Test "a fraction of a second keeps its leading zeros and drops its trailing ones" passed after 0.019 seconds.
+✔ Test "line breaks at the first space past the width" passed after 0.019 seconds.
+✔ Test "anchor with another character is refused" passed after 0.019 seconds.
+✔ Test "canonical form names each tag" passed after 0.019 seconds.
+✔ Test "anchor lives as long as its parser" passed after 0.019 seconds.
+✔ Test "mark of a node is that of its anchor and tag" passed after 0.019 seconds.
+✔ Test "flow lines stand at any indentation and a comment needs no space" with 3 test cases passed after 0.019 seconds.
+✔ Test "fault has the words and the place of the original" with 8 test cases passed after 0.019 seconds.
+✔ Test "document before a fault is given first" passed after 0.019 seconds.
+✔ Test "anchor ends before a colon" passed after 0.019 seconds.
+✔ Suite "Emitter Tests" passed after 0.020 seconds.
+✔ Test "collections nest a thousand deep" with 2 test cases passed after 0.033 seconds.
+✔ Suite "Parser Tests" passed after 0.034 seconds.
+✔ Test run with 13 tests in 2 suites passed after 0.035 seconds.

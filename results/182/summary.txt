@@ -1,0 +1,39 @@
+===== SUMMARY (pkg rule-forks/jpsim-Yams@a871eac56d3a822c97afacbf8a9b55d2bfbcd214, exit 0) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.009 (0.011) seconds
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.021 (0.024) seconds
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.029 (0.031) seconds
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.048 (0.052) seconds
+	 Executed 17 tests, with 0 failures (0 unexpected) in 0.028 (0.032) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.004 (0.004) seconds
+	 Executed 20 tests, with 0 failures (0 unexpected) in 0.025 (0.028) seconds
+	 Executed 218 tests, with 0 failures (0 unexpected) in 8.912 (8.955) seconds
+	 Executed 218 tests, with 0 failures (0 unexpected) in 8.912 (8.958) seconds
+	 Executed 25 tests, with 0 failures (0 unexpected) in 0.040 (0.045) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+	 Executed 31 tests, with 0 failures (0 unexpected) in 0.052 (0.056) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.004 (0.005) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.009 (0.010) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.015 (0.017) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.012 (0.013) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 8.580 (8.581) seconds
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.006 (0.007) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.004 (0.005) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.008 (0.010) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.012 (0.014) seconds
+rule-forks/jpsim-Yams a871eac
+✔ Test run with 0 tests in 0 suites passed after 0.002 seconds.
+✔ Test run with 13 tests in 2 suites passed after 0.035 seconds.
+----- failed expectations -----
+----- error lines -----
+", text → "1:3: error: scanner: while scanning a directive in line 1, column 1
+", text → "1:4: error: scanner: while scanning for the next token in line 1, column 4
+", text → "1:5: error: scanner: while parsing a quoted scalar in line 1, column 4
+", text → "2:1: error: parser: while parsing a block collection in line 1, column 1
+", text → "2:1: error: parser: while parsing a flow sequence in line 1, column 4
+", text → "2:3: error: scanner: mapping values are not allowed in this context" to "fault has the words and the place of the original" started.
+", text → "3:1: error: scanner: while scanning a simple key in line 2, column 1
+", text → "3:2: error: parser: while parsing a block mapping in line 1, column 1
