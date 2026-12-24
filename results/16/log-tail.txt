@@ -1,0 +1,316 @@
+pointfreeco/swift-clocks 73807e1
+$ swift package update
+Fetching https://github.com/pointfreeco/swift-issue-reporting
+Fetching https://github.com/pointfreeco/swift-concurrency-extras
+[1/1133] Fetching swift-concurrency-extras
+[523/7316] Fetching swift-concurrency-extras, swift-issue-reporting
+Fetched https://github.com/pointfreeco/swift-concurrency-extras (0.82s)
+Fetching https://github.com/apple/swift-docc-plugin
+[433/6183] Fetching swift-issue-reporting
+Fetched https://github.com/pointfreeco/swift-issue-reporting (1.25s)
+[1/2407] Fetching swift-docc-plugin
+Fetched https://github.com/apple/swift-docc-plugin (0.95s)
+Computing version for https://github.com/pointfreeco/swift-issue-reporting
+Computed https://github.com/pointfreeco/swift-issue-reporting at 2.1.2 (6.09s)
+Computing version for https://github.com/pointfreeco/swift-concurrency-extras
+Computed https://github.com/pointfreeco/swift-concurrency-extras at 1.4.3 (0.40s)
+Computing version for https://github.com/apple/swift-docc-plugin
+Computed https://github.com/apple/swift-docc-plugin at 1.5.0 (0.69s)
+Fetching https://github.com/swiftlang/swift-docc-symbolkit
+[1/3889] Fetching swift-docc-symbolkit
+Fetched https://github.com/swiftlang/swift-docc-symbolkit (1.38s)
+Computing version for https://github.com/swiftlang/swift-docc-symbolkit
+Computed https://github.com/swiftlang/swift-docc-symbolkit at 1.0.0 (2.00s)
+Creating working copy for https://github.com/apple/swift-docc-plugin
+Working copy of https://github.com/apple/swift-docc-plugin resolved at 1.5.0
+Creating working copy for https://github.com/pointfreeco/swift-concurrency-extras
+Working copy of https://github.com/pointfreeco/swift-concurrency-extras resolved at 1.4.3
+Creating working copy for https://github.com/swiftlang/swift-docc-symbolkit
+Working copy of https://github.com/swiftlang/swift-docc-symbolkit resolved at 1.0.0
+Creating working copy for https://github.com/pointfreeco/swift-issue-reporting
+Working copy of https://github.com/pointfreeco/swift-issue-reporting resolved at 2.1.2
+$ env -u MACOS_READ_RULE_CODES -u MACOS_READ_RULE_WORKS swift test --enable-all-traits
+Building for debugging...
+[Computing dependencies]
+[Pre-planning 1 / 160]
+[Planning deferred tasks]
+[24 / 80] ConcurrencyExtras
+[40 / 80]
+[42 / 82] ConcurrencyExtras
+[46 / 126]
+[52 / 126]
+[54 / 126]
+[57 / 126]
+[60 / 126]
+[62 / 126]
+[65 / 126]
+[67 / 126]
+[69 / 126]
+[72 / 126]
+[75 / 126]
+[77 / 126]
+[78 / 126]
+[82 / 126] IssueReporting
+[83 / 126] ConcurrencyExtras
+[86 / 126] IssueReporting
+[96 / 126] IssueReporting-product
+[101 / 127]
+[103 / 127] Clocks
+[107 / 161]
+[110 / 161]
+[112 / 161]
+[115 / 161]
+[117 / 161]
+[118 / 161]
+[120 / 161]
+[122 / 161]
+[124 / 161]
+[126 / 161]
+[127 / 161]
+[130 / 161]
+[132 / 161]
+[137 / 161] Clocks
+[138 / 161] Clocks
+[145 / 161] Clocks
+[151 / 162] ClocksTests-product
+[153 / 171]
+[155 / 171]
+[156 / 171]
+[160 / 171] ClocksTests-product
+[161 / 171] ClocksTests-product
+[165 / 171] ClocksTests-product
+/Users/runner/work/_temp/w/src/swift-clocks/Tests/ClocksTests/TestClocksTests.swift:16:5: warning: unstructured throwing task created by 'init(name:priority:operation:)' is not used, which may accidentally ignore errors thrown inside the task [#NoUseUnstructuredThrowingTask]
+ 14 |   func testAdvance() async {
+ 15 |     let isFinished = ActorIsolated(false)
+ 16 |     Task {
+    |     |- warning: unstructured throwing task created by 'init(name:priority:operation:)' is not used, which may accidentally ignore errors thrown inside the task [#NoUseUnstructuredThrowingTask]
+    |     `- note: to silence this warning, handle the error inside the task, or store/discard the task value explicitly
+ 17 |       try await self.clock.sleep(until: self.clock.now.advanced(by: .seconds(1)))
+ 18 |       await isFinished.setValue(true)
+
+/Users/runner/work/_temp/w/src/swift-clocks/Tests/ClocksTests/TestClocksTests.swift:52:5: warning: unstructured throwing task created by 'init(name:priority:operation:)' is not used, which may accidentally ignore errors thrown inside the task [#NoUseUnstructuredThrowingTask]
+ 50 |   func testRun() async throws {
+ 51 |     let isFinished = ActorIsolated(false)
+ 52 |     Task {
+    |     |- warning: unstructured throwing task created by 'init(name:priority:operation:)' is not used, which may accidentally ignore errors thrown inside the task [#NoUseUnstructuredThrowingTask]
+    |     `- note: to silence this warning, handle the error inside the task, or store/discard the task value explicitly
+ 53 |       try await self.clock.sleep(until: self.clock.now.advanced(by: .seconds(1)))
+ 54 |       await isFinished.setValue(true)
+
+/Users/runner/work/_temp/w/src/swift-clocks/Tests/ClocksTests/TestClocksTests.swift:83:7: warning: unstructured throwing task created by 'init(name:priority:operation:)' is not used, which may accidentally ignore errors thrown inside the task [#NoUseUnstructuredThrowingTask]
+ 81 |       let (stream, continuation) = AsyncStream<Never>.streamWithContinuation()
+ 82 |       let isRunning = ActorIsolated(true)
+ 83 |       Task {
+    |       |- warning: unstructured throwing task created by 'init(name:priority:operation:)' is not used, which may accidentally ignore errors thrown inside the task [#NoUseUnstructuredThrowingTask]
+    |       `- note: to silence this warning, handle the error inside the task, or store/discard the task value explicitly
+ 84 |         continuation.finish()
+ 85 |         while await isRunning.value {
+
+/Users/runner/work/_temp/w/src/swift-clocks/Tests/ClocksTests/TestClocksTests.swift:141:5: warning: unstructured throwing task created by 'init(name:priority:operation:)' is not used, which may accidentally ignore errors thrown inside the task [#NoUseUnstructuredThrowingTask]
+139 | 
+140 |   func testCheckScheduledWork() async throws {
+141 |     Task { try await self.clock.sleep(for: .seconds(1)) }
+    |     |- warning: unstructured throwing task created by 'init(name:priority:operation:)' is not used, which may accidentally ignore errors thrown inside the task [#NoUseUnstructuredThrowingTask]
+    |     `- note: to silence this warning, handle the error inside the task, or store/discard the task value explicitly
+142 | 
+143 |     let didThrow: Bool
+
+/Users/runner/work/_temp/w/src/swift-clocks/Tests/ClocksTests/TestClocksTests.swift:231:5: warning: unstructured throwing task created by 'init(name:priority:operation:)' is not used, which may accidentally ignore errors thrown inside the task [#NoUseUnstructuredThrowingTask]
+229 | 
+230 |   func testSleepUntilExactlyNow() async throws {
+231 |     Task {
+    |     |- warning: unstructured throwing task created by 'init(name:priority:operation:)' is not used, which may accidentally ignore errors thrown inside the task [#NoUseUnstructuredThrowingTask]
+    |     `- note: to silence this warning, handle the error inside the task, or store/discard the task value explicitly
+232 |       try await Task.sleep(for: .seconds(1))
+233 |       await clock.advance()
+
+[#NoUseUnstructuredThrowingTask]: <https://docs.swift.org/compiler/documentation/diagnostics/no-use-throwing-unstructured-task>
+[167 / 171] ClocksTests-product
+[169 / 171] ClocksTests-product
+Build complete! (26.41 sec)
+Test Suite 'All tests' started at 2026-12-24 01:24:02.284.
+Test Suite 'ClocksTests.xctest' started at 2026-12-24 01:24:02.285.
+Test Suite 'ImmediateClockTests' started at 2026-12-24 01:24:02.285.
+Test Case '-[ClocksTests.ImmediateClockTests testCooperativeCancellation]' started.
+Test Case '-[ClocksTests.ImmediateClockTests testCooperativeCancellation]' passed (0.001 seconds).
+Test Case '-[ClocksTests.ImmediateClockTests testNow]' started.
+Test Case '-[ClocksTests.ImmediateClockTests testNow]' passed (0.001 seconds).
+Test Case '-[ClocksTests.ImmediateClockTests testTimer]' started.
+Test Case '-[ClocksTests.ImmediateClockTests testTimer]' passed (0.007 seconds).
+Test Suite 'ImmediateClockTests' passed at 2026-12-24 01:24:02.294.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.009 (0.010) seconds
+Test Suite 'TestClockTests' started at 2026-12-24 01:24:02.294.
+Test Case '-[ClocksTests.TestClockTests testAdvance]' started.
+Test Case '-[ClocksTests.TestClockTests testAdvance]' passed (0.004 seconds).
+Test Case '-[ClocksTests.TestClockTests testAdvanceWithReentrantUnitsOfWork]' started.
+Test Case '-[ClocksTests.TestClockTests testAdvanceWithReentrantUnitsOfWork]' passed (0.003 seconds).
+Test Case '-[ClocksTests.TestClockTests testCancellationRemovesScheduledItem]' started.
+Test Case '-[ClocksTests.TestClockTests testCancellationRemovesScheduledItem]' passed (0.003 seconds).
+Test Case '-[ClocksTests.TestClockTests testCheckScheduledWork]' started.
+Test Case '-[ClocksTests.TestClockTests testCheckScheduledWork]' passed (0.004 seconds).
+Test Case '-[ClocksTests.TestClockTests testCooperativeCancellation]' started.
+Test Case '-[ClocksTests.TestClockTests testCooperativeCancellation]' passed (0.002 seconds).
+Test Case '-[ClocksTests.TestClockTests testNow]' started.
+Test Case '-[ClocksTests.TestClockTests testNow]' passed (0.002 seconds).
+Test Case '-[ClocksTests.TestClockTests testRunMultipleUnitsOfWork]' started.
+Test Case '-[ClocksTests.TestClockTests testRunMultipleUnitsOfWork]' passed (0.010 seconds).
+Test Case '-[ClocksTests.TestClockTests testRunSorting]' started.
+Test Case '-[ClocksTests.TestClockTests testRunSorting]' passed (0.002 seconds).
+Test Case '-[ClocksTests.TestClockTests testRun]' started.
+Test Case '-[ClocksTests.TestClockTests testRun]' passed (0.103 seconds).
+Test Case '-[ClocksTests.TestClockTests testRunWithReentrantUnitsOfWork]' started.
+Test Case '-[ClocksTests.TestClockTests testRunWithReentrantUnitsOfWork]' passed (0.005 seconds).
+Test Case '-[ClocksTests.TestClockTests testRunWithTimeout]' started.
+XCTExpectFailure: matcher accepted Assertion Failure at TestClocksTests.swift:90: failed - Expected all sleeps to finish, but some are still suspending after 1.0 seconds.
+
+There are sleeps suspending. This could mean you are not advancing the test clock far enough for your feature to execute its logic, or there could be a bug in your feature's logic.
+
+You can also increase the timeout of 'run' to be greater than 1.0 seconds.
+TestClocksTests.swift:90: Expected failure in -[ClocksTests.TestClockTests testRunWithTimeout]: failed - Expected all sleeps to finish, but some are still suspending after 1.0 seconds.
+
+There are sleeps suspending. This could mean you are not advancing the test clock far enough for your feature to execute its logic, or there could be a bug in your feature's logic.
+
+You can also increase the timeout of 'run' to be greater than 1.0 seconds.
+Test Case '-[ClocksTests.TestClockTests testRunWithTimeout]' passed (1.309 seconds).
+Test Case '-[ClocksTests.TestClockTests testSleepUntilExactlyNow]' started.
+Test Case '-[ClocksTests.TestClockTests testSleepUntilExactlyNow]' passed (1.065 seconds).
+Test Suite 'TestClockTests' passed at 2026-12-24 01:24:04.809.
+	 Executed 12 tests, with 0 failures (0 unexpected) in 2.512 (2.515) seconds
+Test Suite 'UnimplementedClockTests' started at 2026-12-24 01:24:04.809.
+Test Case '-[ClocksTests.UnimplementedClockTests testCooperativeCancellation]' started.
+XCTExpectFailure: matcher accepted Assertion Failure at UnimplementedClock.swift:163: failed - Unimplemented: Clock.now
+XCTExpectFailure: matcher accepted Assertion Failure at UnimplementedClock.swift:163: failed - Unimplemented: Clock.sleep
+UnimplementedClock.swift:163: Expected failure in -[ClocksTests.UnimplementedClockTests testCooperativeCancellation]: failed - Unimplemented: Clock.now
+UnimplementedClock.swift:163: Expected failure in -[ClocksTests.UnimplementedClockTests testCooperativeCancellation]: failed - Unimplemented: Clock.sleep
+Test Case '-[ClocksTests.UnimplementedClockTests testCooperativeCancellation]' passed (0.008 seconds).
+Test Case '-[ClocksTests.UnimplementedClockTests testNow]' started.
+XCTExpectFailure: matcher accepted Assertion Failure at UnimplementedClock.swift:163: failed - Unimplemented: Clock.now
+XCTExpectFailure: matcher accepted Assertion Failure at UnimplementedClock.swift:163: failed - Unimplemented: Clock.sleep
+UnimplementedClock.swift:163: Expected failure in -[ClocksTests.UnimplementedClockTests testNow]: failed - Unimplemented: Clock.now
+UnimplementedClock.swift:163: Expected failure in -[ClocksTests.UnimplementedClockTests testNow]: failed - Unimplemented: Clock.sleep
+Test Case '-[ClocksTests.UnimplementedClockTests testNow]' passed (0.005 seconds).
+Test Case '-[ClocksTests.UnimplementedClockTests testUnimplementedClock_WithName]' started.
+XCTExpectFailure: matcher accepted Assertion Failure at UnimplementedClock.swift:163: failed - Unimplemented: ContinuousClock.now
+XCTExpectFailure: matcher accepted Assertion Failure at UnimplementedClock.swift:163: failed - Unimplemented: ContinuousClock.sleep
+UnimplementedClock.swift:163: Expected failure in -[ClocksTests.UnimplementedClockTests testUnimplementedClock_WithName]: failed - Unimplemented: ContinuousClock.now
+UnimplementedClock.swift:163: Expected failure in -[ClocksTests.UnimplementedClockTests testUnimplementedClock_WithName]: failed - Unimplemented: ContinuousClock.sleep
+Test Case '-[ClocksTests.UnimplementedClockTests testUnimplementedClock_WithName]' passed (0.005 seconds).
+Test Case '-[ClocksTests.UnimplementedClockTests testUnimplementedClock]' started.
+XCTExpectFailure: matcher accepted Assertion Failure at UnimplementedClockTests.swift:16: failed - Unimplemented: Clock.now
+XCTExpectFailure: matcher accepted Assertion Failure at UnimplementedClockTests.swift:16: failed - Unimplemented: Clock.sleep
+UnimplementedClockTests.swift:16: Expected failure in -[ClocksTests.UnimplementedClockTests testUnimplementedClock]: failed - Unimplemented: Clock.now
+UnimplementedClockTests.swift:16: Expected failure in -[ClocksTests.UnimplementedClockTests testUnimplementedClock]: failed - Unimplemented: Clock.sleep
+Test Case '-[ClocksTests.UnimplementedClockTests testUnimplementedClock]' passed (0.003 seconds).
+Test Suite 'UnimplementedClockTests' passed at 2026-12-24 01:24:04.832.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.021 (0.022) seconds
+Test Suite 'ClocksTests.xctest' passed at 2026-12-24 01:24:04.832.
+	 Executed 19 tests, with 0 failures (0 unexpected) in 2.542 (2.547) seconds
+Test Suite 'All tests' passed at 2026-12-24 01:24:04.832.
+	 Executed 19 tests, with 0 failures (0 unexpected) in 2.542 (2.548) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+repeat: run 2 of 20, exit 0
+repeat: run 3 of 20, exit 0
+repeat: run 4 of 20, exit 0
+repeat: run 5 of 20, exit 0
+repeat: run 6 of 20, exit 0
+repeat: run 7 of 20, exit 0
+repeat: run 8 of 20, exit 0
+repeat: run 9 of 20, exit 0
+repeat: run 10 of 20, exit 0
+repeat: run 11 of 20, exit 0
+repeat: run 12 of 20, exit 0
+repeat: run 13 of 20, exit 0
+repeat: run 14 of 20, exit 0
+repeat: run 15 of 20, exit 0
+repeat: run 16 of 20, exit 0
+repeat: run 17 of 20, exit 0
+repeat: run 18 of 20, exit 0
+repeat: run 19 of 20, exit 0
+repeat: run 20 of 20, exit 1
+Test Suite 'All tests' started at 2026-12-24 01:25:13.401.
+Test Suite 'ClocksTests.xctest' started at 2026-12-24 01:25:13.403.
+Test Suite 'ImmediateClockTests' started at 2026-12-24 01:25:13.403.
+Test Case '-[ClocksTests.ImmediateClockTests testCooperativeCancellation]' started.
+Test Case '-[ClocksTests.ImmediateClockTests testCooperativeCancellation]' passed (0.001 seconds).
+Test Case '-[ClocksTests.ImmediateClockTests testNow]' started.
+Test Case '-[ClocksTests.ImmediateClockTests testNow]' passed (0.001 seconds).
+Test Case '-[ClocksTests.ImmediateClockTests testTimer]' started.
+Test Case '-[ClocksTests.ImmediateClockTests testTimer]' passed (0.006 seconds).
+Test Suite 'ImmediateClockTests' passed at 2026-12-24 01:25:13.412.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.008 (0.009) seconds
+Test Suite 'TestClockTests' started at 2026-12-24 01:25:13.412.
+Test Case '-[ClocksTests.TestClockTests testAdvance]' started.
+Test Case '-[ClocksTests.TestClockTests testAdvance]' passed (0.004 seconds).
+Test Case '-[ClocksTests.TestClockTests testAdvanceWithReentrantUnitsOfWork]' started.
+Test Case '-[ClocksTests.TestClockTests testAdvanceWithReentrantUnitsOfWork]' passed (0.004 seconds).
+Test Case '-[ClocksTests.TestClockTests testCancellationRemovesScheduledItem]' started.
+Test Case '-[ClocksTests.TestClockTests testCancellationRemovesScheduledItem]' passed (0.003 seconds).
+Test Case '-[ClocksTests.TestClockTests testCheckScheduledWork]' started.
+Test Case '-[ClocksTests.TestClockTests testCheckScheduledWork]' passed (0.004 seconds).
+Test Case '-[ClocksTests.TestClockTests testCooperativeCancellation]' started.
+Test Case '-[ClocksTests.TestClockTests testCooperativeCancellation]' passed (0.002 seconds).
+Test Case '-[ClocksTests.TestClockTests testNow]' started.
+Test Case '-[ClocksTests.TestClockTests testNow]' passed (0.003 seconds).
+Test Case '-[ClocksTests.TestClockTests testRunMultipleUnitsOfWork]' started.
+Test Case '-[ClocksTests.TestClockTests testRunMultipleUnitsOfWork]' passed (0.015 seconds).
+Test Case '-[ClocksTests.TestClockTests testRunSorting]' started.
+Test Case '-[ClocksTests.TestClockTests testRunSorting]' passed (0.003 seconds).
+Test Case '-[ClocksTests.TestClockTests testRun]' started.
+Test Case '-[ClocksTests.TestClockTests testRun]' passed (0.194 seconds).
+Test Case '-[ClocksTests.TestClockTests testRunWithReentrantUnitsOfWork]' started.
+Test Case '-[ClocksTests.TestClockTests testRunWithReentrantUnitsOfWork]' passed (0.012 seconds).
+Test Case '-[ClocksTests.TestClockTests testRunWithTimeout]' started.
+XCTExpectFailure: ignoring unmatched expected failure issue
+XCTExpectFailure: ignoring unmatched expected failure issue
+XCTExpectFailure: ignoring unmatched expected failure issue
+XCTExpectFailure: ignoring unmatched expected failure issue
+XCTExpectFailure: ignoring unmatched expected failure issue
+XCTExpectFailure: ignoring unmatched expected failure issue
+/Users/runner/work/_temp/w/src/swift-clocks/Tests/ClocksTests/TestClocksTests.swift:69: error: -[ClocksTests.TestClockTests testRunWithTimeout] : Expected failure but none recorded
+Test Case '-[ClocksTests.TestClockTests testRunWithTimeout]' failed (0.941 seconds).
+Test Case '-[ClocksTests.TestClockTests testSleepUntilExactlyNow]' started.
+Test Case '-[ClocksTests.TestClockTests testSleepUntilExactlyNow]' passed (1.032 seconds).
+Test Suite 'TestClockTests' failed at 2026-12-24 01:25:15.632.
+	 Executed 12 tests, with 1 failure (1 unexpected) in 2.216 (2.220) seconds
+Test Suite 'UnimplementedClockTests' started at 2026-12-24 01:25:15.632.
+Test Case '-[ClocksTests.UnimplementedClockTests testCooperativeCancellation]' started.
+XCTExpectFailure: matcher accepted Assertion Failure at UnimplementedClock.swift:163: failed - Unimplemented: Clock.now
+XCTExpectFailure: matcher accepted Assertion Failure at UnimplementedClock.swift:163: failed - Unimplemented: Clock.sleep
+UnimplementedClock.swift:163: Expected failure in -[ClocksTests.UnimplementedClockTests testCooperativeCancellation]: failed - Unimplemented: Clock.now
+UnimplementedClock.swift:163: Expected failure in -[ClocksTests.UnimplementedClockTests testCooperativeCancellation]: failed - Unimplemented: Clock.sleep
+Test Case '-[ClocksTests.UnimplementedClockTests testCooperativeCancellation]' passed (0.010 seconds).
+Test Case '-[ClocksTests.UnimplementedClockTests testNow]' started.
+XCTExpectFailure: matcher accepted Assertion Failure at UnimplementedClock.swift:163: failed - Unimplemented: Clock.now
+XCTExpectFailure: matcher accepted Assertion Failure at UnimplementedClock.swift:163: failed - Unimplemented: Clock.sleep
+UnimplementedClock.swift:163: Expected failure in -[ClocksTests.UnimplementedClockTests testNow]: failed - Unimplemented: Clock.now
+UnimplementedClock.swift:163: Expected failure in -[ClocksTests.UnimplementedClockTests testNow]: failed - Unimplemented: Clock.sleep
+Test Case '-[ClocksTests.UnimplementedClockTests testNow]' passed (0.006 seconds).
+Test Case '-[ClocksTests.UnimplementedClockTests testUnimplementedClock_WithName]' started.
+XCTExpectFailure: matcher accepted Assertion Failure at UnimplementedClock.swift:163: failed - Unimplemented: ContinuousClock.now
+XCTExpectFailure: matcher accepted Assertion Failure at UnimplementedClock.swift:163: failed - Unimplemented: ContinuousClock.sleep
+UnimplementedClock.swift:163: Expected failure in -[ClocksTests.UnimplementedClockTests testUnimplementedClock_WithName]: failed - Unimplemented: ContinuousClock.now
+UnimplementedClock.swift:163: Expected failure in -[ClocksTests.UnimplementedClockTests testUnimplementedClock_WithName]: failed - Unimplemented: ContinuousClock.sleep
+Test Case '-[ClocksTests.UnimplementedClockTests testUnimplementedClock_WithName]' passed (0.005 seconds).
+Test Case '-[ClocksTests.UnimplementedClockTests testUnimplementedClock]' started.
+XCTExpectFailure: matcher accepted Assertion Failure at UnimplementedClockTests.swift:16: failed - Unimplemented: Clock.now
+XCTExpectFailure: matcher accepted Assertion Failure at UnimplementedClockTests.swift:16: failed - Unimplemented: Clock.sleep
+UnimplementedClockTests.swift:16: Expected failure in -[ClocksTests.UnimplementedClockTests testUnimplementedClock]: failed - Unimplemented: Clock.now
+UnimplementedClockTests.swift:16: Expected failure in -[ClocksTests.UnimplementedClockTests testUnimplementedClock]: failed - Unimplemented: Clock.sleep
+Test Case '-[ClocksTests.UnimplementedClockTests testUnimplementedClock]' passed (0.002 seconds).
+Test Suite 'UnimplementedClockTests' passed at 2026-12-24 01:25:15.656.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.023 (0.024) seconds
+Test Suite 'ClocksTests.xctest' failed at 2026-12-24 01:25:15.656.
+	 Executed 19 tests, with 1 failure (1 unexpected) in 2.247 (2.253) seconds
+Test Suite 'All tests' failed at 2026-12-24 01:25:15.656.
+	 Executed 19 tests, with 1 failure (1 unexpected) in 2.247 (2.255) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+Note: Some test targets reported failures:
+  - ClocksTests (XCTest)
+repeat: 1 of 20 runs failed
+repeat: failed in 1 of 20 runs: -[ClocksTests.TestClockTests testRunWithTimeout]
