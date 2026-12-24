@@ -1,0 +1,6 @@
+rule-forks/square-Valet bf1a4de
+lint --fix on rule-forks/square-Valet@bf1a4de2c46187d582f30d2532acf1b21ffc09d3: exit 1, 0 files changed
+rule codes fork surface: rule-forks/square-Valet@bf1a4de2c461 against https://github.com/square/Valet 5.1.1: 163 upstream symbols, 0 missing, 0 different, 0 relationships missing, 0 added, 0 SPI
+rule codes fork surface: rule-forks/square-Valet: 0 gaps not listed in the README, 0 listed without a gap, 0 README differences not checked
+rule codes fork surface: the gaps are in /Users/runner/work/_temp/w/out/surface.jsonl
+rule codes fork surface exit 0
