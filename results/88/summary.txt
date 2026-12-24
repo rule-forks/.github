@@ -1,0 +1,8 @@
+===== SUMMARY (pkg rule-forks/apple-swift-metrics@79afefb2eb6d4916bc9e33f79175607b986b6e5f, exit 0) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.003) seconds
+rule-forks/apple-swift-metrics 79afefb
+✔ Test run with 119 tests in 10 suites passed after 0.727 seconds.
+✔ Test run with 7 tests in 1 suite passed after 0.018 seconds.
+----- failed expectations -----
+----- error lines -----

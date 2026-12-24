@@ -1,0 +1,360 @@
+rule-forks/apple-swift-metrics 79afefb
+$ swift package update
+Fetching https://github.com/rule-codes/lock
+[1/139] Fetching lock
+Fetched https://github.com/rule-codes/lock (0.64s)
+Fetching https://github.com/rule-codes/metric
+[1/50] Fetching metric
+Fetched https://github.com/rule-codes/metric (0.54s)
+Creating working copy for https://github.com/rule-codes/lock
+Working copy of https://github.com/rule-codes/lock resolved at main (7b17313)
+Creating working copy for https://github.com/rule-codes/metric
+Working copy of https://github.com/rule-codes/metric resolved at main (2138241)
+$ env -u MACOS_READ_RULE_CODES -u MACOS_READ_RULE_WORKS swift test --enable-all-traits
+Building for debugging...
+[Computing dependencies]
+[Constructing description]
+[Pre-planning 1 / 310]
+[Planning deferred tasks]
+[63 / 136]
+[65 / 138] Metric
+[67 / 144]
+[70 / 144] Metric
+[71 / 144] Metric
+[73 / 162] Metric
+[79 / 162]
+[83 / 162]
+[86 / 162]
+[88 / 162]
+[90 / 162]
+[91 / 162]
+[93 / 162]
+[97 / 162] Lock
+[98 / 162] Lock
+[106 / 163] CoreMetrics
+[110 / 167] CoreMetrics
+[117 / 168] CoreMetrics
+[120 / 168] Metrics
+[125 / 188]
+[126 / 188]
+[127 / 188]
+[129 / 188]
+[130 / 188]
+[132 / 188]
+[135 / 188]
+[136 / 188]
+[137 / 188]
+[138 / 188]
+[140 / 188] Metrics
+[147 / 189] MetricsTestKit
+[150 / 192] MetricsTestKit
+[151 / 192] MetricsTestKit
+[163 / 192] Metrics-product
+[163 / 192] MetricsTestKit
+[172 / 194]
+[172 / 194] MetricsTests-product
+[173 / 203]
+[177 / 203] Metrics Fork Tests-product
+[178 / 203] MetricsTests-product
+[179 / 203] MetricsTests-product
+[180 / 203] Metrics Fork Tests-product
+[182 / 203] Metrics Fork Tests-product
+[192 / 203] Metrics Fork Tests-product
+[193 / 203] AllIncludingTests
+[193 / 203] Metrics Fork Tests-product
+[195 / 203] Metrics Fork Tests-product
+[197 / 203] MetricsTests-product
+[199 / 203] MetricsTests-product
+Build complete! (36.68 sec)
+Test Suite 'All tests' started at 2026-12-24 12:01:27.309.
+Test Suite 'All tests' passed at 2026-12-24 12:01:27.313.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.003) seconds
+Test Suite 'All tests' started at 2026-12-24 12:01:27.494.
+Test Suite 'All tests' passed at 2026-12-24 12:01:27.496.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite SendableTest started.
+◇ Suite TestMetricsDescriptionTests started.
+◇ Suite TaskLocalMetricsFactoryTests started.
+◇ Suite "Lock Test Suite" started.
+◇ Suite StreamMetricsFactoryTests started.
+◇ Suite MetricsTests started.
+◇ Suite MappingMetricsFactoryTests started.
+◇ Suite MetricsExtensionsTests started.
+◇ Suite MetricsDimensionQueryTests started.
+◇ Suite GlobalMetricsSystemTests started.
+◇ Test sendableMetrics() started.
+◇ Test emptyMetricsDescribesAsEmpty() started.
+◇ Test metricsDescriptionGroupsAndSortsDeterministically() started.
+◇ Test counterDescriptionShowsValuesAndTotal() started.
+◇ Test recorderDescriptionShowsAggregateAndValues() started.
+◇ Test timerDescriptionShowsRawNanosecondsIgnoringDisplayUnit() started.
+◇ Test meterDescriptionShowsValues() started.
+◇ Test metricsDescriptionSortsByDimensionsWhenLabelsMatch() started.
+◇ Test factoryIsNotVisibleOutsideScope() started.
+◇ Test asyncWithMetricsFactoryPropagatesErrors() started.
+◇ Test recorderUsesTaskLocalFactory() started.
+◇ Test timerUsesTaskLocalFactory() started.
+◇ Test gaugeUsesTaskLocalFactory() started.
+◇ Test meterUsesTaskLocalFactory() started.
+◇ Test counterUsesTaskLocalFactory() started.
+◇ Test syncWithMetricsFactoryPropagatesErrors() started.
+◇ Test floatingPointCounterUsesTaskLocalFactory() started.
+◇ Test parallelTestsWithIsolatedFactories() started.
+◇ Test testLockMutualExclusion() started.
+◇ Test explicitFactoryTakesPriorityOverTaskLocal() started.
+◇ Test asyncWithMetricsFactory() started.
+◇ Test nestedFactoriesUseInnermostScope() started.
+◇ Test timerIgnoresPreferDisplayUnit() started.
+◇ Test recorderRecordExercisesBothOverloads() started.
+◇ Test destroyMethodsAreNoOps() started.
+◇ Test meterIncrementAndDecrementEmitDelta() started.
+◇ Test counterResetWritesLineWithoutDimensions() started.
+◇ Test meterWritesNaNAsIs() started.
+◇ Test counterPreservesAllDimensionsIncludingDuplicateKeys() started.
+◇ Test counterIncrementWritesOneLine() started.
+◇ Test perMutationKeysDoNotLeakAcrossLines() started.
+◇ Test recorderAggregateFlagIsWritten() started.
+◇ Test timerRecordsInNanoseconds() started.
+◇ Test meterSetExercisesBothOverloads() started.
+◇ Test eachMutationTerminatesWithNewline() started.
+◇ Test floatingPointCounterFractionalIncrementAndResetAreWritten() started.
+◇ Test defaultMeterIgnoresNegativeValues() started.
+◇ Test muxRecorder() started.
+◇ Test meterIncrement() started.
+◇ Test muxMeterDestroy() started.
+◇ Test defaultMeterIgnoresNan() started.
+◇ Test counterBlock() started.
+◇ Test muxFloatingPointCounterDestroy() started.
+◇ Test timerBlock() started.
+◇ Test recorders() started.
+◇ Test muxRecorderDestroy() started.
+◇ Test timers() started.
+◇ Test destroyingTimer() started.
+◇ Test meterBlock() started.
+◇ Test timerVariants() started.
+◇ Test customHandler() started.
+◇ Test destroyingCounter() started.
+◇ Test gaugeBlock() started.
+◇ Test defaultFloatingPointCounter_accumulatesFloatingPointDecimalValues() started.
+◇ Test muxTimer() started.
+◇ Test recorderBlock() started.
+◇ Test defaultFloatingPointCounter_ceilsExtremeValues() started.
+◇ Test counters() started.
+◇ Test defaultFloatingPointCounter_ignoresNan() started.
+◇ Test destroyingMeter() started.
+◇ Test defaultFloatingPointCounter_ignoresInfinity() started.
+◇ Test recordersFloat() started.
+◇ Test muxCounterDestroy() started.
+◇ Test gauge() started.
+◇ Test meterFloat() started.
+◇ Test muxTimerDestroy() started.
+◇ Test muxMeter() started.
+◇ Test timerOverflow() started.
+◇ Test identityTransform() started.
+◇ Test defaultFloatingPointCounter_ignoresNegativeValues() started.
+◇ Test descriptions() started.
+◇ Test defaultMeterIgnoresInfinity() started.
+◇ Test meter() started.
+◇ Test destroyMeter() started.
+◇ Test chainingTransforms() started.
+◇ Test timer() started.
+◇ Test timerHandlesUnsignedOverflow() started.
+◇ Test customFactory() started.
+◇ Test destroyFloatingPointCounter() started.
+◇ Test destroyingGauge() started.
+◇ Test defaultFloatingPointCounter_ignoresZero() started.
+◇ Test meterInt() started.
+◇ Test recordersInt() started.
+◇ Test destroyCounter() started.
+◇ Test recorder() started.
+◇ Test defaultMeterIgnoresZero() started.
+◇ Test destroyRecorder() started.
+◇ Test meterDecrement() started.
+◇ Test timerHandlesFloat16Durations() started.
+◇ Test destroyTimer() started.
+◇ Test muxCounter() started.
+◇ Test timerMeasureFromMainActor() started.
+◇ Test counter() started.
+◇ Test timerWithDispatchTimeInterval() started.
+◇ Test timerWithTimeInterval() started.
+◇ Test meter() started.
+◇ Test floatingPointCounter() started.
+◇ Test timerBlock() started.
+◇ Test timerMeasureSync() started.
+◇ Test timerUnits() started.
+◇ Test timerMeasure() started.
+◇ Test timerDuration() started.
+◇ Test timerWithDispatchTime() started.
+◇ Test preferDisplayUnit() started.
+◇ Test counterTotalSumsAcrossDimensions() started.
+◇ Test countersLabelReturnsAllMatchingLabel() started.
+◇ Test timersLabelAndDimensions() started.
+◇ Test metersLabelAndDimensions() started.
+◇ Test countersRepeatedDimensionNames() started.
+◇ Test countersLabelDimensionsNoStringConcatenationCollision() started.
+◇ Test recordersLabelAndDimensions() started.
+◇ Test countersLabelDimensionsFiltersCorrectly() started.
+◇ Test counters() started.
+✔ Test emptyMetricsDescribesAsEmpty() passed after 0.235 seconds.
+✔ Test counterDescriptionShowsValuesAndTotal() passed after 0.236 seconds.
+✔ Test recorderDescriptionShowsAggregateAndValues() passed after 0.235 seconds.
+✔ Test metricsDescriptionGroupsAndSortsDeterministically() passed after 0.236 seconds.
+✔ Test meterDescriptionShowsValues() passed after 0.236 seconds.
+✔ Test timerDescriptionShowsRawNanosecondsIgnoringDisplayUnit() passed after 0.235 seconds.
+✔ Test factoryIsNotVisibleOutsideScope() passed after 0.236 seconds.
+✔ Test metricsDescriptionSortsByDimensionsWhenLabelsMatch() passed after 0.236 seconds.
+✔ Test timerUsesTaskLocalFactory() passed after 0.236 seconds.
+✔ Test recorderUsesTaskLocalFactory() passed after 0.236 seconds.
+✔ Test gaugeUsesTaskLocalFactory() passed after 0.236 seconds.
+✔ Test meterUsesTaskLocalFactory() passed after 0.236 seconds.
+✔ Test counterUsesTaskLocalFactory() passed after 0.236 seconds.
+✔ Test floatingPointCounterUsesTaskLocalFactory() passed after 0.236 seconds.
+✔ Test explicitFactoryTakesPriorityOverTaskLocal() passed after 0.236 seconds.
+✔ Test syncWithMetricsFactoryPropagatesErrors() passed after 0.236 seconds.
+✔ Test timerIgnoresPreferDisplayUnit() passed after 0.236 seconds.
+✔ Test nestedFactoriesUseInnermostScope() passed after 0.236 seconds.
+✔ Test recorderRecordExercisesBothOverloads() passed after 0.236 seconds.
+✔ Test meterIncrementAndDecrementEmitDelta() passed after 0.236 seconds.
+✔ Test destroyMethodsAreNoOps() passed after 0.236 seconds.
+✔ Test counterResetWritesLineWithoutDimensions() passed after 0.236 seconds.
+✔ Test meterWritesNaNAsIs() passed after 0.236 seconds.
+✔ Test counterIncrementWritesOneLine() passed after 0.236 seconds.
+✔ Test recorderAggregateFlagIsWritten() passed after 0.236 seconds.
+✔ Test counterPreservesAllDimensionsIncludingDuplicateKeys() passed after 0.236 seconds.
+✔ Test perMutationKeysDoNotLeakAcrossLines() passed after 0.236 seconds.
+✔ Test eachMutationTerminatesWithNewline() passed after 0.236 seconds.
+✔ Test timerRecordsInNanoseconds() passed after 0.236 seconds.
+✔ Test floatingPointCounterFractionalIncrementAndResetAreWritten() passed after 0.236 seconds.
+✔ Test defaultMeterIgnoresNegativeValues() passed after 0.236 seconds.
+✔ Test meterSetExercisesBothOverloads() passed after 0.236 seconds.
+✔ Test muxRecorder() passed after 0.236 seconds.
+✔ Test muxMeterDestroy() passed after 0.236 seconds.
+✔ Test defaultMeterIgnoresNan() passed after 0.235 seconds.
+✔ Test counterBlock() passed after 0.235 seconds.
+✔ Test muxFloatingPointCounterDestroy() passed after 0.235 seconds.
+✔ Test timerBlock() passed after 0.235 seconds.
+✔ Test recorders() passed after 0.235 seconds.
+✔ Test muxRecorderDestroy() passed after 0.235 seconds.
+✔ Test meterIncrement() passed after 0.236 seconds.
+✔ Test destroyingTimer() passed after 0.235 seconds.
+✔ Test meterBlock() passed after 0.235 seconds.
+✔ Test timerVariants() passed after 0.235 seconds.
+✔ Test customHandler() passed after 0.235 seconds.
+✔ Test destroyingCounter() passed after 0.235 seconds.
+✔ Test gaugeBlock() passed after 0.235 seconds.
+✔ Test defaultFloatingPointCounter_accumulatesFloatingPointDecimalValues() passed after 0.235 seconds.
+✔ Test muxTimer() passed after 0.235 seconds.
+✔ Test recorderBlock() passed after 0.235 seconds.
+✔ Test defaultFloatingPointCounter_ceilsExtremeValues() passed after 0.235 seconds.
+✔ Test timers() passed after 0.236 seconds.
+✔ Test defaultFloatingPointCounter_ignoresNan() passed after 0.235 seconds.
+✔ Test counters() passed after 0.235 seconds.
+✔ Test defaultFloatingPointCounter_ignoresInfinity() passed after 0.235 seconds.
+✔ Test destroyingMeter() passed after 0.235 seconds.
+✔ Test muxCounterDestroy() passed after 0.235 seconds.
+✔ Test gauge() passed after 0.235 seconds.
+✔ Test meterFloat() passed after 0.235 seconds.
+✔ Test muxTimerDestroy() passed after 0.235 seconds.
+✔ Test muxMeter() passed after 0.235 seconds.
+✔ Test timerOverflow() passed after 0.235 seconds.
+✔ Test identityTransform() passed after 0.235 seconds.
+✔ Test defaultFloatingPointCounter_ignoresNegativeValues() passed after 0.235 seconds.
+✔ Test descriptions() passed after 0.235 seconds.
+✔ Test defaultMeterIgnoresInfinity() passed after 0.235 seconds.
+✔ Test meter() passed after 0.235 seconds.
+✔ Test destroyMeter() passed after 0.235 seconds.
+✔ Test chainingTransforms() passed after 0.235 seconds.
+✔ Test timer() passed after 0.235 seconds.
+✔ Test timerHandlesUnsignedOverflow() passed after 0.235 seconds.
+✔ Test customFactory() passed after 0.235 seconds.
+✔ Test destroyFloatingPointCounter() passed after 0.235 seconds.
+✔ Test destroyingGauge() passed after 0.235 seconds.
+✔ Test recordersFloat() passed after 0.236 seconds.
+✔ Test testLockMutualExclusion() passed after 0.237 seconds.
+✔ Test destroyCounter() passed after 0.235 seconds.
+✔ Test defaultFloatingPointCounter_ignoresZero() passed after 0.235 seconds.
+✔ Test recorder() passed after 0.235 seconds.
+✔ Test defaultMeterIgnoresZero() passed after 0.235 seconds.
+✔ Test destroyRecorder() passed after 0.235 seconds.
+✔ Test meterDecrement() passed after 0.235 seconds.
+✔ Test timerHandlesFloat16Durations() passed after 0.235 seconds.
+✔ Test destroyTimer() passed after 0.235 seconds.
+✔ Test muxCounter() passed after 0.235 seconds.
+✔ Test counter() passed after 0.235 seconds.
+✔ Test timerWithDispatchTimeInterval() passed after 0.235 seconds.
+✔ Test timerWithTimeInterval() passed after 0.235 seconds.
+✔ Test meter() passed after 0.235 seconds.
+✔ Test floatingPointCounter() passed after 0.236 seconds.
+✔ Test meterInt() passed after 0.236 seconds.
+✔ Test timerBlock() passed after 0.236 seconds.
+✔ Test timerUnits() passed after 0.236 seconds.
+✔ Test timerDuration() passed after 0.236 seconds.
+✔ Test timerWithDispatchTime() passed after 0.236 seconds.
+✔ Test preferDisplayUnit() passed after 0.236 seconds.
+✔ Test recordersInt() passed after 0.236 seconds.
+✔ Test counterTotalSumsAcrossDimensions() passed after 0.234 seconds.
+✔ Test countersLabelReturnsAllMatchingLabel() passed after 0.234 seconds.
+✔ Test timersLabelAndDimensions() passed after 0.234 seconds.
+✔ Test metersLabelAndDimensions() passed after 0.234 seconds.
+✔ Test countersLabelDimensionsNoStringConcatenationCollision() passed after 0.234 seconds.
+✔ Test countersRepeatedDimensionNames() passed after 0.235 seconds.
+✔ Test recordersLabelAndDimensions() passed after 0.235 seconds.
+✔ Test countersLabelDimensionsFiltersCorrectly() passed after 0.235 seconds.
+✔ Suite TestMetricsDescriptionTests passed after 0.241 seconds.
+✔ Test asyncWithMetricsFactoryPropagatesErrors() passed after 0.240 seconds.
+✔ Test counters() passed after 0.234 seconds.
+✔ Test asyncWithMetricsFactory() passed after 0.239 seconds.
+✔ Suite StreamMetricsFactoryTests passed after 0.241 seconds.
+✔ Suite MappingMetricsFactoryTests passed after 0.241 seconds.
+✔ Suite "Lock Test Suite" passed after 0.241 seconds.
+✔ Suite MetricsDimensionQueryTests passed after 0.241 seconds.
+✔ Suite MetricsTests passed after 0.241 seconds.
+✔ Test parallelTestsWithIsolatedFactories() passed after 0.240 seconds.
+◇ Test recorders() started.
+✔ Suite TaskLocalMetricsFactoryTests passed after 0.241 seconds.
+✔ Test sendableMetrics() passed after 0.240 seconds.
+✔ Suite SendableTest passed after 0.241 seconds.
+✔ Test recorders() passed after 0.003 seconds.
+◇ Test timers() started.
+✔ Test timers() passed after 0.005 seconds.
+◇ Test gauge() started.
+✔ Test gauge() passed after 0.001 seconds.
+◇ Test meter() started.
+✔ Test meter() passed after 0.001 seconds.
+◇ Test timerMeasureConvinienceMethod() started.
+✔ Test timerMeasure() passed after 0.255 seconds.
+✔ Test timerMeasureFromMainActor() passed after 0.256 seconds.
+✔ Test timerMeasureConvinienceMethod() passed after 0.060 seconds.
+◇ Test taskLocalTakesPriorityOverGlobal() started.
+✔ Test taskLocalTakesPriorityOverGlobal() passed after 0.001 seconds.
+✔ Suite GlobalMetricsSystemTests passed after 0.311 seconds.
+✔ Test timerMeasureSync() passed after 0.723 seconds.
+✔ Suite MetricsExtensionsTests passed after 0.726 seconds.
+✔ Test run with 119 tests in 10 suites passed after 0.727 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Metrics Tests" started.
+◇ Test "another label, value, name or count of dimensions gives another key" started.
+◇ Test "dimensions in another order give the same key" started.
+◇ Test "a meter moved from many tasks ends where the moves add up to" started.
+◇ Test "the writer lock gives back the value or the error of its body, and is free after" started.
+◇ Test "fractions added from many tasks reach the counter whole" started.
+◇ Test "the preferred unit of a timer can be set from many tasks" started.
+◇ Test "a metric keeps its dimensions in the order they were given" started.
+◇ Test case passing 2 arguments label → "requests", dimensions → [("path", "/")] to "another label, value, name or count of dimensions gives another key" started.
+◇ Test case passing 2 arguments label → "requests", dimensions → [("path", "/"), ("method", "GET"), ("method", "GET")] to "another label, value, name or count of dimensions gives another key" started.
+◇ Test case passing 2 arguments label → "requests", dimensions → [("path", "GET"), ("method", "/")] to "another label, value, name or count of dimensions gives another key" started.
+◇ Test case passing 2 arguments label → "responses", dimensions → [("path", "/"), ("method", "GET")] to "another label, value, name or count of dimensions gives another key" started.
+✔ Test "dimensions in another order give the same key" passed after 0.001 seconds.
+✔ Test "a metric keeps its dimensions in the order they were given" passed after 0.003 seconds.
+✔ Test "the writer lock gives back the value or the error of its body, and is free after" passed after 0.016 seconds.
+✔ Test "another label, value, name or count of dimensions gives another key" with 4 test cases passed after 0.016 seconds.
+✔ Test "a meter moved from many tasks ends where the moves add up to" passed after 0.016 seconds.
+✔ Test "the preferred unit of a timer can be set from many tasks" passed after 0.016 seconds.
+✔ Test "fractions added from many tasks reach the counter whole" passed after 0.016 seconds.
+✔ Suite "Metrics Tests" passed after 0.017 seconds.
+✔ Test run with 7 tests in 1 suite passed after 0.018 seconds.
