@@ -1,0 +1,399 @@
+15 | extension JSONDecoder: TopLevelDecoder {
+   | |- warning: extension declares a conformance of imported type 'JSONDecoder' to imported protocol 'TopLevelDecoder'; this will not behave correctly if the owners of 'Foundation' introduce this conformance in the future
+   | `- note: add '@retroactive' to silence this warning
+16 |   public typealias Input = Data
+17 | }
+
+/Users/runner/work/_temp/w/src/OpenCombine/Sources/OpenCombineFoundation/OperationQueue+Scheduler.swift:160:29: warning: class 'DelayReadyOperation' must restate inherited '@unchecked Sendable' conformance
+158 |         }
+159 | 
+160 |         private final class DelayReadyOperation: Operation, Cancellable {
+    |                             `- warning: class 'DelayReadyOperation' must restate inherited '@unchecked Sendable' conformance
+161 | 
+162 |             fileprivate final class CancellationContext: Cancellable {
+
+/Users/runner/work/_temp/w/src/OpenCombine/Sources/OpenCombineFoundation/PropertyListEncoder.swift:14:1: warning: extension declares a conformance of imported type 'PropertyListEncoder' to imported protocol 'TopLevelEncoder'; this will not behave correctly if the owners of 'Foundation' introduce this conformance in the future
+12 | // swift-corelibs-foundation prior to Swift 5.1.
+13 | #if canImport(Darwin) || swift(>=5.1)
+14 | extension PropertyListEncoder: TopLevelEncoder {
+   | |- warning: extension declares a conformance of imported type 'PropertyListEncoder' to imported protocol 'TopLevelEncoder'; this will not behave correctly if the owners of 'Foundation' introduce this conformance in the future
+   | `- note: add '@retroactive' to silence this warning
+15 |   public typealias Output = Data
+16 | }
+
+/Users/runner/work/_temp/w/src/OpenCombine/Sources/OpenCombineFoundation/PropertyListEncoder.swift:18:1: warning: extension declares a conformance of imported type 'PropertyListDecoder' to imported protocol 'TopLevelDecoder'; this will not behave correctly if the owners of 'Foundation' introduce this conformance in the future
+16 | }
+17 | 
+18 | extension PropertyListDecoder: TopLevelDecoder {
+   | |- warning: extension declares a conformance of imported type 'PropertyListDecoder' to imported protocol 'TopLevelDecoder'; this will not behave correctly if the owners of 'Foundation' introduce this conformance in the future
+   | `- note: add '@retroactive' to silence this warning
+19 |   public typealias Input = Data
+20 | }
+[134 / 157] OpenCombineFoundation
+[138 / 158] OpenCombineShim
+[140 / 160] OpenCombineShim
+[149 / 160] OpenCombineShim-product
+[149 / 160] OpenCombineTests-product
+[153 / 199]
+[155 / 199]
+[157 / 199]
+[158 / 199]
+[159 / 199]
+[161 / 199]
+[163 / 199]
+[165 / 199]
+[167 / 199]
+[169 / 199]
+[172 / 199]
+[174 / 199]
+[176 / 199]
+[177 / 199]
+[178 / 199]
+[179 / 199]
+[181 / 199]
+[182 / 199]
+[186 / 199] OpenCombineTests-product
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/FoundationTests/NotificationCenterTests.swift:479:21: warning: class 'TestNotificationCenter' must restate inherited '@unchecked Sendable' conformance
+477 | /// A simple mock notification center that always sends notifications to **all**
+478 | /// observers in non-thread safe manner.
+479 | private final class TestNotificationCenter: NotificationCenter {
+    |                     `- warning: class 'TestNotificationCenter' must restate inherited '@unchecked Sendable' conformance
+480 | 
+481 |     enum Event {
+
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/FoundationTests/OperationQueueSchedulerTests.swift:337:21: warning: class 'TestOperationQueue' must restate inherited '@unchecked Sendable' conformance
+335 | extension OperationQueueScheduler: RunLoopLikeScheduler {}
+336 | 
+337 | private final class TestOperationQueue: OperationQueue {
+    |                     `- warning: class 'TestOperationQueue' must restate inherited '@unchecked Sendable' conformance
+338 | 
+339 |     enum Event {
+
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/FoundationTests/URLSessionTests.swift:254:15: warning: class 'TestURLSession' must restate inherited '@unchecked Sendable' conformance
+252 | /// A simple mock URLSession that records its history and allows executing
+253 | /// callbacks synchronously
+254 | private class TestURLSession: URLSession {
+    |               `- warning: class 'TestURLSession' must restate inherited '@unchecked Sendable' conformance
+255 | 
+256 |     enum Event: Equatable {
+
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/FoundationTests/URLSessionTests.swift:536:21: warning: class 'TestURLSessionDataTask' must restate inherited '@unchecked Sendable' conformance
+534 | }
+535 | 
+536 | private final class TestURLSessionDataTask: URLSessionDataTask {
+    |                     `- warning: class 'TestURLSessionDataTask' must restate inherited '@unchecked Sendable' conformance
+537 | 
+538 |     enum Event: Equatable {
+
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/ObservableObjectTests.swift:340:1: warning: extension declares a conformance of imported type 'NSNumber' to imported protocol 'ObservableObject'; this will not behave correctly if the owners of 'Foundation' introduce this conformance in the future
+338 | 
+339 | @available(macOS 10.15, iOS 13.0, *)
+340 | extension NSNumber: ObservableObject {}
+    | |- warning: extension declares a conformance of imported type 'NSNumber' to imported protocol 'ObservableObject'; this will not behave correctly if the owners of 'Foundation' introduce this conformance in the future
+    | `- note: add '@retroactive' to silence this warning
+341 | 
+342 | @available(macOS 10.15, iOS 13.0, *)
+
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/ObservableObjectTests.swift:348:15: warning: class 'ResilientClassSubclass' must restate inherited '@unchecked Sendable' conformance
+346 | 
+347 | @available(macOS 10.15, iOS 13.0, *)
+348 | private class ResilientClassSubclass: JSONDecoder, ObservableObject {
+    |               `- warning: class 'ResilientClassSubclass' must restate inherited '@unchecked Sendable' conformance
+349 |     @Published var published0 = 10
+350 |     @Published var published1 = "hello!"
+
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/ObservableObjectTests.swift:354:21: warning: class 'ResilientClassSubclass2' must restate inherited '@unchecked Sendable' conformance
+352 | 
+353 | @available(macOS 10.15, iOS 13.0, *)
+354 | private final class ResilientClassSubclass2: ResilientClassSubclass {
+    |                     `- warning: class 'ResilientClassSubclass2' must restate inherited '@unchecked Sendable' conformance
+355 |     @Published var published3 = true
+356 | }
+
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/ObservableObjectTests.swift:359:1: warning: extension declares a conformance of imported type 'JSONEncoder' to imported protocol 'ObservableObject'; this will not behave correctly if the owners of 'Foundation' introduce this conformance in the future
+357 | 
+358 | @available(macOS 10.15, iOS 13.0, *)
+359 | extension JSONEncoder: ObservableObject {}
+    | |- warning: extension declares a conformance of imported type 'JSONEncoder' to imported protocol 'ObservableObject'; this will not behave correctly if the owners of 'Foundation' introduce this conformance in the future
+    | `- note: add '@retroactive' to silence this warning
+360 | 
+361 | @available(macOS 10.15, iOS 13.0, *)
+
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/ObservableObjectTests.swift:391:15: warning: class 'ResilientClassGenericSubclass' must restate inherited '@unchecked Sendable' conformance
+389 | 
+390 | @available(macOS 10.15, iOS 13.0, *)
+391 | private class ResilientClassGenericSubclass<Value1, Value2>
+    |               `- warning: class 'ResilientClassGenericSubclass' must restate inherited '@unchecked Sendable' conformance
+392 |     : JSONDecoder,
+393 |       ObservableObject
+
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/ObservableObjectTests.swift:405:21: warning: class 'ResilientClassGenericSubclass2' must restate inherited '@unchecked Sendable' conformance
+403 | 
+404 | @available(macOS 10.15, iOS 13.0, *)
+405 | private final class ResilientClassGenericSubclass2<Value1, Value2>
+    |                     `- warning: class 'ResilientClassGenericSubclass2' must restate inherited '@unchecked Sendable' conformance
+406 |     : ResilientClassGenericSubclass<Value1, Value2>
+407 | {
+[189 / 199] OpenCombineTests-product
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/ObservableObjectTests.swift:340:1: warning: extension declares a conformance of imported type 'NSNumber' to imported protocol 'ObservableObject'; this will not behave correctly if the owners of 'Foundation' introduce this conformance in the future
+338 | 
+339 | @available(macOS 10.15, iOS 13.0, *)
+340 | extension NSNumber: ObservableObject {}
+    | |- warning: extension declares a conformance of imported type 'NSNumber' to imported protocol 'ObservableObject'; this will not behave correctly if the owners of 'Foundation' introduce this conformance in the future
+    | `- note: add '@retroactive' to silence this warning
+341 | 
+342 | @available(macOS 10.15, iOS 13.0, *)
+
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/ObservableObjectTests.swift:348:15: warning: class 'ResilientClassSubclass' must restate inherited '@unchecked Sendable' conformance
+346 | 
+347 | @available(macOS 10.15, iOS 13.0, *)
+348 | private class ResilientClassSubclass: JSONDecoder, ObservableObject {
+    |               `- warning: class 'ResilientClassSubclass' must restate inherited '@unchecked Sendable' conformance
+349 |     @Published var published0 = 10
+350 |     @Published var published1 = "hello!"
+
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/ObservableObjectTests.swift:354:21: warning: class 'ResilientClassSubclass2' must restate inherited '@unchecked Sendable' conformance
+352 | 
+353 | @available(macOS 10.15, iOS 13.0, *)
+354 | private final class ResilientClassSubclass2: ResilientClassSubclass {
+    |                     `- warning: class 'ResilientClassSubclass2' must restate inherited '@unchecked Sendable' conformance
+355 |     @Published var published3 = true
+356 | }
+
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/ObservableObjectTests.swift:359:1: warning: extension declares a conformance of imported type 'JSONEncoder' to imported protocol 'ObservableObject'; this will not behave correctly if the owners of 'Foundation' introduce this conformance in the future
+357 | 
+358 | @available(macOS 10.15, iOS 13.0, *)
+359 | extension JSONEncoder: ObservableObject {}
+    | |- warning: extension declares a conformance of imported type 'JSONEncoder' to imported protocol 'ObservableObject'; this will not behave correctly if the owners of 'Foundation' introduce this conformance in the future
+    | `- note: add '@retroactive' to silence this warning
+360 | 
+361 | @available(macOS 10.15, iOS 13.0, *)
+
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/ObservableObjectTests.swift:391:15: warning: class 'ResilientClassGenericSubclass' must restate inherited '@unchecked Sendable' conformance
+389 | 
+390 | @available(macOS 10.15, iOS 13.0, *)
+391 | private class ResilientClassGenericSubclass<Value1, Value2>
+    |               `- warning: class 'ResilientClassGenericSubclass' must restate inherited '@unchecked Sendable' conformance
+392 |     : JSONDecoder,
+393 |       ObservableObject
+
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/ObservableObjectTests.swift:405:21: warning: class 'ResilientClassGenericSubclass2' must restate inherited '@unchecked Sendable' conformance
+403 | 
+404 | @available(macOS 10.15, iOS 13.0, *)
+405 | private final class ResilientClassGenericSubclass2<Value1, Value2>
+    |                     `- warning: class 'ResilientClassGenericSubclass2' must restate inherited '@unchecked Sendable' conformance
+406 |     : ResilientClassGenericSubclass<Value1, Value2>
+407 | {
+[193 / 199] OpenCombineTests-product
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/FoundationTests/NotificationCenterTests.swift:479:21: warning: class 'TestNotificationCenter' must restate inherited '@unchecked Sendable' conformance
+477 | /// A simple mock notification center that always sends notifications to **all**
+478 | /// observers in non-thread safe manner.
+479 | private final class TestNotificationCenter: NotificationCenter {
+    |                     `- warning: class 'TestNotificationCenter' must restate inherited '@unchecked Sendable' conformance
+480 | 
+481 |     enum Event {
+
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/FoundationTests/OperationQueueSchedulerTests.swift:337:21: warning: class 'TestOperationQueue' must restate inherited '@unchecked Sendable' conformance
+335 | extension OperationQueueScheduler: RunLoopLikeScheduler {}
+336 | 
+337 | private final class TestOperationQueue: OperationQueue {
+    |                     `- warning: class 'TestOperationQueue' must restate inherited '@unchecked Sendable' conformance
+338 | 
+339 |     enum Event {
+
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/FoundationTests/URLSessionTests.swift:254:15: warning: class 'TestURLSession' must restate inherited '@unchecked Sendable' conformance
+252 | /// A simple mock URLSession that records its history and allows executing
+253 | /// callbacks synchronously
+254 | private class TestURLSession: URLSession {
+    |               `- warning: class 'TestURLSession' must restate inherited '@unchecked Sendable' conformance
+255 | 
+256 |     enum Event: Equatable {
+
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/FoundationTests/URLSessionTests.swift:536:21: warning: class 'TestURLSessionDataTask' must restate inherited '@unchecked Sendable' conformance
+534 | }
+535 | 
+536 | private final class TestURLSessionDataTask: URLSessionDataTask {
+    |                     `- warning: class 'TestURLSessionDataTask' must restate inherited '@unchecked Sendable' conformance
+537 | 
+538 |     enum Event: Equatable {
+[195 / 199] OpenCombineTests-product
+[196 / 199] OpenCombineTests-product
+[197 / 199] OpenCombineTests-product
+Build complete! (50.96 sec)
+Test Suite 'Selected tests' started at 2026-12-24 03:12:04.151.
+Test Suite 'OpenCombineTests.xctest' started at 2026-12-24 03:12:04.153.
+Test Suite 'DispatchQueueSchedulerTests' started at 2026-12-24 03:12:04.153.
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testDefaultSchedulerOptions]' started.
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testDefaultSchedulerOptions]' passed (0.002 seconds).
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testMinimumTolerance]' started.
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testMinimumTolerance]' passed (0.000 seconds).
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testNow]' started.
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testNow]' passed (0.002 seconds).
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testScheduleActionOnceLater]' started.
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testScheduleActionOnceLater]' passed (0.326 seconds).
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testScheduleActionOnceNow]' started.
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testScheduleActionOnceNow]' passed (0.001 seconds).
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testScheduleRepeating]' started.
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testScheduleRepeating]' passed (0.542 seconds).
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testSchedulerTimeTypeAdvanced]' started.
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:70: error: -[OpenCombineTests.DispatchQueueSchedulerTests testSchedulerTimeTypeAdvanced] : XCTAssertEqual failed: ("SchedulerTimeType(dispatchTime: Dispatch.DispatchTime(rawValue: 250))") is not equal to ("SchedulerTimeType(dispatchTime: Dispatch.DispatchTime(rawValue: 251))")
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testSchedulerTimeTypeAdvanced]' failed (0.508 seconds).
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testSchedulerTimeTypeCodable]' started.
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:115: error: -[OpenCombineTests.DispatchQueueSchedulerTests testSchedulerTimeTypeCodable] : XCTAssertEqual failed: ("{"value":83}") is not equal to ("{"value":42}")
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testSchedulerTimeTypeCodable]' failed (0.001 seconds).
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testSchedulerTimeTypeDistance]' started.
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:40: error: -[OpenCombineTests.DispatchQueueSchedulerTests testSchedulerTimeTypeDistance] : XCTAssertEqual failed: ("Stride(_nanoseconds: 458)") is not equal to ("Stride(_nanoseconds: 431)")
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:41: error: -[OpenCombineTests.DispatchQueueSchedulerTests testSchedulerTimeTypeDistance] : XCTAssertEqual failed: ("Stride(_nanoseconds: -458)") is not equal to ("Stride(_nanoseconds: -431)")
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:53: error: -[OpenCombineTests.DispatchQueueSchedulerTests testSchedulerTimeTypeDistance] : XCTAssertEqual failed: ("Stride(_nanoseconds: 9223372036854775807)") is not equal to ("Stride(_nanoseconds: 9223372036854765807)")
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:54: error: -[OpenCombineTests.DispatchQueueSchedulerTests testSchedulerTimeTypeDistance] : XCTAssertEqual failed: ("Stride(_nanoseconds: 9223372036854775807)") is not equal to ("Stride(_nanoseconds: -9223372036854765807)")
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:55: error: -[OpenCombineTests.DispatchQueueSchedulerTests testSchedulerTimeTypeDistance] : XCTAssertEqual failed: ("Stride(_nanoseconds: 9223372036854775807)") is not equal to ("Stride(_nanoseconds: 9223372036854765376)")
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:56: error: -[OpenCombineTests.DispatchQueueSchedulerTests testSchedulerTimeTypeDistance] : XCTAssertEqual failed: ("Stride(_nanoseconds: 9223372036854775807)") is not equal to ("Stride(_nanoseconds: -9223372036854765376)")
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testSchedulerTimeTypeDistance]' failed (0.002 seconds).
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testSchedulerTimeTypeEquatable]' started.
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testSchedulerTimeTypeEquatable]' passed (0.000 seconds).
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testSchedulerTimeTypeHashable]' started.
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testSchedulerTimeTypeHashable]' passed (0.000 seconds).
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testStrideAddition]' started.
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testStrideAddition]' passed (0.000 seconds).
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testStrideCodable]' started.
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testStrideCodable]' passed (0.000 seconds).
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testStrideComparable]' started.
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testStrideComparable]' passed (0.000 seconds).
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testStrideFromDispatchTimeInterval]' started.
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testStrideFromDispatchTimeInterval]' passed (0.000 seconds).
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testStrideFromNumericValue]' started.
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testStrideFromNumericValue]' passed (0.000 seconds).
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testStrideFromTooMuchSeconds]' started.
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testStrideFromTooMuchSeconds]' passed (0.000 seconds).
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testStrideFromUnknownDispatchTimeIntervalCase]' started.
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:181: error: -[OpenCombineTests.DispatchQueueSchedulerTests testStrideFromUnknownDispatchTimeIntervalCase] : XCTAssertEqual failed: ("-1418980313362273167") is not equal to ("-1418980313362273200")
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:182: error: -[OpenCombineTests.DispatchQueueSchedulerTests testStrideFromUnknownDispatchTimeIntervalCase] : XCTAssertEqual failed: ("-125") is not equal to ("-128")
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:183: error: -[OpenCombineTests.DispatchQueueSchedulerTests testStrideFromUnknownDispatchTimeIntervalCase] : XCTAssertEqual failed: ("-42") is not equal to ("-57")
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:184: error: -[OpenCombineTests.DispatchQueueSchedulerTests testStrideFromUnknownDispatchTimeIntervalCase] : XCTAssertEqual failed: ("0") is not equal to ("-33")
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:185: error: -[OpenCombineTests.DispatchQueueSchedulerTests testStrideFromUnknownDispatchTimeIntervalCase] : XCTAssertEqual failed: ("0") is not equal to ("-17")
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:186: error: -[OpenCombineTests.DispatchQueueSchedulerTests testStrideFromUnknownDispatchTimeIntervalCase] : XCTAssertEqual failed: ("0") is not equal to ("-8")
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:187: error: -[OpenCombineTests.DispatchQueueSchedulerTests testStrideFromUnknownDispatchTimeIntervalCase] : XCTAssertEqual failed: ("0") is not equal to ("-3")
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:188: error: -[OpenCombineTests.DispatchQueueSchedulerTests testStrideFromUnknownDispatchTimeIntervalCase] : XCTAssertEqual failed: ("0") is not equal to ("-1")
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:190: error: -[OpenCombineTests.DispatchQueueSchedulerTests testStrideFromUnknownDispatchTimeIntervalCase] : XCTAssertEqual failed: ("0") is not equal to ("1")
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:191: error: -[OpenCombineTests.DispatchQueueSchedulerTests testStrideFromUnknownDispatchTimeIntervalCase] : XCTAssertEqual failed: ("0") is not equal to ("3")
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:192: error: -[OpenCombineTests.DispatchQueueSchedulerTests testStrideFromUnknownDispatchTimeIntervalCase] : XCTAssertEqual failed: ("0") is not equal to ("8")
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:193: error: -[OpenCombineTests.DispatchQueueSchedulerTests testStrideFromUnknownDispatchTimeIntervalCase] : XCTAssertEqual failed: ("0") is not equal to ("17")
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:194: error: -[OpenCombineTests.DispatchQueueSchedulerTests testStrideFromUnknownDispatchTimeIntervalCase] : XCTAssertEqual failed: ("0") is not equal to ("33")
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:195: error: -[OpenCombineTests.DispatchQueueSchedulerTests testStrideFromUnknownDispatchTimeIntervalCase] : XCTAssertEqual failed: ("42") is not equal to ("57")
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:196: error: -[OpenCombineTests.DispatchQueueSchedulerTests testStrideFromUnknownDispatchTimeIntervalCase] : XCTAssertEqual failed: ("125") is not equal to ("128")
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:197: error: -[OpenCombineTests.DispatchQueueSchedulerTests testStrideFromUnknownDispatchTimeIntervalCase] : XCTAssertEqual failed: ("3192705705065114667") is not equal to ("3192705705065114701")
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testStrideFromUnknownDispatchTimeIntervalCase]' failed (0.004 seconds).
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testStrideMultiplication]' started.
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testStrideMultiplication]' passed (0.000 seconds).
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testStrideSubtraction]' started.
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testStrideSubtraction]' passed (0.000 seconds).
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testStrideToDispatchTimeInterval]' started.
+Test Case '-[OpenCombineTests.DispatchQueueSchedulerTests testStrideToDispatchTimeInterval]' passed (0.000 seconds).
+Test Suite 'DispatchQueueSchedulerTests' failed at 2026-12-24 03:12:05.550.
+	 Executed 21 tests, with 24 failures (0 unexpected) in 1.392 (1.397) seconds
+Test Suite 'MapKeyPathTests' started at 2026-12-24 03:12:05.550.
+Test Case '-[OpenCombineTests.MapKeyPathTests testCancel]' started.
+Test Case '-[OpenCombineTests.MapKeyPathTests testCancel]' passed (0.001 seconds).
+Test Case '-[OpenCombineTests.MapKeyPathTests testCancelAlreadyCancelled]' started.
+Test Case '-[OpenCombineTests.MapKeyPathTests testCancelAlreadyCancelled]' passed (0.000 seconds).
+Test Case '-[OpenCombineTests.MapKeyPathTests testCompletion]' started.
+Test Case '-[OpenCombineTests.MapKeyPathTests testCompletion]' passed (0.001 seconds).
+Test Case '-[OpenCombineTests.MapKeyPathTests testDemandOnReceive]' started.
+Test Case '-[OpenCombineTests.MapKeyPathTests testDemandOnReceive]' passed (0.000 seconds).
+Test Case '-[OpenCombineTests.MapKeyPathTests testEmpty]' started.
+Test Case '-[OpenCombineTests.MapKeyPathTests testEmpty]' passed (0.001 seconds).
+Test Case '-[OpenCombineTests.MapKeyPathTests testError]' started.
+Test Case '-[OpenCombineTests.MapKeyPathTests testError]' passed (0.000 seconds).
+Test Case '-[OpenCombineTests.MapKeyPathTests testMapKeyPathLifecycle]' started.
+Test Case '-[OpenCombineTests.MapKeyPathTests testMapKeyPathLifecycle]' passed (0.000 seconds).
+Test Case '-[OpenCombineTests.MapKeyPathTests testMapKeyPathReceiveCompletionBeforeSubscription]' started.
+Test Case '-[OpenCombineTests.MapKeyPathTests testMapKeyPathReceiveCompletionBeforeSubscription]' passed (0.001 seconds).
+Test Case '-[OpenCombineTests.MapKeyPathTests testMapKeyPathReceiveValueBeforeSubscription]' started.
+Test Case '-[OpenCombineTests.MapKeyPathTests testMapKeyPathReceiveValueBeforeSubscription]' passed (0.002 seconds).
+Test Case '-[OpenCombineTests.MapKeyPathTests testMapKeyPathReflection]' started.
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/Helpers/TestReflection.swift:53: error: -[OpenCombineTests.MapKeyPathTests testMapKeyPathReflection] : XCTAssertTrue failed - "\Int.doubled" doesn't contain substring "KeyPath"
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/Helpers/TestReflection.swift:53: error: -[OpenCombineTests.MapKeyPathTests testMapKeyPathReflection] : XCTAssertTrue failed - "\Int.doubled" doesn't contain substring "KeyPath"
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/Helpers/TestReflection.swift:53: error: -[OpenCombineTests.MapKeyPathTests testMapKeyPathReflection] : XCTAssertTrue failed - "\Int.tripled" doesn't contain substring "KeyPath"
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/Helpers/TestReflection.swift:53: error: -[OpenCombineTests.MapKeyPathTests testMapKeyPathReflection] : XCTAssertTrue failed - "\Int.doubled" doesn't contain substring "KeyPath"
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/Helpers/TestReflection.swift:53: error: -[OpenCombineTests.MapKeyPathTests testMapKeyPathReflection] : XCTAssertTrue failed - "\Int.tripled" doesn't contain substring "KeyPath"
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/Helpers/TestReflection.swift:53: error: -[OpenCombineTests.MapKeyPathTests testMapKeyPathReflection] : XCTAssertTrue failed - "\Int.quadrupled" doesn't contain substring "KeyPath"
+Test Case '-[OpenCombineTests.MapKeyPathTests testMapKeyPathReflection]' failed (0.009 seconds).
+Test Case '-[OpenCombineTests.MapKeyPathTests testNoDemand]' started.
+Test Case '-[OpenCombineTests.MapKeyPathTests testNoDemand]' passed (0.000 seconds).
+Test Case '-[OpenCombineTests.MapKeyPathTests testRange]' started.
+Test Case '-[OpenCombineTests.MapKeyPathTests testRange]' passed (0.000 seconds).
+Test Case '-[OpenCombineTests.MapKeyPathTests testRequestDemandOnSubscribe]' started.
+Test Case '-[OpenCombineTests.MapKeyPathTests testRequestDemandOnSubscribe]' passed (0.000 seconds).
+Test Suite 'MapKeyPathTests' failed at 2026-12-24 03:12:05.567.
+	 Executed 13 tests, with 6 failures (0 unexpected) in 0.016 (0.017) seconds
+Test Suite 'PublisherConcurrencyTests' started at 2026-12-24 03:12:05.567.
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testNonThrowingCancel]' started.
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testNonThrowingCancel]' passed (0.102 seconds).
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testNonThrowingCancelAfterCompletion]' started.
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testNonThrowingCancelAfterCompletion]' passed (0.082 seconds).
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testNonThrowingCancelAlreadyCancelled]' started.
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testNonThrowingCancelAlreadyCancelled]' passed (0.076 seconds).
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testNonThrowingCancelBeforeSubscription]' started.
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testNonThrowingCancelBeforeSubscription]' passed (0.086 seconds).
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testNonThrowingCrashesWhenReceivingUnwantedInput]' started.
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testNonThrowingCrashesWhenReceivingUnwantedInput]' passed (0.001 seconds).
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testNonThrowingFinishesTwice]' started.
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testNonThrowingFinishesTwice]' passed (0.069 seconds).
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testNonThrowingInnerIsCancellable]' started.
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testNonThrowingInnerIsCancellable]' passed (0.001 seconds).
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testNonThrowingReceiveInputAfterCompletion]' started.
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testNonThrowingReceiveInputAfterCompletion]' passed (0.067 seconds).
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testNonThrowingReceiveInputBeforeSubscription]' started.
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testNonThrowingReceiveInputBeforeSubscription]' passed (0.014 seconds).
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testNonThrowingValuesFromSequence]' started.
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testNonThrowingValuesFromSequence]' passed (0.001 seconds).
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testReceiveSubscriptionTwiceNonThrowing]' started.
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testReceiveSubscriptionTwiceNonThrowing]' passed (0.001 seconds).
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testReceiveSubscriptionTwiceThrowing]' started.
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testReceiveSubscriptionTwiceThrowing]' passed (0.001 seconds).
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testRequestValuesBeforeSubscriptionNonThrowing]' started.
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testRequestValuesBeforeSubscriptionNonThrowing]' passed (0.099 seconds).
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testRequestValuesBeforeSubscriptionThrowing]' started.
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testRequestValuesBeforeSubscriptionThrowing]' passed (0.046 seconds).
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testThrowingCancel]' started.
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testThrowingCancel]' passed (0.018 seconds).
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testThrowingCancelAfterCompletion]' started.
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testThrowingCancelAfterCompletion]' passed (0.071 seconds).
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testThrowingCancelAlreadyCancelled]' started.
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testThrowingCancelAlreadyCancelled]' passed (0.086 seconds).
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testThrowingCancelBeforeSubscription]' started.
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testThrowingCancelBeforeSubscription]' passed (0.091 seconds).
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testThrowingCrashesWhenReceivingUnwantedInput]' started.
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testThrowingCrashesWhenReceivingUnwantedInput]' passed (0.001 seconds).
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testThrowingFailAfterSubscription]' started.
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testThrowingFailAfterSubscription]' passed (0.169 seconds).
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testThrowingFailBeforeSubscription]' started.
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testThrowingFailBeforeSubscription]' passed (0.038 seconds).
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testThrowingFailNonZeroDemand]' started.
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/ConcurrencyTests/PublisherConcurrencyTests.swift:976: error: -[OpenCombineTests.PublisherConcurrencyTests testThrowingFailNonZeroDemand] : XCTAssertEqual failed: ("0") is not equal to ("1")
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testThrowingFailNonZeroDemand]' failed (0.059 seconds).
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testThrowingFailTwice]' started.
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testThrowingFailTwice]' passed (0.296 seconds).
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testThrowingFailWithZeroDemand]' started.
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/ConcurrencyTests/PublisherConcurrencyTests.swift:1002: error: -[OpenCombineTests.PublisherConcurrencyTests testThrowingFailWithZeroDemand] : XCTAssertEqual failed: ("0") is not equal to ("1")
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testThrowingFailWithZeroDemand]' failed (0.001 seconds).
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testThrowingFinishAfterSubscription]' started.
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testThrowingFinishAfterSubscription]' passed (0.247 seconds).
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testThrowingFinishBeforeSubscription]' started.
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testThrowingFinishBeforeSubscription]' passed (0.036 seconds).
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testThrowingInnerIsCancellable]' started.
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testThrowingInnerIsCancellable]' passed (0.000 seconds).
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testThrowingReceiveInputAfterCompletion]' started.
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testThrowingReceiveInputAfterCompletion]' passed (0.090 seconds).
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testThrowingReceiveInputBeforeSubscription]' started.
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testThrowingReceiveInputBeforeSubscription]' passed (0.017 seconds).
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testThrowingValuesFromSequence]' started.
+Test Case '-[OpenCombineTests.PublisherConcurrencyTests testThrowingValuesFromSequence]' passed (0.001 seconds).
+Test Suite 'PublisherConcurrencyTests' failed at 2026-12-24 03:12:07.445.
+	 Executed 30 tests, with 2 failures (0 unexpected) in 1.869 (1.878) seconds
+Test Suite 'OpenCombineTests.xctest' failed at 2026-12-24 03:12:07.446.
+	 Executed 64 tests, with 32 failures (0 unexpected) in 3.277 (3.292) seconds
+Test Suite 'Selected tests' failed at 2026-12-24 03:12:07.446.
+	 Executed 64 tests, with 32 failures (0 unexpected) in 3.277 (3.294) seconds
+Note: Some test targets reported failures:
+  - OpenCombineTests (XCTest)

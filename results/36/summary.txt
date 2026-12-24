@@ -1,0 +1,24 @@
+===== SUMMARY (pkg OpenCombine/OpenCombine@0.14.0 --filter DispatchQueueSchedulerTests|MapKeyPathTests|PublisherConcurrencyTests, exit 1) =====
+	 Executed 13 tests, with 6 failures (0 unexpected) in 0.016 (0.017) seconds
+	 Executed 21 tests, with 24 failures (0 unexpected) in 1.392 (1.397) seconds
+	 Executed 30 tests, with 2 failures (0 unexpected) in 1.869 (1.878) seconds
+	 Executed 64 tests, with 32 failures (0 unexpected) in 3.277 (3.292) seconds
+	 Executed 64 tests, with 32 failures (0 unexpected) in 3.277 (3.294) seconds
+OpenCombine/OpenCombine 8576f0d
+----- failed expectations -----
+----- error lines -----
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:193: error: -[OpenCombineTests.DispatchQueueSchedulerTests testStrideFromUnknownDispatchTimeIntervalCase] : XCTAssertEqual failed: ("0") is not equal to ("17")
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:194: error: -[OpenCombineTests.DispatchQueueSchedulerTests testStrideFromUnknownDispatchTimeIntervalCase] : XCTAssertEqual failed: ("0") is not equal to ("33")
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:195: error: -[OpenCombineTests.DispatchQueueSchedulerTests testStrideFromUnknownDispatchTimeIntervalCase] : XCTAssertEqual failed: ("42") is not equal to ("57")
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:196: error: -[OpenCombineTests.DispatchQueueSchedulerTests testStrideFromUnknownDispatchTimeIntervalCase] : XCTAssertEqual failed: ("125") is not equal to ("128")
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:197: error: -[OpenCombineTests.DispatchQueueSchedulerTests testStrideFromUnknownDispatchTimeIntervalCase] : XCTAssertEqual failed: ("3192705705065114667") is not equal to ("3192705705065
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:40: error: -[OpenCombineTests.DispatchQueueSchedulerTests testSchedulerTimeTypeDistance] : XCTAssertEqual failed: ("Stride(_nanoseconds: 458)") is not equal to ("Stride(_nanoseconds: 431
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:41: error: -[OpenCombineTests.DispatchQueueSchedulerTests testSchedulerTimeTypeDistance] : XCTAssertEqual failed: ("Stride(_nanoseconds: -458)") is not equal to ("Stride(_nanoseconds: -4
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:53: error: -[OpenCombineTests.DispatchQueueSchedulerTests testSchedulerTimeTypeDistance] : XCTAssertEqual failed: ("Stride(_nanoseconds: 9223372036854775807)") is not equal to ("Stride(_
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:54: error: -[OpenCombineTests.DispatchQueueSchedulerTests testSchedulerTimeTypeDistance] : XCTAssertEqual failed: ("Stride(_nanoseconds: 9223372036854775807)") is not equal to ("Stride(_
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:55: error: -[OpenCombineTests.DispatchQueueSchedulerTests testSchedulerTimeTypeDistance] : XCTAssertEqual failed: ("Stride(_nanoseconds: 9223372036854775807)") is not equal to ("Stride(_
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:56: error: -[OpenCombineTests.DispatchQueueSchedulerTests testSchedulerTimeTypeDistance] : XCTAssertEqual failed: ("Stride(_nanoseconds: 9223372036854775807)") is not equal to ("Stride(_
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/DispatchTests/DispatchQueueSchedulerTests.swift:70: error: -[OpenCombineTests.DispatchQueueSchedulerTests testSchedulerTimeTypeAdvanced] : XCTAssertEqual failed: ("SchedulerTimeType(dispatchTime: Dispatch.DispatchTime(rawValue: 250))"
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/Helpers/TestReflection.swift:53: error: -[OpenCombineTests.MapKeyPathTests testMapKeyPathReflection] : XCTAssertTrue failed - "\Int.doubled" doesn't contain substring "KeyPath"
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/Helpers/TestReflection.swift:53: error: -[OpenCombineTests.MapKeyPathTests testMapKeyPathReflection] : XCTAssertTrue failed - "\Int.quadrupled" doesn't contain substring "KeyPath"
+/Users/runner/work/_temp/w/src/OpenCombine/Tests/OpenCombineTests/Helpers/TestReflection.swift:53: error: -[OpenCombineTests.MapKeyPathTests testMapKeyPathReflection] : XCTAssertTrue failed - "\Int.tripled" doesn't contain substring "KeyPath"
