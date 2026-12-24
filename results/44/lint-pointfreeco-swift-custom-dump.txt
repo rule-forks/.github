@@ -1,0 +1,6 @@
+ratchet: no rule has more findings than at 3a6514f
+rule codes lint: rule-forks/pointfreeco-swift-custom-dump@2e514a4f4af7: measure: the fork's own code is 129 declarations in 3149 lines that are not a typealias, a re-export or a one-call forwarder
+rule codes lint: rule-forks/pointfreeco-swift-custom-dump@2e514a4f4af7, working tree: clean; Quality · source would pass (exit 0)
+target import edge: /var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/rule-source-repair-e85f7069fe35f5a10a23839e150f83ec/pointfreeco-swift-custom-dump: could not read the manifest of pointfreeco-swift-issue-reporting (no sibling checkout, no .build/checkouts); imports of this package are not checked
+target import edge: /Users/runner/work/_temp/w/src/pointfreeco-swift-custom-dump: could not read the manifest of pointfreeco-swift-issue-reporting (no sibling checkout, no .build/checkouts); imports of this package are not checked
+target import edge: /var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/rule-source-baseline-20368ce2ae5e010f8af1d19fb60c7e12: could not read the manifest of pointfreeco-swift-issue-reporting (no sibling checkout, no .build/checkouts); imports of this package are not checked

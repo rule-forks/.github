@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/pointfreeco-swift-custom-dump@2e514a4f4af799932a0e51c449615f3a9e52469a, exit 0) =====
+lint --fix on rule-forks/pointfreeco-swift-custom-dump@2e514a4f4af799932a0e51c449615f3a9e52469a: exit 0, 0 files changed
+rule codes fork surface exit 0
+rule-forks/pointfreeco-swift-custom-dump 2e514a4
+----- failed expectations -----
+----- error lines -----
