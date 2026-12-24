@@ -1,0 +1,7 @@
+===== SUMMARY (fork-surface rule-forks/scinfu-SwiftSoup@3e18dbb164a5511b36069af834569d5bcc143ce8, exit 2) =====
+lint --fix on rule-forks/scinfu-SwiftSoup@3e18dbb164a5511b36069af834569d5bcc143ce8: exit 1, 69 files changed
+rule codes fork surface exit 2
+rule-forks/scinfu-SwiftSoup 3e18dbb
+----- failed expectations -----
+----- error lines -----
+rule codes fork surface: /Users/runner/work/_temp/w/src/scinfu-SwiftSoup: not compared: the compiler wrote no symbol graphs of the fork (/Users/runner/work/_temp/w/src/scinfu-SwiftSoup/Sources/String.Encoding.EncodingMIMETypeError.swift:454:16: error: expression uses unsafe constructs but is not mar
