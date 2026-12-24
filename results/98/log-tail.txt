@@ -1,0 +1,399 @@
+Test Case '-[ValetTests.ValetIntegrationTests test_stringForKey_canReadDataWrittenToValetAllocatedOnDifferentThread]' started.
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_canReadDataWrittenToValetAllocatedOnDifferentThread] : failed - Error removing objects from Valet <VALValet: 0x79fc950180> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlocked (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_canReadDataWrittenToValetAllocatedOnDifferentThread] : failed - Error removing objects from Valet <VALValet: 0x79fc950180> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlocked (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_canReadDataWrittenToValetAllocatedOnDifferentThread] : failed - Error removing objects from Valet <VALValet: 0x79fcbfde00> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleAfterFirstUnlock (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_canReadDataWrittenToValetAllocatedOnDifferentThread] : failed - Error removing objects from Valet <VALValet: 0x79fcbfde80> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenPasscodeSetThisDeviceOnly (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_canReadDataWrittenToValetAllocatedOnDifferentThread] : failed - Error removing objects from Valet <VALValet: 0x79fcbfdf00> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlockedThisDeviceOnly (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_canReadDataWrittenToValetAllocatedOnDifferentThread] : failed - Error removing objects from Valet <VALValet: 0x79fcbfdf80> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleAfterFirstUnlockThisDeviceOnly (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:731: error: -[ValetTests.ValetIntegrationTests test_stringForKey_canReadDataWrittenToValetAllocatedOnDifferentThread] : failed - Threw KeychainError.missingEntitlement trying to write value
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:739: error: -[ValetTests.ValetIntegrationTests test_stringForKey_canReadDataWrittenToValetAllocatedOnDifferentThread] : failed - Threw KeychainError.itemNotFound trying to read value
+Test Case '-[ValetTests.ValetIntegrationTests test_stringForKey_canReadDataWrittenToValetAllocatedOnDifferentThread]' failed (0.003 seconds).
+Test Case '-[ValetTests.ValetIntegrationTests test_stringForKey_equivalentValetsCanAccessSameData]' started.
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_equivalentValetsCanAccessSameData] : failed - Error removing objects from Valet <VALValet: 0x79fc950180> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlocked (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_equivalentValetsCanAccessSameData] : failed - Error removing objects from Valet <VALValet: 0x79fc950180> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlocked (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_equivalentValetsCanAccessSameData] : failed - Error removing objects from Valet <VALValet: 0x79fcbfe000> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleAfterFirstUnlock (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_equivalentValetsCanAccessSameData] : failed - Error removing objects from Valet <VALValet: 0x79fcbfe080> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenPasscodeSetThisDeviceOnly (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_equivalentValetsCanAccessSameData] : failed - Error removing objects from Valet <VALValet: 0x79fcbfe100> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlockedThisDeviceOnly (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_equivalentValetsCanAccessSameData] : failed - Error removing objects from Valet <VALValet: 0x79fcbfe180> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleAfterFirstUnlockThisDeviceOnly (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Sources/Valet/Internal/Slice.swift:149: error: -[ValetTests.ValetIntegrationTests test_stringForKey_equivalentValetsCanAccessSameData] : failed: caught error: "KeychainError.missingEntitlement"
+Test Case '-[ValetTests.ValetIntegrationTests test_stringForKey_equivalentValetsCanAccessSameData]' failed (0.004 seconds).
+Test Case '-[ValetTests.ValetIntegrationTests test_stringForKey_failsForDataNotBackedByString]' started.
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_failsForDataNotBackedByString] : failed - Error removing objects from Valet <VALValet: 0x79fc950180> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlocked (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_failsForDataNotBackedByString] : failed - Error removing objects from Valet <VALValet: 0x79fc950180> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlocked (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_failsForDataNotBackedByString] : failed - Error removing objects from Valet <VALValet: 0x79fcbfdf00> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleAfterFirstUnlock (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_failsForDataNotBackedByString] : failed - Error removing objects from Valet <VALValet: 0x79fcbfdf80> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenPasscodeSetThisDeviceOnly (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_failsForDataNotBackedByString] : failed - Error removing objects from Valet <VALValet: 0x79fcbfcb00> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlockedThisDeviceOnly (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_failsForDataNotBackedByString] : failed - Error removing objects from Valet <VALValet: 0x79fcbfe200> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleAfterFirstUnlockThisDeviceOnly (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Sources/Valet/Internal/Slice.swift:149: error: -[ValetTests.ValetIntegrationTests test_stringForKey_failsForDataNotBackedByString] : failed: caught error: "KeychainError.missingEntitlement"
+Test Case '-[ValetTests.ValetIntegrationTests test_stringForKey_failsForDataNotBackedByString]' failed (0.003 seconds).
+Test Case '-[ValetTests.ValetIntegrationTests test_stringForKey_retrievesStringForValidKey]' started.
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_retrievesStringForValidKey] : failed - Error removing objects from Valet <VALValet: 0x79fc950180> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlocked (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_retrievesStringForValidKey] : failed - Error removing objects from Valet <VALValet: 0x79fc950180> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlocked (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_retrievesStringForValidKey] : failed - Error removing objects from Valet <VALValet: 0x79fcbfdf80> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleAfterFirstUnlock (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_retrievesStringForValidKey] : failed - Error removing objects from Valet <VALValet: 0x79fcbfcb00> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenPasscodeSetThisDeviceOnly (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_retrievesStringForValidKey] : failed - Error removing objects from Valet <VALValet: 0x79fcbfe200> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlockedThisDeviceOnly (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_retrievesStringForValidKey] : failed - Error removing objects from Valet <VALValet: 0x79fcbfe280> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleAfterFirstUnlockThisDeviceOnly (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Sources/Valet/Internal/Slice.swift:149: error: -[ValetTests.ValetIntegrationTests test_stringForKey_retrievesStringForValidKey] : failed: caught error: "KeychainError.missingEntitlement"
+Test Case '-[ValetTests.ValetIntegrationTests test_stringForKey_retrievesStringForValidKey]' failed (0.003 seconds).
+Test Case '-[ValetTests.ValetIntegrationTests test_stringForKey_succeedsForDataBackedByString]' started.
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_succeedsForDataBackedByString] : failed - Error removing objects from Valet <VALValet: 0x79fc950180> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlocked (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_succeedsForDataBackedByString] : failed - Error removing objects from Valet <VALValet: 0x79fc950180> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlocked (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_succeedsForDataBackedByString] : failed - Error removing objects from Valet <VALValet: 0x79fcbfcb00> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleAfterFirstUnlock (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_succeedsForDataBackedByString] : failed - Error removing objects from Valet <VALValet: 0x79fcbfe200> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenPasscodeSetThisDeviceOnly (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_succeedsForDataBackedByString] : failed - Error removing objects from Valet <VALValet: 0x79fcbfe280> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlockedThisDeviceOnly (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_succeedsForDataBackedByString] : failed - Error removing objects from Valet <VALValet: 0x79fcbfe300> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleAfterFirstUnlockThisDeviceOnly (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Sources/Valet/Internal/Slice.swift:149: error: -[ValetTests.ValetIntegrationTests test_stringForKey_succeedsForDataBackedByString] : failed: caught error: "KeychainError.missingEntitlement"
+Test Case '-[ValetTests.ValetIntegrationTests test_stringForKey_succeedsForDataBackedByString]' failed (0.003 seconds).
+Test Case '-[ValetTests.ValetIntegrationTests test_stringForKey_throwsItemNotFoundForKeyWithNoValue]' started.
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_throwsItemNotFoundForKeyWithNoValue] : failed - Error removing objects from Valet <VALValet: 0x79fc950180> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlocked (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_throwsItemNotFoundForKeyWithNoValue] : failed - Error removing objects from Valet <VALValet: 0x79fc950180> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlocked (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_throwsItemNotFoundForKeyWithNoValue] : failed - Error removing objects from Valet <VALValet: 0x79fcbfe200> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleAfterFirstUnlock (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_throwsItemNotFoundForKeyWithNoValue] : failed - Error removing objects from Valet <VALValet: 0x79fcbfe280> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenPasscodeSetThisDeviceOnly (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_throwsItemNotFoundForKeyWithNoValue] : failed - Error removing objects from Valet <VALValet: 0x79fcbfe300> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlockedThisDeviceOnly (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_throwsItemNotFoundForKeyWithNoValue] : failed - Error removing objects from Valet <VALValet: 0x79fcbfe380> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleAfterFirstUnlockThisDeviceOnly (Valet): KeychainError.missingEntitlement
+Test Case '-[ValetTests.ValetIntegrationTests test_stringForKey_throwsItemNotFoundForKeyWithNoValue]' failed (0.003 seconds).
+Test Case '-[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingAccessibility_throwsItemNotFound]' started.
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingAccessibility_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fc950180> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlocked (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingAccessibility_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fc950180> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlocked (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingAccessibility_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fcbfe280> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleAfterFirstUnlock (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingAccessibility_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fcbfe300> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenPasscodeSetThisDeviceOnly (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingAccessibility_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fcbfe380> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlockedThisDeviceOnly (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingAccessibility_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fcbfe400> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleAfterFirstUnlockThisDeviceOnly (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Sources/Valet/Internal/Slice.swift:149: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingAccessibility_throwsItemNotFound] : failed: caught error: "KeychainError.missingEntitlement"
+Test Case '-[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingAccessibility_throwsItemNotFound]' failed (0.003 seconds).
+Test Case '-[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingIdentifier_throwsItemNotFound]' started.
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingIdentifier_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fc950180> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlocked (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingIdentifier_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fc950180> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlocked (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingIdentifier_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fcbfdc80> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleAfterFirstUnlock (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingIdentifier_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fcbfdd00> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenPasscodeSetThisDeviceOnly (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingIdentifier_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fcbfdd80> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlockedThisDeviceOnly (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingIdentifier_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fcbfe480> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleAfterFirstUnlockThisDeviceOnly (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Sources/Valet/Internal/Slice.swift:149: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingIdentifier_throwsItemNotFound] : failed: caught error: "KeychainError.missingEntitlement"
+Test Case '-[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingIdentifier_throwsItemNotFound]' failed (0.002 seconds).
+Test Case '-[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingIdentifierInSameAccessGroup_throwsItemNotFound]' started.
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingIdentifierInSameAccessGroup_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fc950180> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlocked (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingIdentifierInSameAccessGroup_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fc950180> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlocked (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingIdentifierInSameAccessGroup_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fcbfe280> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleAfterFirstUnlock (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingIdentifierInSameAccessGroup_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fcbfe300> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenPasscodeSetThisDeviceOnly (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingIdentifierInSameAccessGroup_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fcbfe400> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlockedThisDeviceOnly (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingIdentifierInSameAccessGroup_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fcbfe500> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleAfterFirstUnlockThisDeviceOnly (Valet): KeychainError.missingEntitlement
+Test Case '-[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingIdentifierInSameAccessGroup_throwsItemNotFound]' failed (0.002 seconds).
+Test Case '-[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingIdentifierInSameiCloudGroup_throwsItemNotFound]' started.
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingIdentifierInSameiCloudGroup_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fc950180> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlocked (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingIdentifierInSameiCloudGroup_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fc950180> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlocked (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingIdentifierInSameiCloudGroup_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fcbfdc80> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleAfterFirstUnlock (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingIdentifierInSameiCloudGroup_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fcbfdd00> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenPasscodeSetThisDeviceOnly (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingIdentifierInSameiCloudGroup_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fcbfe480> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlockedThisDeviceOnly (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingIdentifierInSameiCloudGroup_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fcbfe580> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleAfterFirstUnlockThisDeviceOnly (Valet): KeychainError.missingEntitlement
+Test Case '-[ValetTests.ValetIntegrationTests test_stringForKey_withDifferingIdentifierInSameiCloudGroup_throwsItemNotFound]' failed (0.002 seconds).
+Test Case '-[ValetTests.ValetIntegrationTests test_stringForKey_withEquivalentConfigurationButDifferingFlavor_throwsItemNotFound]' started.
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withEquivalentConfigurationButDifferingFlavor_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fc950180> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlocked (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withEquivalentConfigurationButDifferingFlavor_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fc950180> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlocked (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withEquivalentConfigurationButDifferingFlavor_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fcbfe280> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleAfterFirstUnlock (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withEquivalentConfigurationButDifferingFlavor_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fcbfe300> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenPasscodeSetThisDeviceOnly (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withEquivalentConfigurationButDifferingFlavor_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fcbfe400> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlockedThisDeviceOnly (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withEquivalentConfigurationButDifferingFlavor_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fcbfe600> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleAfterFirstUnlockThisDeviceOnly (Valet): KeychainError.missingEntitlement
+Test Case '-[ValetTests.ValetIntegrationTests test_stringForKey_withEquivalentConfigurationButDifferingFlavor_throwsItemNotFound]' failed (0.002 seconds).
+Test Case '-[ValetTests.ValetIntegrationTests test_stringForKey_withSameIdentifierInDifferentAccessGroup_throwsItemNotFound]' started.
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withSameIdentifierInDifferentAccessGroup_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fc950180> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlocked (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withSameIdentifierInDifferentAccessGroup_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fc950180> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlocked (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withSameIdentifierInDifferentAccessGroup_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fcbfdc80> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleAfterFirstUnlock (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withSameIdentifierInDifferentAccessGroup_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fcbfdd00> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenPasscodeSetThisDeviceOnly (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withSameIdentifierInDifferentAccessGroup_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fcbfe480> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlockedThisDeviceOnly (Valet): KeychainError.missingEntitlement
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withSameIdentifierInDifferentAccessGroup_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fcbfe680> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleAfterFirstUnlockThisDeviceOnly (Valet): KeychainError.missingEntitlement
+Test Case '-[ValetTests.ValetIntegrationTests test_stringForKey_withSameIdentifierInDifferentAccessGroup_throwsItemNotFound]' failed (0.002 seconds).
+Test Suite 'ValetIntegrationTests' failed at 2026-12-24 12:08:59.216.
+	 Executed 68 tests, with 539 failures (22 unexpected) in 0.783 (0.792) seconds
+Test Suite 'ValetMacTests' started at 2026-12-24 12:08:59.216.
+Test Case '-[ValetTests.ValetMacTests test_migrateObjectsFromPreCatalina_migratesDataWrittenPreCatalina]' started.
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/MacTests.swift:272: error: -[ValetTests.ValetMacTests test_migrateObjectsFromPreCatalina_migratesDataWrittenPreCatalina] : XCTAssertNoThrow failed: threw error "KeychainError.missingEntitlement"
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/MacTests.swift:273: error: -[ValetTests.ValetMacTests test_migrateObjectsFromPreCatalina_migratesDataWrittenPreCatalina] : XCTAssertEqual failed: threw error "KeychainError.itemNotFound"
+Test Case '-[ValetTests.ValetMacTests test_migrateObjectsFromPreCatalina_migratesDataWrittenPreCatalina]' failed (0.008 seconds).
+Test Case '-[ValetTests.ValetMacTests test_setStringForKey_neutralizesMacOSAccessControlListVuln]' started.
+/Users/runner/work/_temp/w/src/square-Valet/Sources/Valet/Internal/Slice.swift:149: error: -[ValetTests.ValetMacTests test_setStringForKey_neutralizesMacOSAccessControlListVuln] : failed: caught error: "KeychainError.missingEntitlement"
+Test Case '-[ValetTests.ValetMacTests test_setStringForKey_neutralizesMacOSAccessControlListVuln]' failed (0.001 seconds).
+Test Case '-[ValetTests.ValetMacTests test_withExplicitlySet_assignsExplicitIdentifier]' started.
+Test Case '-[ValetTests.ValetMacTests test_withExplicitlySet_assignsExplicitIdentifier]' passed (0.000 seconds).
+Test Case '-[ValetTests.ValetMacTests test_withExplicitlySet_canAccessKeychain]' started.
+Test Case '-[ValetTests.ValetMacTests test_withExplicitlySet_canAccessKeychain]' passed (0.001 seconds).
+Test Case '-[ValetTests.ValetMacTests test_withExplicitlySet_canReadWrittenString]' started.
+Test Case '-[ValetTests.ValetMacTests test_withExplicitlySet_canReadWrittenString]' passed (0.000 seconds).
+Test Case '-[ValetTests.ValetMacTests test_withExplicitlySet_createsObjectWithCorrectAccessibility]' started.
+Test Case '-[ValetTests.ValetMacTests test_withExplicitlySet_createsObjectWithCorrectAccessibility]' passed (0.000 seconds).
+Test Case '-[ValetTests.ValetMacTests test_withExplicitlySet_vendsSameObjectWhenSameConfigurationRequested]' started.
+Test Case '-[ValetTests.ValetMacTests test_withExplicitlySet_vendsSameObjectWhenSameConfigurationRequested]' passed (0.000 seconds).
+Test Suite 'ValetMacTests' failed at 2026-12-24 12:08:59.227.
+	 Executed 7 tests, with 3 failures (2 unexpected) in 0.010 (0.011) seconds
+Test Suite 'ValetTests' started at 2026-12-24 12:08:59.227.
+Test Case '-[ValetTests.ValetTests test_differentValetFlavorsWithEquivalentConfiguration_areNotEqual]' started.
+Test Case '-[ValetTests.ValetTests test_differentValetFlavorsWithEquivalentConfiguration_areNotEqual]' passed (0.000 seconds).
+Test Case '-[ValetTests.ValetTests test_init_createsCorrectBackingService]' started.
+Test Case '-[ValetTests.ValetTests test_init_createsCorrectBackingService]' passed (0.000 seconds).
+Test Case '-[ValetTests.ValetTests test_init_createsCorrectBackingService_cloud]' started.
+Test Case '-[ValetTests.ValetTests test_init_createsCorrectBackingService_cloud]' passed (0.000 seconds).
+Test Case '-[ValetTests.ValetTests test_init_createsCorrectBackingService_cloudSharedAccess]' started.
+Test Case '-[ValetTests.ValetTests test_init_createsCorrectBackingService_cloudSharedAccess]' passed (0.000 seconds).
+Test Case '-[ValetTests.ValetTests test_init_createsCorrectBackingService_sharedAccess]' started.
+Test Case '-[ValetTests.ValetTests test_init_createsCorrectBackingService_sharedAccess]' passed (0.000 seconds).
+Test Case '-[ValetTests.ValetTests test_init_createsCorrectBackingService_sharedAccess_withIdentifier]' started.
+Test Case '-[ValetTests.ValetTests test_init_createsCorrectBackingService_sharedAccess_withIdentifier]' passed (0.000 seconds).
+Test Case '-[ValetTests.ValetTests test_migrateObjectsMatching_failsForBadQueries]' started.
+Test Case '-[ValetTests.ValetTests test_migrateObjectsMatching_failsForBadQueries]' passed (0.002 seconds).
+Test Case '-[ValetTests.ValetTests test_valetsWithDifferingAccessibility_areNotEqual]' started.
+Test Case '-[ValetTests.ValetTests test_valetsWithDifferingAccessibility_areNotEqual]' passed (0.000 seconds).
+Test Case '-[ValetTests.ValetTests test_valetsWithDifferingIdentifier_areNotEqual]' started.
+Test Case '-[ValetTests.ValetTests test_valetsWithDifferingIdentifier_areNotEqual]' passed (0.000 seconds).
+Test Case '-[ValetTests.ValetTests test_valetsWithSameConfiguration_areEqual]' started.
+Test Case '-[ValetTests.ValetTests test_valetsWithSameConfiguration_areEqual]' passed (0.000 seconds).
+Test Suite 'ValetTests' passed at 2026-12-24 12:08:59.231.
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.003 (0.005) seconds
+Test Suite 'ValetTests.xctest' failed at 2026-12-24 12:08:59.231.
+	 Executed 138 tests, with 542 failures (24 unexpected) in 0.814 (0.831) seconds
+Test Suite 'All tests' failed at 2026-12-24 12:08:59.231.
+	 Executed 138 tests, with 542 failures (24 unexpected) in 0.814 (0.832) seconds
+Test Suite 'All tests' started at 2026-12-24 12:08:59.329.
+Test Suite 'ValetObjectiveCBridgeTests.xctest' started at 2026-12-24 12:08:59.330.
+Test Suite 'VALSecureEnclaveValetTests' started at 2026-12-24 12:08:59.330.
+Test Case '-[VALSecureEnclaveValetTests test_sharedAccessGroupValetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlBiometricAny]' started.
+Test Case '-[VALSecureEnclaveValetTests test_sharedAccessGroupValetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlBiometricAny]' passed (0.001 seconds).
+Test Case '-[VALSecureEnclaveValetTests test_sharedAccessGroupValetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlBiometricCurrentSet]' started.
+Test Case '-[VALSecureEnclaveValetTests test_sharedAccessGroupValetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlBiometricCurrentSet]' passed (0.000 seconds).
+Test Case '-[VALSecureEnclaveValetTests test_sharedAccessGroupValetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlDevicePasscode]' started.
+Test Case '-[VALSecureEnclaveValetTests test_sharedAccessGroupValetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlDevicePasscode]' passed (0.000 seconds).
+Test Case '-[VALSecureEnclaveValetTests test_sharedAccessGroupValetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlUserPresence]' started.
+Test Case '-[VALSecureEnclaveValetTests test_sharedAccessGroupValetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlUserPresence]' passed (0.000 seconds).
+Test Case '-[VALSecureEnclaveValetTests test_sharedAccessGroupValetWithIdentifier_accessibility_returnsNilWhenIdentifierIsEmpty]' started.
+Test Case '-[VALSecureEnclaveValetTests test_sharedAccessGroupValetWithIdentifier_accessibility_returnsNilWhenIdentifierIsEmpty]' passed (0.000 seconds).
+Test Case '-[VALSecureEnclaveValetTests test_sharedAppGroupValetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlBiometricAny]' started.
+Test Case '-[VALSecureEnclaveValetTests test_sharedAppGroupValetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlBiometricAny]' passed (0.000 seconds).
+Test Case '-[VALSecureEnclaveValetTests test_sharedAppGroupValetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlBiometricCurrentSet]' started.
+Test Case '-[VALSecureEnclaveValetTests test_sharedAppGroupValetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlBiometricCurrentSet]' passed (0.000 seconds).
+Test Case '-[VALSecureEnclaveValetTests test_sharedAppGroupValetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlDevicePasscode]' started.
+Test Case '-[VALSecureEnclaveValetTests test_sharedAppGroupValetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlDevicePasscode]' passed (0.000 seconds).
+Test Case '-[VALSecureEnclaveValetTests test_sharedAppGroupValetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlUserPresence]' started.
+Test Case '-[VALSecureEnclaveValetTests test_sharedAppGroupValetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlUserPresence]' passed (0.000 seconds).
+Test Case '-[VALSecureEnclaveValetTests test_sharedAppGroupValetWithIdentifier_accessibility_returnsNilWhenIdentifierIsEmpty]' started.
+Test Case '-[VALSecureEnclaveValetTests test_sharedAppGroupValetWithIdentifier_accessibility_returnsNilWhenIdentifierIsEmpty]' passed (0.000 seconds).
+Test Case '-[VALSecureEnclaveValetTests test_valetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlBiometricAny]' started.
+Test Case '-[VALSecureEnclaveValetTests test_valetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlBiometricAny]' passed (0.000 seconds).
+Test Case '-[VALSecureEnclaveValetTests test_valetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlBiometricCurrentSet]' started.
+Test Case '-[VALSecureEnclaveValetTests test_valetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlBiometricCurrentSet]' passed (0.000 seconds).
+Test Case '-[VALSecureEnclaveValetTests test_valetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlDevicePasscode]' started.
+Test Case '-[VALSecureEnclaveValetTests test_valetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlDevicePasscode]' passed (0.000 seconds).
+Test Case '-[VALSecureEnclaveValetTests test_valetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlUserPresence]' started.
+Test Case '-[VALSecureEnclaveValetTests test_valetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlUserPresence]' passed (0.000 seconds).
+Test Case '-[VALSecureEnclaveValetTests test_valetWithIdentifier_accessibility_returnsNilWhenIdentifierIsEmpty]' started.
+Test Case '-[VALSecureEnclaveValetTests test_valetWithIdentifier_accessibility_returnsNilWhenIdentifierIsEmpty]' passed (0.000 seconds).
+Test Suite 'VALSecureEnclaveValetTests' passed at 2026-12-24 12:08:59.335.
+	 Executed 15 tests, with 0 failures (0 unexpected) in 0.003 (0.005) seconds
+Test Suite 'VALSinglePromptSecureEnclaveValetTests' started at 2026-12-24 12:08:59.335.
+Test Case '-[VALSinglePromptSecureEnclaveValetTests test_sharedAccessGroupValetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlBiometricAny]' started.
+Test Case '-[VALSinglePromptSecureEnclaveValetTests test_sharedAccessGroupValetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlBiometricAny]' passed (0.003 seconds).
+Test Case '-[VALSinglePromptSecureEnclaveValetTests test_sharedAccessGroupValetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlBiometricCurrentSet]' started.
+Test Case '-[VALSinglePromptSecureEnclaveValetTests test_sharedAccessGroupValetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlBiometricCurrentSet]' passed (0.001 seconds).
+Test Case '-[VALSinglePromptSecureEnclaveValetTests test_sharedAccessGroupValetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlDevicePasscode]' started.
+Test Case '-[VALSinglePromptSecureEnclaveValetTests test_sharedAccessGroupValetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlDevicePasscode]' passed (0.001 seconds).
+Test Case '-[VALSinglePromptSecureEnclaveValetTests test_sharedAccessGroupValetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlUserPresence]' started.
+Test Case '-[VALSinglePromptSecureEnclaveValetTests test_sharedAccessGroupValetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlUserPresence]' passed (0.001 seconds).
+Test Case '-[VALSinglePromptSecureEnclaveValetTests test_sharedAccessGroupValetWithIdentifier_accessibility_returnsNilWhenIdentifierIsEmpty]' started.
+Test Case '-[VALSinglePromptSecureEnclaveValetTests test_sharedAccessGroupValetWithIdentifier_accessibility_returnsNilWhenIdentifierIsEmpty]' passed (0.000 seconds).
+Test Case '-[VALSinglePromptSecureEnclaveValetTests test_sharedAppGroupValetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlBiometricAny]' started.
+Test Case '-[VALSinglePromptSecureEnclaveValetTests test_sharedAppGroupValetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlBiometricAny]' passed (0.001 seconds).
+Test Case '-[VALSinglePromptSecureEnclaveValetTests test_sharedAppGroupValetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlBiometricCurrentSet]' started.
+Test Case '-[VALSinglePromptSecureEnclaveValetTests test_sharedAppGroupValetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlBiometricCurrentSet]' passed (0.001 seconds).
+Test Case '-[VALSinglePromptSecureEnclaveValetTests test_sharedAppGroupValetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlDevicePasscode]' started.
+Test Case '-[VALSinglePromptSecureEnclaveValetTests test_sharedAppGroupValetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlDevicePasscode]' passed (0.001 seconds).
+Test Case '-[VALSinglePromptSecureEnclaveValetTests test_sharedAppGroupValetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlUserPresence]' started.
+Test Case '-[VALSinglePromptSecureEnclaveValetTests test_sharedAppGroupValetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlUserPresence]' passed (0.001 seconds).
+Test Case '-[VALSinglePromptSecureEnclaveValetTests test_sharedAppGroupValetWithIdentifier_accessibility_returnsNilWhenIdentifierIsEmpty]' started.
+Test Case '-[VALSinglePromptSecureEnclaveValetTests test_sharedAppGroupValetWithIdentifier_accessibility_returnsNilWhenIdentifierIsEmpty]' passed (0.000 seconds).
+Test Case '-[VALSinglePromptSecureEnclaveValetTests test_valetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlBiometricAny]' started.
+Test Case '-[VALSinglePromptSecureEnclaveValetTests test_valetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlBiometricAny]' passed (0.001 seconds).
+Test Case '-[VALSinglePromptSecureEnclaveValetTests test_valetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlBiometricCurrentSet]' started.
+Test Case '-[VALSinglePromptSecureEnclaveValetTests test_valetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlBiometricCurrentSet]' passed (0.001 seconds).
+Test Case '-[VALSinglePromptSecureEnclaveValetTests test_valetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlDevicePasscode]' started.
+Test Case '-[VALSinglePromptSecureEnclaveValetTests test_valetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlDevicePasscode]' passed (0.001 seconds).
+Test Case '-[VALSinglePromptSecureEnclaveValetTests test_valetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlUserPresence]' started.
+Test Case '-[VALSinglePromptSecureEnclaveValetTests test_valetWithIdentifier_accessControl_returnsCorrectValet_VALSecureEnclaveAccessControlUserPresence]' passed (0.001 seconds).
+Test Case '-[VALSinglePromptSecureEnclaveValetTests test_valetWithIdentifier_accessibility_returnsNilWhenIdentifierIsEmpty]' started.
+Test Case '-[VALSinglePromptSecureEnclaveValetTests test_valetWithIdentifier_accessibility_returnsNilWhenIdentifierIsEmpty]' passed (0.000 seconds).
+Test Suite 'VALSinglePromptSecureEnclaveValetTests' passed at 2026-12-24 12:08:59.355.
+	 Executed 15 tests, with 0 failures (0 unexpected) in 0.018 (0.020) seconds
+Test Suite 'VALValetTests' started at 2026-12-24 12:08:59.355.
+Test Case '-[VALValetTests test_containsObjectForKey_returnsFalseWhenObjectDoesNotExistInKeychain]' started.
+Test Case '-[VALValetTests test_containsObjectForKey_returnsFalseWhenObjectDoesNotExistInKeychain]' passed (0.001 seconds).
+Test Case '-[VALValetTests test_containsObjectForKey_returnsTrueWhenObjectExistsInKeychain]' started.
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetObjectiveCBridgeTests/VALValetTests.m:259: error: -[VALValetTests test_containsObjectForKey_returnsTrueWhenObjectExistsInKeychain] : (([valet containsObjectForKey:NSStringFromSelector(_cmd)]) is true) failed
+Test Case '-[VALValetTests test_containsObjectForKey_returnsTrueWhenObjectExistsInKeychain]' failed (0.061 seconds).
+Test Case '-[VALValetTests test_iCloudValetWithExplicitlySetIdentifier_accessibility_returnsCorrectValet_VALCloudAccessibilityAfterFirstUnlock]' started.
+Test Case '-[VALValetTests test_iCloudValetWithExplicitlySetIdentifier_accessibility_returnsCorrectValet_VALCloudAccessibilityAfterFirstUnlock]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_iCloudValetWithExplicitlySetIdentifier_accessibility_returnsCorrectValet_VALCloudAccessibilityWhenUnlocked]' started.
+Test Case '-[VALValetTests test_iCloudValetWithExplicitlySetIdentifier_accessibility_returnsCorrectValet_VALCloudAccessibilityWhenUnlocked]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_iCloudValetWithExplicitlySetIdentifier_accessibility_returnsNilWhenIdentifierIsEmpty]' started.
+Test Case '-[VALValetTests test_iCloudValetWithExplicitlySetIdentifier_accessibility_returnsNilWhenIdentifierIsEmpty]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_iCloudValetWithExplicitlySetSharedGroupIdentifier_accessibility_returnsCorrectValet_VALCloudAccessibilityAfterFirstUnlock]' started.
+Test Case '-[VALValetTests test_iCloudValetWithExplicitlySetSharedGroupIdentifier_accessibility_returnsCorrectValet_VALCloudAccessibilityAfterFirstUnlock]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_iCloudValetWithExplicitlySetSharedGroupIdentifier_accessibility_returnsCorrectValet_VALCloudAccessibilityWhenUnlocked]' started.
+Test Case '-[VALValetTests test_iCloudValetWithExplicitlySetSharedGroupIdentifier_accessibility_returnsCorrectValet_VALCloudAccessibilityWhenUnlocked]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_iCloudValetWithExplicitlySetSharedGroupIdentifier_accessibility_returnsNilWhenIdentifierIsEmpty]' started.
+Test Case '-[VALValetTests test_iCloudValetWithExplicitlySetSharedGroupIdentifier_accessibility_returnsNilWhenIdentifierIsEmpty]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_iCloudValetWithIdentifier_accessibility_returnsCorrectValet_VALCloudAccessibilityAfterFirstUnlock]' started.
+Test Case '-[VALValetTests test_iCloudValetWithIdentifier_accessibility_returnsCorrectValet_VALCloudAccessibilityAfterFirstUnlock]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_iCloudValetWithIdentifier_accessibility_returnsCorrectValet_VALCloudAccessibilityWhenUnlocked]' started.
+Test Case '-[VALValetTests test_iCloudValetWithIdentifier_accessibility_returnsCorrectValet_VALCloudAccessibilityWhenUnlocked]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_iCloudValetWithIdentifier_accessibility_returnsNilWhenIdentifierIsEmpty]' started.
+Test Case '-[VALValetTests test_iCloudValetWithIdentifier_accessibility_returnsNilWhenIdentifierIsEmpty]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_iCloudValetWithSharedAccessGroupIdentifier_accessibility_returnsCorrectValet_VALCloudAccessibilityAfterFirstUnlock]' started.
+Test Case '-[VALValetTests test_iCloudValetWithSharedAccessGroupIdentifier_accessibility_returnsCorrectValet_VALCloudAccessibilityAfterFirstUnlock]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_iCloudValetWithSharedAccessGroupIdentifier_accessibility_returnsCorrectValet_VALCloudAccessibilityWhenUnlocked]' started.
+Test Case '-[VALValetTests test_iCloudValetWithSharedAccessGroupIdentifier_accessibility_returnsCorrectValet_VALCloudAccessibilityWhenUnlocked]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_iCloudValetWithSharedAccessGroupIdentifier_accessibility_returnsNilWhenIdentifierIsEmpty]' started.
+Test Case '-[VALValetTests test_iCloudValetWithSharedAccessGroupIdentifier_accessibility_returnsNilWhenIdentifierIsEmpty]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_iCloudValetWithSharedAppGroupIdentifier_accessibility_returnsCorrectValet_VALCloudAccessibilityAfterFirstUnlock]' started.
+Test Case '-[VALValetTests test_iCloudValetWithSharedAppGroupIdentifier_accessibility_returnsCorrectValet_VALCloudAccessibilityAfterFirstUnlock]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_iCloudValetWithSharedAppGroupIdentifier_accessibility_returnsCorrectValet_VALCloudAccessibilityWhenUnlocked]' started.
+Test Case '-[VALValetTests test_iCloudValetWithSharedAppGroupIdentifier_accessibility_returnsCorrectValet_VALCloudAccessibilityWhenUnlocked]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_iCloudValetWithSharedAppGroupIdentifier_accessibility_returnsNilWhenIdentifierIsEmpty]' started.
+Test Case '-[VALValetTests test_iCloudValetWithSharedAppGroupIdentifier_accessibility_returnsNilWhenIdentifierIsEmpty]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_migrateObjectsFrom_compactMap_error_preventingMigrationPreventsAllMigration]' started.
+Test Case '-[VALValetTests test_migrateObjectsFrom_compactMap_error_preventingMigrationPreventsAllMigration]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_migrateObjectsFrom_compactMap_error_preventingMigrationReturnsNoError]' started.
+Test Case '-[VALValetTests test_migrateObjectsFrom_compactMap_error_preventingMigrationReturnsNoError]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_migrateObjectsFrom_compactMap_error_returningNilDoesNotMigratePair]' started.
+Test Case '-[VALValetTests test_migrateObjectsFrom_compactMap_error_returningNilDoesNotMigratePair]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_migrateObjectsFrom_compactMap_error_successfullyMigratesSingleValue]' started.
+Test Case '-[VALValetTests test_migrateObjectsFrom_compactMap_error_successfullyMigratesSingleValue]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_migrateObjectsFrom_compactMap_error_successfullyMigratesTransformedKey]' started.
+Test Case '-[VALValetTests test_migrateObjectsFrom_compactMap_error_successfullyMigratesTransformedKey]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_migrateObjectsFrom_compactMap_error_successfullyMigratesTransformedValue]' started.
+Test Case '-[VALValetTests test_migrateObjectsFrom_compactMap_error_successfullyMigratesTransformedValue]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_migrateObjectsMatching_compactMap_error_preventingMigrationPreventsAllMigration]' started.
+Test Case '-[VALValetTests test_migrateObjectsMatching_compactMap_error_preventingMigrationPreventsAllMigration]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_migrateObjectsMatching_compactMap_error_preventingMigrationReturnsNoError]' started.
+Test Case '-[VALValetTests test_migrateObjectsMatching_compactMap_error_preventingMigrationReturnsNoError]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_migrateObjectsMatching_compactMap_error_returningNilDoesNotMigratePair]' started.
+Test Case '-[VALValetTests test_migrateObjectsMatching_compactMap_error_returningNilDoesNotMigratePair]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_migrateObjectsMatching_compactMap_error_successfullyMigratesSingleValue]' started.
+Test Case '-[VALValetTests test_migrateObjectsMatching_compactMap_error_successfullyMigratesSingleValue]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_migrateObjectsMatching_compactMap_error_successfullyMigratesTransformedKey]' started.
+Test Case '-[VALValetTests test_migrateObjectsMatching_compactMap_error_successfullyMigratesTransformedKey]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_migrateObjectsMatching_compactMap_error_successfullyMigratesTransformedValue]' started.
+Test Case '-[VALValetTests test_migrateObjectsMatching_compactMap_error_successfullyMigratesTransformedValue]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_valetWithExplicitlySetIdentifier_accessibility_returnsCorrectValet_VALAccessibilityAfterFirstUnlock]' started.
+Test Case '-[VALValetTests test_valetWithExplicitlySetIdentifier_accessibility_returnsCorrectValet_VALAccessibilityAfterFirstUnlock]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_valetWithExplicitlySetIdentifier_accessibility_returnsCorrectValet_VALAccessibilityAfterFirstUnlockThisDeviceOnly]' started.
+Test Case '-[VALValetTests test_valetWithExplicitlySetIdentifier_accessibility_returnsCorrectValet_VALAccessibilityAfterFirstUnlockThisDeviceOnly]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_valetWithExplicitlySetIdentifier_accessibility_returnsCorrectValet_VALAccessibilityWhenPasscodeSetThisDeviceOnly]' started.
+Test Case '-[VALValetTests test_valetWithExplicitlySetIdentifier_accessibility_returnsCorrectValet_VALAccessibilityWhenPasscodeSetThisDeviceOnly]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_valetWithExplicitlySetIdentifier_accessibility_returnsCorrectValet_VALAccessibilityWhenUnlocked]' started.
+Test Case '-[VALValetTests test_valetWithExplicitlySetIdentifier_accessibility_returnsCorrectValet_VALAccessibilityWhenUnlocked]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_valetWithExplicitlySetIdentifier_accessibility_returnsCorrectValet_VALAccessibilityWhenUnlockedThisDeviceOnly]' started.
+Test Case '-[VALValetTests test_valetWithExplicitlySetIdentifier_accessibility_returnsCorrectValet_VALAccessibilityWhenUnlockedThisDeviceOnly]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_valetWithExplicitlySetIdentifier_accessibility_returnsNilWhenIdentifierIsEmpty]' started.
+Test Case '-[VALValetTests test_valetWithExplicitlySetIdentifier_accessibility_returnsNilWhenIdentifierIsEmpty]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_valetWithExplicitlySetSharedGroupIdentifier_accessibility_returnsCorrectValet_VALAccessibilityAfterFirstUnlock]' started.
+Test Case '-[VALValetTests test_valetWithExplicitlySetSharedGroupIdentifier_accessibility_returnsCorrectValet_VALAccessibilityAfterFirstUnlock]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_valetWithExplicitlySetSharedGroupIdentifier_accessibility_returnsCorrectValet_VALAccessibilityAfterFirstUnlockThisDeviceOnly]' started.
+Test Case '-[VALValetTests test_valetWithExplicitlySetSharedGroupIdentifier_accessibility_returnsCorrectValet_VALAccessibilityAfterFirstUnlockThisDeviceOnly]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_valetWithExplicitlySetSharedGroupIdentifier_accessibility_returnsCorrectValet_VALAccessibilityWhenPasscodeSetThisDeviceOnly]' started.
+Test Case '-[VALValetTests test_valetWithExplicitlySetSharedGroupIdentifier_accessibility_returnsCorrectValet_VALAccessibilityWhenPasscodeSetThisDeviceOnly]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_valetWithExplicitlySetSharedGroupIdentifier_accessibility_returnsCorrectValet_VALAccessibilityWhenUnlocked]' started.
+Test Case '-[VALValetTests test_valetWithExplicitlySetSharedGroupIdentifier_accessibility_returnsCorrectValet_VALAccessibilityWhenUnlocked]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_valetWithExplicitlySetSharedGroupIdentifier_accessibility_returnsCorrectValet_VALAccessibilityWhenUnlockedThisDeviceOnly]' started.
+Test Case '-[VALValetTests test_valetWithExplicitlySetSharedGroupIdentifier_accessibility_returnsCorrectValet_VALAccessibilityWhenUnlockedThisDeviceOnly]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_valetWithExplicitlySetSharedGroupIdentifier_accessibility_returnsNilWhenIdentifierIsEmpty]' started.
+Test Case '-[VALValetTests test_valetWithExplicitlySetSharedGroupIdentifier_accessibility_returnsNilWhenIdentifierIsEmpty]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_valetWithIdentifier_accessibility_returnsCorrectValet_VALAccessibilityAfterFirstUnlock]' started.
+Test Case '-[VALValetTests test_valetWithIdentifier_accessibility_returnsCorrectValet_VALAccessibilityAfterFirstUnlock]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_valetWithIdentifier_accessibility_returnsCorrectValet_VALAccessibilityAfterFirstUnlockThisDeviceOnly]' started.
+Test Case '-[VALValetTests test_valetWithIdentifier_accessibility_returnsCorrectValet_VALAccessibilityAfterFirstUnlockThisDeviceOnly]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_valetWithIdentifier_accessibility_returnsCorrectValet_VALAccessibilityWhenPasscodeSetThisDeviceOnly]' started.
+Test Case '-[VALValetTests test_valetWithIdentifier_accessibility_returnsCorrectValet_VALAccessibilityWhenPasscodeSetThisDeviceOnly]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_valetWithIdentifier_accessibility_returnsCorrectValet_VALAccessibilityWhenUnlocked]' started.
+Test Case '-[VALValetTests test_valetWithIdentifier_accessibility_returnsCorrectValet_VALAccessibilityWhenUnlocked]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_valetWithIdentifier_accessibility_returnsCorrectValet_VALAccessibilityWhenUnlockedThisDeviceOnly]' started.
+Test Case '-[VALValetTests test_valetWithIdentifier_accessibility_returnsCorrectValet_VALAccessibilityWhenUnlockedThisDeviceOnly]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_valetWithIdentifier_accessibility_returnsNilWhenIdentifierIsEmpty]' started.
+Test Case '-[VALValetTests test_valetWithIdentifier_accessibility_returnsNilWhenIdentifierIsEmpty]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_valetWithSharedAccessGroupIdentifier_accessibility_returnsCorrectValet_VALAccessibilityAfterFirstUnlock]' started.
+Test Case '-[VALValetTests test_valetWithSharedAccessGroupIdentifier_accessibility_returnsCorrectValet_VALAccessibilityAfterFirstUnlock]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_valetWithSharedAccessGroupIdentifier_accessibility_returnsCorrectValet_VALAccessibilityAfterFirstUnlockThisDeviceOnly]' started.
+Test Case '-[VALValetTests test_valetWithSharedAccessGroupIdentifier_accessibility_returnsCorrectValet_VALAccessibilityAfterFirstUnlockThisDeviceOnly]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_valetWithSharedAccessGroupIdentifier_accessibility_returnsCorrectValet_VALAccessibilityWhenPasscodeSetThisDeviceOnly]' started.
+Test Case '-[VALValetTests test_valetWithSharedAccessGroupIdentifier_accessibility_returnsCorrectValet_VALAccessibilityWhenPasscodeSetThisDeviceOnly]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_valetWithSharedAccessGroupIdentifier_accessibility_returnsCorrectValet_VALAccessibilityWhenUnlocked]' started.
+Test Case '-[VALValetTests test_valetWithSharedAccessGroupIdentifier_accessibility_returnsCorrectValet_VALAccessibilityWhenUnlocked]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_valetWithSharedAccessGroupIdentifier_accessibility_returnsCorrectValet_VALAccessibilityWhenUnlockedThisDeviceOnly]' started.
+Test Case '-[VALValetTests test_valetWithSharedAccessGroupIdentifier_accessibility_returnsCorrectValet_VALAccessibilityWhenUnlockedThisDeviceOnly]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_valetWithSharedAccessGroupIdentifier_accessibility_returnsNilWhenIdentifierIsEmpty]' started.
+Test Case '-[VALValetTests test_valetWithSharedAccessGroupIdentifier_accessibility_returnsNilWhenIdentifierIsEmpty]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_valetWithSharedAppGroupIdentifier_accessibility_returnsCorrectValet_VALAccessibilityAfterFirstUnlock]' started.
+Test Case '-[VALValetTests test_valetWithSharedAppGroupIdentifier_accessibility_returnsCorrectValet_VALAccessibilityAfterFirstUnlock]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_valetWithSharedAppGroupIdentifier_accessibility_returnsCorrectValet_VALAccessibilityAfterFirstUnlockThisDeviceOnly]' started.
+Test Case '-[VALValetTests test_valetWithSharedAppGroupIdentifier_accessibility_returnsCorrectValet_VALAccessibilityAfterFirstUnlockThisDeviceOnly]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_valetWithSharedAppGroupIdentifier_accessibility_returnsCorrectValet_VALAccessibilityWhenPasscodeSetThisDeviceOnly]' started.
+Test Case '-[VALValetTests test_valetWithSharedAppGroupIdentifier_accessibility_returnsCorrectValet_VALAccessibilityWhenPasscodeSetThisDeviceOnly]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_valetWithSharedAppGroupIdentifier_accessibility_returnsCorrectValet_VALAccessibilityWhenUnlocked]' started.
+Test Case '-[VALValetTests test_valetWithSharedAppGroupIdentifier_accessibility_returnsCorrectValet_VALAccessibilityWhenUnlocked]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_valetWithSharedAppGroupIdentifier_accessibility_returnsCorrectValet_VALAccessibilityWhenUnlockedThisDeviceOnly]' started.
+Test Case '-[VALValetTests test_valetWithSharedAppGroupIdentifier_accessibility_returnsCorrectValet_VALAccessibilityWhenUnlockedThisDeviceOnly]' passed (0.000 seconds).
+Test Case '-[VALValetTests test_valetWithSharedAppGroupIdentifier_accessibility_returnsNilWhenIdentifierIsEmpty]' started.
+Test Case '-[VALValetTests test_valetWithSharedAppGroupIdentifier_accessibility_returnsNilWhenIdentifierIsEmpty]' passed (0.000 seconds).
+Test Suite 'VALValetTests' failed at 2026-12-24 12:08:59.433.
+	 Executed 59 tests, with 1 failure (0 unexpected) in 0.071 (0.077) seconds
+Test Suite 'ValetObjectiveCBridgeTests.xctest' failed at 2026-12-24 12:08:59.433.
+	 Executed 89 tests, with 1 failure (0 unexpected) in 0.092 (0.102) seconds
+Test Suite 'All tests' failed at 2026-12-24 12:08:59.433.
+	 Executed 89 tests, with 1 failure (0 unexpected) in 0.092 (0.103) seconds
+Test Suite 'All tests' started at 2026-12-24 12:08:59.528.
+Test Suite 'All tests' passed at 2026-12-24 12:08:59.529.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Slice Tests" started.
+◇ Suite "Slice in the login keychain Tests" started.
+◇ Test "a Valet on the Secure Enclave asks for what its access control says" started.
+◇ Test "an empty key or value is refused before the keychain is asked" started.
+◇ Test "an iCloud Valet's slice is synchronized" started.
+◇ Test "a Valet's slice names the part of the keychain that the original's query names" started.
+◇ Test case passing 1 argument accessibility → AccessibleAfterFirstUnlock to "an iCloud Valet's slice is synchronized" started.
+◇ Test case passing 1 argument accessibility → AccessibleWhenUnlocked to "a Valet's slice names the part of the keychain that the original's query names" started.
+◇ Test case passing 1 argument accessibility → AccessibleWhenUnlocked to "an iCloud Valet's slice is synchronized" started.
+◇ Test case passing 1 argument accessibility → AccessibleAfterFirstUnlock to "a Valet's slice names the part of the keychain that the original's query names" started.
+◇ Test case passing 1 argument accessibility → AccessibleWhenPasscodeSetThisDeviceOnly to "a Valet's slice names the part of the keychain that the original's query names" started.
+◇ Test case passing 1 argument accessibility → AccessibleAfterFirstUnlockThisDeviceOnly to "a Valet's slice names the part of the keychain that the original's query names" started.
+◇ Test case passing 1 argument accessibility → AccessibleWhenUnlockedThisDeviceOnly to "a Valet's slice names the part of the keychain that the original's query names" started.
+◇ Test "values are written, replaced, listed and removed" started.
+✔ Test "a Valet on the Secure Enclave asks for what its access control says" passed after 0.001 seconds.
+✔ Test "an empty key or value is refused before the keychain is asked" passed after 0.001 seconds.
+✔ Test "an iCloud Valet's slice is synchronized" with 2 test cases passed after 0.001 seconds.
+✔ Test "a Valet's slice names the part of the keychain that the original's query names" with 5 test cases passed after 0.001 seconds.
+✔ Suite "Slice Tests" passed after 0.001 seconds.
+✔ Test "values are written, replaced, listed and removed" passed after 0.037 seconds.
+◇ Test "the check for access leaves an item that no list shows" started.
+✔ Test "the check for access leaves an item that no list shows" passed after 0.010 seconds.
+◇ Test "a write replaces the item, so a reference to the old one is dead" started.
+✘ Test "a write replaces the item, so a reference to the old one is dead" recorded an issue at Slice Tests.swift:125:13: Expectation failed: SecItemCopyMatching(old, nil) != errSecSuccess
+↳ SecItemCopyMatching(old, nil) != errSecSuccess → false
+↳   SecItemCopyMatching(old, nil) → 0
+↳   errSecSuccess → 0
+✘ Test "a write replaces the item, so a reference to the old one is dead" failed after 0.018 seconds with 1 issue.
+◇ Test "a migration moves each value, and a clash moves none" started.
+✔ Test "a migration moves each value, and a clash moves none" passed after 0.056 seconds.
+✘ Suite "Slice in the login keychain Tests" failed after 0.123 seconds with 1 issue.
+↳ /// A test process has no entitlement for the data protection keychain, where every Valet keeps its items, so these
+↳ /// tests put a slice on the login keychain instead.
+✘ Test run with 8 tests in 2 suites failed after 0.124 seconds with 1 issue.
+Note: Some test targets reported failures:
+  - ValetTests (XCTest)
+  - ValetObjectiveCBridgeTests (XCTest)
+  - Valet Adapter Tests (Swift Testing)

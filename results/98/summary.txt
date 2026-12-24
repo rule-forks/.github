@@ -1,0 +1,52 @@
+===== SUMMARY (pkg rule-forks/square-Valet@5f8f22fe952a9dd8048acc1dbd7cecac9c537f3f, exit 1) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.003 (0.005) seconds
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+	 Executed 138 tests, with 542 failures (24 unexpected) in 0.814 (0.831) seconds
+	 Executed 138 tests, with 542 failures (24 unexpected) in 0.814 (0.832) seconds
+	 Executed 15 tests, with 0 failures (0 unexpected) in 0.003 (0.005) seconds
+	 Executed 15 tests, with 0 failures (0 unexpected) in 0.018 (0.020) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.008 (0.009) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+	 Executed 59 tests, with 1 failure (0 unexpected) in 0.071 (0.077) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+	 Executed 68 tests, with 539 failures (22 unexpected) in 0.783 (0.792) seconds
+	 Executed 7 tests, with 3 failures (2 unexpected) in 0.010 (0.011) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+	 Executed 89 tests, with 1 failure (0 unexpected) in 0.092 (0.102) seconds
+	 Executed 89 tests, with 1 failure (0 unexpected) in 0.092 (0.103) seconds
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:233: error: -[ValetTests.ValetIntegrationTests test_canAccessKeychain] : XCTAssertTrue failed - <VALValet: 0x79fc950180> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlocked (Valet) could not access keychain.
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:233: error: -[ValetTests.ValetIntegrationTests test_canAccessKeychain] : XCTAssertTrue failed - <VALValet: 0x79fc953800> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleAfterFirstUnlockThisDeviceOnly (Valet) could not access keychain.
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:233: error: -[ValetTests.ValetIntegrationTests test_canAccessKeychain] : XCTAssertTrue failed - <VALValet: 0x79fc953880> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlockedThisDeviceOnly (Valet) could not access keychain.
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:233: error: -[ValetTests.ValetIntegrationTests test_canAccessKeychain] : XCTAssertTrue failed - <VALValet: 0x79fc953a80> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenPasscodeSetThisDeviceOnly (Valet) could not access keychain.
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:233: error: -[ValetTests.ValetIntegrationTests test_canAccessKeychain] : XCTAssertTrue failed - <VALValet: 0x79fc953b00> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleAfterFirstUnlock (Valet) could not access keychain.
+rule-forks/square-Valet 5f8f22f
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+✘ Test "a write replaces the item, so a reference to the old one is dead" failed after 0.018 seconds with 1 issue.
+✘ Test "a write replaces the item, so a reference to the old one is dead" recorded an issue at Slice Tests.swift:125:13: Expectation failed: SecItemCopyMatching(old, nil) != errSecSuccess
+✘ Test run with 8 tests in 2 suites failed after 0.124 seconds with 1 issue.
+----- failed expectations -----
+✘ Test "a write replaces the item, so a reference to the old one is dead" recorded an issue at Slice Tests.swift:125:13: Expectation failed: SecItemCopyMatching(old, nil) != errSecSuccess
+↳ SecItemCopyMatching(old, nil) != errSecSuccess → false
+↳   SecItemCopyMatching(old, nil) → 0
+↳   errSecSuccess → 0
+✘ Test "a write replaces the item, so a reference to the old one is dead" failed after 0.018 seconds with 1 issue.
+----- error lines -----
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withSameIdentifierInDifferentAccessGroup_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fcbfdd00> 9XUJ
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withSameIdentifierInDifferentAccessGroup_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fcbfe480> 9XUJ
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:162: error: -[ValetTests.ValetIntegrationTests test_stringForKey_withSameIdentifierInDifferentAccessGroup_throwsItemNotFound] : failed - Error removing objects from Valet <VALValet: 0x79fcbfe680> 9XUJ
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:233: error: -[ValetTests.ValetIntegrationTests test_canAccessKeychain] : XCTAssertTrue failed - <VALValet: 0x79fc950180> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlocked (Valet
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:233: error: -[ValetTests.ValetIntegrationTests test_canAccessKeychain] : XCTAssertTrue failed - <VALValet: 0x79fc953800> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleAfterFirstUnlockThi
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:233: error: -[ValetTests.ValetIntegrationTests test_canAccessKeychain] : XCTAssertTrue failed - <VALValet: 0x79fc953880> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenUnlockedThisDev
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:233: error: -[ValetTests.ValetIntegrationTests test_canAccessKeychain] : XCTAssertTrue failed - <VALValet: 0x79fc953a80> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleWhenPasscodeSetThis
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:233: error: -[ValetTests.ValetIntegrationTests test_canAccessKeychain] : XCTAssertTrue failed - <VALValet: 0x79fc953b00> 9XUJ7M53NG.com.squareup.Valet-macOS-Test-Host-App AccessibleAfterFirstUnlock (V
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:659: error: -[ValetTests.ValetIntegrationTests test_concurrentSetAndRemoveOperations] : failed - Threw KeychainError.missingEntitlement trying to write value
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:666: error: -[ValetTests.ValetIntegrationTests test_concurrentSetAndRemoveOperations] : failed - Threw KeychainError.missingEntitlement trying to remove value
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:698: error: -[ValetTests.ValetIntegrationTests test_stringForKey_canReadDataWrittenOnAnotherThread] : failed - Threw KeychainError.missingEntitlement trying to set value
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:706: error: -[ValetTests.ValetIntegrationTests test_stringForKey_canReadDataWrittenOnAnotherThread] : failed - Threw KeychainError.itemNotFound trying to read value
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:731: error: -[ValetTests.ValetIntegrationTests test_stringForKey_canReadDataWrittenToValetAllocatedOnDifferentThread] : failed - Threw KeychainError.missingEntitlement trying to write value
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetIntegrationTests/ValetIntegrationTests.swift:739: error: -[ValetTests.ValetIntegrationTests test_stringForKey_canReadDataWrittenToValetAllocatedOnDifferentThread] : failed - Threw KeychainError.itemNotFound trying to read value
+/Users/runner/work/_temp/w/src/square-Valet/Tests/ValetObjectiveCBridgeTests/VALValetTests.m:259: error: -[VALValetTests test_containsObjectForKey_returnsTrueWhenObjectExistsInKeychain] : (([valet containsObjectForKey:NSStringFromSelector(_cmd)]) is true) failed
