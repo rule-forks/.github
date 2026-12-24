@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/valpackett-SwiftCBOR@5aa5dfd01199c9095169ecf615b31415d7276e77, exit 0) =====
+lint --fix on rule-forks/valpackett-SwiftCBOR@5aa5dfd01199c9095169ecf615b31415d7276e77: exit 0, 0 files changed
+rule codes fork surface exit 0
+rule-forks/valpackett-SwiftCBOR 5aa5dfd
+----- failed expectations -----
+----- error lines -----
