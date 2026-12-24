@@ -1,0 +1,399 @@
+Test Case '-[SwiftSoupTests.TextSplitRefinementCompatibilityTest testUtf8OffsetsAreExactAtScalarBoundaries]' started.
+Test Case '-[SwiftSoupTests.TextSplitRefinementCompatibilityTest testUtf8OffsetsAreExactAtScalarBoundaries]' passed (0.000 seconds).
+Test Suite 'TextSplitRefinementCompatibilityTest' passed at 2026-12-24 13:32:18.539.
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.038 (0.040) seconds
+Test Suite 'TextareaValueTest' started at 2026-12-24 13:32:18.539.
+Test Case '-[SwiftSoupTests.TextareaValueTest testCollectionValueUpdatesMixedCaseTextareasAndInputs]' started.
+Test Case '-[SwiftSoupTests.TextareaValueTest testCollectionValueUpdatesMixedCaseTextareasAndInputs]' passed (0.000 seconds).
+Test Case '-[SwiftSoupTests.TextareaValueTest testGetterReadsExistingTextInsteadOfValueAttribute]' started.
+Test Case '-[SwiftSoupTests.TextareaValueTest testGetterReadsExistingTextInsteadOfValueAttribute]' passed (0.000 seconds).
+Test Case '-[SwiftSoupTests.TextareaValueTest testOtherElementsContinueUsingValueAttributes]' started.
+Test Case '-[SwiftSoupTests.TextareaValueTest testOtherElementsContinueUsingValueAttributes]' passed (0.000 seconds).
+Test Case '-[SwiftSoupTests.TextareaValueTest testRetaggedParsedTextareasRetainValueSemantics]' started.
+Test Case '-[SwiftSoupTests.TextareaValueTest testRetaggedParsedTextareasRetainValueSemantics]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.TextareaValueTest testSetterWritesTextForEveryTextareaSpelling]' started.
+Test Case '-[SwiftSoupTests.TextareaValueTest testSetterWritesTextForEveryTextareaSpelling]' passed (0.000 seconds).
+Test Suite 'TextareaValueTest' passed at 2026-12-24 13:32:18.541.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+Test Suite 'TokenQueueChompContractTest' started at 2026-12-24 13:32:18.541.
+Test Case '-[SwiftSoupTests.TokenQueueChompContractTest testDelimiterMatchingIsCaseSensitive]' started.
+Test Case '-[SwiftSoupTests.TokenQueueChompContractTest testDelimiterMatchingIsCaseSensitive]' passed (0.000 seconds).
+Test Case '-[SwiftSoupTests.TokenQueueChompContractTest testEmptyDelimiterAndConsumeToLegacyBehaviorRemainUnchanged]' started.
+Test Case '-[SwiftSoupTests.TokenQueueChompContractTest testEmptyDelimiterAndConsumeToLegacyBehaviorRemainUnchanged]' passed (0.000 seconds).
+Test Case '-[SwiftSoupTests.TokenQueueChompContractTest testFoundDelimiterIsConsumedExactlyOnceAtNonzeroPosition]' started.
+Test Case '-[SwiftSoupTests.TokenQueueChompContractTest testFoundDelimiterIsConsumedExactlyOnceAtNonzeroPosition]' passed (0.000 seconds).
+Test Case '-[SwiftSoupTests.TokenQueueChompContractTest testIgnoreCaseVariantRetainsItsExistingContract]' started.
+Test Case '-[SwiftSoupTests.TokenQueueChompContractTest testIgnoreCaseVariantRetainsItsExistingContract]' passed (0.000 seconds).
+Test Case '-[SwiftSoupTests.TokenQueueChompContractTest testMissingDelimiterConsumesAllRemainingInput]' started.
+Test Case '-[SwiftSoupTests.TokenQueueChompContractTest testMissingDelimiterConsumesAllRemainingInput]' passed (0.000 seconds).
+Test Suite 'TokenQueueChompContractTest' passed at 2026-12-24 13:32:18.543.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+Test Suite 'TokenQueueEmptyIgnoreCaseDelimiterTests' started at 2026-12-24 13:32:18.543.
+Test Case '-[SwiftSoupTests.TokenQueueEmptyIgnoreCaseDelimiterTests testChompToIgnoreCaseEmptyDelimiterIsNoOp]' started.
+Test Case '-[SwiftSoupTests.TokenQueueEmptyIgnoreCaseDelimiterTests testChompToIgnoreCaseEmptyDelimiterIsNoOp]' passed (0.000 seconds).
+Test Case '-[SwiftSoupTests.TokenQueueEmptyIgnoreCaseDelimiterTests testConsumeToIgnoreCaseEmptyDelimiterIsNoOp]' started.
+Test Case '-[SwiftSoupTests.TokenQueueEmptyIgnoreCaseDelimiterTests testConsumeToIgnoreCaseEmptyDelimiterIsNoOp]' passed (0.000 seconds).
+Test Case '-[SwiftSoupTests.TokenQueueEmptyIgnoreCaseDelimiterTests testEmptyDelimiterAfterPartialConsumptionPreservesRemainder]' started.
+Test Case '-[SwiftSoupTests.TokenQueueEmptyIgnoreCaseDelimiterTests testEmptyDelimiterAfterPartialConsumptionPreservesRemainder]' passed (0.000 seconds).
+Test Case '-[SwiftSoupTests.TokenQueueEmptyIgnoreCaseDelimiterTests testNonemptyIgnoreCaseBehaviorIsUnchanged]' started.
+Test Case '-[SwiftSoupTests.TokenQueueEmptyIgnoreCaseDelimiterTests testNonemptyIgnoreCaseBehaviorIsUnchanged]' passed (0.000 seconds).
+Test Suite 'TokenQueueEmptyIgnoreCaseDelimiterTests' passed at 2026-12-24 13:32:18.545.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'TokenQueueTest' started at 2026-12-24 13:32:18.545.
+Test Case '-[SwiftSoupTests.TokenQueueTest testAddFirst]' started.
+Test Case '-[SwiftSoupTests.TokenQueueTest testAddFirst]' passed (0.000 seconds).
+Test Case '-[SwiftSoupTests.TokenQueueTest testChompBalanced]' started.
+Test Case '-[SwiftSoupTests.TokenQueueTest testChompBalanced]' passed (0.000 seconds).
+Test Case '-[SwiftSoupTests.TokenQueueTest testChompBalancedMatchesAsMuchAsPossible]' started.
+Test Case '-[SwiftSoupTests.TokenQueueTest testChompBalancedMatchesAsMuchAsPossible]' passed (0.000 seconds).
+Test Case '-[SwiftSoupTests.TokenQueueTest testChompEscapedBalanced]' started.
+Test Case '-[SwiftSoupTests.TokenQueueTest testChompEscapedBalanced]' passed (0.000 seconds).
+Test Case '-[SwiftSoupTests.TokenQueueTest testChompToIgnoreCase]' started.
+Test Case '-[SwiftSoupTests.TokenQueueTest testChompToIgnoreCase]' passed (0.000 seconds).
+Test Case '-[SwiftSoupTests.TokenQueueTest testUnescape]' started.
+Test Case '-[SwiftSoupTests.TokenQueueTest testUnescape]' passed (0.000 seconds).
+Test Suite 'TokenQueueTest' passed at 2026-12-24 13:32:18.547.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+Test Suite 'TokenizerProfileTest' started at 2026-12-24 13:32:18.547.
+Test Case '-[SwiftSoupTests.TokenizerProfileTest testTokenizerProfile]' started.
+Test Case '-[SwiftSoupTests.TokenizerProfileTest testTokenizerProfile]' passed (0.000 seconds).
+Test Suite 'TokenizerProfileTest' passed at 2026-12-24 13:32:18.547.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'TreeMutationBoundaryTest' started at 2026-12-24 13:32:18.547.
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testAdoptingBacklinkFromEmptyParent]' started.
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testAdoptingBacklinkFromEmptyParent]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testAdoptingShallowCopyPreservesOriginalAndInsertionPosition]' started.
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testAdoptingShallowCopyPreservesOriginalAndInsertionPosition]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testAppendDataAndCommentInvalidatesWarmedDataSelectors]' started.
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testAppendDataAndCommentInvalidatesWarmedDataSelectors]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testAppendPopulatedElementChangesTextVersion]' started.
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testAppendPopulatedElementChangesTextVersion]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testAppendTextInvalidatesWarmedSelectorsAndExternalVersion]' started.
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testAppendTextInvalidatesWarmedSelectorsAndExternalVersion]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testAppendToEmptyInvalidatesEmptySelector]' started.
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testAppendToEmptyInvalidatesEmptySelector]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testBatchRejectsAncestorAtomically]' started.
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testBatchRejectsAncestorAtomically]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testEmptyChildrenCanBeReinsertedWithoutRemovingUnrelatedSiblings]' started.
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testEmptyChildrenCanBeReinsertedWithoutRemovingUnrelatedSiblings]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testEmptyDetachesRetainedChildrenAndKeepsSubtreesIntact]' started.
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testEmptyDetachesRetainedChildrenAndKeepsSubtreesIntact]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testExistingSiblingReplacementPreservesIdentityOrder]' started.
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testExistingSiblingReplacementPreservesIdentityOrder]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testExtremeIndicesAndEmptyParentLinksAreSafe]' started.
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testExtremeIndicesAndEmptyParentLinksAreSafe]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testIndexedInsertionRejectsInvalidOffsetWithoutDetachingInput]' started.
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testIndexedInsertionRejectsInvalidOffsetWithoutDetachingInput]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testInsertExistingChildAtEndUsesOriginalGap]' started.
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testInsertExistingChildAtEndUsesOriginalGap]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testInsertMultipleExistingChildrenUsesOriginalGap]' started.
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testInsertMultipleExistingChildrenUsesOriginalGap]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testRejectSelfAndAncestorBeforeChangingEitherTree]' started.
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testRejectSelfAndAncestorBeforeChangingEitherTree]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testRemovingBacklinkDoesNotRemoveTheChildAtItsIndex]' started.
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testRemovingBacklinkDoesNotRemoveTheChildAtItsIndex]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testRepeatedReferenceInsertionDoesNotDuplicateNodes]' started.
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testRepeatedReferenceInsertionDoesNotDuplicateNodes]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testReplacementRejectsAncestorBeforeDetachingIt]' started.
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testReplacementRejectsAncestorBeforeDetachingIt]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testReplacementRequiresAnActualChildBeforeDetachingInput]' started.
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testReplacementRequiresAnActualChildBeforeDetachingInput]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testSelfReplacementIsNoOpAtEveryPosition]' started.
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testSelfReplacementIsNoOpAtEveryPosition]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testSetParentRejectsCycleBeforeDetaching]' started.
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testSetParentRejectsCycleBeforeDetaching]' passed (0.002 seconds).
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testSiblingEditsRejectBacklinkWithoutChangingEitherTree]' started.
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testSiblingEditsRejectBacklinkWithoutChangingEitherTree]' passed (0.002 seconds).
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testSiblingEditsUseActualChildPosition]' started.
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testSiblingEditsUseActualChildPosition]' passed (0.002 seconds).
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testSiblingMovesBeforeAfterAndSelf]' started.
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testSiblingMovesBeforeAfterAndSelf]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testSiblingReadsFindTheNodeEvenWithAStaleIndex]' started.
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testSiblingReadsFindTheNodeEvenWithAStaleIndex]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testStaleSiblingIndexCannotRemoveOrReplaceAnotherChild]' started.
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testStaleSiblingIndexCannotRemoveOrReplaceAnotherChild]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testTextAndHtmlReplacementDetachRetainedChildren]' started.
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testTextAndHtmlReplacementDetachRetainedChildren]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testUnwrapPromotesChildrenAtActualPosition]' started.
+Test Case '-[SwiftSoupTests.TreeMutationBoundaryTest testUnwrapPromotesChildrenAtActualPosition]' passed (0.001 seconds).
+Test Suite 'TreeMutationBoundaryTest' passed at 2026-12-24 13:32:18.579.
+	 Executed 28 tests, with 0 failures (0 unexpected) in 0.027 (0.032) seconds
+Test Suite 'TreeMutationModelTest' started at 2026-12-24 13:32:18.579.
+Test Case '-[SwiftSoupTests.TreeMutationModelTest testCrossDocumentMovesInvalidateOldAndNewRoots]' started.
+Test Case '-[SwiftSoupTests.TreeMutationModelTest testCrossDocumentMovesInvalidateOldAndNewRoots]' passed (0.029 seconds).
+Test Case '-[SwiftSoupTests.TreeMutationModelTest testEmptyDetachesWithoutRetainingFormerDocument]' started.
+Test Case '-[SwiftSoupTests.TreeMutationModelTest testEmptyDetachesWithoutRetainingFormerDocument]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.TreeMutationModelTest testExhaustiveIndexedMovesAgreeWithOriginalGapModel]' started.
+Test Case '-[SwiftSoupTests.TreeMutationModelTest testExhaustiveIndexedMovesAgreeWithOriginalGapModel]' passed (0.157 seconds).
+Test Case '-[SwiftSoupTests.TreeMutationModelTest testMutationSequenceMatchesIndependentParentAndSelectorModels]' started.
+Test Case '-[SwiftSoupTests.TreeMutationModelTest testMutationSequenceMatchesIndependentParentAndSelectorModels]' passed (1.466 seconds).
+Test Suite 'TreeMutationModelTest' passed at 2026-12-24 13:32:20.234.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 1.653 (1.655) seconds
+Test Suite 'URLProtocolValidationTest' started at 2026-12-24 13:32:20.234.
+Test Case '-[SwiftSoupTests.URLProtocolValidationTest testCleanRejectsEntityEncodedJavascriptProtocolWithBaseURI]' started.
+Test Case '-[SwiftSoupTests.URLProtocolValidationTest testCleanRejectsEntityEncodedJavascriptProtocolWithBaseURI]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.URLProtocolValidationTest testFailedResolutionDoesNotFallBackToBaseURI]' started.
+Test Case '-[SwiftSoupTests.URLProtocolValidationTest testFailedResolutionDoesNotFallBackToBaseURI]' passed (0.000 seconds).
+Test Case '-[SwiftSoupTests.URLProtocolValidationTest testRejectsControlCharacterProtocolsAcrossCleaningModes]' started.
+Test Case '-[SwiftSoupTests.URLProtocolValidationTest testRejectsControlCharacterProtocolsAcrossCleaningModes]' passed (0.022 seconds).
+Test Case '-[SwiftSoupTests.URLProtocolValidationTest testRejectsControlCharacterProtocolsForAllAttributesPolicy]' started.
+Test Case '-[SwiftSoupTests.URLProtocolValidationTest testRejectsControlCharacterProtocolsForAllAttributesPolicy]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.URLProtocolValidationTest testValidRelativeAndAbsoluteLinksKeepConfiguredOutput]' started.
+Test Case '-[SwiftSoupTests.URLProtocolValidationTest testValidRelativeAndAbsoluteLinksKeepConfiguredOutput]' passed (0.010 seconds).
+Test Case '-[SwiftSoupTests.URLProtocolValidationTest testValidURLPaddingStillFollowsWhitespaceMode]' started.
+Test Case '-[SwiftSoupTests.URLProtocolValidationTest testValidURLPaddingStillFollowsWhitespaceMode]' passed (0.004 seconds).
+Test Suite 'URLProtocolValidationTest' passed at 2026-12-24 13:32:20.274.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.038 (0.040) seconds
+Test Suite 'UTF8ArraysTest' started at 2026-12-24 13:32:20.275.
+Test Case '-[SwiftSoupTests.UTF8ArraysTest testCommonTagConstants]' started.
+Test Case '-[SwiftSoupTests.UTF8ArraysTest testCommonTagConstants]' passed (0.001 seconds).
+Test Suite 'UTF8ArraysTest' passed at 2026-12-24 13:32:20.276.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'UnicodeBlockSpacingTest' started at 2026-12-24 13:32:20.276.
+Test Case '-[SwiftSoupTests.UnicodeBlockSpacingTest testASCIIAndNonBreakingSpaceControls]' started.
+Test Case '-[SwiftSoupTests.UnicodeBlockSpacingTest testASCIIAndNonBreakingSpaceControls]' passed (0.002 seconds).
+Test Case '-[SwiftSoupTests.UnicodeBlockSpacingTest testBlockBoundaryAfterNonASCIIText]' started.
+Test Case '-[SwiftSoupTests.UnicodeBlockSpacingTest testBlockBoundaryAfterNonASCIIText]' passed (0.003 seconds).
+Test Case '-[SwiftSoupTests.UnicodeBlockSpacingTest testInlineTextRemainsAdjacent]' started.
+Test Case '-[SwiftSoupTests.UnicodeBlockSpacingTest testInlineTextRemainsAdjacent]' passed (0.001 seconds).
+Test Suite 'UnicodeBlockSpacingTest' passed at 2026-12-24 13:32:20.282.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.005 (0.006) seconds
+Test Suite 'WhitespaceRunTest' started at 2026-12-24 13:32:20.282.
+Test Case '-[SwiftSoupTests.WhitespaceRunTest testAliasedBuilderStorageAndRetainedSnapshots]' started.
+Test Case '-[SwiftSoupTests.WhitespaceRunTest testAliasedBuilderStorageAndRetainedSnapshots]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.WhitespaceRunTest testEveryLeadByteAndTruncationBoundary]' started.
+Test Case '-[SwiftSoupTests.WhitespaceRunTest testEveryLeadByteAndTruncationBoundary]' passed (0.145 seconds).
+Test Case '-[SwiftSoupTests.WhitespaceRunTest testPublicTextAPIsMutationAndPreservedWhitespace]' started.
+Test Case '-[SwiftSoupTests.WhitespaceRunTest testPublicTextAPIsMutationAndPreservedWhitespace]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.WhitespaceRunTest testSeededMalformedByteCorpus]' started.
+Test Case '-[SwiftSoupTests.WhitespaceRunTest testSeededMalformedByteCorpus]' passed (0.802 seconds).
+Test Case '-[SwiftSoupTests.WhitespaceRunTest testTrackingOverloadsAndFastPathState]' started.
+Test Case '-[SwiftSoupTests.WhitespaceRunTest testTrackingOverloadsAndFastPathState]' passed (0.000 seconds).
+Test Case '-[SwiftSoupTests.WhitespaceRunTest testUnicodeWhitespaceAndCallbackOrderAcrossStorage]' started.
+Test Case '-[SwiftSoupTests.WhitespaceRunTest testUnicodeWhitespaceAndCallbackOrderAcrossStorage]' passed (0.002 seconds).
+Test Suite 'WhitespaceRunTest' passed at 2026-12-24 13:32:21.235.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.952 (0.953) seconds
+Test Suite 'WildcardNamespaceSelectorTest' started at 2026-12-24 13:32:21.235.
+Test Case '-[SwiftSoupTests.WildcardNamespaceSelectorTest testCachedQueriesObserveRetaggingInsertionAndRemoval]' started.
+Test Case '-[SwiftSoupTests.WildcardNamespaceSelectorTest testCachedQueriesObserveRetaggingInsertionAndRemoval]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.WildcardNamespaceSelectorTest testNamespaceAlternativesStayGroupedAcrossCombinators]' started.
+Test Case '-[SwiftSoupTests.WildcardNamespaceSelectorTest testNamespaceAlternativesStayGroupedAcrossCombinators]' passed (0.002 seconds).
+Test Case '-[SwiftSoupTests.WildcardNamespaceSelectorTest testOverlappingRootsDeduplicateByIdentityAndRetainOrder]' started.
+Test Case '-[SwiftSoupTests.WildcardNamespaceSelectorTest testOverlappingRootsDeduplicateByIdentityAndRetainOrder]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.WildcardNamespaceSelectorTest testPreservedTagCaseMatchesInXmlAndProgrammaticTrees]' started.
+Test Case '-[SwiftSoupTests.WildcardNamespaceSelectorTest testPreservedTagCaseMatchesInXmlAndProgrammaticTrees]' passed (0.002 seconds).
+Test Case '-[SwiftSoupTests.WildcardNamespaceSelectorTest testSuffixEvaluatorNormalizesAsciiCaseAndRetainsDescription]' started.
+Test Case '-[SwiftSoupTests.WildcardNamespaceSelectorTest testSuffixEvaluatorNormalizesAsciiCaseAndRetainsDescription]' passed (0.000 seconds).
+Test Case '-[SwiftSoupTests.WildcardNamespaceSelectorTest testUnicodeLocalNamesUseTheSameNormalizationAsOrdinaryTags]' started.
+Test Case '-[SwiftSoupTests.WildcardNamespaceSelectorTest testUnicodeLocalNamesUseTheSameNormalizationAsOrdinaryTags]' passed (0.002 seconds).
+Test Case '-[SwiftSoupTests.WildcardNamespaceSelectorTest testWildcardIncludesUnprefixedElementsAndRequiresWholeLocalName]' started.
+Test Case '-[SwiftSoupTests.WildcardNamespaceSelectorTest testWildcardIncludesUnprefixedElementsAndRequiresWholeLocalName]' passed (0.003 seconds).
+Test Case '-[SwiftSoupTests.WildcardNamespaceSelectorTest testWildcardRequiresALocalName]' started.
+Test Case '-[SwiftSoupTests.WildcardNamespaceSelectorTest testWildcardRequiresALocalName]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.WildcardNamespaceSelectorTest testWildcardWorksWithCombinatorsAndFilters]' started.
+Test Case '-[SwiftSoupTests.WildcardNamespaceSelectorTest testWildcardWorksWithCombinatorsAndFilters]' passed (0.003 seconds).
+Test Suite 'WildcardNamespaceSelectorTest' passed at 2026-12-24 13:32:21.254.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.016 (0.019) seconds
+Test Suite 'XmlBogusDeclarationTest' started at 2026-12-24 13:32:21.254.
+Test Case '-[SwiftSoupTests.XmlBogusDeclarationTest testEmptyProcessingInstructionRemainsAComment]' started.
+Test Case '-[SwiftSoupTests.XmlBogusDeclarationTest testEmptyProcessingInstructionRemainsAComment]' passed (0.003 seconds).
+Test Case '-[SwiftSoupTests.XmlBogusDeclarationTest testValidDeclarationStillRetainsNameAndAttributes]' started.
+Test Case '-[SwiftSoupTests.XmlBogusDeclarationTest testValidDeclarationStillRetainsNameAndAttributes]' passed (0.001 seconds).
+Test Suite 'XmlBogusDeclarationTest' passed at 2026-12-24 13:32:21.259.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.004 (0.005) seconds
+Test Suite 'XmlBorrowedInitializationTest' started at 2026-12-24 13:32:21.259.
+Test Case '-[SwiftSoupTests.XmlBorrowedInitializationTest testBorrowedXmlPreservesSyntaxAndSerialization]' started.
+Test Case '-[SwiftSoupTests.XmlBorrowedInitializationTest testBorrowedXmlPreservesSyntaxAndSerialization]' passed (0.003 seconds).
+Test Case '-[SwiftSoupTests.XmlBorrowedInitializationTest testBuilderReuseAcrossOwnedAndBorrowedInputs]' started.
+Test Case '-[SwiftSoupTests.XmlBorrowedInitializationTest testBuilderReuseAcrossOwnedAndBorrowedInputs]' passed (0.001 seconds).
+Test Suite 'XmlBorrowedInitializationTest' passed at 2026-12-24 13:32:21.263.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
+Test Suite 'XmlCharsetDeclarationTest' started at 2026-12-24 13:32:21.263.
+Test Case '-[SwiftSoupTests.XmlCharsetDeclarationTest testCharsetUpdatePreservesExistingVersionAndOtherAttributes]' started.
+Test Case '-[SwiftSoupTests.XmlCharsetDeclarationTest testCharsetUpdatePreservesExistingVersionAndOtherAttributes]' passed (0.002 seconds).
+Test Case '-[SwiftSoupTests.XmlCharsetDeclarationTest testEmptyXmlDocumentsReceiveOneDeclaration]' started.
+Test Case '-[SwiftSoupTests.XmlCharsetDeclarationTest testEmptyXmlDocumentsReceiveOneDeclaration]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.XmlCharsetDeclarationTest testMissingOrEmptyVersionDefaultsToOnePointZero]' started.
+Test Case '-[SwiftSoupTests.XmlCharsetDeclarationTest testMissingOrEmptyVersionDefaultsToOnePointZero]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.XmlCharsetDeclarationTest testNewDeclarationPreservesExistingLeadingNodes]' started.
+Test Case '-[SwiftSoupTests.XmlCharsetDeclarationTest testNewDeclarationPreservesExistingLeadingNodes]' passed (0.001 seconds).
+Test Suite 'XmlCharsetDeclarationTest' passed at 2026-12-24 13:32:21.269.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.004 (0.005) seconds
+Test Suite 'XmlDeclarationConversionTest' started at 2026-12-24 13:32:21.269.
+Test Case '-[SwiftSoupTests.XmlDeclarationConversionTest testBogusInstructionsRemainComments]' started.
+Test Case '-[SwiftSoupTests.XmlDeclarationConversionTest testBogusInstructionsRemainComments]' passed (0.000 seconds).
+Test Case '-[SwiftSoupTests.XmlDeclarationConversionTest testDeclarationsStillPreserveCaseAndXmlAttributeValues]' started.
+Test Case '-[SwiftSoupTests.XmlDeclarationConversionTest testDeclarationsStillPreserveCaseAndXmlAttributeValues]' passed (0.000 seconds).
+Test Suite 'XmlDeclarationConversionTest' passed at 2026-12-24 13:32:21.270.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'XmlDeclarationSerializationTest' started at 2026-12-24 13:32:21.270.
+Test Case '-[SwiftSoupTests.XmlDeclarationSerializationTest testWholeDeclarationPreservesEmptyBooleanAttributes]' started.
+Test Case '-[SwiftSoupTests.XmlDeclarationSerializationTest testWholeDeclarationPreservesEmptyBooleanAttributes]' passed (0.000 seconds).
+Test Suite 'XmlDeclarationSerializationTest' passed at 2026-12-24 13:32:21.270.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'XmlFormatDetectionTest' started at 2026-12-24 13:32:21.271.
+Test Case '-[SwiftSoupTests.XmlFormatDetectionTest testDeclarationWhitespaceAndToleratedEndings]' started.
+Test Case '-[SwiftSoupTests.XmlFormatDetectionTest testDeclarationWhitespaceAndToleratedEndings]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.XmlFormatDetectionTest testExplicitHtmlStillOverridesBomAndXmlDeclaration]' started.
+Test Case '-[SwiftSoupTests.XmlFormatDetectionTest testExplicitHtmlStillOverridesBomAndXmlDeclaration]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.XmlFormatDetectionTest testProcessingInstructionsWithXmlPrefixDoNotSelectXmlParser]' started.
+Test Case '-[SwiftSoupTests.XmlFormatDetectionTest testProcessingInstructionsWithXmlPrefixDoNotSelectXmlParser]' passed (0.003 seconds).
+Test Case '-[SwiftSoupTests.XmlFormatDetectionTest testShortAndNonXmlBomInputStaysHtml]' started.
+Test Case '-[SwiftSoupTests.XmlFormatDetectionTest testShortAndNonXmlBomInputStaysHtml]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.XmlFormatDetectionTest testUtf8BomBeforeXmlDeclaration]' started.
+Test Case '-[SwiftSoupTests.XmlFormatDetectionTest testUtf8BomBeforeXmlDeclaration]' passed (0.001 seconds).
+Test Suite 'XmlFormatDetectionTest' passed at 2026-12-24 13:32:21.279.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.008 (0.009) seconds
+Test Suite 'XmlFragmentMutationTest' started at 2026-12-24 13:32:21.280.
+Test Case '-[SwiftSoupTests.XmlFragmentMutationTest testDetachedXMLContextsKeepXMLFragmentParsing]' started.
+Test Case '-[SwiftSoupTests.XmlFragmentMutationTest testDetachedXMLContextsKeepXMLFragmentParsing]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.XmlFragmentMutationTest testEditsInAnXmlDocumentUseXmlNestingAndNames]' started.
+Test Case '-[SwiftSoupTests.XmlFragmentMutationTest testEditsInAnXmlDocumentUseXmlNestingAndNames]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.XmlFragmentMutationTest testEditsInheritNamespacesAndRestoreThemBetweenSiblings]' started.
+Test Case '-[SwiftSoupTests.XmlFragmentMutationTest testEditsInheritNamespacesAndRestoreThemBetweenSiblings]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.XmlFragmentMutationTest testEditsUseCurrentDeclarationsAndLeaveStandaloneFragmentsUnbound]' started.
+Test Case '-[SwiftSoupTests.XmlFragmentMutationTest testEditsUseCurrentDeclarationsAndLeaveStandaloneFragmentsUnbound]' passed (0.000 seconds).
+Test Case '-[SwiftSoupTests.XmlFragmentMutationTest testHtmlDocumentKeepsHtmlContextEvenWithXmlOutput]' started.
+Test Case '-[SwiftSoupTests.XmlFragmentMutationTest testHtmlDocumentKeepsHtmlContextEvenWithXmlOutput]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.XmlFragmentMutationTest testParserSettingsFollowTheDocumentThroughACloneAndParserReuse]' started.
+Test Case '-[SwiftSoupTests.XmlFragmentMutationTest testParserSettingsFollowTheDocumentThroughACloneAndParserReuse]' passed (0.001 seconds).
+Test Suite 'XmlFragmentMutationTest' passed at 2026-12-24 13:32:21.285.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.005 (0.006) seconds
+Test Suite 'XmlNameStartTest' started at 2026-12-24 13:32:21.285.
+Test Case '-[SwiftSoupTests.XmlNameStartTest testHtmlNameStartsStayAsciiWithPreservedCase]' started.
+Test Case '-[SwiftSoupTests.XmlNameStartTest testHtmlNameStartsStayAsciiWithPreservedCase]' passed (0.002 seconds).
+Test Case '-[SwiftSoupTests.XmlNameStartTest testInvalidXmlNameStartsRemainText]' started.
+Test Case '-[SwiftSoupTests.XmlNameStartTest testInvalidXmlNameStartsRemainText]' passed (0.003 seconds).
+Test Case '-[SwiftSoupTests.XmlNameStartTest testXmlNameRecognitionDoesNotDependOnPreservingCase]' started.
+Test Case '-[SwiftSoupTests.XmlNameStartTest testXmlNameRecognitionDoesNotDependOnPreservingCase]' passed (0.000 seconds).
+Test Case '-[SwiftSoupTests.XmlNameStartTest testXmlNamesAcrossTrackingAndStorageModes]' started.
+Test Case '-[SwiftSoupTests.XmlNameStartTest testXmlNamesAcrossTrackingAndStorageModes]' passed (0.023 seconds).
+Test Case '-[SwiftSoupTests.XmlNameStartTest testXmlNameStartRangeBoundaries]' started.
+Test Case '-[SwiftSoupTests.XmlNameStartTest testXmlNameStartRangeBoundaries]' passed (0.003 seconds).
+Test Case '-[SwiftSoupTests.XmlNameStartTest testXmlNameStartsInExplicitTokenizerStates]' started.
+Test Case '-[SwiftSoupTests.XmlNameStartTest testXmlNameStartsInExplicitTokenizerStates]' passed (0.002 seconds).
+Test Case '-[SwiftSoupTests.XmlNameStartTest testXmlNameStartsInFragmentsAndDataInput]' started.
+Test Case '-[SwiftSoupTests.XmlNameStartTest testXmlNameStartsInFragmentsAndDataInput]' passed (0.001 seconds).
+Test Suite 'XmlNameStartTest' passed at 2026-12-24 13:32:21.322.
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.035 (0.036) seconds
+Test Suite 'XmlOutputEscapingTest' started at 2026-12-24 13:32:21.322.
+Test Case '-[SwiftSoupTests.XmlOutputEscapingTest testCompactXmlRetainsSourceSpellingAndEscapesEditedNodes]' started.
+Test Case '-[SwiftSoupTests.XmlOutputEscapingTest testCompactXmlRetainsSourceSpellingAndEscapesEditedNodes]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.XmlOutputEscapingTest testDefaultFollowsSyntaxAndExplicitModeSurvivesCopies]' started.
+Test Case '-[SwiftSoupTests.XmlOutputEscapingTest testDefaultFollowsSyntaxAndExplicitModeSurvivesCopies]' passed (0.000 seconds).
+Test Case '-[SwiftSoupTests.XmlOutputEscapingTest testRebuildingXmlKeepsAttributesAndTextWellFormed]' started.
+Test Case '-[SwiftSoupTests.XmlOutputEscapingTest testRebuildingXmlKeepsAttributesAndTextWellFormed]' passed (0.001 seconds).
+Test Suite 'XmlOutputEscapingTest' passed at 2026-12-24 13:32:21.324.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+Test Suite 'XmlParseSettingsTest' started at 2026-12-24 13:32:21.324.
+Test Case '-[SwiftSoupTests.XmlParseSettingsTest testDeclarationNameIsNormalizedOnlyOnce]' started.
+Test Case '-[SwiftSoupTests.XmlParseSettingsTest testDeclarationNameIsNormalizedOnlyOnce]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.XmlParseSettingsTest testDeclarationNamesAndAttributesFollowIndependentCaseSettings]' started.
+Test Case '-[SwiftSoupTests.XmlParseSettingsTest testDeclarationNamesAndAttributesFollowIndependentCaseSettings]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.XmlParseSettingsTest testDeclarationSettingsApplyToBorrowedInputAndFragments]' started.
+Test Case '-[SwiftSoupTests.XmlParseSettingsTest testDeclarationSettingsApplyToBorrowedInputAndFragments]' passed (0.003 seconds).
+Test Case '-[SwiftSoupTests.XmlParseSettingsTest testDeclarationsRespectDisabledAttributeTracking]' started.
+Test Case '-[SwiftSoupTests.XmlParseSettingsTest testDeclarationsRespectDisabledAttributeTracking]' passed (0.001 seconds).
+Test Suite 'XmlParseSettingsTest' passed at 2026-12-24 13:32:21.332.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.007 (0.008) seconds
+Test Suite 'XmlTreeBuilderTest' started at 2026-12-24 13:32:21.332.
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testCanNormalizeCase]' started.
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testCanNormalizeCase]' passed (0.002 seconds).
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testCaseSensitiveDeclaration]' started.
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testCaseSensitiveDeclaration]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testCommentAndDocType]' started.
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testCommentAndDocType]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testCreatesValidProlog]' started.
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testCreatesValidProlog]' passed (0.000 seconds).
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testDoesHandleEOFInTag]' started.
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testDoesHandleEOFInTag]' passed (0.000 seconds).
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testDoesNotForceSelfClosingKnownTags]' started.
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testDoesNotForceSelfClosingKnownTags]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testEmptyXmlDeclarationDelimitersStayBogusComment]' started.
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testEmptyXmlDeclarationDelimitersStayBogusComment]' passed (0.000 seconds).
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testHandlesXmlDeclarationAsDeclaration]' started.
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testHandlesXmlDeclarationAsDeclaration]' passed (0.000 seconds).
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testIssue309ParseXmlConvenienceMatchesExplicitXmlParser]' started.
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testIssue309ParseXmlConvenienceMatchesExplicitXmlParser]' passed (0.003 seconds).
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testIssue309ParseXmlConvenienceParsesXmlSpecificTags]' started.
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testIssue309ParseXmlConvenienceParsesXmlSpecificTags]' passed (0.004 seconds).
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testMalformedXmlDeclarationWithoutTrailingDelimiterPreservesAttributes]' started.
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testMalformedXmlDeclarationWithoutTrailingDelimiterPreservesAttributes]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testNamespaceDeclarationsAndPrefixesAreCaseSensitive]' started.
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testNamespaceDeclarationsAndPrefixesAreCaseSensitive]' passed (0.002 seconds).
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testNamespacePrefixFollowsParserCaseSettings]' started.
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testNamespacePrefixFollowsParserCaseSettings]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testNilReplaceInQueue]' started.
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testNilReplaceInQueue]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testParseAutoDetectionDataOverload]' started.
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testParseAutoDetectionDataOverload]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testParseAutoDetectionMatchesExplicitXmlParser]' started.
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testParseAutoDetectionMatchesExplicitXmlParser]' passed (0.002 seconds).
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testParseAutoDetectsHtmlDoctype]' started.
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testParseAutoDetectsHtmlDoctype]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testParseAutoDetectsHtmlWithoutXmlDeclaration]' started.
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testParseAutoDetectsHtmlWithoutXmlDeclaration]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testParseAutoDetectsXmlDeclaration]' started.
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testParseAutoDetectsXmlDeclaration]' passed (0.002 seconds).
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testParseAutoDetectsXmlWithLeadingWhitespace]' started.
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testParseAutoDetectsXmlWithLeadingWhitespace]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testParseDeclarationAttributes]' started.
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testParseDeclarationAttributes]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testParseHTMLForcesHtmlParserEvenForXmlInput]' started.
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testParseHTMLForcesHtmlParserEvenForXmlInput]' passed (0.002 seconds).
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testParseHTMLNormalizesDocument]' started.
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testParseHTMLNormalizesDocument]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testPopToClose]' started.
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testPopToClose]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testPreservesCaseByDefault]' started.
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testPreservesCaseByDefault]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testSimpleXmlParse]' started.
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testSimpleXmlParse]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testSupplyParserToJsoupClass]' started.
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testSupplyParserToJsoupClass]' passed (0.000 seconds).
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testXmlFragment]' started.
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testXmlFragment]' passed (0.000 seconds).
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testXmlNamespaceStackPreservesDeferredAttributesAndResolvesNamespaces]' started.
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testXmlNamespaceStackPreservesDeferredAttributesAndResolvesNamespaces]' passed (0.001 seconds).
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testXmlParseDefaultsToHtmlOutputSyntax]' started.
+Test Case '-[SwiftSoupTests.XmlTreeBuilderTest testXmlParseDefaultsToHtmlOutputSyntax]' passed (0.000 seconds).
+Test Suite 'XmlTreeBuilderTest' passed at 2026-12-24 13:32:21.373.
+	 Executed 30 tests, with 0 failures (0 unexpected) in 0.034 (0.041) seconds
+Test Suite 'SwiftSoupTests.xctest' passed at 2026-12-24 13:32:21.373.
+	 Executed 1883 tests, with 23 tests skipped and 0 failures (0 unexpected) in 52.753 (53.176) seconds
+Test Suite 'All tests' passed at 2026-12-24 13:32:21.376.
+	 Executed 1883 tests, with 23 tests skipped and 0 failures (0 unexpected) in 52.753 (53.181) seconds
+invalid regex: The value “[” is invalid.
+invalid regex: The value “[” is invalid.
+invalid regex: The value “[” is invalid.
+invalid regex: The value “[” is invalid.
+invalid regex: The value “(” is invalid.
+invalid regex: The value “(” is invalid.
+invalid regex: The value “(” is invalid.
+invalid regex: The value “*” is invalid.
+invalid regex: The value “*” is invalid.
+invalid regex: The value “*” is invalid.
+invalid regex: The value “\” is invalid.
+invalid regex: The value “\” is invalid.
+invalid regex: The value “\” is invalid.
+Test Suite 'All tests' started at 2026-12-24 13:32:21.773.
+Test Suite 'All tests' passed at 2026-12-24 13:32:21.775.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.003 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Standard Tests" started.
+◇ Test "a number in the C1 range gives its windows-1252 character" started.
+◇ Test "foreign names get the spelling of their own vocabulary" started.
+◇ Test "references are given by the name without its semicolon" started.
+◇ Test "an empty system identifier is not a missing one" started.
+✔ Test "foreign names get the spelling of their own vocabulary" passed after 0.005 seconds.
+✔ Test "a number in the C1 range gives its windows-1252 character" passed after 0.006 seconds.
+✔ Test "an empty system identifier is not a missing one" passed after 0.006 seconds.
+✔ Test "references are given by the name without its semicolon" passed after 0.026 seconds.
+✔ Suite "Standard Tests" passed after 0.027 seconds.
+✔ Test run with 4 tests in 1 suite passed after 0.027 seconds.
