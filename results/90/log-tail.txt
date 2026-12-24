@@ -1,0 +1,399 @@
+[1057 / 1583] Property
+[1059 / 1585] Ownership
+[1063 / 1586]
+[1066 / 1594] Hash
+[1069 / 1598] Rational
+[1076 / 1598] Hash
+[1081 / 1598] Rational-product
+[1085 / 1598] Hash
+[1091 / 1598] Cardinal
+[1095 / 1598] Cardinal-product
+[1098 / 1599]
+[1102 / 1600]
+[1103 / 1601]
+[1106 / 1609] Repetition
+[1107 / 1613] Difference
+[1110 / 1613] Search
+[1122 / 1613] Search-product
+[1132 / 1613] Iterator
+[1135 / 1613] Repetition
+[1136 / 1614]
+[1140 / 1615] Repetition
+[1144 / 1619] Ordinal
+[1145 / 1623] Iterator
+[1146 / 1623] Ordinal
+[1148 / 1623] Ordinal
+[1156 / 1623] Iterator
+[1161 / 1623] Index
+[1163 / 1625] Scale
+[1163 / 1625] Repetition
+[1169 / 1636] Sequence
+[1173 / 1640] Scale
+[1179 / 1640] Sequence
+[1182 / 1640] Radix
+[1193 / 1640] Sequence-product
+[1195 / 1640] Sequence-product
+[1196 / 1640] Radix
+[1199 / 1640] Sequence
+[1205 / 1642]
+[1207 / 1642] Scale
+[1211 / 1645] Index
+[1212 / 1649] Index
+[1216 / 1649] Index
+[1232 / 1652] Indexed
+[1235 / 1656] Cursor
+[1238 / 1660] Span
+[1240 / 1664] Span
+[1248 / 1664] Store
+[1259 / 1664] Store-product
+[1263 / 1664] Store
+[1266 / 1664]
+[1267 / 1665]
+[1270 / 1672] Link
+[1273 / 1680] Cyclic
+[1276 / 1684] Link
+[1287 / 1684] Finite
+[1295 / 1684] Link-product
+[1299 / 1684] Bit Pattern
+[1306 / 1684] Finite-product
+[1307 / 1684] Parity
+[1310 / 1684] Bit Pattern
+[1312 / 1684] Bit Pattern-product
+[1317 / 1689] Parity
+[1320 / 1689] Parity
+[1327 / 1690]
+[1328 / 1691]
+[1334 / 1696] Interval
+[1335 / 1699] Interval
+[1337 / 1699] Order
+[1352 / 1699] Indexed
+[1356 / 1699] Bit Pattern
+[1358 / 1701] Cyclic
+[1364 / 1709] Axis
+[1366 / 1709] Rounding
+[1379 / 1709] Division
+[1381 / 1710] Axis-product
+[1389 / 1714] Collection
+[1392 / 1715] Parity
+[1400 / 1716] Interval
+[1402 / 1720] Shear
+[1404 / 1724] Shear
+[1413 / 1724] Division
+[1420 / 1724] Shear
+[1422 / 1725]
+[1425 / 1726]
+[1431 / 1734] Ratio
+[1432 / 1734] Vector
+[1446 / 1734] Vector-product
+[1450 / 1736]
+[1452 / 1740] Byte
+[1455 / 1744] Ratio
+[1463 / 1744] Byte-product
+[1465 / 1744] Byte-product
+[1473 / 1744] Bit Vector-product
+[1475 / 1744]
+[1478 / 1746] Vector
+[1483 / 1751] Text
+[1485 / 1759] Memory
+[1486 / 1759] Affine
+[1498 / 1759] Text-product
+[1500 / 1759] Text-product
+[1501 / 1759] Text-product
+[1503 / 1759] Memory
+[1505 / 1759] Memory
+[1511 / 1759] Affine
+[1513 / 1760] Storage
+[1514 / 1760]
+[1516 / 1765] Buffer
+[1519 / 1765] Storage
+[1522 / 1769] Storage
+[1532 / 1769] Buffer
+[1535 / 1769] Buffer
+[1536 / 1769] Buffer-product
+[1538 / 1770]
+[1542 / 1770] Buffer
+[1544 / 1771] Bit Vector-product
+[1548 / 1775] Memory Inline
+[1550 / 1778] Memory Inline
+[1559 / 1778] Buffer Storage
+[1569 / 1779] Buffer Storage
+[1569 / 1779] Memory Small
+[1573 / 1783] Memory Small
+[1579 / 1783]
+[1583 / 1785]
+[1584 / 1786]
+[1588 / 1798] Buffer Linear
+[1588 / 1798] Memory Small
+[1590 / 1798] Buffer Slots
+[1596 / 1798] Buffer Slots-product
+[1612 / 1798] Buffer Slots
+[1615 / 1798] Buffer Sharing
+[1618 / 1798] Stack
+[1623 / 1801]
+[1627 / 1813] Heap
+[1629 / 1813] Stack
+[1643 / 1813] Hash Table
+[1651 / 1813] Stack
+[1653 / 1813] Heap-product
+[1657 / 1815]
+[1660 / 1823] Buffer Sharing
+[1663 / 1823] Fixed
+[1664 / 1823] Fixed
+[1674 / 1823] Buffer Sharing
+[1681 / 1825] Buffer Linear-product
+[1686 / 1829] Hash Table Indexed
+[1688 / 1833] Queue
+[1689 / 1833] Queue
+[1703 / 1833] Queue-product
+[1708 / 1834] Buffer Sharing
+[1709 / 1834] Set
+[1711 / 1835] Hash Table Indexed
+[1715 / 1839] Hash Table Indexed
+[1718 / 1843] Set
+[1721 / 1843] Set
+[1734 / 1843] Set
+[1735 / 1844]
+[1742 / 1848] Set Ordered
+[1749 / 1849] Set Ordered
+[1754 / 1853] Set Ordered
+[1762 / 1854] Machine
+[1766 / 1858] Machine
+[1767 / 1858] Machine
+[1775 / 1859] Parser
+[1779 / 1865] Parser
+[1780 / 1865] Parser
+[1781 / 1865] Parser
+[1789 / 1865] Parser-product
+[1790 / 1866]
+[1793 / 1870] Binary
+[1794 / 1870] Parser
+[1796 / 1870] Parser
+[1800 / 1870] Binary
+[1803 / 1871]
+[1803 / 1871] Binary
+[1809 / 1875] Coder
+[1810 / 1875] Coder
+[1816 / 1876]
+[1816 / 1876] ASCII
+[1820 / 1882] Coder
+[1822 / 1882] Coder
+[1830 / 1882] ASCII-product
+[1831 / 1883]
+[1831 / 1883] IETF RFC 4180
+[1835 / 1887] IETF RFC 4180
+[1836 / 1887] IETF RFC 4180
+[1843 / 1887] IETF RFC 4180
+[1846 / 1888] SwiftCSV
+[1850 / 1910]
+[1853 / 1910]
+[1854 / 1910]
+[1856 / 1910]
+[1858 / 1910]
+[1861 / 1910]
+[1862 / 1910]
+[1863 / 1910]
+[1864 / 1910]
+[1868 / 1910] SwiftCSV
+[1869 / 1910] SwiftCSV
+[1875 / 1910] SwiftCSV
+[1883 / 1910] SwiftCSVTests-product
+[1889 / 1912] SwiftCSV Adapter Tests-product
+[1890 / 1912] SwiftCSV Adapter Tests-product
+[1891 / 1916]
+[1894 / 1916] SwiftCSV Adapter Tests-product
+[1897 / 1952] SwiftCSV Adapter Tests-product
+[1902 / 1952]
+[1903 / 1952] SwiftCSV Adapter Tests-product
+[1906 / 1952]
+[1909 / 1952]
+[1910 / 1952]
+[1912 / 1952]
+[1914 / 1952]
+[1917 / 1952]
+[1919 / 1952]
+[1920 / 1952]
+[1923 / 1952] SwiftCSV Adapter Tests-product
+[1925 / 1952]
+[1927 / 1952]
+[1929 / 1952]
+[1930 / 1952]
+[1932 / 1952]
+[1933 / 1952]
+[1936 / 1952] SwiftCSVTests-product
+[1937 / 1952] SwiftCSVTests-product
+[1939 / 1952] SwiftCSVTests-product
+[1942 / 1952] SwiftCSVTests-product
+[1944 / 1952] SwiftCSV Adapter Tests-product
+[1945 / 1952] SwiftCSV Adapter Tests-product
+[1948 / 1952] SwiftCSVTests-product
+Build complete! (99.06 sec)
+Test Suite 'All tests' started at 2026-12-24 12:07:11.424.
+Test Suite 'SwiftCSVTests.xctest' started at 2026-12-24 12:07:11.428.
+Test Suite 'CSVDelimiterGuessingTests' started at 2026-12-24 12:07:11.428.
+Test Case '-[SwiftCSVTests.CSVDelimiterGuessingTests testGuessDelimiter_Comma]' started.
+Test Case '-[SwiftCSVTests.CSVDelimiterGuessingTests testGuessDelimiter_Comma]' passed (0.003 seconds).
+Test Case '-[SwiftCSVTests.CSVDelimiterGuessingTests testGuessDelimiter_IgnoresEmptyLeadingLines]' started.
+Test Case '-[SwiftCSVTests.CSVDelimiterGuessingTests testGuessDelimiter_IgnoresEmptyLeadingLines]' passed (0.001 seconds).
+Test Case '-[SwiftCSVTests.CSVDelimiterGuessingTests testGuessDelimiter_InvalidInput_FallbackToComma]' started.
+Test Case '-[SwiftCSVTests.CSVDelimiterGuessingTests testGuessDelimiter_InvalidInput_FallbackToComma]' passed (0.001 seconds).
+Test Case '-[SwiftCSVTests.CSVDelimiterGuessingTests testGuessDelimiter_Semicolon]' started.
+Test Case '-[SwiftCSVTests.CSVDelimiterGuessingTests testGuessDelimiter_Semicolon]' passed (0.001 seconds).
+Test Case '-[SwiftCSVTests.CSVDelimiterGuessingTests testGuessDelimiter_Tab]' started.
+Test Case '-[SwiftCSVTests.CSVDelimiterGuessingTests testGuessDelimiter_Tab]' passed (0.001 seconds).
+Test Case '-[SwiftCSVTests.CSVDelimiterGuessingTests testInitWithGuessedDelimiter]' started.
+Test Case '-[SwiftCSVTests.CSVDelimiterGuessingTests testInitWithGuessedDelimiter]' passed (0.002 seconds).
+Test Suite 'CSVDelimiterGuessingTests' passed at 2026-12-24 12:07:11.437.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.006 (0.009) seconds
+Test Suite 'CSVDelimiterTests' started at 2026-12-24 12:07:11.437.
+Test Case '-[SwiftCSVTests.CSVDelimiterTests testLiteralInitializer]' started.
+Test Case '-[SwiftCSVTests.CSVDelimiterTests testLiteralInitializer]' passed (0.000 seconds).
+Test Case '-[SwiftCSVTests.CSVDelimiterTests testRawValue]' started.
+Test Case '-[SwiftCSVTests.CSVDelimiterTests testRawValue]' passed (0.000 seconds).
+Test Suite 'CSVDelimiterTests' passed at 2026-12-24 12:07:11.437.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'EnumeratedViewTests' started at 2026-12-24 12:07:11.437.
+Test Case '-[SwiftCSVTests.EnumeratedViewTests testColumns]' started.
+Test Case '-[SwiftCSVTests.EnumeratedViewTests testColumns]' passed (0.000 seconds).
+Test Case '-[SwiftCSVTests.EnumeratedViewTests testColumns_WithLimit]' started.
+Test Case '-[SwiftCSVTests.EnumeratedViewTests testColumns_WithLimit]' passed (0.000 seconds).
+Test Case '-[SwiftCSVTests.EnumeratedViewTests testFillsIncompleteRows]' started.
+Test Case '-[SwiftCSVTests.EnumeratedViewTests testFillsIncompleteRows]' passed (0.000 seconds).
+Test Case '-[SwiftCSVTests.EnumeratedViewTests testRows]' started.
+Test Case '-[SwiftCSVTests.EnumeratedViewTests testRows]' passed (0.000 seconds).
+Test Case '-[SwiftCSVTests.EnumeratedViewTests testRows_WithLimit]' started.
+Test Case '-[SwiftCSVTests.EnumeratedViewTests testRows_WithLimit]' passed (0.000 seconds).
+Test Case '-[SwiftCSVTests.EnumeratedViewTests testSerialization]' started.
+Test Case '-[SwiftCSVTests.EnumeratedViewTests testSerialization]' passed (0.001 seconds).
+Test Suite 'EnumeratedViewTests' passed at 2026-12-24 12:07:11.440.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+Test Suite 'NamedViewTests' started at 2026-12-24 12:07:11.440.
+Test Case '-[SwiftCSVTests.NamedViewTests testColumns]' started.
+Test Case '-[SwiftCSVTests.NamedViewTests testColumns]' passed (0.000 seconds).
+Test Case '-[SwiftCSVTests.NamedViewTests testColumns_WithLimit]' started.
+Test Case '-[SwiftCSVTests.NamedViewTests testColumns_WithLimit]' passed (0.000 seconds).
+Test Case '-[SwiftCSVTests.NamedViewTests testEnumerate]' started.
+Test Case '-[SwiftCSVTests.NamedViewTests testEnumerate]' passed (0.000 seconds).
+Test Case '-[SwiftCSVTests.NamedViewTests testFillsIncompleteRows]' started.
+Test Case '-[SwiftCSVTests.NamedViewTests testFillsIncompleteRows]' passed (0.000 seconds).
+Test Case '-[SwiftCSVTests.NamedViewTests testHeader]' started.
+Test Case '-[SwiftCSVTests.NamedViewTests testHeader]' passed (0.000 seconds).
+Test Case '-[SwiftCSVTests.NamedViewTests testIgnoreColumns]' started.
+Test Case '-[SwiftCSVTests.NamedViewTests testIgnoreColumns]' passed (0.000 seconds).
+Test Case '-[SwiftCSVTests.NamedViewTests testInit_ParseCommaSeparatedFileWithQuotesAndWhitespaces]' started.
+Test Case '-[SwiftCSVTests.NamedViewTests testInit_ParseCommaSeparatedFileWithQuotesAndWhitespaces]' passed (0.001 seconds).
+Test Case '-[SwiftCSVTests.NamedViewTests testRows]' started.
+Test Case '-[SwiftCSVTests.NamedViewTests testRows]' passed (0.000 seconds).
+Test Case '-[SwiftCSVTests.NamedViewTests testRows_WithLimit]' started.
+Test Case '-[SwiftCSVTests.NamedViewTests testRows_WithLimit]' passed (0.000 seconds).
+Test Case '-[SwiftCSVTests.NamedViewTests testSerialization]' started.
+Test Case '-[SwiftCSVTests.NamedViewTests testSerialization]' passed (0.000 seconds).
+Test Case '-[SwiftCSVTests.NamedViewTests testSerializationWithDoubleQuotes]' started.
+Test Case '-[SwiftCSVTests.NamedViewTests testSerializationWithDoubleQuotes]' passed (0.000 seconds).
+Test Suite 'NamedViewTests' passed at 2026-12-24 12:07:11.445.
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.003 (0.005) seconds
+Test Suite 'NewlineTests' started at 2026-12-24 12:07:11.445.
+Test Case '-[SwiftCSVTests.NewlineTests testInit_whenThereIsExtraCarriageReturnAtTheEnd]' started.
+Test Case '-[SwiftCSVTests.NewlineTests testInit_whenThereIsExtraCarriageReturnAtTheEnd]' passed (0.000 seconds).
+Test Case '-[SwiftCSVTests.NewlineTests testInit_withCR]' started.
+Test Case '-[SwiftCSVTests.NewlineTests testInit_withCR]' passed (0.000 seconds).
+Test Case '-[SwiftCSVTests.NewlineTests testInit_withCRLF]' started.
+Test Case '-[SwiftCSVTests.NewlineTests testInit_withCRLF]' passed (0.000 seconds).
+Test Case '-[SwiftCSVTests.NewlineTests testInit_withLF]' started.
+Test Case '-[SwiftCSVTests.NewlineTests testInit_withLF]' passed (0.000 seconds).
+Test Suite 'NewlineTests' passed at 2026-12-24 12:07:11.447.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+Test Suite 'ParserTests' started at 2026-12-24 12:07:11.447.
+Test Case '-[SwiftCSVTests.ParserTests testParseArray_RowLimitAndOffset]' started.
+Test Case '-[SwiftCSVTests.ParserTests testParseArray_RowLimitAndOffset]' passed (0.001 seconds).
+Test Suite 'ParserTests' passed at 2026-12-24 12:07:11.448.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'PerformanceTest' started at 2026-12-24 12:07:11.448.
+Test Case '-[SwiftCSVTests.PerformanceTest testParsePerformance]' started.
+/Users/runner/work/_temp/w/src/swiftcsv-SwiftCSV/SwiftCSVTests/PerformanceTest.swift:27: Test Case '-[SwiftCSVTests.PerformanceTest testParsePerformance]' measured [Time, seconds] average: 0.000, relative standard deviation: 132.828%, values: [0.000042, 0.000005, 0.000003, 0.000003, 0.000003, 0.000003, 0.000003, 0.000003, 0.000018, 0.000007], performanceMetricID:com.apple.XCTPerformanceMetric_WallClockTime, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.100, maxStandardDeviation: 0.100
+Test Case '-[SwiftCSVTests.PerformanceTest testParsePerformance]' passed (2.228 seconds).
+Test Suite 'PerformanceTest' passed at 2026-12-24 12:07:13.675.
+	 Executed 1 test, with 0 failures (0 unexpected) in 2.228 (2.228) seconds
+Test Suite 'QuotedTests' started at 2026-12-24 12:07:13.675.
+Test Case '-[SwiftCSVTests.QuotedTests testEmbeddedQuotes]' started.
+Test Case '-[SwiftCSVTests.QuotedTests testEmbeddedQuotes]' passed (0.001 seconds).
+Test Case '-[SwiftCSVTests.QuotedTests testQuotedContent]' started.
+Test Case '-[SwiftCSVTests.QuotedTests testQuotedContent]' passed (0.000 seconds).
+Test Case '-[SwiftCSVTests.QuotedTests testQuotedHeader]' started.
+Test Case '-[SwiftCSVTests.QuotedTests testQuotedHeader]' passed (0.000 seconds).
+Test Suite 'QuotedTests' passed at 2026-12-24 12:07:13.678.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+Test Suite 'TSVTests' started at 2026-12-24 12:07:13.678.
+Test Case '-[SwiftCSVTests.TSVTests testInit_makesColumns]' started.
+Test Case '-[SwiftCSVTests.TSVTests testInit_makesColumns]' passed (0.001 seconds).
+Test Case '-[SwiftCSVTests.TSVTests testInit_makesHeader]' started.
+Test Case '-[SwiftCSVTests.TSVTests testInit_makesHeader]' passed (0.000 seconds).
+Test Case '-[SwiftCSVTests.TSVTests testInit_makesRows]' started.
+Test Case '-[SwiftCSVTests.TSVTests testInit_makesRows]' passed (0.000 seconds).
+Test Suite 'TSVTests' passed at 2026-12-24 12:07:13.679.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'URLTests' started at 2026-12-24 12:07:13.679.
+Test Case '-[SwiftCSVTests.URLTests testBOMInHeadersWhenInitialisingFromString]' started.
+Test Case '-[SwiftCSVTests.URLTests testBOMInHeadersWhenInitialisingFromString]' passed (0.000 seconds).
+Test Case '-[SwiftCSVTests.URLTests testEmptyFields]' started.
+Test Case '-[SwiftCSVTests.URLTests testEmptyFields]' passed (0.001 seconds).
+Test Case '-[SwiftCSVTests.URLTests testQuotes]' started.
+Test Case '-[SwiftCSVTests.URLTests testQuotes]' passed (0.001 seconds).
+Test Case '-[SwiftCSVTests.URLTests testUTF8]' started.
+Test Case '-[SwiftCSVTests.URLTests testUTF8]' passed (0.001 seconds).
+Test Case '-[SwiftCSVTests.URLTests testUTF8Delimited]' started.
+Test Case '-[SwiftCSVTests.URLTests testUTF8Delimited]' passed (0.001 seconds).
+Test Suite 'URLTests' passed at 2026-12-24 12:07:13.685.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.004 (0.006) seconds
+Test Suite 'SwiftCSVTests.xctest' passed at 2026-12-24 12:07:13.685.
+	 Executed 42 tests, with 0 failures (0 unexpected) in 2.249 (2.257) seconds
+Test Suite 'All tests' passed at 2026-12-24 12:07:13.685.
+	 Executed 42 tests, with 0 failures (0 unexpected) in 2.249 (2.261) seconds
+Test Suite 'All tests' started at 2026-12-24 12:07:13.979.
+Test Suite 'All tests' passed at 2026-12-24 12:07:13.982.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.003) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "SwiftCSV Adapter Tests" started.
+◇ Test "both ways of reading give the same rows and the same error" started.
+◇ Test "ordinary text is read by the reader of RFC 4180 alone" started.
+◇ Test "the original's own reading starts at the first record that needs it" started.
+◇ Test case passing 1 argument seed → 0 to "both ways of reading give the same rows and the same error" started.
+◇ Test case passing 1 argument seed → 1 to "both ways of reading give the same rows and the same error" started.
+◇ Test case passing 1 argument seed → 2 to "both ways of reading give the same rows and the same error" started.
+◇ Test case passing 1 argument seed → 3 to "both ways of reading give the same rows and the same error" started.
+◇ Test case passing 1 argument seed → 4 to "both ways of reading give the same rows and the same error" started.
+◇ Test case passing 1 argument text → "a,b
+1,2
+" to "ordinary text is read by the reader of RFC 4180 alone" started.
+◇ Test case passing 1 argument seed → 5 to "both ways of reading give the same rows and the same error" started.
+◇ Test case passing 1 argument seed → 6 to "both ways of reading give the same rows and the same error" started.
+◇ Test case passing 1 argument text → ""a, b",c
+1,"é"""
+
+" to "ordinary text is read by the reader of RFC 4180 alone" started.
+◇ Test case passing 1 argument seed → 7 to "both ways of reading give the same rows and the same error" started.
+◇ Test case passing 1 argument text → "é,ü
+名,前" to "ordinary text is read by the reader of RFC 4180 alone" started.
+◇ Test case passing 1 argument text → "a	b" to "ordinary text is read by the reader of RFC 4180 alone" started.
+◇ Test case passing 1 argument text → "a," to "ordinary text is read by the reader of RFC 4180 alone" started.
+◇ Test case passing 1 argument text → "a,""" to "ordinary text is read by the reader of RFC 4180 alone" started.
+◇ Test case passing 1 argument text → "a
+ x" to "the original's own reading starts at the first record that needs it" started.
+◇ Test case passing 1 argument text → "a
+"b" ,c" to "the original's own reading starts at the first record that needs it" started.
+◇ Test case passing 1 argument text → "a
+b""c" to "the original's own reading starts at the first record that needs it" started.
+◇ Test case passing 1 argument text → "a
+b"" to "the original's own reading starts at the first record that needs it" started.
+◇ Test case passing 1 argument text → "a
+"b" to "the original's own reading starts at the first record that needs it" started.
+✔ Test "ordinary text is read by the reader of RFC 4180 alone" with 6 test cases passed after 0.291 seconds.
+✔ Test "the original's own reading starts at the first record that needs it" with 5 test cases passed after 0.291 seconds.
+✔ Test "both ways of reading give the same rows and the same error" with 8 test cases passed after 0.418 seconds.
+✔ Suite "SwiftCSV Adapter Tests" passed after 0.419 seconds.
+✔ Test run with 3 tests in 1 suite passed after 0.419 seconds.
