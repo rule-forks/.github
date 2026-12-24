@@ -1,0 +1,7 @@
+===== SUMMARY (pkg rule-forks/.github@e5894325a177ac978eeca0946e4dbf464c8f9e05, exit 0) =====
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.016 (0.017) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.016 (0.019) seconds
+rule-forks/.github e589432
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+----- failed expectations -----
+----- error lines -----

@@ -1,0 +1,91 @@
+rule-forks/.github e589432
+$ swift package update
+Fetching https://github.com/rule-forks/square-Valet
+[1/3381] Fetching square-valet
+Fetched https://github.com/rule-forks/square-Valet (0.69s)
+Fetching https://github.com/rule-codes/keychain
+[1/178] Fetching keychain
+Fetched https://github.com/rule-codes/keychain (0.44s)
+Creating working copy for https://github.com/rule-codes/keychain
+Working copy of https://github.com/rule-codes/keychain resolved at main (774a653)
+Creating working copy for https://github.com/rule-forks/square-Valet
+Working copy of https://github.com/rule-forks/square-Valet resolved at main (bf1a4de)
+$ env -u MACOS_READ_RULE_CODES -u MACOS_READ_RULE_WORKS swift test --enable-all-traits
+Building for debugging...
+[Computing dependencies]
+[Pre-planning 1 / 192]
+[Planning deferred tasks]
+[15 / 106] Valet
+[51 / 106]
+[52 / 107] Keychain
+[54 / 113]
+[58 / 113] Keychain
+[59 / 113] Keychain
+[66 / 114] Keychain
+[67 / 114] Keychain Security
+[74 / 143]
+[75 / 143]
+[77 / 143]
+[81 / 143]
+[82 / 143]
+[83 / 143]
+[85 / 143]
+[86 / 143]
+[88 / 143]
+[91 / 143]
+[92 / 143]
+[96 / 143] Keychain Security
+[97 / 143] Keychain Security
+[103 / 144] Keychain Security
+[105 / 144] Keychain Local Authentication
+[110 / 158]
+[111 / 158]
+[113 / 158]
+[114 / 158]
+[119 / 158] Keychain Local Authentication
+[120 / 158] Keychain Local Authentication
+[126 / 159]
+[128 / 163] Valet
+[129 / 163] Valet
+[136 / 163] Valet
+[139 / 164] Valet
+[141 / 164] App
+[143 / 166] App
+[154 / 166] AppTests-product
+[156 / 167] AppTests-product
+[162 / 201]
+[164 / 201]
+[165 / 201]
+[167 / 201]
+[171 / 201]
+[174 / 201]
+[175 / 201]
+[178 / 201]
+[179 / 201]
+[181 / 201]
+[183 / 201]
+[184 / 201]
+[186 / 201]
+[187 / 201]
+[190 / 201] AppTests-product
+[195 / 201] AppTests-product
+[197 / 201] AppTests-product
+[199 / 201] AppTests-product
+Build complete! (33.92 sec)
+Test Suite 'All tests' started at 2026-12-24 13:10:39.348.
+Test Suite 'AppTests.xctest' started at 2026-12-24 13:10:39.349.
+Test Suite 'SessionTests' started at 2026-12-24 13:10:39.349.
+Test Case '-[AppTests.SessionTests test_oneObjectPerConfiguration]' started.
+Test Case '-[AppTests.SessionTests test_oneObjectPerConfiguration]' passed (0.001 seconds).
+Test Case '-[AppTests.SessionTests test_unsignedProcessLacksTheEntitlement]' started.
+Test Case '-[AppTests.SessionTests test_unsignedProcessLacksTheEntitlement]' passed (0.015 seconds).
+Test Suite 'SessionTests' passed at 2026-12-24 13:10:39.366.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.016 (0.017) seconds
+Test Suite 'AppTests.xctest' passed at 2026-12-24 13:10:39.366.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.016 (0.017) seconds
+Test Suite 'All tests' passed at 2026-12-24 13:10:39.366.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.016 (0.019) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.

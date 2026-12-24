@@ -1,0 +1,34 @@
+arguments: --enable-all-traits
+e5894325a177ac978eeca0946e4dbf464c8f9e05
+
+Apple Swift version 6.4.4 (swiftlang-6.4.4.3.6 clang-2100.5.3.3)
+Target: arm64-apple-macosx27.0.0
+
+ProductName:		macOS
+ProductVersion:		27.0.1
+BuildVersion:		26A434
+
+{
+  "originHash" : "05b8416bdfc967e37700bc9326fb77c6f95a2e3e45dc23b4e465dd2013083cc6",
+  "pins" : [
+    {
+      "identity" : "keychain",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/rule-codes/keychain",
+      "state" : {
+        "branch" : "main",
+        "revision" : "774a653eccfda992f1a26b5daae717633c6f974f"
+      }
+    },
+    {
+      "identity" : "square-valet",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/rule-forks/square-Valet",
+      "state" : {
+        "branch" : "main",
+        "revision" : "bf1a4de2c46187d582f30d2532acf1b21ffc09d3"
+      }
+    }
+  ],
+  "version" : 3
+}
