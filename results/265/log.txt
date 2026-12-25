@@ -1,0 +1,6 @@
+rule-forks/pointfreeco-swift-identified-collections 9139064
+rule codes fork surface: rule-forks/pointfreeco-swift-identified-collections@9139064c52e1 against https://github.com/pointfreeco/swift-identified-collections 1.1.1: 70 upstream symbols, 0 missing, 0 different, 0 relationships missing, 0 added, 0 SPI
+rule codes fork surface: rule-forks/pointfreeco-swift-identified-collections: 0 gaps not listed in the README, 0 listed without a gap, 0 README differences not checked
+rule codes fork surface: the gaps are in /Users/runner/work/_temp/w/out/surface.jsonl
+rule codes fork surface exit 0
+lint --fix on rule-forks/pointfreeco-swift-identified-collections@9139064c52e1e3ad1515d36c3db42e79b7091afb: exit 0, 0 files changed in a copy

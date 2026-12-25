@@ -1,0 +1,7 @@
+rule codes lint: https://github.com/pointfreeco/swift-identified-collections 1.1.1 states no one list of default traits
+ratchet: no rule has more findings than at ce2f0e2
+rule codes lint: rule-forks/pointfreeco-swift-identified-collections@9139064c52e1: measure: the fork's own code is 46 declarations in 442 lines that are not a typealias, a re-export or a one-call forwarder
+rule codes lint: rule-forks/pointfreeco-swift-identified-collections@9139064c52e1, working tree: clean; Quality · source would pass (exit 0)
+target import edge: /var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/rule-source-repair-46feae7061b6e262b033be2dc12ce304/pointfreeco-swift-identified-collections: could not read the manifest of apple-swift-collections (no sibling checkout, no .build/checkouts); imports of this package are not checked
+target import edge: /Users/runner/work/_temp/w/lint/pointfreeco-swift-identified-collections: could not read the manifest of apple-swift-collections (no sibling checkout, no .build/checkouts); imports of this package are not checked
+target import edge: /var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/rule-source-baseline-a4fcf33ed987cccab246ee98654be2b8: could not read the manifest of swift-collections, swift-collections-benchmark, swift-docc-plugin (no sibling checkout, no .build/checkouts); imports of this package are not checked
