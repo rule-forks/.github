@@ -1,0 +1,9 @@
+===== SUMMARY (pkg rule-forks/pointfreeco-swift-identified-collections@9139064c52e1e3ad1515d36c3db42e79b7091afb, exit 0) =====
+	 Executed 32 tests, with 0 failures (0 unexpected) in 0.013 (0.017) seconds
+	 Executed 40 tests, with 0 failures (0 unexpected) in 1.988 (1.994) seconds
+	 Executed 40 tests, with 0 failures (0 unexpected) in 1.988 (1.995) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 1.975 (1.977) seconds
+rule-forks/pointfreeco-swift-identified-collections 9139064
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+----- failed expectations -----
+----- error lines -----

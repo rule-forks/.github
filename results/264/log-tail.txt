@@ -1,0 +1,399 @@
+Working copy of https://github.com/rule-codes/hash-table resolved at main (6942a01)
+Creating working copy for https://github.com/rule-codes/vector
+Working copy of https://github.com/rule-codes/vector resolved at main (b0a0ffe)
+Creating working copy for https://github.com/rule-codes/tagged
+Working copy of https://github.com/rule-codes/tagged resolved at main (95e1cf6)
+Creating working copy for https://github.com/rule-codes/buffer
+Working copy of https://github.com/rule-codes/buffer resolved at main (b449633)
+Creating working copy for https://github.com/rule-codes/hash
+Working copy of https://github.com/rule-codes/hash resolved at main (9413259)
+Creating working copy for https://github.com/rule-codes/store
+Working copy of https://github.com/rule-codes/store resolved at main (e3a1a7b)
+Creating working copy for https://github.com/rule-codes/scale
+Working copy of https://github.com/rule-codes/scale resolved at main (effe905)
+Creating working copy for https://github.com/rule-codes/predicate
+Working copy of https://github.com/rule-codes/predicate resolved at main (9d30b9e)
+Creating working copy for https://github.com/rule-codes/cyclic
+Working copy of https://github.com/rule-codes/cyclic resolved at main (28bc580)
+Creating working copy for https://github.com/rule-codes/span
+Working copy of https://github.com/rule-codes/span resolved at main (8cd089d)
+Creating working copy for https://github.com/rule-codes/set
+Working copy of https://github.com/rule-codes/set resolved at main (761f194)
+$ env -u MACOS_READ_RULE_CODES -u MACOS_READ_RULE_WORKS swift test
+Building for debugging...
+[Computing dependencies]
+[Constructing description]
+[Pre-planning 1 / 2326]
+[Planning 1 / 2326]
+[Planning 1406 / 2326]
+[Planning deferred tasks]
+[Constructing 516 / 5501]
+[Starting]
+[17 / 1060] Vector
+[227 / 1060] Logic
+[431 / 1060] Bit Vector
+[460 / 1060]
+[464 / 1075] Logic
+[471 / 1101] Checkpoint
+[477 / 1121] Algebra
+[481 / 1125] Logic
+[497 / 1125] Pair
+[504 / 1125] Logic
+[515 / 1125] Error
+[531 / 1125] Contramap
+[547 / 1125] InternalCollectionsUtilities
+[574 / 1125] Always
+[585 / 1125] Single
+[587 / 1125] Single-product
+[593 / 1125] Standard Library Extensions Span
+[597 / 1125] Logic
+[598 / 1125] Integer-product
+[601 / 1125] InternalCollectionsUtilities
+[602 / 1125] Error
+[605 / 1125] Empty-product
+[610 / 1125] Contramap-product
+[615 / 1125] Checkpoint-product
+[619 / 1125] Integer
+[624 / 1125] Bit-product
+[629 / 1125] Algebra-product
+[631 / 1126] Standard Library Extensions Span
+[634 / 1127] Pair
+[637 / 1127] Integer
+[640 / 1127] Empty
+[646 / 1127] Always
+[649 / 1131] Standard Library Extensions Span
+[659 / 1153] Polarity
+[665 / 1154]
+[670 / 1158] Polarity
+[679 / 1158] Optic
+[682 / 1158] Optic-product
+[684 / 1158] Polarity
+[687 / 1163] Predicate
+[690 / 1163] Predicate
+[698 / 1163] Tagged
+[699 / 1163] Tagged
+[706 / 1163] Tagged
+[715 / 1163] Standard Library Extensions-product
+[716 / 1163] Standard Library Extensions-product
+[723 / 1166] Magnitude
+[724 / 1170] Polarity-product
+[727 / 1178] Multiplication
+[736 / 1178] Ownership
+[748 / 1178] Ownership-product
+[749 / 1178] Ownership-product
+[753 / 1178] Magnitude-product
+[757 / 1179]
+[761 / 1180] Tagged
+[765 / 1188] Hash
+[768 / 1188] Property
+[781 / 1188]
+[788 / 1193] Ownership
+[793 / 1193] Addition
+[805 / 1198] Subtraction
+[807 / 1198]
+[814 / 1200] Addition
+[816 / 1200] Rational
+[820 / 1208] Cardinal
+[821 / 1208] Rational
+[823 / 1208] Rational
+[825 / 1208] Rational
+[838 / 1208] Cardinal-product
+[839 / 1209]
+[842 / 1214] Search
+[845 / 1218] Search
+[859 / 1218] Repetition-product
+[862 / 1218]
+[867 / 1220] Repetition
+[868 / 1220] Iterator
+[872 / 1228] Difference
+[874 / 1228] Iterator
+[880 / 1228] Iterator
+[885 / 1228] Difference
+[894 / 1230]
+[894 / 1230] Cursor
+[899 / 1238] Ordinal
+[902 / 1238] Cursor
+[915 / 1240] Sequence
+[917 / 1240] Cursor
+[921 / 1249] Sequence
+[924 / 1249] Scale
+[936 / 1249] Sequence
+[937 / 1249] Sequence-product
+[939 / 1249] Scale-product
+[946 / 1250] Index
+[949 / 1253] Index
+[960 / 1256]
+[964 / 1269] Indexed
+[967 / 1273] Span
+[980 / 1273] Indexed
+[993 / 1273] Store-product
+[995 / 1273] Span-product
+[998 / 1273] Span
+[1001 / 1273] Store
+[1002 / 1273] Link
+[1005 / 1274]
+[1008 / 1278] Parity
+[1018 / 1280] Index
+[1020 / 1281]
+[1024 / 1293] Link
+[1038 / 1293] Order-product
+[1047 / 1293] Link
+[1049 / 1293] Link-product
+[1055 / 1294] Indexed
+[1060 / 1298] Rounding
+[1062 / 1298] Link
+[1072 / 1298]
+[1074 / 1300]
+[1081 / 1308] Division
+[1084 / 1308] Division
+[1092 / 1308] Bit Pattern
+[1098 / 1309]
+[1101 / 1313] Ratio
+[1110 / 1313] Ratio-product
+[1113 / 1315] Division
+[1117 / 1323] Ratio
+[1126 / 1323] Collection
+[1129 / 1323] Collection
+[1134 / 1323]
+[1136 / 1324]
+[1141 / 1329] Shear
+[1142 / 1329] Shear
+[1144 / 1329] Shear
+[1153 / 1333] Shear-product
+[1157 / 1333] Byte
+[1163 / 1334]
+[1166 / 1336] Axis
+[1168 / 1340] Vector
+[1172 / 1349] Vector
+[1178 / 1349] Vector
+[1181 / 1349] Memory
+[1188 / 1349] Vector-product
+[1197 / 1349] Bit Vector
+[1199 / 1349] Memory
+[1201 / 1351] Memory Inline
+[1202 / 1355] Storage
+[1204 / 1359] Storage
+[1206 / 1359] Memory Inline
+[1208 / 1359] Storage
+[1221 / 1359] Memory Inline
+[1225 / 1361]
+[1231 / 1369] Memory Small
+[1241 / 1369] Buffer
+[1249 / 1370] Bit Pattern-product
+[1262 / 1374]
+[1268 / 1375] Memory Inline
+[1272 / 1379] Buffer Storage
+[1276 / 1383] Buffer Slots
+[1284 / 1387] Buffer Slots
+[1292 / 1387] Buffer Slots
+[1292 / 1387] Buffer Slots-product
+[1295 / 1387] Buffer Ring
+[1296 / 1387] Buffer Ring
+[1303 / 1388]
+[1308 / 1388] Buffer Linear
+[1312 / 1392] Buffer Linear
+[1314 / 1392] Buffer Linear
+[1320 / 1394]
+[1323 / 1402] Buffer Sharing
+[1325 / 1402] Hash Table
+[1338 / 1402] Hash Table-product
+[1339 / 1402] Hash Table-product
+[1345 / 1403] Hash Table
+[1347 / 1403] Hash Table Indexed
+[1351 / 1407] Hash Table Indexed
+[1358 / 1408] Hash Table Indexed
+[1364 / 1412] Set
+[1371 / 1413] Set
+[1377 / 1417] Set Ordered
+[1386 / 1418] OrderedCollections
+[1390 / 1422] OrderedCollections
+[1397 / 1423]
+[1397 / 1423] IdentifiedCollections
+[1399 / 1445] OrderedCollections
+[1402 / 1445]
+[1406 / 1445] OrderedCollections
+[1407 / 1445]
+[1409 / 1445]
+[1411 / 1445]
+[1414 / 1445]
+[1415 / 1445]
+[1416 / 1445]
+[1417 / 1445]
+[1421 / 1445] IdentifiedCollections
+[1429 / 1445] IdentifiedCollections
+[1435 / 1446] IdentifiedCollections-product
+[1435 / 1446] IdentifiedCollectionsTests-product
+[1439 / 1483]
+[1442 / 1483]
+[1444 / 1483]
+[1447 / 1483]
+[1451 / 1483]
+[1454 / 1483]
+[1457 / 1483]
+[1460 / 1483]
+[1462 / 1483]
+[1464 / 1483]
+[1465 / 1483]
+[1467 / 1483]
+[1468 / 1483]
+[1472 / 1483] IdentifiedCollectionsTests-product
+[1474 / 1483] IdentifiedCollectionsTests-product
+[1477 / 1483] IdentifiedCollectionsTests-product
+/Users/runner/work/_temp/w/src/pointfreeco-swift-identified-collections/Tests/IdentifiedCollectionsTests/IdentifiedArrayCollectionOperationTests.swift:82:15: warning: parameter 'file' with default argument '#file' passed to parameter 'file', whose default argument is '#filePath'
+ 60 |   after operation: (inout (any TestCollection<Item>)) -> Result,
+ 61 |   setUp: () -> Void = {},
+ 62 |   file: StaticString = #file,
+    |                        `- note: did you mean for parameter 'file' to default to '#filePath'?
+ 63 |   line: UInt = #line
+ 64 | ) {
+    :
+ 80 |         (\(anyIdentifiedArray)) does not equal control (\(anyArray))
+ 81 |         """,
+ 82 |         file: file,
+    |               |- warning: parameter 'file' with default argument '#file' passed to parameter 'file', whose default argument is '#filePath'
+    |               `- note: add parentheses to silence this warning
+ 83 |         line: line
+ 84 |       )
+
+XCTest.XCTAssert.file:1:1: note: 'file' declared here
+1 | file: StaticString
+  | `- note: 'file' declared here
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-identified-collections/Tests/IdentifiedCollectionsTests/IdentifiedArrayCollectionOperationTests.swift:91:15: warning: parameter 'file' with default argument '#file' passed to parameter 'file', whose default argument is '#filePath'
+ 60 |   after operation: (inout (any TestCollection<Item>)) -> Result,
+ 61 |   setUp: () -> Void = {},
+ 62 |   file: StaticString = #file,
+    |                        `- note: did you mean for parameter 'file' to default to '#filePath'?
+ 63 |   line: UInt = #line
+ 64 | ) {
+    :
+ 89 |         (\(identifiedArray.ids)) keys does not equal IDs (\(identifiedArray.map(\.id)))
+ 90 |         """,
+ 91 |         file: file,
+    |               |- warning: parameter 'file' with default argument '#file' passed to parameter 'file', whose default argument is '#filePath'
+    |               `- note: add parentheses to silence this warning
+ 92 |         line: line
+ 93 |       )
+
+XCTest.XCTAssert.file:1:1: note: 'file' declared here
+1 | file: StaticString
+  | `- note: 'file' declared here
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-identified-collections/Tests/IdentifiedCollectionsTests/IdentifiedArrayCollectionOperationTests.swift:97:44: warning: parameter 'file' with default argument '#file' passed to parameter 'file', whose default argument is '#filePath'
+ 60 |   after operation: (inout (any TestCollection<Item>)) -> Result,
+ 61 |   setUp: () -> Void = {},
+ 62 |   file: StaticString = #file,
+    |                        `- note: did you mean for parameter 'file' to default to '#filePath'?
+ 63 |   line: UInt = #line
+ 64 | ) {
+    :
+ 95 |         func open<LHS: Equatable>(_ lhs: LHS) {
+ 96 |           if let rhs = rhs as? LHS {
+ 97 |             XCTAssertEqual(lhs, rhs, file: file, line: line)
+    |                                            |- warning: parameter 'file' with default argument '#file' passed to parameter 'file', whose default argument is '#filePath'
+    |                                            `- note: add parentheses to silence this warning
+ 98 |           }
+ 99 |         }
+
+XCTest.XCTAssertEqual.file:1:1: note: 'file' declared here
+1 | file: StaticString
+  | `- note: 'file' declared here
+[1479 / 1483] IdentifiedCollectionsTests-product
+[1481 / 1483] IdentifiedCollectionsTests-product
+Build complete! (61.14 sec)
+Test Suite 'All tests' started at 2026-12-25 11:19:11.115.
+Test Suite 'IdentifiedCollectionsTests.xctest' started at 2026-12-25 11:19:11.116.
+Test Suite 'IdentifiedArrayCollectionOperationsTests' started at 2026-12-25 11:19:11.116.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayCollectionOperationsTests testMax]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayCollectionOperationsTests testMax]' passed (0.302 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayCollectionOperationsTests testMin]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayCollectionOperationsTests testMin]' passed (0.296 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayCollectionOperationsTests testRemoveFirst]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayCollectionOperationsTests testRemoveFirst]' passed (0.144 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayCollectionOperationsTests testRemoveLast]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayCollectionOperationsTests testRemoveLast]' passed (0.132 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayCollectionOperationsTests testReverse]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayCollectionOperationsTests testReverse]' passed (0.145 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayCollectionOperationsTests testShuffleUsing]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayCollectionOperationsTests testShuffleUsing]' passed (0.158 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayCollectionOperationsTests testSort]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayCollectionOperationsTests testSort]' passed (0.365 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayCollectionOperationsTests testSortUsing]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayCollectionOperationsTests testSortUsing]' passed (0.434 seconds).
+Test Suite 'IdentifiedArrayCollectionOperationsTests' passed at 2026-12-25 11:19:13.093.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 1.975 (1.977) seconds
+Test Suite 'IdentifiedArrayTests' started at 2026-12-25 11:19:13.093.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testAppend]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testAppend]' passed (0.001 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testAppendContentsOf]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testAppendContentsOf]' passed (0.000 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testCodable]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testCodable]' passed (0.001 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testContainsElement]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testContainsElement]' passed (0.000 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testCustomDebugStringConvertible]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testCustomDebugStringConvertible]' passed (0.000 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testCustomReflectable]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testCustomReflectable]' passed (0.000 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testCustomStringConvertible]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testCustomStringConvertible]' passed (0.000 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testElements]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testElements]' passed (0.000 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testEquatable]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testEquatable]' passed (0.001 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testHashable]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testHashable]' passed (0.000 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testIdentifiedArrayComparatorSort]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testIdentifiedArrayComparatorSort]' passed (0.000 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testIdentifiedArraySubscript]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testIdentifiedArraySubscript]' passed (0.000 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testIds]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testIds]' passed (0.000 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testIndexId]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testIndexId]' passed (0.000 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testInitIDUniquingElements]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testInitIDUniquingElements]' passed (0.000 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testInitUncheckedUniqueElements]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testInitUncheckedUniqueElements]' passed (0.000 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testInitUniqueElements]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testInitUniqueElements]' passed (0.000 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testInitUniqueElementsSelf]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testInitUniqueElementsSelf]' passed (0.000 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testInitUniqueElementsSubSequence]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testInitUniqueElementsSubSequence]' passed (0.002 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testInitUniquingElements]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testInitUniquingElements]' passed (0.001 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testInsert]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testInsert]' passed (0.000 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testMoveFromOffsetsToOffset]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testMoveFromOffsetsToOffset]' passed (0.001 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testPartition]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testPartition]' passed (0.000 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testRemoveAtOffsets]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testRemoveAtOffsets]' passed (0.000 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testRemoveElement]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testRemoveElement]' passed (0.000 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testRemoveId]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testRemoveId]' passed (0.000 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testSelfInit]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testSelfInit]' passed (0.000 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testSubscriptId]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testSubscriptId]' passed (0.000 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testSubsequenceInit]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testSubsequenceInit]' passed (0.000 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testUpdateAt]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testUpdateAt]' passed (0.000 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testUpdateOrAppend]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testUpdateOrAppend]' passed (0.000 seconds).
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testUpdateOrInsert]' started.
+Test Case '-[IdentifiedCollectionsTests.IdentifiedArrayTests testUpdateOrInsert]' passed (0.000 seconds).
+Test Suite 'IdentifiedArrayTests' passed at 2026-12-25 11:19:13.110.
+	 Executed 32 tests, with 0 failures (0 unexpected) in 0.013 (0.017) seconds
+Test Suite 'IdentifiedCollectionsTests.xctest' passed at 2026-12-25 11:19:13.110.
+	 Executed 40 tests, with 0 failures (0 unexpected) in 1.988 (1.994) seconds
+Test Suite 'All tests' passed at 2026-12-25 11:19:13.110.
+	 Executed 40 tests, with 0 failures (0 unexpected) in 1.988 (1.995) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
