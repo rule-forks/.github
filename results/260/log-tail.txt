@@ -1,0 +1,399 @@
+Test Case '-[BasicContainersTests.RigidSetTests test_sendable_conformance_static]' started.
+Test Case '-[BasicContainersTests.RigidSetTests test_sendable_conformance_static]' passed (0.000 seconds).
+Test Case '-[BasicContainersTests.RigidSetTests test_update_full]' started.
+Test Case '-[BasicContainersTests.RigidSetTests test_update_full]' passed (0.534 seconds).
+Test Case '-[BasicContainersTests.RigidSetTests test_update_one_large]' started.
+Test Case '-[BasicContainersTests.RigidSetTests test_update_one_large]' passed (0.000 seconds).
+Test Case '-[BasicContainersTests.RigidSetTests test_update_one_small]' started.
+Test Case '-[BasicContainersTests.RigidSetTests test_update_one_small]' passed (0.000 seconds).
+Test Case '-[BasicContainersTests.RigidSetTests test_validate_Container]' started.
+Test Case '-[BasicContainersTests.RigidSetTests test_validate_Container]' passed (1.117 seconds).
+Test Suite 'RigidSetTests' passed at 2026-12-25 10:08:08.629.
+	 Executed 31 tests, with 0 failures (0 unexpected) in 61.089 (61.097) seconds
+Test Suite 'UniqueArrayTests' started at 2026-12-25 10:08:08.629.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_append]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_append]' passed (0.025 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_append_copying_MinimalSequence]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_append_copying_MinimalSequence]' passed (0.004 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_append_copying_Span]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_append_copying_Span]' passed (0.003 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_append_geometric_growth]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_append_geometric_growth]' passed (0.001 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_append_moving_RigidArray]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_append_moving_RigidArray]' passed (0.002 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_basics]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_basics]' passed (0.000 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_edit]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_edit]' passed (0.002 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_index_properties]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_index_properties]' passed (0.000 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_init_capacity]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_init_capacity]' passed (0.000 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_init_copying_Sequence]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_init_copying_Sequence]' passed (0.001 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_init_copying_Span]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_init_copying_Span]' passed (0.001 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_init_generator]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_init_generator]' passed (0.000 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_init_repeating]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_init_repeating]' passed (0.000 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_insert_at]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_insert_at]' passed (0.022 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_insert_copying_Collection]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_insert_copying_Collection]' passed (0.115 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_insert_copying_Span]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_insert_copying_Span]' passed (0.124 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_memory_layout]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_memory_layout]' passed (0.000 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_mutableSpan]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_mutableSpan]' passed (0.001 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_nextMutableSpan]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_nextMutableSpan]' passed (0.001 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_nextSpan]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_nextSpan]' passed (0.000 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_popLast]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_popLast]' passed (0.001 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_previousSpan]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_previousSpan]' passed (0.001 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_reallocate]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_reallocate]' passed (0.002 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_remove_at]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_remove_at]' passed (0.021 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_removeAll]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_removeAll]' passed (0.001 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_removeAll_keepingCapacity]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_removeAll_keepingCapacity]' passed (0.001 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_removeLast]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_removeLast]' passed (0.002 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_removeLast_k]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_removeLast_k]' passed (0.020 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_removeSubrange]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_removeSubrange]' passed (0.977 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_replace_addingCount_partial_returnedRange]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_replace_addingCount_partial_returnedRange]' passed (0.000 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_replace_copying_Collection]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_replace_copying_Collection]' passed (0.033 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_replace_copying_Span]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_replace_copying_Span]' passed (0.035 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_replace_copying_UnsafeBufferPointer]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_replace_copying_UnsafeBufferPointer]' passed (0.036 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_reserveCapacity]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_reserveCapacity]' passed (0.002 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_setCapacity]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_setCapacity]' passed (0.002 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_span]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_span]' passed (0.001 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_swapAt]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_swapAt]' passed (0.001 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_validate_Container]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_validate_Container]' passed (0.007 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_validate_DrainableContainer]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_validate_DrainableContainer]' passed (0.050 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_validate_MutableContainer]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_validate_MutableContainer]' passed (0.133 seconds).
+Test Case '-[BasicContainersTests.UniqueArrayTests test_validate_PermutableContainer]' started.
+Test Case '-[BasicContainersTests.UniqueArrayTests test_validate_PermutableContainer]' passed (0.006 seconds).
+Test Suite 'UniqueArrayTests' passed at 2026-12-25 10:08:10.268.
+	 Executed 41 tests, with 0 failures (0 unexpected) in 1.632 (1.640) seconds
+Test Suite 'UniqueDictionaryTests' started at 2026-12-25 10:08:10.268.
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_churn_full_growsOnce]' started.
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_churn_full_growsOnce]' passed (0.121 seconds).
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_empty]' started.
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_empty]' passed (0.000 seconds).
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_equatable]' started.
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_equatable]' passed (0.003 seconds).
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_hashable]' started.
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_hashable]' passed (0.006 seconds).
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_init_minimumCapacity]' started.
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_init_minimumCapacity]' passed (0.005 seconds).
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_init_minimumCapacity_growth]' started.
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_init_minimumCapacity_growth]' passed (0.004 seconds).
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_insert_one]' started.
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_insert_one]' passed (0.000 seconds).
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_iteration_indexAfter]' started.
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_iteration_indexAfter]' passed (0.391 seconds).
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_iteration_indices]' started.
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_iteration_indices]' passed (0.016 seconds).
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_keys]' started.
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_keys]' passed (0.881 seconds).
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_memoizedValue_returnsNewlyInsertedValue]' started.
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_memoizedValue_returnsNewlyInsertedValue]' passed (0.002 seconds).
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_memory_layout]' started.
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_memory_layout]' passed (0.000 seconds).
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_mutableValueForKey]' started.
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_mutableValueForKey]' passed (0.000 seconds).
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_removeAll]' started.
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_removeAll]' passed (0.001 seconds).
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_removeAll_keepingCapacity]' started.
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_removeAll_keepingCapacity]' passed (0.001 seconds).
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_removeValueForKey_all]' started.
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_removeValueForKey_all]' passed (0.003 seconds).
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_removeValueForKey_one]' started.
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_removeValueForKey_one]' passed (0.449 seconds).
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_sendable_conformance_static]' started.
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_sendable_conformance_static]' passed (0.000 seconds).
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_update_one]' started.
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_update_one]' passed (0.001 seconds).
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_updateValue_closure_removal]' started.
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_updateValue_closure_removal]' passed (0.054 seconds).
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_withKeys]' started.
+Test Case '-[BasicContainersTests.UniqueDictionaryTests test_withKeys]' passed (0.928 seconds).
+Test Suite 'UniqueDictionaryTests' passed at 2026-12-25 10:08:13.142.
+	 Executed 21 tests, with 0 failures (0 unexpected) in 2.869 (2.874) seconds
+Test Suite 'UniqueSetTests' started at 2026-12-25 10:08:13.142.
+Test Case '-[BasicContainersTests.UniqueSetTests test_borrowing_iterator_from_endIndex]' started.
+Test Case '-[BasicContainersTests.UniqueSetTests test_borrowing_iterator_from_endIndex]' passed (0.004 seconds).
+Test Case '-[BasicContainersTests.UniqueSetTests test_churn_full_growsOnce]' started.
+Test Case '-[BasicContainersTests.UniqueSetTests test_churn_full_growsOnce]' passed (0.144 seconds).
+Test Case '-[BasicContainersTests.UniqueSetTests test_empty]' started.
+Test Case '-[BasicContainersTests.UniqueSetTests test_empty]' passed (0.000 seconds).
+Test Case '-[BasicContainersTests.UniqueSetTests test_hashable]' started.
+Test Case '-[BasicContainersTests.UniqueSetTests test_hashable]' passed (0.009 seconds).
+Test Case '-[BasicContainersTests.UniqueSetTests test_init_minimumCapacity_growth]' started.
+Test Case '-[BasicContainersTests.UniqueSetTests test_init_minimumCapacity_growth]' passed (0.003 seconds).
+Test Case '-[BasicContainersTests.UniqueSetTests test_insert_growth]' started.
+Test Case '-[BasicContainersTests.UniqueSetTests test_insert_growth]' passed (0.003 seconds).
+Test Case '-[BasicContainersTests.UniqueSetTests test_insert_many]' started.
+Test Case '-[BasicContainersTests.UniqueSetTests test_insert_many]' passed (0.006 seconds).
+Test Case '-[BasicContainersTests.UniqueSetTests test_insert_one]' started.
+Test Case '-[BasicContainersTests.UniqueSetTests test_insert_one]' passed (0.001 seconds).
+Test Case '-[BasicContainersTests.UniqueSetTests test_iteration_indexAfter]' started.
+Test Case '-[BasicContainersTests.UniqueSetTests test_iteration_indexAfter]' passed (0.284 seconds).
+Test Case '-[BasicContainersTests.UniqueSetTests test_memory_layout]' started.
+Test Case '-[BasicContainersTests.UniqueSetTests test_memory_layout]' passed (0.000 seconds).
+Test Case '-[BasicContainersTests.UniqueSetTests test_remove_all]' started.
+Test Case '-[BasicContainersTests.UniqueSetTests test_remove_all]' passed (0.004 seconds).
+Test Case '-[BasicContainersTests.UniqueSetTests test_remove_one]' started.
+Test Case '-[BasicContainersTests.UniqueSetTests test_remove_one]' passed (0.048 seconds).
+Test Case '-[BasicContainersTests.UniqueSetTests test_remove_shrinkage]' started.
+Test Case '-[BasicContainersTests.UniqueSetTests test_remove_shrinkage]' passed (0.004 seconds).
+Test Case '-[BasicContainersTests.UniqueSetTests test_removeAll]' started.
+Test Case '-[BasicContainersTests.UniqueSetTests test_removeAll]' passed (0.002 seconds).
+Test Case '-[BasicContainersTests.UniqueSetTests test_removeAll_keepingCapacity]' started.
+Test Case '-[BasicContainersTests.UniqueSetTests test_removeAll_keepingCapacity]' passed (0.002 seconds).
+Test Case '-[BasicContainersTests.UniqueSetTests test_sendable_conformance_static]' started.
+Test Case '-[BasicContainersTests.UniqueSetTests test_sendable_conformance_static]' passed (0.000 seconds).
+Test Case '-[BasicContainersTests.UniqueSetTests test_update_one]' started.
+Test Case '-[BasicContainersTests.UniqueSetTests test_update_one]' passed (0.000 seconds).
+Test Case '-[BasicContainersTests.UniqueSetTests test_validate_Container]' started.
+Test Case '-[BasicContainersTests.UniqueSetTests test_validate_Container]' passed (1.255 seconds).
+Test Suite 'UniqueSetTests' passed at 2026-12-25 10:08:14.916.
+	 Executed 18 tests, with 0 failures (0 unexpected) in 1.769 (1.773) seconds
+Test Suite 'BasicContainersTests.xctest' passed at 2026-12-25 10:08:14.916.
+	 Executed 210 tests, with 0 failures (0 unexpected) in 146.338 (146.387) seconds
+Test Suite 'All tests' passed at 2026-12-25 10:08:14.916.
+	 Executed 210 tests, with 0 failures (0 unexpected) in 146.338 (146.390) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Trailing elements tests" started.
+◇ Test underalignedByteOnStack(count:) started.
+◇ Test throwingInitializerOnHeap(initializedCount:) started.
+◇ Test paddingOnStackReleasesHeaderWhenBodyThrows() started.
+◇ Test underalignedByteOnHeap(count:) started.
+◇ Test temporaryCoordinates() started.
+◇ Test repeatingInit() started.
+◇ Test simpleCoordinates() started.
+◇ Test paddingOnHeapReleasesHeader() started.
+◇ Test underalignedBytesOnStack(count:) started.
+◇ Test paddingOnStackReleasesHeader() started.
+◇ Test underalignedBytesOnHeap(count:) started.
+◇ Test throwingInitializerOnStack(initializedCount:) started.
+◇ Test trackedElementsAreReleased() started.
+◇ Test case passing 1 argument count → 0 to underalignedByteOnStack(count:) started.
+◇ Test case passing 1 argument count → 1 to underalignedByteOnStack(count:) started.
+◇ Test case passing 1 argument count → 2 to underalignedByteOnStack(count:) started.
+◇ Test case passing 1 argument count → 3 to underalignedByteOnStack(count:) started.
+◇ Test case passing 1 argument count → 4 to underalignedByteOnStack(count:) started.
+◇ Test case passing 1 argument count → 5 to underalignedByteOnStack(count:) started.
+◇ Test case passing 1 argument count → 6 to underalignedByteOnStack(count:) started.
+◇ Test case passing 1 argument count → 7 to underalignedByteOnStack(count:) started.
+◇ Test case passing 1 argument count → 8 to underalignedByteOnStack(count:) started.
+◇ Test case passing 1 argument count → 9 to underalignedByteOnStack(count:) started.
+◇ Test case passing 1 argument count → 10 to underalignedByteOnStack(count:) started.
+◇ Test case passing 1 argument initializedCount → 0 to throwingInitializerOnHeap(initializedCount:) started.
+◇ Test case passing 1 argument count → 0 to underalignedByteOnHeap(count:) started.
+◇ Test case passing 1 argument initializedCount → 1 to throwingInitializerOnHeap(initializedCount:) started.
+◇ Test case passing 1 argument initializedCount → 2 to throwingInitializerOnHeap(initializedCount:) started.
+◇ Test case passing 1 argument count → 2 to underalignedByteOnHeap(count:) started.
+◇ Test case passing 1 argument count → 1 to underalignedByteOnHeap(count:) started.
+◇ Test case passing 1 argument initializedCount → 3 to throwingInitializerOnHeap(initializedCount:) started.
+◇ Test case passing 1 argument count → 3 to underalignedByteOnHeap(count:) started.
+◇ Test case passing 1 argument count → 4 to underalignedByteOnHeap(count:) started.
+◇ Test case passing 1 argument count → 0 to underalignedBytesOnStack(count:) started.
+◇ Test case passing 1 argument count → 1 to underalignedBytesOnStack(count:) started.
+◇ Test case passing 1 argument count → 5 to underalignedByteOnHeap(count:) started.
+◇ Test case passing 1 argument count → 2 to underalignedBytesOnStack(count:) started.
+◇ Test case passing 1 argument count → 3 to underalignedBytesOnStack(count:) started.
+◇ Test case passing 1 argument count → 6 to underalignedByteOnHeap(count:) started.
+◇ Test case passing 1 argument count → 5 to underalignedBytesOnStack(count:) started.
+◇ Test case passing 1 argument count → 4 to underalignedBytesOnStack(count:) started.
+◇ Test case passing 1 argument count → 6 to underalignedBytesOnStack(count:) started.
+◇ Test case passing 1 argument count → 7 to underalignedByteOnHeap(count:) started.
+◇ Test case passing 1 argument count → 7 to underalignedBytesOnStack(count:) started.
+◇ Test case passing 1 argument count → 8 to underalignedBytesOnStack(count:) started.
+◇ Test case passing 1 argument count → 9 to underalignedBytesOnStack(count:) started.
+◇ Test case passing 1 argument count → 8 to underalignedByteOnHeap(count:) started.
+◇ Test case passing 1 argument count → 10 to underalignedBytesOnStack(count:) started.
+◇ Test case passing 1 argument count → 0 to underalignedBytesOnHeap(count:) started.
+◇ Test case passing 1 argument count → 9 to underalignedByteOnHeap(count:) started.
+◇ Test case passing 1 argument count → 10 to underalignedByteOnHeap(count:) started.
+◇ Test case passing 1 argument count → 1 to underalignedBytesOnHeap(count:) started.
+◇ Test case passing 1 argument count → 2 to underalignedBytesOnHeap(count:) started.
+◇ Test case passing 1 argument count → 5 to underalignedBytesOnHeap(count:) started.
+◇ Test case passing 1 argument count → 3 to underalignedBytesOnHeap(count:) started.
+◇ Test case passing 1 argument count → 4 to underalignedBytesOnHeap(count:) started.
+◇ Test case passing 1 argument count → 7 to underalignedBytesOnHeap(count:) started.
+◇ Test case passing 1 argument count → 8 to underalignedBytesOnHeap(count:) started.
+◇ Test case passing 1 argument initializedCount → 0 to throwingInitializerOnStack(initializedCount:) started.
+◇ Test case passing 1 argument count → 9 to underalignedBytesOnHeap(count:) started.
+◇ Test case passing 1 argument count → 10 to underalignedBytesOnHeap(count:) started.
+◇ Test case passing 1 argument count → 6 to underalignedBytesOnHeap(count:) started.
+◇ Test case passing 1 argument initializedCount → 1 to throwingInitializerOnStack(initializedCount:) started.
+◇ Test case passing 1 argument initializedCount → 2 to throwingInitializerOnStack(initializedCount:) started.
+◇ Test case passing 1 argument initializedCount → 3 to throwingInitializerOnStack(initializedCount:) started.
+✔ Test underalignedByteOnStack(count:) with 11 test cases passed after 0.010 seconds.
+✔ Test temporaryCoordinates() passed after 0.010 seconds.
+✔ Test throwingInitializerOnHeap(initializedCount:) with 4 test cases passed after 0.010 seconds.
+✔ Test underalignedByteOnHeap(count:) with 11 test cases passed after 0.010 seconds.
+✔ Test repeatingInit() passed after 0.010 seconds.
+✔ Test simpleCoordinates() passed after 0.010 seconds.
+✔ Test paddingOnHeapReleasesHeader() passed after 0.010 seconds.
+✔ Test paddingOnStackReleasesHeaderWhenBodyThrows() passed after 0.010 seconds.
+✔ Test underalignedBytesOnStack(count:) with 11 test cases passed after 0.010 seconds.
+✔ Test underalignedBytesOnHeap(count:) with 11 test cases passed after 0.010 seconds.
+✔ Test paddingOnStackReleasesHeader() passed after 0.010 seconds.
+✔ Test throwingInitializerOnStack(initializedCount:) with 4 test cases passed after 0.010 seconds.
+✔ Test trackedElementsAreReleased() passed after 0.010 seconds.
+✔ Suite "Trailing elements tests" passed after 0.011 seconds.
+✔ Test run with 13 tests in 1 suite passed after 0.011 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "TrailingArray Tests" started.
+◇ Test "only the elements the header counts are destroyed" started.
+◇ Test "elements stand one header stride behind a header with tail padding" started.
+◇ Test "padding given up keeps its header" started.
+◇ Test "an over-aligned array given up is taken over again" started.
+◇ Test "the elements given follow the count the header states" started.
+✔ Test "elements stand one header stride behind a header with tail padding" passed after 0.003 seconds.
+✔ Test "an over-aligned array given up is taken over again" passed after 0.003 seconds.
+✔ Test "only the elements the header counts are destroyed" passed after 0.003 seconds.
+✔ Test "padding given up keeps its header" passed after 0.003 seconds.
+✔ Test "the elements given follow the count the header states" passed after 0.003 seconds.
+✔ Suite "TrailingArray Tests" passed after 0.004 seconds.
+✔ Test run with 5 tests in 1 suite passed after 0.004 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "OrderedSet Tests" started.
+◇ Test "the contiguous storage holds the members in their order" started.
+◇ Test "a copy keeps its members when the original changes" started.
+◇ Test "removeAll(where:) that throws keeps the members findable" started.
+✔ Test "the contiguous storage holds the members in their order" passed after 0.010 seconds.
+✔ Test "removeAll(where:) that throws keeps the members findable" passed after 0.013 seconds.
+✔ Test "a copy keeps its members when the original changes" passed after 0.014 seconds.
+✔ Suite "OrderedSet Tests" passed after 0.014 seconds.
+✔ Test run with 3 tests in 1 suite passed after 0.014 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Heap Tests" started.
+◇ Test "removeAll(where:) that throws keeps every element, in heap order" started.
+◇ Test "an empty heap has no least and no greatest element" started.
+◇ Test "a copy keeps its elements when the original changes" started.
+✔ Test "an empty heap has no least and no greatest element" passed after 0.004 seconds.
+✔ Test "a copy keeps its elements when the original changes" passed after 0.004 seconds.
+✔ Test "removeAll(where:) that throws keeps every element, in heap order" passed after 0.005 seconds.
+✔ Suite "Heap Tests" passed after 0.005 seconds.
+✔ Test run with 3 tests in 1 suite passed after 0.006 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "TreeSet and TreeDictionary Index Invalidation Crash Tests" started.
+◇ Test "Indices don't carry over to a new tree at the same address" started.
+◇ Test "TreeSet.update(with:) invalidates indices" started.
+◇ Test "TreeDictionary indices don't carry over between copies that diverged" started.
+◇ Test "TreeDictionary.updateValue(forKey:default:with:) invalidates indices" started.
+◇ Test "Set operations that change nothing don't revive invalid indices" started.
+◇ Test "TreeSet indices don't carry over between copies that diverged" started.
+✔ Test "TreeDictionary.updateValue(forKey:default:with:) invalidates indices" passed after 0.357 seconds.
+✔ Test "Indices don't carry over to a new tree at the same address" passed after 0.827 seconds.
+✔ Test "TreeSet.update(with:) invalidates indices" passed after 1.907 seconds.
+✔ Test "TreeSet indices don't carry over between copies that diverged" passed after 2.155 seconds.
+✔ Test "Set operations that change nothing don't revive invalid indices" passed after 2.218 seconds.
+✔ Test "TreeDictionary indices don't carry over between copies that diverged" passed after 2.415 seconds.
+✔ Suite "TreeSet and TreeDictionary Index Invalidation Crash Tests" passed after 2.415 seconds.
+✔ Test run with 6 tests in 1 suite passed after 2.416 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Tree Tests" started.
+◇ Test "a value changed through the subscript keeps the key that was held" started.
+◇ Test "a set operation that changes nothing keeps the indices" started.
+◇ Test "a throwing update keeps the value it changed" started.
+◇ Test "the indices of keys with equal hashes walk them in order" started.
+✔ Test "a throwing update keeps the value it changed" passed after 0.188 seconds.
+✔ Test "a value changed through the subscript keeps the key that was held" passed after 0.189 seconds.
+✔ Test "the indices of keys with equal hashes walk them in order" passed after 0.201 seconds.
+✔ Test "a set operation that changes nothing keeps the indices" passed after 0.207 seconds.
+✔ Suite "Tree Tests" passed after 0.208 seconds.
+✔ Test run with 4 tests in 1 suite passed after 0.208 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "RigidDeque Crash Tests" started.
+◇ Test "nextMutableSpan with non-positive maxCount traps" started.
+◇ Test "Invalid index access" started.
+◇ Test "Append to full deque fails" started.
+◇ Test "nextMutableSpan with out-of-bounds index traps" started.
+◇ Test "Remove from empty deque" started.
+◇ Test "Prepend to full deque fails" started.
+✔ Test "Append to full deque fails" passed after 1.083 seconds.
+✔ Test "Prepend to full deque fails" passed after 1.094 seconds.
+✔ Test "nextMutableSpan with non-positive maxCount traps" passed after 1.475 seconds.
+✔ Test "Remove from empty deque" passed after 1.475 seconds.
+✔ Test "nextMutableSpan with out-of-bounds index traps" passed after 1.487 seconds.
+✔ Test "Invalid index access" passed after 1.684 seconds.
+✔ Suite "RigidDeque Crash Tests" passed after 1.685 seconds.
+✔ Test run with 6 tests in 1 suite passed after 1.685 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
