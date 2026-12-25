@@ -1,0 +1,39 @@
+===== SUMMARY (pkg rule-forks/nicklockwood-euclid@a512f093b95108bcec099f1b0b5a5cdae495e5cd, exit 1) =====
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.003 (0.005) seconds
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.010 (0.012) seconds
+	 Executed 112 tests, with 0 failures (0 unexpected) in 0.171 (0.195) seconds
+	 Executed 126 tests, with 0 failures (0 unexpected) in 0.105 (0.125) seconds
+	 Executed 13 tests, with 0 failures (0 unexpected) in 0.161 (0.165) seconds
+	 Executed 138 tests, with 0 failures (0 unexpected) in 198.575 (198.633) seconds
+	 Executed 15 tests, with 0 failures (0 unexpected) in 0.006 (0.010) seconds
+	 Executed 15 tests, with 0 failures (0 unexpected) in 0.037 (0.041) seconds
+	 Executed 15 tests, with 0 failures (0 unexpected) in 0.039 (0.044) seconds
+	 Executed 15 tests, with 0 failures (0 unexpected) in 0.090 (0.093) seconds
+	 Executed 1534 tests, with 5 tests skipped and 6 failures (0 unexpected) in 831.481 (831.918) seconds
+	 Executed 1534 tests, with 5 tests skipped and 6 failures (0 unexpected) in 831.481 (831.919) seconds
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.005 (0.009) seconds
+	 Executed 16 tests, with 0 failures (0 unexpected) in 1.211 (1.217) seconds
+	 Executed 16 tests, with 2 failures (0 unexpected) in 0.069 (0.073) seconds
+	 Executed 19 tests, with 0 failures (0 unexpected) in 0.087 (0.092) seconds
+	 Executed 19 tests, with 0 failures (0 unexpected) in 0.120 (0.126) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.004 (0.005) seconds
+	 Executed 21 tests, with 0 failures (0 unexpected) in 0.013 (0.021) seconds
+	 Executed 23 tests, with 0 failures (0 unexpected) in 0.009 (0.015) seconds
+	 Executed 24 tests, with 0 failures (0 unexpected) in 0.017 (0.023) seconds
+	 Executed 25 tests, with 0 failures (0 unexpected) in 4.213 (4.223) seconds
+	 Executed 25 tests, with 3 tests skipped and 0 failures (0 unexpected) in 3.551 (3.558) seconds
+	 Executed 28 tests, with 0 failures (0 unexpected) in 16.865 (16.873) seconds
+	 Executed 29 tests, with 0 failures (0 unexpected) in 0.018 (0.027) seconds
+	 Executed 29 tests, with 0 failures (0 unexpected) in 2.401 (2.411) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.005 (0.006) seconds
+	 Executed 30 tests, with 0 failures (0 unexpected) in 0.008 (0.012) seconds
+	 Executed 30 tests, with 0 failures (0 unexpected) in 0.008 (0.013) seconds
+	 Executed 30 tests, with 0 failures (0 unexpected) in 0.013 (0.020) seconds
+----- failed expectations -----
+----- error lines -----
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Tests/Euclid+Testing.swift:53: error: -[EuclidTests.PLYImportTests testCanonicalColorPropertiesTakePrecedenceOverDiffuseAliases] : failed - The operation couldn’t be completed. (com.apple.XCTestErrorDomain error 105.)
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Tests/PLYImportTests.swift:46: error: -[EuclidTests.PLYImportTests testCanonicalColorPropertiesTakePrecedenceOverDiffuseAliases] : XCTUnwrap failed: expected non-nil value of type "Mesh"
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Tests/PathCSGTests.swift:540: error: -[EuclidTests.PathCSGTests testPathBooleansPreserveCurvatureAndColors] : XCTAssertTrue failed
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Tests/RegressionTests.swift:91: error: -[EuclidTests.RegressionTests testMakeExtrudedTextWatertight] : XCTAssertFalse failed
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Tests/TextTests.swift:399: error: -[EuclidTests.TextTests testLowercaseTextFillDoesNotNeedDetessellation] : failed - 202 is not equal to 206
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Tests/TextTests.swift:406: error: -[EuclidTests.TextTests testLowercaseEFillHasNoScanlineArtifacts] : failed - 86 is not equal to 88
