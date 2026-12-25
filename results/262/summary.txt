@@ -1,0 +1,41 @@
+===== SUMMARY (pkg rule-forks/nicklockwood-euclid, exit 1) =====
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.004 (0.007) seconds
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.010 (0.013) seconds
+	 Executed 112 tests, with 0 failures (0 unexpected) in 0.161 (0.184) seconds
+	 Executed 126 tests, with 0 failures (0 unexpected) in 0.051 (0.064) seconds
+	 Executed 13 tests, with 0 failures (0 unexpected) in 0.153 (0.158) seconds
+	 Executed 138 tests, with 0 failures (0 unexpected) in 198.461 (198.514) seconds
+	 Executed 15 tests, with 0 failures (0 unexpected) in 0.011 (0.016) seconds
+	 Executed 15 tests, with 0 failures (0 unexpected) in 0.037 (0.041) seconds
+	 Executed 15 tests, with 0 failures (0 unexpected) in 0.045 (0.050) seconds
+	 Executed 15 tests, with 0 failures (0 unexpected) in 0.084 (0.088) seconds
+	 Executed 1532 tests, with 5 tests skipped and 8 failures (0 unexpected) in 816.025 (816.450) seconds
+	 Executed 1532 tests, with 5 tests skipped and 8 failures (0 unexpected) in 816.025 (816.452) seconds
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.006 (0.009) seconds
+	 Executed 16 tests, with 0 failures (0 unexpected) in 1.018 (1.023) seconds
+	 Executed 16 tests, with 2 failures (0 unexpected) in 0.059 (0.062) seconds
+	 Executed 19 tests, with 0 failures (0 unexpected) in 0.090 (0.095) seconds
+	 Executed 19 tests, with 0 failures (0 unexpected) in 0.118 (0.123) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.006 (0.006) seconds
+	 Executed 21 tests, with 0 failures (0 unexpected) in 0.007 (0.012) seconds
+	 Executed 23 tests, with 0 failures (0 unexpected) in 0.015 (0.024) seconds
+	 Executed 24 tests, with 0 failures (0 unexpected) in 0.017 (0.022) seconds
+	 Executed 25 tests, with 0 failures (0 unexpected) in 3.700 (3.708) seconds
+	 Executed 25 tests, with 3 tests skipped and 0 failures (0 unexpected) in 3.767 (3.776) seconds
+	 Executed 28 tests, with 2 failures (0 unexpected) in 17.119 (17.127) seconds
+	 Executed 29 tests, with 0 failures (0 unexpected) in 0.022 (0.035) seconds
+	 Executed 29 tests, with 0 failures (0 unexpected) in 2.173 (2.183) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.004 (0.005) seconds
+	 Executed 30 tests, with 0 failures (0 unexpected) in 0.010 (0.017) seconds
+	 Executed 30 tests, with 0 failures (0 unexpected) in 0.015 (0.022) seconds
+	 Executed 30 tests, with 0 failures (0 unexpected) in 0.024 (0.034) seconds
+----- failed expectations -----
+----- error lines -----
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Tests/Euclid+Testing.swift:53: error: -[EuclidTests.PLYImportTests testCanonicalColorPropertiesTakePrecedenceOverDiffuseAliases] : failed - The operation couldn’t be completed. (com.apple.XCTestErrorDomain error 105.)
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Tests/MeshInsetTests.swift:212: error: -[EuclidTests.MeshInsetTests testInsetExtrudedNumber8DoesNotDisappear] : XCTAssertTrue failed
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Tests/MeshInsetTests.swift:214: error: -[EuclidTests.MeshInsetTests testInsetExtrudedNumber8DoesNotDisappear] : failed - 0.36436072961682736 is not equal to 0.26005024196478177 +/- 0.003
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Tests/PLYImportTests.swift:46: error: -[EuclidTests.PLYImportTests testCanonicalColorPropertiesTakePrecedenceOverDiffuseAliases] : XCTUnwrap failed: expected non-nil value of type "Mesh"
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Tests/PathCSGTests.swift:540: error: -[EuclidTests.PathCSGTests testPathBooleansPreserveCurvatureAndColors] : XCTAssertTrue failed
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Tests/RegressionTests.swift:91: error: -[EuclidTests.RegressionTests testMakeExtrudedTextWatertight] : XCTAssertFalse failed
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Tests/TextTests.swift:399: error: -[EuclidTests.TextTests testLowercaseTextFillDoesNotNeedDetessellation] : failed - 202 is not equal to 206
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Tests/TextTests.swift:406: error: -[EuclidTests.TextTests testLowercaseEFillHasNoScanlineArtifacts] : failed - 86 is not equal to 88
