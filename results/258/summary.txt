@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/apple-swift-system@8a8b2935d93e87048e3ad2e338f12f9738dbfcc9, exit 0) =====
+lint --fix on rule-forks/apple-swift-system@8a8b2935d93e87048e3ad2e338f12f9738dbfcc9: exit 1, 55 files changed in a copy
+rule codes fork surface exit 0
+rule-forks/apple-swift-system 8a8b293
+----- failed expectations -----
+----- error lines -----
