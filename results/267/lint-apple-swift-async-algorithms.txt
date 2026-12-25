@@ -1,0 +1,3 @@
+rule codes lint: rule-forks/apple-swift-async-algorithms is not in rule.codes' public inventory, so it lints under the rule bundle and no rule of a library's class runs; a repository that is no library takes --class <class>, from the signed-in tool census_placement
+target import edge: /var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/rule-source-repair-5d19902555b56d3ffb337a7e40e99419/apple-swift-async-algorithms: could not read the manifest of async, async-sequence, cardinal, clock, lock, apple-swift-collections (no sibling checkout, no .build/checkouts); imports of this package are not checked
+rule codes lint: source repair was not applied: read: Sources/AsyncSequenceValidation/Locking.swift: left(Open failed: path: not found)

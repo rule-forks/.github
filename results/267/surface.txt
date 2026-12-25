@@ -1,0 +1,1 @@
+rule codes fork surface: /Users/runner/work/_temp/w/src/apple-swift-async-algorithms: not compared: rule.codes' inventory states no fork rule-forks/apple-swift-async-algorithms with an upstream and the version it matches
