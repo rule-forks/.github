@@ -1,0 +1,399 @@
+[7069 / 9048] JSON-product
+[7070 / 9048] Interface-product
+[7072 / 9048] JSON
+[7073 / 9048] JSON
+[7073 / 9048] ISO 9945 Kernel Socket
+[7075 / 9048] ISO 9945 Kernel Socket Address-product
+[7079 / 9048] ISO 9945 Kernel Lock
+[7079 / 9048] ISO 9945 Kernel Lock-product
+[7082 / 9048] IETF RFC 5322
+[7082 / 9048] POSIX Kernel Lock
+[7083 / 9048] POSIX Kernel Lock
+[7084 / 9048] IETF RFC 5321-product
+[7086 / 9048] IETF RFC 5322
+[7087 / 9048] IETF RFC 6531
+[7088 / 9048] IETF RFC 3986
+[7089 / 9048]
+[7090 / 9048] URI
+[7093 / 9055] POSIX Kernel Poll
+[7094 / 9059] POSIX Kernel Terminal
+[7095 / 9062] POSIX Kernel Poll
+[7095 / 9062] IETF RFC 3986
+[7098 / 9062] POSIX Kernel Terminal
+[7110 / 9062] POSIX Kernel Directory
+[7112 / 9066] POSIX Kernel Memory
+[7114 / 9074] POSIX Kernel Directory
+[7117 / 9078] POSIX Kernel Memory
+[7130 / 9078] JSON Macros
+[7138 / 9080] POSIX Kernel Terminal
+[7138 / 9080] JSON Standard Library Integration
+[7144 / 9080] JSON Standard Library Integration
+[7155 / 9080] POSIX Kernel Memory
+[7158 / 9080] POSIX Kernel Lock
+[7160 / 9080] POSIX Kernel Poll
+[7164 / 9080] JSON Standard Library Integration
+[7165 / 9080] POSIX Kernel Directory
+[7166 / 9080] POSIX Kernel Directory
+[7166 / 9080] POSIX Kernel Poll-product
+[7171 / 9080]
+[7175 / 9083] ISO 9945 Kernel Socket
+[7177 / 9086] IETF RFC 2045
+[7178 / 9089] URI
+[7180 / 9097] ISO 9945 Kernel Socket
+[7181 / 9097] URI
+[7195 / 9101] Compiler Symbol Graph
+[7196 / 9105] Git JSON
+[7197 / 9105] ISO 9945 Kernel Socket
+[7215 / 9109] IETF RFC 2045
+[7217 / 9109] URI-product
+[7220 / 9109] JSON Macros
+[7220 / 9109] URI-product
+[7223 / 9109] Compiler Symbol Graph
+[7224 / 9109] Compiler Symbol Graph
+[7224 / 9109] ISO 9945 Kernel Socket
+[7230 / 9109] POSIX Kernel Socket
+[7232 / 9109] IETF RFC 2045
+[7233 / 9109] ISO 9945 Kernel Socket
+[7234 / 9109] IETF RFC 6531-product
+[7236 / 9109] IETF RFC 6531
+[7237 / 9109] Git JSON
+[7239 / 9109] IETF RFC 2045-product
+[7241 / 9109] Compiler Symbol Graph
+[7244 / 9109] Compiler Symbol Graph-product
+[7244 / 9109] Compiler Symbol Graph
+[7246 / 9111]
+[7248 / 9112]
+[7251 / 9120] Sweep
+[7252 / 9125] Package Manager Model
+[7253 / 9125] IETF RFC 5646
+[7266 / 9125] Sweep
+[7267 / 9125] Sweep
+[7268 / 9125] Sweep
+[7269 / 9125] Sweep
+[7270 / 9125] Sweep
+[7275 / 9125] Sweep
+[7277 / 9125] Package Manager Model
+[7277 / 9125] Sweep-product
+[7278 / 9125] Sweep-product
+[7280 / 9125] Sweep-product
+[7281 / 9126] Argument
+[7285 / 9132] POSIX Kernel Socket
+[7287 / 9132] POSIX Kernel Socket
+[7287 / 9133] Guidance
+[7289 / 9136] POSIX Kernel Socket
+[7291 / 9141] POSIX Kernel Socket
+[7296 / 9141] POSIX Kernel Socket
+[7297 / 9141] POSIX Kernel Socket-product
+[7306 / 9141] Guidance
+[7307 / 9141] POSIX Kernel Socket
+[7309 / 9141] Apple Darwin Kernel
+[7310 / 9141] Apple Darwin Kernel
+[7312 / 9141] Apple Darwin Kernel
+[7318 / 9141] Lint Place
+[7318 / 9141] Apple Darwin Kernel
+[7320 / 9142] Terminal
+[7321 / 9142] Version
+[7324 / 9142] ISO 9945
+[7326 / 9142] ISO 639
+[7328 / 9142] ISO 15924
+[7330 / 9142] IETF RFC 791
+[7331 / 9142] IETF RFC 6838
+[7335 / 9142] IETF RFC 1035
+[7336 / 9142] Glob
+[7337 / 9143] Lexer
+[7339 / 9147] Lint Place
+[7341 / 9147] Lint Place
+[7342 / 9147] Lint Place
+[7348 / 9147]
+[7351 / 9174] WHATWG HTML
+[7352 / 9174] WHATWG HTML
+[7353 / 9174] WHATWG HTML
+[7354 / 9174] WHATWG HTML
+[7355 / 9174] WHATWG HTML
+[7356 / 9174] WHATWG HTML
+[7357 / 9174] WHATWG HTML
+[7358 / 9174] WHATWG HTML
+[7360 / 9174] WHATWG HTML
+[7365 / 9174] WHATWG HTML
+[7366 / 9174] WHATWG HTML-product
+[7367 / 9174] WHATWG HTML-product
+[7368 / 9174] WHATWG HTML-product
+[7370 / 9174] WHATWG HTML
+[7371 / 9174] WHATWG HTML
+[7372 / 9174] WHATWG HTML
+[7373 / 9174] WHATWG HTML
+[7374 / 9174] WHATWG HTML
+[7375 / 9174] WHATWG HTML
+[7376 / 9174] WHATWG HTML
+[7377 / 9174] WHATWG HTML
+[7378 / 9174] WHATWG HTML
+[7379 / 9174] WHATWG HTML
+[7380 / 9174] WHATWG HTML
+[7381 / 9174] WHATWG HTML
+[7381 / 9174] WHATWG HTML Named Character References
+[7382 / 9174]
+[7383 / 9175] String ASCII
+[7384 / 9179] String ASCII-product
+[7387 / 9179] Apple Darwin Kernel System
+[7393 / 9179] ECMA 48
+[7394 / 9179]
+[7394 / 9179] Apple Darwin Kernel System
+[7396 / 9181] Lexer-product
+[7399 / 9188] Lint Rule Definitions
+[7400 / 9188] WHATWG HTML Named Character References
+[7401 / 9188] Lint Rule Definitions
+[7402 / 9188] WHATWG HTML Named Character References
+[7405 / 9188] WHATWG HTML Named Character References
+[7416 / 9188] WHATWG HTML
+[7416 / 9188] Lexer-product
+[7418 / 9188] WHATWG HTML Tokenizer
+[7423 / 9188] ISO 9945 Kernel Terminal
+[7427 / 9188] ISO 9945 Kernel Poll
+[7431 / 9188] ISO 9945 Kernel Environment
+[7435 / 9188] ISO 9945 Kernel Thread
+[7438 / 9188] ISO 15924
+[7440 / 9189] POSIX
+[7441 / 9189]
+[7444 / 9189] IANA Media Types
+[7445 / 9190] ISO 9945 Kernel Process
+[7448 / 9198] Darwin Kernel
+[7449 / 9198] WHATWG HTML Tokenizer
+[7461 / 9198] WHATWG HTML Tokenizer-product
+[7462 / 9198] ISO 9945 Kernel Identity
+[7464 / 9198] Darwin Kernel
+[7465 / 9198] Apple Darwin Kernel Process
+[7465 / 9198] Darwin Kernel
+[7467 / 9198] IETF RFC 1123
+[7468 / 9199] YAML
+[7471 / 9199] POSIX Loader
+[7473 / 9199] POSIX Kernel Thread
+[7476 / 9200] Kernel
+[7477 / 9200] ISO 9945 Kernel Lock
+[7478 / 9205] POSIX Kernel Process
+[7480 / 9209] Kernel
+[7483 / 9209] Kernel
+[7495 / 9209] Kernel-product
+[7496 / 9209] POSIX Kernel File
+[7498 / 9209] POSIX Kernel Identity
+[7501 / 9209] POSIX Kernel Environment
+[7503 / 9209] Environment
+[7504 / 9209] CommonMark-product
+[7505 / 9209] CommonMark-product
+[7506 / 9209] Unicode UCD-product
+[7508 / 9210] POSIX Kernel Process
+[7510 / 9210] CommonMark
+[7512 / 9211] POSIX Loader-product
+[7513 / 9211] IETF RFC 5321
+[7514 / 9211] IETF RFC 5322
+[7517 / 9220] Kernel Terminal
+[7518 / 9224] Markdown
+[7519 / 9224] Synchronizer
+[7521 / 9227] Synchronizer
+[7529 / 9227] Kernel Event
+[7529 / 9227] Kernel Terminal
+[7537 / 9231] Kernel Terminal
+[7544 / 9239] Kernel Event
+[7545 / 9239] Kernel System
+[7559 / 9243] Synchronizer
+[7560 / 9243] Kernel Event
+[7562 / 9243] Kernel Event
+[7575 / 9243] Markdown-product
+[7577 / 9243] Kernel Terminal
+[7579 / 9243] Kernel System
+[7581 / 9243] Kernel File
+[7582 / 9243] Kernel System
+[7583 / 9243] Kernel File
+[7583 / 9243] Markdown
+[7583 / 9243] Markdown-product
+[7587 / 9243] Kernel Event
+[7588 / 9243] Kernel File
+[7588 / 9243] Markdown-product
+[7589 / 9243] Rule
+[7592 / 9243] Environment
+[7592 / 9243] Rule
+[7593 / 9243] Console
+[7593 / 9243] Kernel Event
+[7598 / 9243] POSIX Kernel Poll
+[7601 / 9249] Process
+[7602 / 9249] Kernel Thread
+[7603 / 9253] Manifest
+[7604 / 9261] Kernel Completion
+[7605 / 9265] Process
+[7607 / 9269] Manifest
+[7609 / 9273] Manifest
+[7623 / 9273] Kernel Thread
+[7629 / 9273]
+[7631 / 9273]
+[7632 / 9273]
+[7639 / 9273] Process-product
+[7642 / 9278]
+[7644 / 9278] Console
+[7645 / 9278] Rule
+[7651 / 9278] Rule
+[7652 / 9278] Process
+[7653 / 9278] Console
+[7655 / 9278] Console
+[7660 / 9278] Rule CI Canon
+[7662 / 9278] Rule
+[7664 / 9278] Kernel Thread
+[7665 / 9278] Manifest
+[7665 / 9278] Manifest-product
+[7667 / 9278] Kernel Test Support
+[7668 / 9278] Manifest-product
+[7670 / 9278] Process
+[7672 / 9278] Kernel Completion-product
+[7674 / 9278] Console
+[7676 / 9278] Console
+[7676 / 9278] Thread
+[7677 / 9278]
+[7677 / 9278] Console
+[7680 / 9278] Thread
+[7683 / 9279]
+[7684 / 9281] Console
+[7685 / 9281]
+[7686 / 9286]
+[7689 / 9290] Rule Reason
+[7690 / 9294] Thread
+[7693 / 9294] Rule Usage
+[7704 / 9294] Thread
+[7705 / 9294] Thread
+[7706 / 9294] Thread
+[7708 / 9294] Rule Usage
+[7709 / 9294] Thread
+[7714 / 9294] Thread-product
+[7716 / 9294] Rule Trap
+[7718 / 9294] Rule Reason
+[7725 / 9296] Rule Limits
+[7726 / 9296] IETF RFC 2045
+[7727 / 9296] Rule Reason
+[7729 / 9299] Rule Definitions
+[7731 / 9310] Rule Coverage
+[7732 / 9314] Rule Index
+[7733 / 9314] Rule Limits
+[7735 / 9318] Rule Limits
+[7746 / 9318] Rule Index
+[7749 / 9318] Rule Limits
+[7751 / 9332] Rule Readme
+[7752 / 9332] Rule Coverage
+[7753 / 9332] Rule Coverage
+[7766 / 9332] Rule Readme
+[7769 / 9332] Rule Limits
+[7769 / 9332] Rule Readme
+[7770 / 9332] Rule Definitions
+[7776 / 9332] Rule Required
+[7779 / 9332] Rule Index Tests-product
+[7781 / 9332] Rule Definitions
+[7782 / 9332] Rule Index
+[7783 / 9332] Rule Index
+[7785 / 9332] Rule Definitions
+[7786 / 9332] Rule Definitions
+[7787 / 9332] Rule Definitions
+[7789 / 9332] Rule Definitions
+[7789 / 9332] Rule Definitions-product
+[7790 / 9332] Rule Definitions-product
+[7792 / 9332] Rule Definitions
+[7793 / 9332] Rule Definitions
+[7795 / 9332] Rule Coverage
+[7796 / 9332] Rule Coverage
+[7799 / 9339] Rule Compare
+[7800 / 9339] Rule Checkout
+[7802 / 9343] Rule CI Workflow
+[7803 / 9347] Rule Compare
+[7804 / 9351] Rule Checkout
+[7807 / 9355] Rule Waiver
+[7826 / 9355] Git Client
+[7827 / 9355] Rule Compare
+[7835 / 9363] Rule Waiver
+[7837 / 9368] Rule CI Canon
+[7850 / 9368] Rule Waiver
+[7850 / 9368] Rule Waiver Tests-product
+[7857 / 9368] Rule Compare
+[7858 / 9368] Kernel Test Support
+[7862 / 9368] Rule Checkout
+[7864 / 9368] Rule Checkout
+[7865 / 9368] Rule Checkout
+[7866 / 9368] Rule CI Workflow
+[7867 / 9368] Kernel Test Support
+[7875 / 9368] Rule CI Workflow
+[7876 / 9368] Rule Compare
+[7878 / 9368] Rule CI Workflow
+[7879 / 9368] Rule Break
+[7880 / 9368] Kernel Test Support
+[7882 / 9368] Rule CI Canon
+[7885 / 9368] Git Client
+[7886 / 9368] Kernel Test Support
+[7886 / 9368] POSIX Kernel Terminal-product
+[7888 / 9368] IETF RFC 5646
+[7890 / 9368] IETF RFC 5646
+[7890 / 9368] Git Client
+[7890 / 9368] IETF RFC 5646
+[7902 / 9369]
+[7904 / 9371] IETF RFC 6531
+[7907 / 9380] Process Current
+[7908 / 9384] Rule Required
+[7909 / 9392] File System
+[7910 / 9392] Process Current
+[7923 / 9392] Rule Trap
+[7924 / 9392] Rule Required
+[7936 / 9392] Rule Trap Tests-product
+[7937 / 9392] Rule Trap Tests-product
+[7940 / 9392] Rule Trap
+[7941 / 9392] Rule Trap
+[7941 / 9392] Rule Required Tests-product
+[7942 / 9392] Process Current-product
+[7943 / 9392] Process Current-product
+[7944 / 9392] Guidance
+[7947 / 9392] File System
+[7949 / 9392] Rule Required
+[7951 / 9392] Process Current
+[7951 / 9392] Sweep
+[7953 / 9392] Sweep
+[7954 / 9392] Sweep
+[7955 / 9392] File System-product
+[7957 / 9393] Rule Break
+[7958 / 9393] Rule Trap Tests-product
+[7960 / 9397] Rule Trap Tests-product
+[7963 / 9397] Rule Break
+[7967 / 9397] Rule Break
+[7972 / 9397] Rule Break
+[7978 / 9400] Rule Counted
+[7980 / 9400] Rule Counted
+[7982 / 9411]
+[7983 / 9411]
+[7985 / 9415]
+[7987 / 9415]
+[7989 / 9416] IETF RFC 2045-product
+[7991 / 9416] Rule Rename
+[7992 / 9420] Rule Counted
+[7994 / 9422] Rule Shader
+[7996 / 9422] Rule Shader
+error: SwiftCompile normal arm64 failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+    
+/Users/runner/work/_temp/w/src/rule/Sources/Rule Commit Writer/main.swift:8:13: error: type 'Process' has no member 'Exit'
+ 6 | guard arguments.count == 3 else {
+ 7 |     print("usage: Rule Commit Writer <commit> <package> <output>")
+ 8 |     Process.Exit.normal(2)
+   |             `- error: type 'Process' has no member 'Exit'
+ 9 | }
+10 | var listing = ""
+
+/Users/runner/work/_temp/w/src/rule/Sources/Rule Commit Writer/main.swift:45:13: error: type 'Process' has no member 'Exit'
+43 | } catch {
+44 |     print("Rule Commit Writer: \(arguments[2]) is not a path: \(error)")
+45 |     Process.Exit.normal(1)
+   |             `- error: type 'Process' has no member 'Exit'
+46 | }
+47 | do throws(File.System.Write.Atomic.Error) {
+
+/Users/runner/work/_temp/w/src/rule/Sources/Rule Commit Writer/main.swift:51:13: error: type 'Process' has no member 'Exit'
+49 | } catch {
+50 |     print("Rule Commit Writer: cannot write \(output): \(error)")
+51 |     Process.Exit.normal(1)
+   |             `- error: type 'Process' has no member 'Exit'
+52 | }
+53 | 
+Failed frontend command:
+/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -emit-module -experimental-skip-non-inlinable-function-bodies-without-types /Users/runner/work/_temp/w/src/rule/Sources/Rule\ Commit\ Writer/main.swift -target arm64-apple-macos27.0 -disable-cross-import-overlay-search -load-resolved-plugin \#/Users/runner/work/_temp/w/src/rule/.build/out/Products/Debug/Product\ Macro\ Plugin\#Product_Macro_Plugin -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libSwiftMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#SwiftMacros -disable-implicit-swift-modules -Xcc -fno-implicit-modules -Xcc -fno-implicit-module-maps -explicit-swift-module-map-file /Users/runner/work/_temp/w/src/rule/.build/out/Intermediates.noindex/rule.build/Debug/Rule\ Commit\ Writer-p.build/Objects-normal/arm64/Rule_Commit_Writer-dependencies-1.json -Xllvm -aarch64-use-tbi -enable-objc-interop -stack-check -sdk /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -I /Users/runner/work/_temp/w/src/rule/.build/out/Products/Debug -Isystem /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /Users/runner/work/_temp/w/src/rule/.build/out/Products/Debug/PackageFrameworks -F /Users/runner/work/_temp/w/src/rule/.build/out/Products/Debug -F /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -module-cache-path /Users/runner/work/_temp/w/src/rule/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -color-diagnostics -Xcc -fcolor-diagnostics -enable-testing -g -debug-info-format\=dwarf -dwarf-version\=5 -warnings-as-errors -warnings-as-errors -swift-version 6 -Onone -D SWIFT_PACKAGE -D DEBUG -D Command -D Xcode -serialize-debugging-options -load-plugin-executable /Users/runner/work/_temp/w/src/rule/.build/out/Products/Debug/Product\ Macro\ Plugin\#Product_Macro_Plugin -enable-upcoming-feature ExistentialAny -enable-upcoming-feature InternalImportsByDefault -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-upcoming-feature InferIsolatedConformances -enable-experimental-feature Lifetimes -enable-experimental-feature DebugDescriptionMacro -strict-memory-safety -empty-abi-descriptor -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/w/src/rule/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -working-directory -Xcc /Users/runner/work/_temp/w/src -enable-anonymous-context-mangled-names -file-compilation-dir /Users/runner/work/_temp/w/src -Xcc -fmodule-map-file\=/Users/runner/work/_temp/w/src/rule/.build/checkouts/executor/Sources/Executor\ Shims/include/module.modulemap -Xcc -fmodule-map-file\=/Users/runner/work/_temp/w/src/rule/.build/checkouts/iso-9945/Sources/ISO\ 9945\ Process\ Shims/include/module.modulemap -Xcc -fmodule-map-file\=/Users/runner/work/_temp/w/src/rule/.build/checkouts/iso-9945/Sources/ISO\ 9945\ Shims/include/module.modulemap -Xcc -fmodule-map-file\=/Users/runner/work/_temp/w/src/rule/.build/checkouts/cpu/Sources/CPU\ Shims/include/module.modulemap -Xcc -fmodule-map-file\=/Users/runner/work/_temp/w/src/rule/.build/checkouts/apple-darwin/Sources/Darwin\ Kernel\ Shims/include/module.modulemap -Xcc -fmodule-map-file\=/Users/runner/work/_temp/w/src/rule/.build/out/Intermediates.noindex/GeneratedModuleMaps/ISO\ 9899\ Stdio\ Shims.modulemap -Xcc -fmodule-map-file\=/Users/runner/work/_temp/w/src/rule/.build/out/Intermediates.noindex/GeneratedModuleMaps/ISO\ 9899\ Stdlib\ Shims.modulemap -Xcc -fmodule-map-file\=/Users/runner/work/_temp/w/src/rule/.build/out/Intermediates.noindex/GeneratedModuleMaps/ISO\ 9899\ Ctype\ Shims.modulemap -Xcc -fmodule-map-file\=/Users/runner/work/_temp/w/src/rule/.build/out/Intermediates.noindex/GeneratedModuleMaps/ISO\ 9899\ String\ Shims.modulemap -Xcc -fmodule-map-file\=/Users/runner/work/_temp/w/src/rule/.build/out/Intermediates.noindex/GeneratedModuleMaps/ISO\ 9899\ Errno\ Shims.modulemap -Xcc -fmodule-map-file\=/Users/runner/work/_temp/w/src/rule/.build/out/Intermediates.noindex/GeneratedModuleMaps/ISO\ 9899\ Math\ Shims.modulemap -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/w/src/rule/.build/out/SDKStatCaches.noindex/macosx27.3-26C57-a0facfad118c1a7a18f0aad9463f6549008fdbce4333eae4a4cf0161b16a1204.sdkstatcache -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -Xcc -I/Users/runner/work/_temp/w/src/rule/.build/checkouts/executor/Sources/Executor\ Shims/include -Xcc -I/Users/runner/work/_temp/w/src/rule/.build/checkouts/iso-9945/Sources/ISO\ 9945\ Process\ Shims/include -Xcc -I/Users/runner/work/_temp/w/src/rule/.build/checkouts/iso-9945/Sources/ISO\ 9945\ Shims/include -Xcc -I/Users/runner/work/_temp/w/src/rule/.build/checkouts/cpu/Sources/CPU\ Shims/include -Xcc -I/Users/runner/work/_temp/w/src/rule/.build/checkouts/apple-darwin/Sources/Darwin\ Kernel\ Shims/include -Xcc -I/Users/runner/work/_temp/w/src/rule/.build/checkouts/iso-9899/Sources/ISO\ 9899\ Stdio\ Shims/include -Xcc -I/Users/runner/work/_temp/w/src/rule/.build/checkouts/iso-9899/Sources/ISO\ 9899\ Stdlib\ Shims/include -Xcc -I/Users/runner/work/_temp/w/src/rule/.build/checkouts/iso-9899/Sources/ISO\ 9899\ Ctype\ Shims/include -Xcc -I/Users/runner/work/_temp/w/src/rule/.build/checkouts/iso-9899/Sources/ISO\ 9899\ String\ Shims/include -Xcc -I/Users/runner/work/_temp/w/src/rule/.build/checkouts/iso-9899/Sources/ISO\ 9899\ Errno\ Shims/include -Xcc -I/Users/runner/work/_temp/w/src/rule/.build/checkouts/iso-9899/Sources/ISO\ 9899\ Math\ Shims/include -Xcc -I/Users/runner/work/_temp/w/src/rule/.build/out/Products/Debug/include -Xcc -I/Users/runner/work/_temp/w/src/rule/.build/out/Intermediates.noindex/rule.build/Debug/Rule\ Commit\ Writer-p.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/w/src/rule/.build/out/Intermediates.noindex/rule.build/Debug/Rule\ Commit\ Writer-p.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/w/src/rule/.build/out/Intermediates.noindex/rule.build/Debug/Rule\ Commit\ Writer-p.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -no-auto-bridging-header-chaining -module-name Rule_Commit_Writer -package-name rule -const-gather-protocols-file /Users/runner/work/_temp/w/src/rule/.build/out/Intermediates.noindex/rule.build/Debug/Rule\ Commit\ Writer-p.build/Objects-normal/arm64/Rule\ Commit\ Writer_const_extract_protocols.json -disable-clang-spi -clang-target arm64-apple-macos27.3 -target-sdk-version 27.3 -target-sdk-name macosx27.3 -in-process-plugin-server-path /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -emit-module-doc-path /Users/runner/work/_temp/w/src/rule/.build/out/Intermediates.noindex/rule.build/Debug/Rule\ Commit\ Writer-p.build/Objects-normal/arm64/Rule_Commit_Writer.swiftdoc -emit-module-source-info-path /Users/runner/work/_temp/w/src/rule/.build/out/Intermediates.noindex/rule.build/Debug/Rule\ Commit\ Writer-p.build/Objects-normal/arm64/Rule_Commit_Writer.swiftsourceinfo -serialize-diagnostics-path /Users/runner/work/_temp/w/src/rule/.build/out/Intermediates.noindex/rule.build/Debug/Rule\ Commit\ Writer-p.build/Objects-normal/arm64/Rule\ Commit\ Writer-primary-emit-module.dia -emit-dependencies-path /Users/runner/work/_temp/w/src/rule/.build/out/Intermediates.noindex/rule.build/Debug/Rule\ Commit\ Writer-p.build/Objects-normal/arm64/Rule\ Commit\ Writer-primary-emit-module.d -o /Users/runner/work/_temp/w/src/rule/.build/out/Intermediates.noindex/rule.build/Debug/Rule\ Commit\ Writer-p.build/Objects-normal/arm64/Rule_Commit_Writer.swiftmodule -emit-abi-descriptor-path /Users/runner/work/_temp/w/src/rule/.build/out/Intermediates.noindex/rule.build/Debug/Rule\ Commit\ Writer-p.build/Objects-normal/arm64/Rule_Commit_Writer.abi.json
+[7997 / 9422] Rule Counted
+error: Build failed
+error: fatalError

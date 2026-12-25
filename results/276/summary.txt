@@ -1,0 +1,11 @@
+===== SUMMARY (pkg rule-codes/rule@c288d88394b1bbc6db31dddef0c580cb06f0d56a --traits Command --filter Rule.Application.Fork.Input, exit 1) =====
+rule-codes/rule c288d88
+----- failed expectations -----
+----- error lines -----
+   |             `- error: type 'Process' has no member 'Exit'
+/Users/runner/work/_temp/w/src/rule/Sources/Rule Commit Writer/main.swift:45:13: error: type 'Process' has no member 'Exit'
+/Users/runner/work/_temp/w/src/rule/Sources/Rule Commit Writer/main.swift:51:13: error: type 'Process' has no member 'Exit'
+/Users/runner/work/_temp/w/src/rule/Sources/Rule Commit Writer/main.swift:8:13: error: type 'Process' has no member 'Exit'
+error: Build failed
+error: SwiftCompile normal arm64 failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+error: fatalError
