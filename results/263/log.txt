@@ -1,0 +1,6 @@
+rule-forks/nicklockwood-euclid 223729a
+rule codes fork surface: rule-forks/nicklockwood-euclid@223729a811df against https://github.com/nicklockwood/Euclid 0.10.16: 994 upstream symbols, 0 missing, 0 different, 0 relationships missing, 0 added, 0 SPI
+rule codes fork surface: rule-forks/nicklockwood-euclid: 0 gaps not listed in the README, 0 listed without a gap, 0 README differences not checked
+rule codes fork surface: the gaps are in /Users/runner/work/_temp/w/out/surface.jsonl
+rule codes fork surface exit 0
+lint --fix on rule-forks/nicklockwood-euclid: exit 1, 59 files changed in a copy
