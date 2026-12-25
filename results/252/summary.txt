@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/apple-swift-async-algorithms, exit 0) =====
+lint --fix on rule-forks/apple-swift-async-algorithms: exit 1, 85 files changed in a copy
+rule codes fork surface exit 0
+rule-forks/apple-swift-async-algorithms aca5b51
+----- failed expectations -----
+----- error lines -----
