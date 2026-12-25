@@ -1,0 +1,6 @@
+rule-forks/apple-swift-collections f855160
+rule codes fork surface: rule-forks/apple-swift-collections@f855160005d5 against https://github.com/apple/swift-collections 1.7.8: 3246 upstream symbols, 0 missing, 0 different, 0 relationships missing, 0 added, 0 SPI
+rule codes fork surface: rule-forks/apple-swift-collections: 0 gaps not listed in the README, 0 listed without a gap, 0 README differences not checked
+rule codes fork surface: the gaps are in /Users/runner/work/_temp/w/out/surface.jsonl
+rule codes fork surface exit 0
+lint --fix on rule-forks/apple-swift-collections@f855160005d517875525077858fcd90a2fd9b129: exit 1, 356 files changed in a copy

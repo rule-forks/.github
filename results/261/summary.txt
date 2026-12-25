@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/apple-swift-collections@f855160005d517875525077858fcd90a2fd9b129, exit 0) =====
+lint --fix on rule-forks/apple-swift-collections@f855160005d517875525077858fcd90a2fd9b129: exit 1, 356 files changed in a copy
+rule codes fork surface exit 0
+rule-forks/apple-swift-collections f855160
+----- failed expectations -----
+----- error lines -----
