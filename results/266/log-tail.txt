@@ -1,0 +1,399 @@
+◇ Test case passing 1 argument number → 93 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 94 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 95 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 96 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 97 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 98 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 25 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 99 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 26 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 27 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 28 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 29 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 30 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 31 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 32 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 33 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 34 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 35 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 36 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 37 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 38 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 39 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 40 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 41 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 42 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 43 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 44 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 46 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 45 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 47 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 48 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 50 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 49 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 51 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 52 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 53 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 54 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 56 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 55 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 57 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 58 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 59 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 60 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 61 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 62 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 63 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 64 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 65 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 66 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 67 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 68 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 70 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 69 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 71 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 72 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 73 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 74 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 75 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 76 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 77 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 78 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 80 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 79 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 81 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 82 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 83 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 84 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 85 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 86 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 87 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 88 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 89 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 90 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 91 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 92 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 93 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 94 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 95 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 96 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 97 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 98 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 99 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 0 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 2 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 1 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 3 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 4 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 5 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 6 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 8 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 7 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 9 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 11 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 10 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 12 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 13 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 15 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 14 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 16 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 17 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 18 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 20 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 19 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 21 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 22 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 24 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 23 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 25 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 27 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 26 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 28 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 29 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 30 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 31 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 32 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 34 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 33 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 35 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 36 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 38 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 37 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 39 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 40 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 41 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 42 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 44 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 43 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 45 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 47 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 46 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 48 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 50 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 49 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 51 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 52 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 53 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 54 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 56 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 55 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 57 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 58 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 59 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 60 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 61 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 62 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 63 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 65 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 64 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 66 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 67 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 68 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 69 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 70 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 72 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 73 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 71 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 74 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 76 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 75 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 77 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 79 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 78 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 80 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 81 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 82 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 83 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 84 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 85 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 87 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 86 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 88 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 90 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 89 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 91 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 92 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 93 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 94 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 95 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 96 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 97 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 98 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 99 to "collect gives everything, or says what does not fit" started.
+◇ Test case passing 1 argument number → 0 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 1 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 2 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 3 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 4 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 5 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 7 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 6 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 8 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 9 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 11 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 10 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 12 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 13 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 14 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 16 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 17 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 18 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 19 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 15 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 20 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 21 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 22 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 23 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 24 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 25 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 26 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 27 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 28 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 29 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 30 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 31 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 32 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 33 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 34 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 36 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 35 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 37 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 39 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 40 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 38 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 41 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 42 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 44 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 45 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 46 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 43 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 47 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 48 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 51 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 50 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 52 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 53 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 54 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 55 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 56 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 57 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 58 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 59 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 60 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 62 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 61 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 64 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 63 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 65 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 67 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 49 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 68 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 69 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 70 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 66 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 72 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 73 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 74 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 75 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 77 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 76 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 79 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 78 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 80 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 82 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 81 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 83 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 84 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 86 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 85 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 87 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 88 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 89 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 90 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 92 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 91 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 94 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 93 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 95 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 71 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 97 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 98 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 99 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 0 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 1 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 96 to "every way to pipe gives each element once, in order, and the end once" started.
+◇ Test case passing 1 argument number → 2 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 3 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 5 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 6 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 7 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 8 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 9 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 10 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 11 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 4 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 12 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 13 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 14 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 15 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 16 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 17 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 19 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 20 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 21 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 22 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 24 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 25 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 18 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 26 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 27 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 28 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 29 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 31 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 32 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 33 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 34 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 35 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 36 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 37 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 38 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 39 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 40 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 41 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 42 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 43 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 44 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 45 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 46 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 30 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 48 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 49 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 50 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 51 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 23 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 52 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 53 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 54 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 55 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 56 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 57 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 59 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 60 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 58 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 61 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 63 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 64 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 65 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 66 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 67 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 68 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 69 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 70 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 62 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 71 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 72 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 73 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 74 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 75 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 76 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 77 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 78 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 47 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 79 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 80 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 82 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 81 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 84 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 83 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 86 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 85 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 88 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 90 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 89 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 92 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 87 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 93 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 94 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 96 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 95 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 91 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 98 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+◇ Test case passing 1 argument number → 99 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+✔ Test "a project's own helpers on AsyncSequence are not ambiguous" passed after 0.603 seconds.
+◇ Test case passing 1 argument number → 97 to "a channel gives each source's elements in order, and what a reader leaves comes again" started.
+✔ Test "a channel that failed gives its error once and lets its senders go" passed after 1.010 seconds.
+✔ Test "a channel gives each element to one reader" with 100 test cases passed after 1.775 seconds.
+✔ Test "a channel gives each source's elements in order, and what a reader leaves comes again" with 100 test cases passed after 1.244 seconds.
+✔ Test "collect gives everything, or says what does not fit" with 100 test cases passed after 1.394 seconds.
+✔ Test "debounce gives the last of a burst at the end, and the error of its source" with 20 test cases passed after 2.282 seconds.
+✔ Test "combineLatest goes forward in each source and ends with the newest of both" with 100 test cases passed after 2.546 seconds.
+✔ Test "flatMapLatest never goes back to an older sequence and ends the newest one" with 100 test cases passed after 2.629 seconds.
+✔ Test "chunks hold neighbours that belong together and lose nothing" with 100 test cases passed after 2.638 seconds.
+✔ Test "a zip ends with its shortest source, or with the error that comes before" with 100 test cases passed after 2.644 seconds.
+✔ Test "a merge gives every element once, in the order of its source" with 100 test cases passed after 2.644 seconds.
+✔ Test "every way to pipe gives each element once, in order, and the end once" with 100 test cases passed after 2.192 seconds.
+✔ Suite "Streaming Tests" passed after 2.686 seconds.
+✔ Test "an operator without tasks gives what the same work on arrays gives" with 100 test cases passed after 2.699 seconds.
+✔ Test "a buffer keeps the order, the error, and elements that are not Sendable" with 100 test cases passed after 2.704 seconds.
+✔ Suite "Operators Tests" passed after 2.707 seconds.
+✔ Test run with 14 tests in 2 suites passed after 2.709 seconds.

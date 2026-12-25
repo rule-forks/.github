@@ -1,0 +1,33 @@
+===== SUMMARY (pkg rule-forks/apple-swift-async-algorithms@5dd93840f90a70fd882e103079399106542aadc7 --traits UnstableAsyncStreaming, exit 0) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.005) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.010 (0.011) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.014 (0.017) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.509 (0.512) seconds
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.019 (0.022) seconds
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.011 (0.013) seconds
+	 Executed 14 tests, with 0 failures (0 unexpected) in 0.004 (0.005) seconds
+	 Executed 15 tests, with 0 failures (0 unexpected) in 0.109 (0.114) seconds
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.025 (0.027) seconds
+	 Executed 17 tests, with 0 failures (0 unexpected) in 0.816 (0.819) seconds
+	 Executed 17 tests, with 0 failures (0 unexpected) in 28.827 (28.831) seconds
+	 Executed 18 tests, with 0 failures (0 unexpected) in 0.022 (0.025) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.025 (0.026) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.004 (0.007) seconds
+	 Executed 32 tests, with 0 failures (0 unexpected) in 0.035 (0.040) seconds
+	 Executed 33 tests, with 0 failures (0 unexpected) in 0.254 (0.260) seconds
+	 Executed 362 tests, with 0 failures (0 unexpected) in 41.187 (41.270) seconds
+	 Executed 362 tests, with 0 failures (0 unexpected) in 41.187 (41.272) seconds
+	 Executed 37 tests, with 0 failures (0 unexpected) in 2.156 (2.162) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.005 (0.006) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.006 (0.007) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.004 (0.005) seconds
+----- failed expectations -----
+----- error lines -----
