@@ -1,0 +1,399 @@
+[1896 / 2848] Rational
+[1898 / 2848] SwiftSyntaxBuilder
+[1904 / 2848] Rational-product
+[1906 / 2848] Rational-product
+[1907 / 2849] Property
+[1910 / 2853] Multiplication-product
+[1912 / 2853] Rational
+[1919 / 2853] Cardinal
+[1920 / 2854]
+[1923 / 2856] SwiftIfConfig
+[1924 / 2856] SwiftSyntaxBuilder-product
+[1930 / 2856] SwiftCompilerPlugin
+[1933 / 2858] SwiftSyntaxMacros
+[1936 / 2866] Search
+[1936 / 2866] SwiftSyntaxMacros
+[1938 / 2866] Search
+[1939 / 2866] Repetition
+[1952 / 2866] Search
+[1953 / 2866] Search-product
+[1954 / 2866] Search-product
+[1958 / 2868] Subtraction
+[1961 / 2877] Difference
+[1961 / 2877]
+[1964 / 2877] Difference
+[1965 / 2877] Apple Darwin Memory
+[1967 / 2877] Apple Darwin Memory
+[1978 / 2877] Difference-product
+[1980 / 2877] Ordinal
+[1984 / 2877]
+[1986 / 2879] Subtraction
+[1990 / 2887] Ordinal
+[1992 / 2887] Iterator
+[2000 / 2887] Ordinal
+[2001 / 2887] Ordinal
+[2003 / 2887] Ordinal
+[2009 / 2887] SwiftSyntaxMacros-product
+[2010 / 2887] SwiftSyntaxMacroExpansion
+[2011 / 2888]
+[2014 / 2891] SwiftCompilerPluginMessageHandling
+[2015 / 2891] SwiftCompilerPluginMessageHandling
+[2016 / 2891] Index
+[2017 / 2895] Scale
+[2020 / 2907] Radix
+[2021 / 2907] Scale
+[2023 / 2907] Scale
+[2029 / 2907] Index
+[2037 / 2907] Index
+[2048 / 2907] Sequence-product
+[2049 / 2907] Sequence-product
+[2050 / 2907] Sequence-product
+[2051 / 2907] Scale-product
+[2052 / 2907] Scale-product
+[2054 / 2907] Radix-product
+[2058 / 2907] Radix-product
+[2063 / 2910] Algebra Shape
+[2065 / 2919]
+[2075 / 2923] Finite
+[2076 / 2923] Cursor
+[2090 / 2923] CPU-product
+[2093 / 2923] Cursor
+[2096 / 2923] Algebra Shape
+[2097 / 2923] CPU
+[2100 / 2925] SwiftCompilerPlugin
+[2102 / 2926]
+[2105 / 2934] Store
+[2114 / 2938] Store
+[2116 / 2938] Indexed
+[2124 / 2938] Indexed
+[2130 / 2938] Store-product
+[2134 / 2938] Span
+[2136 / 2940]
+[2139 / 2948] Finite
+[2141 / 2948] Link
+[2147 / 2948] Link
+[2152 / 2948] Finite
+[2153 / 2948] Finite
+[2160 / 2950]
+[2162 / 2954] Finite
+[2166 / 2958] Parity
+[2171 / 2958] Parity
+[2181 / 2958] Cyclic
+[2182 / 2958] Cyclic-product
+[2185 / 2961] Algebra Shape Syntax
+[2185 / 2961] Search
+[2187 / 2969] Order
+[2197 / 2973] Repetition
+[2204 / 2973] Order-product
+[2205 / 2973] Order-product
+[2208 / 2973] Bit Pattern-product
+[2210 / 2973] Algebra Shape Syntax
+[2217 / 2973] Apple Darwin Memory
+[2221 / 2973] Bit Pattern
+[2222 / 2973] Algebra Shape Syntax-product
+[2224 / 2975] Rounding
+[2224 / 2975]
+[2227 / 2983] Rounding
+[2228 / 2983] Interval
+[2241 / 2983] Rounding
+[2242 / 2983] Rounding-product
+[2243 / 2983] Rounding-product
+[2248 / 2985] Axis
+[2249 / 2989] Operation Syntax
+[2253 / 2993] Axis
+[2255 / 2993] Axis
+[2266 / 2993] Operation Syntax-product
+[2268 / 2993] Operation Syntax-product
+[2272 / 2995] Collection
+[2273 / 2999] Shear
+[2281 / 2999] Quantizer
+[2285 / 3004] Iterator
+[2287 / 3004] Collection
+[2287 / 3004] Quantizer-product
+[2290 / 3008] Division
+[2290 / 3008] Quantizer-product
+[2293 / 3008] Division
+[2299 / 3008] Division
+[2303 / 3010] Product Syntax
+[2306 / 3014] Collection
+[2317 / 3014] Shear
+[2319 / 3018] Shear-product
+[2323 / 3018] Product Syntax
+[2329 / 3018] Product Syntax
+[2332 / 3019] Ordinal
+[2335 / 3023] Space
+[2337 / 3023] Space
+[2347 / 3024]
+[2349 / 3026] Apple Darwin Memory Tests-product
+[2350 / 3030] Vector
+[2351 / 3034] Ratio
+[2353 / 3039]
+[2366 / 3039] Vector-product
+[2369 / 3039] Ratio
+[2370 / 3039] Ratio-product
+[2375 / 3039] Apple Darwin Memory Tests-product
+[2377 / 3039] Ratio
+[2383 / 3039] Apple Darwin Memory Tests-product
+[2386 / 3041] Cursor
+[2389 / 3049] Coordinate
+[2392 / 3049] Byte
+[2398 / 3049] Coordinate
+[2406 / 3049] Coordinate-product
+[2410 / 3050] Ordinal
+[2413 / 3050] Sequence
+[2416 / 3050] Index
+[2419 / 3054] Text
+[2420 / 3054] Text
+[2421 / 3054] Text
+[2423 / 3054] Text
+[2430 / 3056] Sequence
+[2433 / 3064] Bit Vector
+[2434 / 3064] Stream
+[2436 / 3064] Stream
+[2441 / 3064] Stream
+[2444 / 3064] Bit Vector
+[2450 / 3064] Bit Vector
+[2451 / 3064] Bit Vector-product
+[2452 / 3065] CPU
+[2453 / 3068] CPU
+[2456 / 3068] Affine
+[2461 / 3068] Affine
+[2464 / 3070] Memory
+[2465 / 3074] Token
+[2467 / 3079] Token
+[2470 / 3079] Token
+[2475 / 3079] Token
+[2481 / 3079] Memory
+[2484 / 3079] Memory
+[2485 / 3079] Memory-product
+[2486 / 3079] Memory-product
+[2488 / 3079] String
+[2489 / 3080]
+[2490 / 3081] Sequence
+[2492 / 3086] ASCII Code
+[2493 / 3090] String
+[2494 / 3090] Time
+[2495 / 3094] ASCII Code
+[2496 / 3094] Time
+[2508 / 3094] Time-product
+[2511 / 3094] ASCII Code
+[2512 / 3094] ASCII Code
+[2517 / 3094] String-product
+[2520 / 3094] ASCII Code
+[2524 / 3094] Time
+[2525 / 3095]
+[2530 / 3101] Storage
+[2530 / 3101] Store
+[2533 / 3109] Memory Allocation
+[2555 / 3109] Span
+[2557 / 3109] Memory Small
+[2560 / 3109] Memory Allocation
+[2565 / 3110] Cyclic
+[2568 / 3111] Clock
+[2569 / 3111] Store
+[2571 / 3112] Indexed
+[2574 / 3120] Clock
+[2575 / 3124] Buffer
+[2579 / 3124] Clock
+[2598 / 3124] Memory Small-product
+[2602 / 3124] Buffer-product
+[2608 / 3124] Parity
+[2615 / 3126] Division
+[2616 / 3126]
+[2619 / 3126]
+[2623 / 3133] Buffer Slots
+[2626 / 3133] Buffer Slots
+[2627 / 3133] Buffer Storage
+[2642 / 3135] Ratio-product
+[2645 / 3135]
+[2648 / 3135] ASCII Code
+[2654 / 3143] Buffer Ring
+[2654 / 3143] Shear
+[2656 / 3143] Buffer Linear
+[2657 / 3143] Buffer Linear
+[2669 / 3143] Buffer Ring-product
+[2670 / 3143] Buffer Ring-product
+[2673 / 3143] Stream-product
+[2674 / 3144]
+[2677 / 3144] Storage
+[2680 / 3149] String
+[2689 / 3153] Stack
+[2694 / 3153] Heap
+[2704 / 3154] Vector
+[2706 / 3154] Coordinate
+[2712 / 3159] Product Syntax
+[2715 / 3163] Hash Table
+[2717 / 3163] Hash Table
+[2730 / 3163]
+[2739 / 3164]
+[2743 / 3165] Buffer Storage
+[2746 / 3165] Buffer Slots
+[2748 / 3165] Fixed
+[2752 / 3169] Clock-product
+[2755 / 3173] Product Macro Plugin
+[2757 / 3173] Product Macro Plugin
+[2758 / 3173] Buffer Sharing
+[2765 / 3173] Buffer Sharing
+[2766 / 3173] Buffer Sharing-product
+[2770 / 3176] Hash Table Indexed
+[2772 / 3180] Queue
+[2774 / 3188] Array
+[2775 / 3188] Hash Table Indexed
+[2790 / 3188] Product Macro Plugin
+[2791 / 3188] Queue
+[2800 / 3188] Hash Table Indexed
+[2801 / 3188] Hash Table Indexed-product
+[2804 / 3188] Set
+[2807 / 3189] Buffer Sharing-product
+[2813 / 3190] Product Macro
+[2817 / 3198] Set
+[2820 / 3198] Product Macro
+[2829 / 3198] Set
+[2834 / 3199] Product Macro
+[2838 / 3199] Set Ordered
+[2842 / 3203] Set Ordered
+[2851 / 3204] Set Ordered
+[2851 / 3204] Graph
+[2855 / 3208] Graph
+[2862 / 3209] Graph
+[2868 / 3213] Machine
+[2872 / 3213] Machine
+[2875 / 3214] Machine
+[2877 / 3214] Parser
+[2881 / 3220] Parser
+[2884 / 3220] Parser
+[2890 / 3221]
+[2892 / 3221] Binary
+[2896 / 3225] Binary
+[2903 / 3226]
+[2906 / 3231] Path
+[2908 / 3235] IETF RFC 4648
+[2909 / 3235] Path
+[2912 / 3235] Path
+[2920 / 3235] IETF RFC 4648
+[2927 / 3235] Path-product
+[2928 / 3236]
+[2932 / 3240] IETF RFC 4648
+[2935 / 3240] Coder
+[2940 / 3241]
+[2942 / 3241] Path
+[2943 / 3242] Binary Parser
+[2945 / 3246] Binary Parser
+[2947 / 3251] Coder
+[2955 / 3251] Binary Parser
+[2956 / 3251] Binary Parser-product
+[2964 / 3251] ASCII
+[2967 / 3251] Binary Parser
+[2969 / 3252]
+[2969 / 3252] ASCII
+[2973 / 3254] ASCII Grammar
+[2981 / 3254] Lexer
+[2984 / 3257]
+[2987 / 3265] Loader
+[2989 / 3272] Loader
+[2992 / 3272] Loader
+[2999 / 3272] Lexer
+[3007 / 3272] ISO 9945
+[3008 / 3272] ISO 9945
+[3010 / 3272] ISO 9945
+[3013 / 3272] ISO 9945
+[3014 / 3272] ISO 9945
+[3019 / 3272] ISO 9945
+[3021 / 3275] ISO 9945 Kernel System
+[3022 / 3275] ISO 8601
+[3024 / 3280]
+[3027 / 3284] ISO 9945 Loader
+[3029 / 3288] ISO 9945 Kernel System
+[3042 / 3288] ISO 9945 Loader
+[3044 / 3288] ISO 9945 Loader-product
+[3045 / 3288] ISO 9945 Loader-product
+[3049 / 3288] ISO 8601
+[3051 / 3288] ISO 8601
+[3058 / 3292] ISO 9945 Kernel Poll
+[3059 / 3292] IETF RFC 791
+[3060 / 3297] IETF RFC 3987
+[3062 / 3301]
+[3063 / 3305] IETF RFC 791
+[3068 / 3309] ISO 9945 Kernel Poll
+[3074 / 3309] IETF RFC 3987
+[3085 / 3309] ISO 9945 Kernel Process-product
+[3087 / 3309] IETF RFC 791
+[3089 / 3309] ISO 9945 Kernel Poll
+[3090 / 3309] IETF RFC 791
+[3095 / 3309] IETF RFC 791
+[3097 / 3309] ISO 8601-product
+[3100 / 3309] IETF RFC 791
+[3101 / 3309] ISO 9945 Kernel Process
+[3103 / 3309] IETF RFC 3987
+[3103 / 3309] IETF RFC 768
+[3104 / 3309] IETF RFC 3987-product
+[3105 / 3310]
+[3107 / 3311]
+[3109 / 3317] Apple Darwin Kernel Process
+[3110 / 3317] Apple Darwin Kernel Event
+[3112 / 3326]
+[3114 / 3330] Apple Darwin Kernel Process
+[3128 / 3330] W3C XML
+[3129 / 3330] W3C XML
+[3141 / 3330] W3C XML-product
+[3142 / 3330] W3C XML-product
+[3143 / 3330] XML
+[3144 / 3330] XML
+[3147 / 3330] W3C XML
+[3149 / 3330] Apple Darwin Kernel Process
+[3150 / 3330] Apple Darwin Kernel Process-product
+[3154 / 3330] Apple Darwin Kernel Process
+[3154 / 3330] Apple Darwin Kernel Event
+[3160 / 3331] Lexer
+[3162 / 3331] ISO 8601
+[3165 / 3332] XML
+[3168 / 3335] Apple Darwin Loader
+[3173 / 3339] ISO 8601-1
+[3179 / 3339] XML
+[3180 / 3345]
+[3183 / 3345] XML
+[3190 / 3345] Apple Darwin Loader
+[3192 / 3346] IETF RFC 768
+[3194 / 3346] Apple Darwin Loader
+[3198 / 3350] Apple Darwin Loader
+[3204 / 3350] IETF RFC 768
+[3206 / 3350] IETF RFC 768
+[3207 / 3350] IETF RFC 768
+[3217 / 3352] ISO 9945 Kernel Process
+[3219 / 3352] ISO 9945 Kernel File
+[3225 / 3360] ISO 9945 Kernel Socket Address
+[3226 / 3360] Plist
+[3228 / 3360] ISO 9945 Kernel Socket Address
+[3229 / 3360] Plist
+[3240 / 3360] Plist-product
+[3242 / 3360] Plist
+[3243 / 3360] IETF RFC 768
+[3246 / 3360] ISO 9945 Kernel System
+[3248 / 3361] Apple Darwin Loader
+[3249 / 3361]
+[3250 / 3361] Apple Darwin Loader
+[3257 / 3365] ISO 9945 Kernel Socket
+[3258 / 3365] ISO 9945 Kernel Socket
+[3268 / 3366] Apple Darwin Kernel Process-product
+[3272 / 3367] Apple Darwin Kernel Event Tests-product
+[3274 / 3368] Apple Darwin Kernel Event-product
+[3277 / 3377] Apple Darwin Kernel
+[3279 / 3381] Apple Darwin Kernel Event Tests-product
+[3280 / 3381] Apple Darwin Kernel Process Tests-product
+error: SwiftCompile normal arm64 /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.Port.Name.swift failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+    builtin-SwiftPerFileCompile Apple.Darwin.Kernel.Port.Name.swift
+/Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple Darwin Kernel/Apple.Darwin.Kernel.Port.Name.swift:56:20: error: no unsafe operations occur within 'unsafe' expression [#UnnecessaryEffectMarker::UnnecessaryUnsafe]
+54 |                 MemoryLayout<mach_port_status_t>.size / MemoryLayout<integer_t>.size
+55 |             )
+56 |             return unsafe withUnsafeMutableBytes(of: &status) { bytes in
+   |                    `- error: no unsafe operations occur within 'unsafe' expression [#UnnecessaryEffectMarker::UnnecessaryUnsafe]
+57 |                 unsafe mach_port_get_attributes(
+58 |                     swift_mach_task_self(),
+
+[#UnnecessaryEffectMarker]: <https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker>
+[#UnnecessaryUnsafe]: <https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-unsafe>
+Failed frontend command:
+/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -c /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.File.Stats.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.File.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Identity.UUID.Case.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Identity.UUID.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Identity.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.Copy.Clone.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.Copy.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.File.Attributes.Extended.Error.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.File.Attributes.Extended.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.File.Attributes.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.File.Clone.Capability.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.File.Clone.Clonefile.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.File.Clone.Copyfile.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.File.Clone.Error.Operation.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.File.Clone.Error.Syscall.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.File.Clone.Error.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.File.Clone.Metadata.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.File.Clone.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.File.Flags+get.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.File.Flags+set.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.File.Flags.Error.swift -primary-file /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.File.Flags.Options.swift -primary-file /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.File.Flags.swift -primary-file /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.File.Resolution.swift -primary-file /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.File.swift -primary-file /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.Port.Error.swift -primary-file /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.Port.Name.swift -primary-file /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.Port.Receive.swift -primary-file /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.Port.Send.Once.swift -primary-file /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.Port.Send.swift -primary-file /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.Port.swift -primary-file /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.Random.swift -primary-file /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.Socket.Send+file.swift -primary-file /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.Socket.Send.swift -primary-file /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.Socket.Virtual.Address.swift -primary-file /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.Socket.Virtual.Context.swift -primary-file /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.Socket.Virtual.Port.swift -primary-file /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.Socket.Virtual.swift -primary-file /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.Socket.swift -primary-file /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.Sysctl.Error.swift -primary-file /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.Sysctl.swift -primary-file /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.Thread.Current.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.Thread.ID.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.Thread.Name.Error.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.Thread.Name.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.Thread.QoS.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.Thread.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Mount.Options.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Mount.get.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Mount.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Clock.Continuous.now.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Clock.Suspending.now.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Error.Code.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/ISO.9945.Kernel.File.Flush+full.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/ISO.9945.Kernel.File.Move.noClobber.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/ISO.9945.Kernel.File.Open.Options.noCache.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/ISO.9945.Kernel.File.Seek.Whence.hole.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/ISO.9945.Kernel.Pipe.Signal.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/ISO.9945.Kernel.Socket.Address.Family.virtual.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/ISO.9945.Kernel.Socket.Option.Name.noSIGPIPE.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Memory.Map.Advice.free.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/UInt32+Apple.Darwin.Kernel.Port.Name.swift /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/exports.swift -supplementary-output-file-map /Users/runner/work/_temp/w/src/apple-darwin/.build/out/Intermediates.noindex/apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/supplementaryOutputs-264 -target arm64-apple-macos27.0 -module-can-import-version Darwin 428.60.2 0 -disable-cross-import-overlay-search -swift-module-cross-import Darwin /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/Darwin.swiftcrossimport/xlocale.swiftoverlay -load-resolved-plugin \#/Users/runner/work/_temp/w/src/apple-darwin/.build/out/Products/Debug/Product\ Macro\ Plugin\#Product_Macro_Plugin -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libSwiftMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#SwiftMacros -disable-implicit-swift-modules -Xcc -fno-implicit-modules -Xcc -fno-implicit-module-maps -explicit-swift-module-map-file /Users/runner/work/_temp/w/src/apple-darwin/.build/out/Intermediates.noindex/apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple_Darwin_Kernel-dependencies-1.json -Xllvm -aarch64-use-tbi -enable-objc-interop -stack-check -sdk /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -I /Users/runner/work/_temp/w/src/apple-darwin/.build/out/Products/Debug -Isystem /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /Users/runner/work/_temp/w/src/apple-darwin/.build/out/Products/Debug/PackageFrameworks -F /Users/runner/work/_temp/w/src/apple-darwin/.build/out/Products/Debug -F /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -module-cache-path /Users/runner/work/_temp/w/src/apple-darwin/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -color-diagnostics -Xcc -fcolor-diagnostics -enable-testing -g -debug-info-format\=dwarf -dwarf-version\=5 -warnings-as-errors -warnings-as-errors -swift-version 6 -Onone -D SWIFT_PACKAGE -D DEBUG -D SWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -D Loader -D Xcode -serialize-debugging-options -load-plugin-executable /Users/runner/work/_temp/w/src/apple-darwin/.build/out/Products/Debug/Product\ Macro\ Plugin\#Product_Macro_Plugin -enable-upcoming-feature ExistentialAny -enable-upcoming-feature InternalImportsByDefault -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-upcoming-feature InferIsolatedConformances -enable-experimental-feature Lifetimes -enable-experimental-feature DebugDescriptionMacro -strict-memory-safety -empty-abi-descriptor -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/w/src/apple-darwin/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -working-directory -Xcc /Users/runner/work/_temp/w/src -enable-anonymous-context-mangled-names -file-compilation-dir /Users/runner/work/_temp/w/src -Xcc -fmodule-map-file\=/Users/runner/work/_temp/w/src/apple-darwin/.build/checkouts/iso-9945/Sources/ISO\ 9945\ Shims/include/module.modulemap -Xcc -fmodule-map-file\=/Users/runner/work/_temp/w/src/apple-darwin/.build/checkouts/cpu/Sources/CPU\ Shims/include/module.modulemap -Xcc -fmodule-map-file\=/Users/runner/work/_temp/w/src/apple-darwin/Sources/Darwin\ Kernel\ Shims/include/module.modulemap -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/w/src/apple-darwin/.build/out/SDKStatCaches.noindex/macosx27.3-26C57-a0facfad118c1a7a18f0aad9463f6549008fdbce4333eae4a4cf0161b16a1204.sdkstatcache -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -Xcc -I/Users/runner/work/_temp/w/src/apple-darwin/.build/checkouts/iso-9945/Sources/ISO\ 9945\ Shims/include -Xcc -I/Users/runner/work/_temp/w/src/apple-darwin/.build/checkouts/cpu/Sources/CPU\ Shims/include -Xcc -I/Users/runner/work/_temp/w/src/apple-darwin/Sources/Darwin\ Kernel\ Shims/include -Xcc -I/Users/runner/work/_temp/w/src/apple-darwin/.build/out/Products/Debug/include -Xcc -I/Users/runner/work/_temp/w/src/apple-darwin/.build/out/Intermediates.noindex/apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/w/src/apple-darwin/.build/out/Intermediates.noindex/apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/w/src/apple-darwin/.build/out/Intermediates.noindex/apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -no-auto-bridging-header-chaining -module-name Apple_Darwin_Kernel -package-name apple_darwin -const-gather-protocols-file /Users/runner/work/_temp/w/src/apple-darwin/.build/out/Intermediates.noindex/apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple\ Darwin\ Kernel_const_extract_protocols.json -disable-clang-spi -clang-target arm64-apple-macos27.3 -target-sdk-version 27.3 -target-sdk-name macosx27.3 -in-process-plugin-server-path /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -parse-as-library -o /Users/runner/work/_temp/w/src/apple-darwin/.build/out/Intermediates.noindex/apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.File.Flags.Options.o -o /Users/runner/work/_temp/w/src/apple-darwin/.build/out/Intermediates.noindex/apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.File.Flags.o -o /Users/runner/work/_temp/w/src/apple-darwin/.build/out/Intermediates.noindex/apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.File.Resolution.o -o /Users/runner/work/_temp/w/src/apple-darwin/.build/out/Intermediates.noindex/apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.File.o -o /Users/runner/work/_temp/w/src/apple-darwin/.build/out/Intermediates.noindex/apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Port.Error.o -o /Users/runner/work/_temp/w/src/apple-darwin/.build/out/Intermediates.noindex/apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Port.Name.o -o /Users/runner/work/_temp/w/src/apple-darwin/.build/out/Intermediates.noindex/apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Port.Receive.o -o /Users/runner/work/_temp/w/src/apple-darwin/.build/out/Intermediates.noindex/apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Port.Send.Once.o -o /Users/runner/work/_temp/w/src/apple-darwin/.build/out/Intermediates.noindex/apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Port.Send.o -o /Users/runner/work/_temp/w/src/apple-darwin/.build/out/Intermediates.noindex/apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Port.o -o /Users/runner/work/_temp/w/src/apple-darwin/.build/out/Intermediates.noindex/apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Random.o -o /Users/runner/work/_temp/w/src/apple-darwin/.build/out/Intermediates.noindex/apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Socket.Send+file.o -o /Users/runner/work/_temp/w/src/apple-darwin/.build/out/Intermediates.noindex/apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Socket.Send.o -o /Users/runner/work/_temp/w/src/apple-darwin/.build/out/Intermediates.noindex/apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Socket.Virtual.Address.o -o /Users/runner/work/_temp/w/src/apple-darwin/.build/out/Intermediates.noindex/apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Socket.Virtual.Context.o -o /Users/runner/work/_temp/w/src/apple-darwin/.build/out/Intermediates.noindex/apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Socket.Virtual.Port.o -o /Users/runner/work/_temp/w/src/apple-darwin/.build/out/Intermediates.noindex/apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Socket.Virtual.o -o /Users/runner/work/_temp/w/src/apple-darwin/.build/out/Intermediates.noindex/apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Socket.o -o /Users/runner/work/_temp/w/src/apple-darwin/.build/out/Intermediates.noindex/apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Sysctl.Error.o -o /Users/runner/work/_temp/w/src/apple-darwin/.build/out/Intermediates.noindex/apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Sysctl.o -o /Users/runner/work/_temp/w/src/apple-darwin/.build/out/Intermediates.noindex/apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Thread.Current.o -debug-module-path /Users/runner/work/_temp/w/src/apple-darwin/.build/out/Intermediates.noindex/apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple_Darwin_Kernel.swiftmodule -index-unit-output-path /apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.File.Flags.Options.o -index-unit-output-path /apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.File.Flags.o -index-unit-output-path /apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.File.Resolution.o -index-unit-output-path /apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.File.o -index-unit-output-path /apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Port.Error.o -index-unit-output-path /apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Port.Name.o -index-unit-output-path /apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Port.Receive.o -index-unit-output-path /apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Port.Send.Once.o -index-unit-output-path /apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Port.Send.o -index-unit-output-path /apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Port.o -index-unit-output-path /apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Random.o -index-unit-output-path /apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Socket.Send+file.o -index-unit-output-path /apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Socket.Send.o -index-unit-output-path /apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Socket.Virtual.Address.o -index-unit-output-path /apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Socket.Virtual.Context.o -index-unit-output-path /apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Socket.Virtual.Port.o -index-unit-output-path /apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Socket.Virtual.o -index-unit-output-path /apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Socket.o -index-unit-output-path /apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Sysctl.Error.o -index-unit-output-path /apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Sysctl.o -index-unit-output-path /apple-darwin.build/Debug/Apple\ Darwin\ Kernel-t.build/Objects-normal/arm64/Apple.Darwin.Kernel.Thread.Current.o -index-store-path /Users/runner/work/_temp/w/src/apple-darwin/.build/out -index-system-modules
+[3291 / 3381] Apple Darwin Metadata
+error: Build failed
+error: fatalError

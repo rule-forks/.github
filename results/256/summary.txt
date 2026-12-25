@@ -1,0 +1,9 @@
+===== SUMMARY (pkg rule-codes/apple-darwin@5c4a7df6a2ba557e0270f1e0189ea95f1c61be47, exit 1) =====
+rule-codes/apple-darwin 5c4a7df
+----- failed expectations -----
+----- error lines -----
+   |                    `- error: no unsafe operations occur within 'unsafe' expression [#UnnecessaryEffectMarker::UnnecessaryUnsafe]
+/Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple Darwin Kernel/Apple.Darwin.Kernel.Port.Name.swift:56:20: error: no unsafe operations occur within 'unsafe' expression [#UnnecessaryEffectMarker::UnnecessaryUnsafe]
+error: Build failed
+error: SwiftCompile normal arm64 /Users/runner/work/_temp/w/src/apple-darwin/Sources/Apple\ Darwin\ Kernel/Apple.Darwin.Kernel.Port.Name.swift failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+error: fatalError
