@@ -1,0 +1,399 @@
+◇ Test case passing 1 argument number → 56 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 91 to "chunks hold neighbours that belong together and lose nothing" started.
+◇ Test case passing 1 argument number → 87 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 92 to "chunks hold neighbours that belong together and lose nothing" started.
+◇ Test case passing 1 argument number → 88 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 89 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 57 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 94 to "chunks hold neighbours that belong together and lose nothing" started.
+◇ Test case passing 1 argument number → 90 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 95 to "chunks hold neighbours that belong together and lose nothing" started.
+◇ Test case passing 1 argument number → 91 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 96 to "chunks hold neighbours that belong together and lose nothing" started.
+◇ Test case passing 1 argument number → 58 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 92 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 97 to "chunks hold neighbours that belong together and lose nothing" started.
+◇ Test case passing 1 argument number → 93 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 98 to "chunks hold neighbours that belong together and lose nothing" started.
+◇ Test case passing 1 argument number → 94 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 99 to "chunks hold neighbours that belong together and lose nothing" started.
+◇ Test case passing 1 argument number → 95 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 96 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 59 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 97 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 98 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 93 to "chunks hold neighbours that belong together and lose nothing" started.
+◇ Test case passing 1 argument number → 99 to "flatMapLatest never goes back to an older sequence and ends the newest one" started.
+◇ Test case passing 1 argument number → 60 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 0 to "debounce gives the last of a burst at the end, and the error of its source" started.
+◇ Test case passing 1 argument number → 1 to "debounce gives the last of a burst at the end, and the error of its source" started.
+◇ Test case passing 1 argument number → 2 to "debounce gives the last of a burst at the end, and the error of its source" started.
+◇ Test case passing 1 argument number → 61 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 0 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 4 to "debounce gives the last of a burst at the end, and the error of its source" started.
+◇ Test case passing 1 argument number → 3 to "debounce gives the last of a burst at the end, and the error of its source" started.
+◇ Test case passing 1 argument number → 1 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 5 to "debounce gives the last of a burst at the end, and the error of its source" started.
+◇ Test case passing 1 argument number → 2 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 6 to "debounce gives the last of a burst at the end, and the error of its source" started.
+◇ Test case passing 1 argument number → 3 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 4 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 62 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 8 to "debounce gives the last of a burst at the end, and the error of its source" started.
+◇ Test case passing 1 argument number → 5 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 9 to "debounce gives the last of a burst at the end, and the error of its source" started.
+◇ Test case passing 1 argument number → 6 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 7 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 10 to "debounce gives the last of a burst at the end, and the error of its source" started.
+◇ Test case passing 1 argument number → 63 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 8 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 11 to "debounce gives the last of a burst at the end, and the error of its source" started.
+◇ Test case passing 1 argument number → 9 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 12 to "debounce gives the last of a burst at the end, and the error of its source" started.
+◇ Test case passing 1 argument number → 64 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 7 to "debounce gives the last of a burst at the end, and the error of its source" started.
+◇ Test case passing 1 argument number → 11 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 13 to "debounce gives the last of a burst at the end, and the error of its source" started.
+◇ Test case passing 1 argument number → 10 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 14 to "debounce gives the last of a burst at the end, and the error of its source" started.
+◇ Test case passing 1 argument number → 12 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 15 to "debounce gives the last of a burst at the end, and the error of its source" started.
+◇ Test case passing 1 argument number → 13 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 16 to "debounce gives the last of a burst at the end, and the error of its source" started.
+◇ Test case passing 1 argument number → 65 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 14 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 17 to "debounce gives the last of a burst at the end, and the error of its source" started.
+◇ Test case passing 1 argument number → 15 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 18 to "debounce gives the last of a burst at the end, and the error of its source" started.
+◇ Test case passing 1 argument number → 19 to "debounce gives the last of a burst at the end, and the error of its source" started.
+◇ Test case passing 1 argument number → 16 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 66 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 17 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 18 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 19 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 67 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 20 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 0 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 21 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 1 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 22 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 2 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 68 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 3 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 24 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 4 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 25 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 69 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 5 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 26 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 6 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 27 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 7 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 28 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 29 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 8 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 70 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 30 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 9 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 31 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 10 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 11 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 32 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 71 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 12 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 33 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 34 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 13 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 23 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 14 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 72 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 35 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 36 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 15 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 37 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 16 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 17 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 73 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 18 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 39 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 19 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 40 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 20 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 41 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 74 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 21 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 42 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 22 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 43 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 23 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 44 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 75 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 24 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 45 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 25 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 46 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 26 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 47 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 76 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 27 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 48 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 28 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 49 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 50 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 29 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 77 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 51 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 30 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 52 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 31 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 53 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 38 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 32 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 54 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 33 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 78 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 55 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 34 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 56 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 35 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 57 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 36 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 79 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 58 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 37 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 38 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 59 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 39 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 60 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 61 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 40 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 80 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 41 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 42 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 62 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 63 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 64 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 43 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 81 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 65 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 44 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 66 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 67 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 45 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 46 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 82 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 68 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 47 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 48 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 49 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 69 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 70 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 71 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 83 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 50 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 72 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 51 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 73 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 52 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 84 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 74 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 53 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 75 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 54 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 76 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 55 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 85 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 56 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 77 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 57 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 78 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 58 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 86 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 79 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 80 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 59 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 60 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 81 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 61 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 82 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 87 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 83 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 62 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 63 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 85 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 64 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 88 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 86 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 65 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 87 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 66 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 88 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 84 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 67 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 89 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 89 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 68 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 90 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 69 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 91 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 70 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 90 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 92 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 93 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 72 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 71 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 94 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 73 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 91 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 95 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 74 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 96 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 75 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 97 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 76 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 77 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 92 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 98 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 99 to "a merge gives every element once, in the order of its source" started.
+◇ Test case passing 1 argument number → 78 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 79 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 80 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 93 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 82 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 81 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 0 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 83 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 1 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 84 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 2 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 94 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 85 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 3 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 86 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 4 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 87 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 95 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 5 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 6 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 89 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 90 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 7 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 96 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 8 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 91 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 9 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 92 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 10 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 97 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 93 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 88 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 94 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 11 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 12 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 95 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 13 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 96 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 98 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 97 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 98 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 15 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 16 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 99 to "combineLatest goes forward in each source and ends with the newest of both" started.
+◇ Test case passing 1 argument number → 99 to "a zip ends with its shortest source, or with the error that comes before" started.
+◇ Test case passing 1 argument number → 17 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 18 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 19 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 20 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 21 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 22 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 23 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 24 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 25 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 26 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 27 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 28 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 29 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 30 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 31 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 32 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 33 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 34 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 35 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 36 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 37 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 38 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 39 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 40 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 41 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 42 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 43 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 44 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 45 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 46 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 47 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 48 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 49 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 50 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 51 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 52 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 53 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 54 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 55 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 56 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 57 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 58 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 59 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 60 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 61 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 63 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 64 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 65 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 66 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 67 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 68 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 69 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 70 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 71 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 72 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 62 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 73 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 74 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 75 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 76 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 77 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 78 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 79 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 80 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 81 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 82 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 83 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 84 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 85 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 86 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 87 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 88 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 89 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 90 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 92 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 91 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 93 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 94 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 95 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 96 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 97 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 98 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 99 to "a channel gives each element to one reader" started.
+◇ Test case passing 1 argument number → 14 to "a channel gives each element to one reader" started.
+✔ Test "a project's own helpers on AsyncSequence are not ambiguous" passed after 0.060 seconds.
+✔ Test "a channel that failed gives its error once and lets its senders go" passed after 0.089 seconds.
+✔ Test "a channel gives each element to one reader" with 100 test cases passed after 0.201 seconds.
+✔ Test "debounce gives the last of a burst at the end, and the error of its source" with 20 test cases passed after 0.606 seconds.
+✔ Test "combineLatest goes forward in each source and ends with the newest of both" with 100 test cases passed after 0.607 seconds.
+✔ Test "chunks hold neighbours that belong together and lose nothing" with 100 test cases passed after 0.650 seconds.
+✔ Test "flatMapLatest never goes back to an older sequence and ends the newest one" with 100 test cases passed after 0.650 seconds.
+✔ Test "a zip ends with its shortest source, or with the error that comes before" with 100 test cases passed after 0.658 seconds.
+✔ Test "a merge gives every element once, in the order of its source" with 100 test cases passed after 0.668 seconds.
+✔ Test "an operator without tasks gives what the same work on arrays gives" with 100 test cases passed after 0.692 seconds.
+✔ Test "a buffer keeps the order, the error, and elements that are not Sendable" with 100 test cases passed after 0.697 seconds.
+✔ Suite "Operators Tests" passed after 0.698 seconds.
+✔ Test run with 11 tests in 1 suite passed after 0.698 seconds.
