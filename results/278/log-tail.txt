@@ -1,0 +1,399 @@
+[2800 / 3134] Buffer Storage
+[2802 / 3134]
+[2807 / 3136]
+[2816 / 3137] Boundary
+[2819 / 3144] Segment
+[2821 / 3144] Ray
+[2829 / 3148] Segment
+[2838 / 3148] Segment
+[2841 / 3148] Segment-product
+[2844 / 3152] Buffer Slots
+[2845 / 3152] Buffer Ring
+[2846 / 3155] Buffer Storage
+[2847 / 3159] Buffer Slots
+[2849 / 3159] Buffer Storage
+[2854 / 3163] Buffer Storage
+[2865 / 3167] Buffer Storage
+[2871 / 3167] Buffer Ring
+[2879 / 3167] Buffer Slots-product
+[2881 / 3167] Buffer Storage
+[2883 / 3167] Buffer Slots-product
+[2885 / 3167] Buffer Slots
+[2886 / 3167] Buffer Slots
+[2886 / 3167] Buffer Ring-product
+[2887 / 3167] Buffer Sharing
+[2888 / 3167] Buffer Sharing
+[2890 / 3167] Buffer Ring
+[2890 / 3167] Stack
+[2891 / 3168]
+[2893 / 3169] ISO 9899
+[2895 / 3173] Polygon
+[2896 / 3177] Stack
+[2898 / 3177] Polygon
+[2899 / 3177] Polygon
+[2910 / 3177] Stack-product
+[2911 / 3177] Stack-product
+[2914 / 3177] Stack
+[2915 / 3178]
+[2917 / 3179]
+[2920 / 3187] Plane
+[2921 / 3187] Orthotope
+[2923 / 3187] Orthotope
+[2930 / 3187] Plane
+[2932 / 3187] Plane
+[2940 / 3189] Translation
+[2942 / 3193] Translation
+[2943 / 3193] Translation
+[2946 / 3197] Heap
+[2946 / 3197] Product Macro Plugin
+[2948 / 3197] Heap
+[2950 / 3197] Heap
+[2955 / 3197] Heap
+[2956 / 3197] Heap-product
+[2957 / 3197] Heap-product
+[2960 / 3201] Geometry
+[2961 / 3201] Mesh
+[2962 / 3205] Geometry
+[2969 / 3209] Fixed
+[2970 / 3209] Hash Table
+[2972 / 3213] Hash Table
+[2979 / 3213] Fixed
+[2984 / 3217] Mesh
+[2986 / 3217] Buffer Sharing
+[2988 / 3217] Buffer Sharing
+[2994 / 3217] Mesh-product
+[2995 / 3217] Hash Table-product
+[2998 / 3217] Geometry
+[2999 / 3217] Fixed
+[3000 / 3217] Geometry
+[3002 / 3217] Geometry
+[3007 / 3217] Geometry
+[3008 / 3217] Geometry-product
+[3010 / 3217] Fixed
+[3010 / 3217] Buffer Sharing
+[3011 / 3217] Queue
+[3013 / 3217]
+[3014 / 3218] Translation-product
+[3015 / 3222] Queue
+[3019 / 3222] Queue
+[3025 / 3222]
+[3027 / 3222]
+[3030 / 3224]
+[3032 / 3230] Hull
+[3035 / 3234] Product Macro
+[3042 / 3242] Hash Table Indexed
+[3043 / 3242] Mesh Solid
+[3055 / 3242] Product Macro-product
+[3057 / 3242] Hash Table Indexed
+[3061 / 3242] Hash Table Indexed
+[3064 / 3242] Mesh Solid
+[3066 / 3242] Product Macro
+[3067 / 3242] Mesh Solid-product
+[3068 / 3242] Mesh Solid-product
+[3070 / 3242] Hull
+[3071 / 3242] Hull
+[3073 / 3242] Hash Table Indexed
+[3074 / 3242] Set
+[3081 / 3245] Set
+[3081 / 3245] Product Macro
+[3085 / 3257] Set
+[3088 / 3257] Array
+[3089 / 3257] Wavefront OBJ
+[3106 / 3257] Wavefront OBJ-product
+[3107 / 3257] Wavefront OBJ-product
+[3109 / 3257] Set-product
+[3112 / 3257] Array-product
+[3114 / 3258]
+[3116 / 3258]
+[3119 / 3258] Buffer Ring
+[3125 / 3262] Set Ordered
+[3126 / 3262]
+[3128 / 3262] Buffer Ring-product
+[3138 / 3262] Fixed
+[3141 / 3262] Heap
+[3144 / 3263] Hull
+[3147 / 3263] Queue
+[3151 / 3263] Set Ordered
+[3155 / 3267] Graph
+[3156 / 3267] Graph
+[3162 / 3268] Graph
+[3164 / 3268] Machine
+[3168 / 3272] Machine
+[3175 / 3273] Parser
+[3179 / 3279] Parser
+[3180 / 3279] Parser
+[3181 / 3279] Parser
+[3183 / 3279] Parser
+[3190 / 3280]
+[3194 / 3284] Parser
+[3196 / 3284] Parser
+[3202 / 3284]
+[3203 / 3285] Parser
+[3207 / 3289] Stanford PLY
+[3208 / 3289] Stanford PLY
+[3217 / 3292] 3D Systems STL
+[3219 / 3296] 3D Systems STL
+[3222 / 3304] Coder
+[3222 / 3304] 3D Systems STL
+[3235 / 3304] Geomview OFF-product
+[3238 / 3304] Coder
+[3241 / 3304] Coder
+[3246 / 3304] Coder-product
+[3249 / 3304] Geomview OFF
+[3252 / 3305]
+[3254 / 3305] Coder
+[3255 / 3305] 3D Systems STL
+[3257 / 3305] ASCII Grammar
+[3261 / 3310] ASCII Grammar
+[3263 / 3310] ASCII Grammar
+[3269 / 3311] ASCII Grammar
+[3271 / 3311] ASCII Grammar
+[3271 / 3311] ASCII
+[3273 / 3313] ASCII
+[3282 / 3314] ASCII
+[3282 / 3314] IEC 61966-2-1
+[3286 / 3318] IEC 61966-2-1
+[3293 / 3319]
+[3293 / 3319] IEC 61966-2-1
+[3295 / 3319] Euclid
+[3295 / 3374]
+[3299 / 3423]
+[3302 / 3423]
+[3305 / 3423]
+[3308 / 3423]
+[3311 / 3423]
+[3312 / 3423]
+[3316 / 3423]
+[3320 / 3423]
+[3322 / 3423]
+[3326 / 3423]
+[3327 / 3423]
+[3329 / 3423]
+[3331 / 3423]
+[3332 / 3423]
+[3336 / 3423]
+[3337 / 3423]
+[3338 / 3423]
+[3339 / 3423]
+[3340 / 3423]
+[3342 / 3423]
+[3343 / 3423]
+[3347 / 3423]
+[3348 / 3423]
+[3350 / 3423]
+[3351 / 3423]
+[3353 / 3423]
+[3354 / 3423]
+[3358 / 3423]
+[3361 / 3423]
+[3364 / 3423]
+[3365 / 3423]
+[3367 / 3423]
+[3370 / 3423]
+[3371 / 3423]
+[3374 / 3423]
+[3377 / 3423]
+[3378 / 3423]
+[3379 / 3423]
+[3383 / 3423]
+[3385 / 3423]
+[3387 / 3423]
+[3388 / 3423]
+[3389 / 3423]
+[3393 / 3423]
+[3394 / 3423]
+[3395 / 3423]
+[3398 / 3423] Euclid
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Path+CSG.swift:815:5: warning: 'fileprivate' modifier is redundant for static method declared in a private (equivalent to fileprivate) extension
+813 |     }
+814 | 
+815 |     fileprivate static func csg(
+    |     `- warning: 'fileprivate' modifier is redundant for static method declared in a private (equivalent to fileprivate) extension
+816 |         _ paths: some Swift.Collection<Path>,
+817 |         preservingCurvature: Bool = true,
+
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Path+CSG.swift:852:5: warning: 'fileprivate' modifier is redundant for instance method declared in a private (equivalent to fileprivate) extension
+850 |     }
+851 | 
+852 |     fileprivate func boundaryEdges(normal: Vector, offset: Vector = .zero, tint: Color = .white) -> [BoundaryEdge] {
+    |     `- warning: 'fileprivate' modifier is redundant for instance method declared in a private (equivalent to fileprivate) extension
+853 |         subpaths.flatMap { subpath in
+854 |             zip(subpath.points, subpath.points.dropFirst()).map { a, b in
+
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Path+CSG.swift:869:5: warning: 'fileprivate' modifier is redundant for static method declared in a private (equivalent to fileprivate) extension
+867 |     }
+868 | 
+869 |     fileprivate static func summedEdges(_ paths: [Path], normal: Vector) -> [BoundaryEdge] {
+    |     `- warning: 'fileprivate' modifier is redundant for static method declared in a private (equivalent to fileprivate) extension
+870 |         [(paths[0], paths[1]), (paths[1], paths[0])].flatMap { source, other in
+871 |             other.subpaths.flatMap { $0.points.dropLast() }.flatMap { corner in
+[3400 / 3423] Euclid
+[3404 / 3423] Euclid
+[3407 / 3423] Euclid
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Mesh+IO.swift:73:30: warning: 'init(contentsOf:)' was deprecated in macOS 15: Use `init(contentsOf:encoding:)` instead [#DeprecatedDeclaration]
+ 71 |             self = mesh
+ 72 |         case "off", "coff":
+ 73 |             let string = try String(contentsOf: url)
+    |                              `- warning: 'init(contentsOf:)' was deprecated in macOS 15: Use `init(contentsOf:encoding:)` instead [#DeprecatedDeclaration]
+ 74 |             guard let mesh = try Mesh(
+ 75 |                 offString: string,
+
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/OBJMaterial.swift:28:30: warning: 'init(contentsOf:)' was deprecated in macOS 15: Use `init(contentsOf:encoding:)` instead [#DeprecatedDeclaration]
+ 26 | 
+ 27 |     static func read(from objURL: URL) -> [String: OBJOpacityMap] {
+ 28 |         guard let obj = try? String(contentsOf: objURL) else { return [:] }
+    |                              `- warning: 'init(contentsOf:)' was deprecated in macOS 15: Use `init(contentsOf:encoding:)` instead [#DeprecatedDeclaration]
+ 29 |         let directory = objURL.deletingLastPathComponent()
+ 30 |         let root = directory.resolvingSymlinksInPath().pathComponents
+
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/OBJMaterial.swift:50:53: warning: 'init(contentsOf:)' was deprecated in macOS 15: Use `init(contentsOf:encoding:)` instead [#DeprecatedDeclaration]
+ 48 |             let libraries = names.count > 1 && isLocal(joined) && FileManager.default.fileExists(atPath: joined.path) ? [joined] : names.map(library)
+ 49 |             for url in libraries {
+ 50 |                 guard isLocal(url), let text = try? String(contentsOf: url),
+    |                                                     `- warning: 'init(contentsOf:)' was deprecated in macOS 15: Use `init(contentsOf:encoding:)` instead [#DeprecatedDeclaration]
+ 51 |                     let file = try? Wavefront.MTL.File(
+ 52 |                         parsing: String(formatBytes: text.formatBytes()[...]),
+
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Path+CSG.swift:815:5: warning: 'fileprivate' modifier is redundant for static method declared in a private (equivalent to fileprivate) extension
+813 |     }
+814 | 
+815 |     fileprivate static func csg(
+    |     `- warning: 'fileprivate' modifier is redundant for static method declared in a private (equivalent to fileprivate) extension
+816 |         _ paths: some Swift.Collection<Path>,
+817 |         preservingCurvature: Bool = true,
+
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Path+CSG.swift:852:5: warning: 'fileprivate' modifier is redundant for instance method declared in a private (equivalent to fileprivate) extension
+850 |     }
+851 | 
+852 |     fileprivate func boundaryEdges(normal: Vector, offset: Vector = .zero, tint: Color = .white) -> [BoundaryEdge] {
+    |     `- warning: 'fileprivate' modifier is redundant for instance method declared in a private (equivalent to fileprivate) extension
+853 |         subpaths.flatMap { subpath in
+854 |             zip(subpath.points, subpath.points.dropFirst()).map { a, b in
+
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Path+CSG.swift:869:5: warning: 'fileprivate' modifier is redundant for static method declared in a private (equivalent to fileprivate) extension
+867 |     }
+868 | 
+869 |     fileprivate static func summedEdges(_ paths: [Path], normal: Vector) -> [BoundaryEdge] {
+    |     `- warning: 'fileprivate' modifier is redundant for static method declared in a private (equivalent to fileprivate) extension
+870 |         [(paths[0], paths[1]), (paths[1], paths[0])].flatMap { source, other in
+871 |             other.subpaths.flatMap { $0.points.dropLast() }.flatMap { corner in
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Euclid+RealityKit.swift:86:44: warning: 'generate(from:withName:options:)' was deprecated in macOS 15.0: replaced by 'init(image:withName:options:)' [#DeprecatedDeclaration]
+  84 |         let texture = try? TextureResource(image: image, options: options)
+  85 |         #else
+  86 |         let texture = try? TextureResource.generate(from: image, options: options)
+     |                                            |- warning: 'generate(from:withName:options:)' was deprecated in macOS 15.0: replaced by 'init(image:withName:options:)' [#DeprecatedDeclaration]
+     |                                            `- note: use 'init(image:withName:options:)' instead
+  87 |         #endif
+  88 |         guard let texture else { return nil }
+
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Sources/Euclid+RealityKit.swift:123:49: warning: 'generate(from:withName:options:)' was deprecated in macOS 15.0: replaced by 'init(image:withName:options:)' [#DeprecatedDeclaration]
+ 121 |             let resource = try? TextureResource(image: image, options: options)
+ 122 |             #else
+ 123 |             let resource = try? TextureResource.generate(from: image, options: options)
+     |                                                 |- warning: 'generate(from:withName:options:)' was deprecated in macOS 15.0: replaced by 'init(image:withName:options:)' [#DeprecatedDeclaration]
+     |                                                 `- note: use 'init(image:withName:options:)' instead
+ 124 |             #endif
+ 125 |             guard let resource else { return nil }
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[3408 / 3423] Euclid
+[3409 / 3423] Euclid
+[3413 / 3424] Euclid-product
+[3413 / 3424] EuclidTests-product
+[3415 / 3433]
+[3417 / 3433]
+[3418 / 3433]
+[3422 / 3433] EuclidTests-product
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Tests/MetadataTests.swift:27:32: warning: 'init(contentsOf:)' was deprecated in macOS 15: Use `init(contentsOf:encoding:)` instead [#DeprecatedDeclaration]
+ 25 | 
+ 26 | private let projectVersion: String = {
+ 27 |     let project: String = try! String(contentsOf: projectURL)
+    |                                `- warning: 'init(contentsOf:)' was deprecated in macOS 15: Use `init(contentsOf:encoding:)` instead [#DeprecatedDeclaration]
+ 28 |     let start = project.range(of: "MARKETING_VERSION = ")!.upperBound
+ 29 |     let end = project.range(of: ";", range: start ..< project.endIndex)!.lowerBound
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[3423 / 3433] EuclidTests-product
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Tests/MetadataTests.swift:27:32: warning: 'init(contentsOf:)' was deprecated in macOS 15: Use `init(contentsOf:encoding:)` instead [#DeprecatedDeclaration]
+ 25 | 
+ 26 | private let projectVersion: String = {
+ 27 |     let project: String = try! String(contentsOf: projectURL)
+    |                                `- warning: 'init(contentsOf:)' was deprecated in macOS 15: Use `init(contentsOf:encoding:)` instead [#DeprecatedDeclaration]
+ 28 |     let start = project.range(of: "MARKETING_VERSION = ")!.upperBound
+ 29 |     let end = project.range(of: ";", range: start ..< project.endIndex)!.lowerBound
+
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Tests/MetadataTests.swift:52:35: warning: 'init(contentsOf:)' was deprecated in macOS 15: Use `init(contentsOf:encoding:)` instead [#DeprecatedDeclaration]
+ 50 | 
+ 51 |     func testBuildIsOptimized() throws {
+ 52 |         let project: String = try String(contentsOf: projectURL)
+    |                                   `- warning: 'init(contentsOf:)' was deprecated in macOS 15: Use `init(contentsOf:encoding:)` instead [#DeprecatedDeclaration]
+ 53 |         XCTAssertFalse(
+ 54 |             project.contains("-Onone"),
+
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Tests/ModelIOExportTests.swift:79:35: warning: 'init(contentsOf:)' was deprecated in macOS 15: Use `init(contentsOf:encoding:)` instead [#DeprecatedDeclaration]
+ 77 |             #if os(macOS)
+ 78 |             if ext == "dae" {
+ 79 |                 XCTAssertTrue(try String(contentsOf: url).contains("<COLLADA"))
+    |                                   `- warning: 'init(contentsOf:)' was deprecated in macOS 15: Use `init(contentsOf:encoding:)` instead [#DeprecatedDeclaration]
+ 80 |                 continue
+ 81 |             }
+
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Tests/ModelIOExportTests.swift:105:23: warning: 'init(contentsOf:)' was deprecated in macOS 15: Use `init(contentsOf:encoding:)` instead [#DeprecatedDeclaration]
+103 |         defer { try? FileManager.default.removeItem(at: directory) }
+104 |         try Mesh.cube().withMaterial(image).write(to: directory.appendingPathComponent("mesh.obj"))
+105 |         let mtl = try String(contentsOf: directory.appendingPathComponent("mesh.mtl"))
+    |                       `- warning: 'init(contentsOf:)' was deprecated in macOS 15: Use `init(contentsOf:encoding:)` instead [#DeprecatedDeclaration]
+106 |         let textureLine = try XCTUnwrap(mtl.components(separatedBy: "\n").first {
+107 |             $0.trimmingCharacters(in: .whitespaces).hasPrefix("map_Kd ")
+
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Tests/ModelIOExportTests.swift:172:28: warning: 'init(contentsOf:)' was deprecated in macOS 15: Use `init(contentsOf:encoding:)` instead [#DeprecatedDeclaration]
+170 |                 try mesh.write(to: url)
+171 |             }
+172 |             let text = try String(contentsOf: url)
+    |                            `- warning: 'init(contentsOf:)' was deprecated in macOS 15: Use `init(contentsOf:encoding:)` instead [#DeprecatedDeclaration]
+173 |             XCTAssertFalse(text.isEmpty)
+174 |             let loaded = MDLAsset(url: url)
+
+/Users/runner/work/_temp/w/src/nicklockwood-euclid/Tests/ModelIOExportTests.swift:179:31: warning: 'init(contentsOf:)' was deprecated in macOS 15: Use `init(contentsOf:encoding:)` instead [#DeprecatedDeclaration]
+177 |             XCTAssertEqual(Double(loaded.boundingBox.maxBounds.z), 0.5, accuracy: 0.00001)
+178 |             if ext == "obj" {
+179 |                 let mtl = try String(contentsOf: directory.appendingPathComponent("mesh.mtl"))
+    |                               `- warning: 'init(contentsOf:)' was deprecated in macOS 15: Use `init(contentsOf:encoding:)` instead [#DeprecatedDeclaration]
+180 |                 XCTAssertTrue(mtl.contains("0.5 0.25 0.75"), mtl)
+181 |                 XCTAssertTrue(mtl.contains("0.4"), mtl)
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[3427 / 3433] EuclidTests-product
+[3429 / 3433] EuclidTests-product
+[3430 / 3433] EuclidTests-product
+[3431 / 3433] EuclidTests-product
+Build complete! (258.42 sec)
+Test Suite 'Selected tests' started at 2026-12-25 23:29:13.813.
+Test Suite 'EuclidTests.xctest' started at 2026-12-25 23:29:13.815.
+Test Suite 'SolidTests' started at 2026-12-25 23:29:13.815.
+Test Case '-[EuclidTests.SolidTests testABoxDividesSweptLettersWithoutLoss]' started.
+Test Case '-[EuclidTests.SolidTests testABoxDividesSweptLettersWithoutLoss]' passed (398.313 seconds).
+Test Case '-[EuclidTests.SolidTests testABubbleOfAnotherMaterialStaysWhereNothingCutsIt]' started.
+Test Case '-[EuclidTests.SolidTests testABubbleOfAnotherMaterialStaysWhereNothingCutsIt]' passed (0.040 seconds).
+Test Case '-[EuclidTests.SolidTests testAChainOfJoinsDoesNotSplinterItsFaces]' started.
+Test Case '-[EuclidTests.SolidTests testAChainOfJoinsDoesNotSplinterItsFaces]' passed (18.687 seconds).
+Test Case '-[EuclidTests.SolidTests testAnOpenSurfaceLosesOnlyWhatLiesInTheSolid]' started.
+Test Case '-[EuclidTests.SolidTests testAnOpenSurfaceLosesOnlyWhatLiesInTheSolid]' passed (0.042 seconds).
+Test Case '-[EuclidTests.SolidTests testEachOperationAsksWhetherItIsCancelled]' started.
+Test Case '-[EuclidTests.SolidTests testEachOperationAsksWhetherItIsCancelled]' passed (4.556 seconds).
+Test Case '-[EuclidTests.SolidTests testPlanesDivideRandomSolidsWithoutLoss]' started.
+Test Case '-[EuclidTests.SolidTests testPlanesDivideRandomSolidsWithoutLoss]' passed (11.047 seconds).
+Test Case '-[EuclidTests.SolidTests testPointsAndLinesInRandomSolids]' started.
+Test Case '-[EuclidTests.SolidTests testPointsAndLinesInRandomSolids]' passed (6.859 seconds).
+Test Case '-[EuclidTests.SolidTests testRandomSolidsKeepTheLawsOfVolume]' started.
+Test Case '-[EuclidTests.SolidTests testRandomSolidsKeepTheLawsOfVolume]' passed (26.024 seconds).
+Test Case '-[EuclidTests.SolidTests testValuesOfTheCornersAreCarriedOver]' started.
+Test Case '-[EuclidTests.SolidTests testValuesOfTheCornersAreCarriedOver]' passed (0.051 seconds).
+Test Suite 'SolidTests' passed at 2026-12-25 23:36:59.439.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 465.619 (465.624) seconds
+Test Suite 'EuclidTests.xctest' passed at 2026-12-25 23:36:59.440.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 465.619 (465.625) seconds
+Test Suite 'Selected tests' passed at 2026-12-25 23:36:59.440.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 465.619 (465.626) seconds

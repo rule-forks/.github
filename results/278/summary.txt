@@ -1,0 +1,7 @@
+===== SUMMARY (pkg rule-forks/nicklockwood-euclid@14a185ec4ee22a07a045e37642a40afa3cc10f03 --filter SolidTests, exit 0) =====
+	 Executed 9 tests, with 0 failures (0 unexpected) in 465.619 (465.624) seconds
+	 Executed 9 tests, with 0 failures (0 unexpected) in 465.619 (465.625) seconds
+	 Executed 9 tests, with 0 failures (0 unexpected) in 465.619 (465.626) seconds
+rule-forks/nicklockwood-euclid 14a185e
+----- failed expectations -----
+----- error lines -----
