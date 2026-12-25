@@ -1,0 +1,5 @@
+===== SUMMARY (pkg rule-forks/swift-async-algorithms@5dd93840f90a70fd882e103079399106542aadc7 --traits UnstableAsyncStreaming --filter AsyncStreamingTests, exit 0) =====
+rule-forks/swift-async-algorithms 5dd9384
+✔ Test run with 94 tests in 15 suites passed after 1.519 seconds.
+----- failed expectations -----
+----- error lines -----

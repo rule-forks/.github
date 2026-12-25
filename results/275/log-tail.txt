@@ -1,0 +1,399 @@
+[1878 / 1937]
+[1882 / 1937] AsyncStreamingTests-product
+[1883 / 1937] AsyncSequenceValidation
+[1884 / 1937] AsyncSequenceValidation
+[1885 / 1937] AsyncSequenceValidation
+/Users/runner/work/_temp/w/src/swift-async-algorithms/Sources/AsyncAlgorithms/AsyncChunksOfCountOrSignalSequence.swift:169:33: warning: capture of non-Sendable type 'Collected.Type' in an isolated closure [#SendableMetatypes]
+167 |     return Iterator(
+168 |       iterator: merge(
+169 |         chain(base.map { Either.element($0) }, [.terminal].async),
+    |                                 `- warning: capture of non-Sendable type 'Collected.Type' in an isolated closure [#SendableMetatypes]
+170 |         signal.map { _ in Either.signal }
+171 |       ).makeAsyncIterator(),
+
+/Users/runner/work/_temp/w/src/swift-async-algorithms/Sources/AsyncAlgorithms/AsyncChunksOfCountOrSignalSequence.swift:170:34: warning: capture of non-Sendable type 'Collected.Type' in an isolated closure [#SendableMetatypes]
+168 |       iterator: merge(
+169 |         chain(base.map { Either.element($0) }, [.terminal].async),
+170 |         signal.map { _ in Either.signal }
+    |                                  `- warning: capture of non-Sendable type 'Collected.Type' in an isolated closure [#SendableMetatypes]
+171 |       ).makeAsyncIterator(),
+172 |       count: count
+
+/Users/runner/work/_temp/w/src/swift-async-algorithms/Sources/AsyncAlgorithms/AsyncRemoveDuplicatesSequence.swift:18:11: warning: capture of non-Sendable type 'Self.Element.Type' in an isolated closure [#SendableMetatypes]
+ 16 |   public func removeDuplicates() -> AsyncRemoveDuplicatesSequence<Self> {
+ 17 |     AsyncRemoveDuplicatesSequence(self) { lhs, rhs in
+ 18 |       lhs == rhs
+    |           `- warning: capture of non-Sendable type 'Self.Element.Type' in an isolated closure [#SendableMetatypes]
+ 19 |     }
+ 20 |   }
+
+/Users/runner/work/_temp/w/src/swift-async-algorithms/Sources/AsyncAlgorithms/AsyncShareSequence.swift:660:24: warning: conformance of 'Base' to protocol 'AsyncSequence' may be isolated and cannot be passed to @concurrent context [#IsolatedConformances]
+658 |       }.get()
+659 |       #else
+660 |       return try await nextIteration(id).get()
+    |                        `- warning: conformance of 'Base' to protocol 'AsyncSequence' may be isolated and cannot be passed to @concurrent context [#IsolatedConformances]
+661 |       #endif
+662 | 
+
+[#IsolatedConformances]: <https://docs.swift.org/compiler/documentation/diagnostics/isolated-conformances>
+[#SendableMetatypes]: <https://docs.swift.org/compiler/documentation/diagnostics/sendable-metatypes>
+[1890 / 1937] AsyncSequenceValidation
+[1894 / 1937]
+[1895 / 1938]
+[1898 / 1938] AsyncSequenceValidation
+[1900 / 1939] AsyncAlgorithms-product
+[1902 / 1944] AsyncAlgorithms-product
+[1904 / 1944] AsyncAlgorithms Fork Tests-product
+[1905 / 1944] AsyncAlgorithms Fork Tests-product
+[1907 / 1994] AsyncAlgorithms Fork Tests-product
+[1911 / 1994] AsyncAlgorithms Fork Tests-product
+[1913 / 1994]
+[1914 / 1994]
+[1915 / 1994]
+[1917 / 1994]
+[1919 / 1994]
+[1921 / 1994]
+[1922 / 1994]
+[1925 / 1994]
+[1926 / 1994]
+[1927 / 1994]
+[1929 / 1994]
+[1930 / 1994]
+[1932 / 1994]
+[1934 / 1994]
+[1939 / 1994] AsyncStreamingTests-product
+[1940 / 1994]
+[1941 / 1994]
+[1941 / 1994] AsyncAlgorithms Fork Tests-product
+[1944 / 1994]
+[1949 / 1994] AsyncAlgorithms Fork Tests-product
+[1949 / 1994]
+[1953 / 1994]
+[1956 / 1994]
+[1959 / 1994]
+[1960 / 1994]
+[1961 / 1994]
+[1963 / 1994]
+[1965 / 1994]
+[1966 / 1994]
+[1968 / 1994]
+[1969 / 1994]
+[1971 / 1994] AsyncAlgorithms_XCTest
+/Users/runner/work/_temp/w/src/swift-async-algorithms/Sources/AsyncAlgorithms_XCTest/ValidationTest.swift:72:90: warning: parameter 'file' with default argument '#file' passed to parameter 'file', whose default argument is '#filePath'
+ 39 |     expectedFailures: Set<String>,
+ 40 |     @AsyncSequenceValidationDiagram _ build: (AsyncSequenceValidationDiagram) -> Test,
+ 41 |     file: StaticString = #file,
+    |                          `- note: did you mean for parameter 'file' to default to '#filePath'?
+ 42 |     line: UInt = #line
+ 43 |   ) {
+    :
+ 70 |       let actual = result.reconstituteActual(theme: theme)
+ 71 |       if expected != actual {
+ 72 |         XCTFail("Validation failure:\nExpected:\n\(expected)\nActual:\n\(actual)", file: file, line: line)
+    |                                                                                          |- warning: parameter 'file' with default argument '#file' passed to parameter 'file', whose default argument is '#filePath'
+    |                                                                                          `- note: add parentheses to silence this warning
+ 73 |       }
+ 74 |     }
+
+XCTest.XCTFail.file:1:1: note: 'file' declared here
+1 | file: StaticString
+  | `- note: 'file' declared here
+
+/Users/runner/work/_temp/w/src/swift-async-algorithms/Sources/AsyncAlgorithms_XCTest/ValidationTest.swift:77:72: warning: parameter 'file' with default argument '#file' passed to parameter 'file', whose default argument is '#filePath'
+ 39 |     expectedFailures: Set<String>,
+ 40 |     @AsyncSequenceValidationDiagram _ build: (AsyncSequenceValidationDiagram) -> Test,
+ 41 |     file: StaticString = #file,
+    |                          `- note: did you mean for parameter 'file' to default to '#filePath'?
+ 42 |     line: UInt = #line
+ 43 |   ) {
+    :
+ 75 |     // any remaining expectations are failures that were expected but did not happen
+ 76 |     for expectation in expectations {
+ 77 |       XCTFail("Expected failure: \(expectation) did not occur.", file: file, line: line)
+    |                                                                        |- warning: parameter 'file' with default argument '#file' passed to parameter 'file', whose default argument is '#filePath'
+    |                                                                        `- note: add parentheses to silence this warning
+ 78 |     }
+ 79 |   }
+
+XCTest.XCTFail.file:1:1: note: 'file' declared here
+1 | file: StaticString
+  | `- note: 'file' declared here
+[1979 / 1994] AsyncAlgorithms_XCTest
+[1980 / 1994] AsyncAlgorithms_XCTest
+[1981 / 1994] AsyncAlgorithms_XCTest
+[1984 / 1995] AsyncAlgorithmsTests-product
+[1988 / 1999] AsyncAlgorithmsTests-product
+/Users/runner/work/_temp/w/src/swift-async-algorithms/Tests/AsyncAlgorithmsTests/Support/Asserts.swift:198:53: warning: parameter 'file' with default argument '#file' passed to parameter 'file', whose default argument is '#filePath'
+190 | internal func XCTAssertThrowsError<T>(
+191 |   _ expression: @autoclosure () async throws -> T,
+192 |   file: StaticString = #file,
+    |                        `- note: did you mean for parameter 'file' to default to '#filePath'?
+193 |   line: UInt = #line,
+194 |   verify: (Error) -> Void = { _ in }
+    :
+196 |   do {
+197 |     _ = try await expression()
+198 |     XCTFail("Expression did not throw error", file: file, line: line)
+    |                                                     |- warning: parameter 'file' with default argument '#file' passed to parameter 'file', whose default argument is '#filePath'
+    |                                                     `- note: add parentheses to silence this warning
+199 |   } catch {
+200 |     verify(error)
+
+XCTest.XCTFail.file:1:1: note: 'file' declared here
+1 | file: StaticString
+  | `- note: 'file' declared here
+
+/Users/runner/work/_temp/w/src/swift-async-algorithms/Tests/AsyncAlgorithmsTests/Support/Validator.swift:83:40: warning: capture of non-Sendable type 'S.AsyncIterator.Type' in an isolated closure [#SendableMetatypes]
+ 81 |     let envelope = Envelope(contents: sequence)
+ 82 |     Task {
+ 83 |       var iterator = envelope.contents.makeAsyncIterator()
+    |                                        `- warning: capture of non-Sendable type 'S.AsyncIterator.Type' in an isolated closure [#SendableMetatypes]
+ 84 |       ready { _ in }
+ 85 |       do {
+
+/Users/runner/work/_temp/w/src/swift-async-algorithms/Tests/AsyncAlgorithmsTests/Support/Validator.swift:83:31: warning: capture of non-Sendable type 'S.Type' in an isolated closure [#SendableMetatypes]
+ 81 |     let envelope = Envelope(contents: sequence)
+ 82 |     Task {
+ 83 |       var iterator = envelope.contents.makeAsyncIterator()
+    |                               `- warning: capture of non-Sendable type 'S.Type' in an isolated closure [#SendableMetatypes]
+ 84 |       ready { _ in }
+ 85 |       do {
+
+[#SendableMetatypes]: <https://docs.swift.org/compiler/documentation/diagnostics/sendable-metatypes>
+[1989 / 1999] AsyncAlgorithmsTests-product
+[1993 / 1999] AsyncAlgorithmsTests-product
+/Users/runner/work/_temp/w/src/swift-async-algorithms/Tests/AsyncAlgorithmsTests/TestManualClock.swift:21:5: warning: unstructured throwing task created by 'init(name:priority:operation:)' is not used, which may accidentally ignore errors thrown inside the task [#NoUseUnstructuredThrowingTask]
+19 |     let afterSleep = expectation(description: "after sleep")
+20 |     let state = ManagedCriticalState(false)
+21 |     Task {
+   |     |- warning: unstructured throwing task created by 'init(name:priority:operation:)' is not used, which may accidentally ignore errors thrown inside the task [#NoUseUnstructuredThrowingTask]
+   |     `- note: to silence this warning, handle the error inside the task, or store/discard the task value explicitly
+22 |       try await clock.sleep(until: start.advanced(by: .steps(3)))
+23 |       state.withCriticalRegion { $0 = true }
+
+[#NoUseUnstructuredThrowingTask]: <https://docs.swift.org/compiler/documentation/diagnostics/no-use-throwing-unstructured-task>
+[1995 / 1999] AsyncAlgorithmsTests-product
+[1997 / 1999] AsyncAlgorithmsTests-product
+Build complete! (122.74 sec)
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite AsyncWriterCallerAsyncWriterAdapterTests started.
+◇ Suite AsyncReaderCollectExactlyTests started.
+◇ Suite CallerAsyncReaderPipeTests started.
+◇ Suite AsyncReaderTests started.
+◇ Suite CallerAsyncWriterTests started.
+◇ Suite CallerAsyncReaderTests started.
+◇ Suite AsyncReaderforEachBufferTests started.
+◇ Suite MultiProducerSingleConsumerAsyncChannelTests started.
+◇ Suite EitherErrorTests started.
+◇ Suite DuplexAsyncChannelTests started.
+◇ Suite CallerAsyncWriterAsyncWriterAdapterTests started.
+◇ Suite AsyncReaderCollectIntoMaximumSizeTests started.
+◇ Suite AsyncReaderPipeTests started.
+◇ Suite AsyncWriterTests started.
+◇ Suite AsyncReaderCollectIntoTests started.
+◇ Test finishDeliversTrailingBufferAndPayload() started.
+◇ Test writeAndFinishRoundTrip() started.
+◇ Test finishWithoutWriteDeliversEmptyTerminator() started.
+◇ Test writeLoopsAcrossMultipleUnderlyingBuffers() started.
+◇ Test collectExactlyThrowsWhenReaderProducesMore() started.
+◇ Test collectExactlyThrowsWhenReaderProducesFewer() started.
+◇ Test collectExactlyFillsTargetWhenReaderProducesExactCount() started.
+◇ Test pipeIntoCopiesAllElements() started.
+◇ Test pipeBufferingIntoWithEmptyReader() started.
+◇ Test pipeBufferingIntoReusesIntermediateBufferAcrossMultipleIterations() started.
+◇ Test pipeIntoLoopsAcrossMultipleBuffers() started.
+◇ Test pipeBufferingIntoCopiesAllElements() started.
+◇ Test pipeIntoWithEmptyReader() started.
+◇ Test read() started.
+◇ Test readDeliversTerminator() started.
+◇ Test writeEmptyBuffer() started.
+◇ Test writeLargeBuffer() started.
+◇ Test writeBuffer() started.
+◇ Test readIntoBufferAtEnd() started.
+◇ Test readMultipleTimes() started.
+◇ Test readIntoBuffer() started.
+◇ Test readIntoBufferRespectsCapacity() started.
+◇ Test forEachBufferWithThrowingBody() started.
+◇ Test forEachBufferWithEmptyReader() started.
+◇ Test forEachBufferProcessesElements() started.
+◇ Test forEachBufferDoesNotInvokeBodyWithEmptyTerminalBuffer() started.
+◇ Test forEachBufferWithNeverFailingReader() started.
+◇ Test forEachBufferWithAsyncWork() started.
+◇ Test forEachBufferIteratesAllSpans() started.
+◇ Test forEachBufferThrowingDoesNotInvokeBodyWithEmptyTerminalBuffer() started.
+◇ Test readReturnsAllBufferedElementsInOrder() started.
+◇ Test equatable() started.
+◇ Test hashable() started.
+◇ Test unwrapFirst() started.
+◇ Test unwrapSecond() started.
+◇ Test roundTripForwardDirection() started.
+◇ Test writeAndFinishRoundTrip() started.
+◇ Test customBufferTypePreservesElements() started.
+◇ Test finishWithoutWriteDeliversEmptyTerminator() started.
+◇ Test multipleWritesAreFlushedEagerly() started.
+◇ Test collectFillsContainerExactlyAtMaximum() started.
+◇ Test collectGrowsContainerWhenReaderHasFewerThanMaximum() started.
+◇ Test collectThrowsWhenReaderProducesMoreThanMaximum() started.
+◇ Test collectAppendsToExistingContents() started.
+◇ Test pipeCopyingIntoWithEmptyReader() started.
+◇ Test pipeIntoPreservesElementOrder() started.
+◇ Test pipeIntoCopiesAllElements() started.
+◇ Test pipeIntoWithEmptyReader() started.
+◇ Test pipeCopyingIntoChunksTerminalChunkAcrossMultipleWrites() started.
+◇ Test pipeCopyingIntoCopiesAllElements() started.
+◇ Test writeWithThrowingBody() started.
+◇ Test writeReturnsValue() started.
+◇ Test writeElements() started.
+◇ Test finishVoidConvenience() started.
+◇ Test writeMultipleTimes() started.
+◇ Test finishDeliversFinalElement() started.
+◇ Test writeEmptyBuffer() started.
+◇ Test collectFillsTargetWhenReaderHasFewerElements() started.
+◇ Test collectThrowsWhenReaderProducesMoreThanFreeCapacity() started.
+◇ Test collectFillsTargetWhenReaderHasExactlyFreeCapacityElements() started.
+◇ Test collectIntoEmptyReader() started.
+✔ Test finishDeliversTrailingBufferAndPayload() passed after 0.031 seconds.
+✔ Test finishWithoutWriteDeliversEmptyTerminator() passed after 0.031 seconds.
+✔ Test collectExactlyThrowsWhenReaderProducesMore() passed after 0.031 seconds.
+✔ Test collectExactlyThrowsWhenReaderProducesFewer() passed after 0.031 seconds.
+✔ Test collectExactlyFillsTargetWhenReaderProducesExactCount() passed after 0.031 seconds.
+✔ Test pipeIntoCopiesAllElements() passed after 0.031 seconds.
+✔ Test pipeBufferingIntoWithEmptyReader() passed after 0.031 seconds.
+✔ Test writeLoopsAcrossMultipleUnderlyingBuffers() passed after 0.031 seconds.
+✔ Test writeAndFinishRoundTrip() passed after 0.031 seconds.
+✔ Test pipeBufferingIntoCopiesAllElements() passed after 0.031 seconds.
+✔ Test pipeIntoWithEmptyReader() passed after 0.031 seconds.
+✔ Test read() passed after 0.031 seconds.
+✔ Test readDeliversTerminator() passed after 0.031 seconds.
+✔ Test writeEmptyBuffer() passed after 0.031 seconds.
+✔ Test writeLargeBuffer() passed after 0.031 seconds.
+✔ Test writeBuffer() passed after 0.031 seconds.
+✔ Test readIntoBufferAtEnd() passed after 0.031 seconds.
+✔ Test readMultipleTimes() passed after 0.031 seconds.
+✔ Test readIntoBuffer() passed after 0.031 seconds.
+✔ Test readIntoBufferRespectsCapacity() passed after 0.031 seconds.
+✔ Test forEachBufferWithThrowingBody() passed after 0.031 seconds.
+✔ Test forEachBufferWithEmptyReader() passed after 0.031 seconds.
+✔ Test forEachBufferProcessesElements() passed after 0.031 seconds.
+✔ Test forEachBufferDoesNotInvokeBodyWithEmptyTerminalBuffer() passed after 0.031 seconds.
+✔ Test forEachBufferWithNeverFailingReader() passed after 0.031 seconds.
+✔ Test forEachBufferIteratesAllSpans() passed after 0.031 seconds.
+✔ Test forEachBufferThrowingDoesNotInvokeBodyWithEmptyTerminalBuffer() passed after 0.031 seconds.
+✔ Test pipeBufferingIntoReusesIntermediateBufferAcrossMultipleIterations() passed after 0.031 seconds.
+✔ Test equatable() passed after 0.031 seconds.
+✔ Test readReturnsAllBufferedElementsInOrder() passed after 0.031 seconds.
+✔ Test hashable() passed after 0.031 seconds.
+✔ Test unwrapFirst() passed after 0.031 seconds.
+✔ Test roundTripForwardDirection() passed after 0.031 seconds.
+✔ Test pipeIntoLoopsAcrossMultipleBuffers() passed after 0.031 seconds.
+✔ Test customBufferTypePreservesElements() passed after 0.031 seconds.
+✔ Test finishWithoutWriteDeliversEmptyTerminator() passed after 0.031 seconds.
+✔ Test multipleWritesAreFlushedEagerly() passed after 0.031 seconds.
+✔ Test collectFillsContainerExactlyAtMaximum() passed after 0.031 seconds.
+✔ Test collectGrowsContainerWhenReaderHasFewerThanMaximum() passed after 0.031 seconds.
+✔ Test collectThrowsWhenReaderProducesMoreThanMaximum() passed after 0.031 seconds.
+✔ Test collectAppendsToExistingContents() passed after 0.031 seconds.
+✔ Test pipeCopyingIntoWithEmptyReader() passed after 0.031 seconds.
+✔ Test pipeIntoPreservesElementOrder() passed after 0.031 seconds.
+✔ Test pipeIntoCopiesAllElements() passed after 0.031 seconds.
+✔ Test pipeIntoWithEmptyReader() passed after 0.031 seconds.
+✔ Test writeAndFinishRoundTrip() passed after 0.031 seconds.
+✔ Test pipeCopyingIntoCopiesAllElements() passed after 0.031 seconds.
+✔ Test writeWithThrowingBody() passed after 0.031 seconds.
+✔ Test writeReturnsValue() passed after 0.031 seconds.
+✔ Test writeElements() passed after 0.031 seconds.
+✔ Test finishVoidConvenience() passed after 0.031 seconds.
+✔ Test writeMultipleTimes() passed after 0.031 seconds.
+✔ Test finishDeliversFinalElement() passed after 0.031 seconds.
+✔ Test writeEmptyBuffer() passed after 0.031 seconds.
+✔ Test collectFillsTargetWhenReaderHasFewerElements() passed after 0.031 seconds.
+✔ Test collectThrowsWhenReaderProducesMoreThanFreeCapacity() passed after 0.031 seconds.
+✔ Test collectFillsTargetWhenReaderHasExactlyFreeCapacityElements() passed after 0.031 seconds.
+✔ Test collectIntoEmptyReader() passed after 0.031 seconds.
+✔ Suite AsyncWriterCallerAsyncWriterAdapterTests passed after 0.033 seconds.
+✔ Suite AsyncReaderCollectExactlyTests passed after 0.033 seconds.
+✔ Suite CallerAsyncReaderPipeTests passed after 0.033 seconds.
+✔ Suite AsyncReaderTests passed after 0.033 seconds.
+✔ Suite CallerAsyncWriterTests passed after 0.033 seconds.
+✔ Suite CallerAsyncReaderTests passed after 0.033 seconds.
+✔ Test forEachBufferWithAsyncWork() passed after 0.032 seconds.
+✔ Suite CallerAsyncWriterAsyncWriterAdapterTests passed after 0.032 seconds.
+✔ Suite AsyncReaderCollectIntoMaximumSizeTests passed after 0.033 seconds.
+✔ Suite AsyncWriterTests passed after 0.032 seconds.
+✔ Suite AsyncReaderCollectIntoTests passed after 0.033 seconds.
+✔ Suite AsyncReaderforEachBufferTests passed after 0.033 seconds.
+◇ Test readSuspendsUntilElementArrives() started.
+◇ Test roundTripReverseDirection() started.
+✔ Test unwrapSecond() passed after 0.033 seconds.
+✔ Suite EitherErrorTests passed after 0.034 seconds.
+✔ Test roundTripReverseDirection() passed after 0.001 seconds.
+◇ Test directionsAreIndependent() started.
+✔ Test directionsAreIndependent() passed after 0.001 seconds.
+◇ Test concurrentReadsOnBothDirections() started.
+✔ Test pipeCopyingIntoChunksTerminalChunkAcrossMultipleWrites() passed after 0.035 seconds.
+✔ Suite AsyncReaderPipeTests passed after 0.036 seconds.
+✔ Test concurrentReadsOnBothDirections() passed after 0.001 seconds.
+◇ Test finishingOneDirectionLeavesTheOtherOpen() started.
+✔ Test finishingOneDirectionLeavesTheOtherOpen() passed after 0.001 seconds.
+◇ Test finalElementDeliveredOnFinish() started.
+✔ Test finalElementDeliveredOnFinish() passed after 0.001 seconds.
+◇ Test failureOnOneDirectionDoesNotPoisonTheOther() started.
+✔ Test failureOnOneDirectionDoesNotPoisonTheOther() passed after 0.001 seconds.
+◇ Test backpressureOnOneDirectionDoesNotBlockTheOther() started.
+✔ Test backpressureOnOneDirectionDoesNotBlockTheOther() passed after 0.001 seconds.
+◇ Test clonedWriterCanProduceConcurrently() started.
+✔ Test clonedWriterCanProduceConcurrently() passed after 0.001 seconds.
+◇ Test cloneFinishesThroughGenericCallerAsyncWriterAfterOtherWriterFinished() started.
+✔ Test cloneFinishesThroughGenericCallerAsyncWriterAfterOtherWriterFinished() passed after 0.001 seconds.
+◇ Test cloneFinishesThroughAsyncWriterAdapterAfterOtherWriterFinished() started.
+✔ Test cloneFinishesThroughAsyncWriterAdapterAfterOtherWriterFinished() passed after 0.001 seconds.
+◇ Test cloneFinishWithElementsAfterOtherWriterFinishedStillThrows() started.
+✔ Test cloneFinishWithElementsAfterOtherWriterFinishedStillThrows() passed after 0.001 seconds.
+◇ Test readBodyErrorsWrappedInSecond() started.
+✔ Test readBodyErrorsWrappedInSecond() passed after 0.001 seconds.
+◇ Test scopeFinalizesBothDirectionsOnReturn() started.
+✔ Test scopeFinalizesBothDirectionsOnReturn() passed after 0.001 seconds.
+◇ Test writerConformsToCallerAsyncWriter() started.
+✔ Test writerConformsToCallerAsyncWriter() passed after 0.001 seconds.
+◇ Test readerConformsToAsyncReader() started.
+✔ Test readerConformsToAsyncReader() passed after 0.001 seconds.
+✔ Suite DuplexAsyncChannelTests passed after 0.043 seconds.
+✔ Test readSuspendsUntilElementArrives() passed after 0.055 seconds.
+◇ Test readThrowsCancellationWhenTaskStartsCancelled() started.
+✔ Test readThrowsCancellationWhenTaskStartsCancelled() passed after 0.001 seconds.
+◇ Test readDoesNotThrowCancellationWhenSourceFinishes() started.
+✔ Test readDoesNotThrowCancellationWhenSourceFinishes() passed after 0.001 seconds.
+◇ Test readAfterCancellationPreconditions() started.
+✔ Test readAfterCancellationPreconditions() passed after 0.193 seconds.
+◇ Test readAfterFinalElementPreconditions() started.
+✔ Test readAfterFinalElementPreconditions() passed after 0.235 seconds.
+◇ Test readAfterFailurePreconditions() started.
+✔ Test readAfterFailurePreconditions() passed after 0.399 seconds.
+◇ Test readReturnsEmptyBufferAndFinalElementOnEOSAfterFinish() started.
+✔ Test readReturnsEmptyBufferAndFinalElementOnEOSAfterFinish() passed after 0.001 seconds.
+◇ Test readThrowsFailureAfterFinishWithError() started.
+✔ Test readThrowsFailureAfterFinishWithError() passed after 0.001 seconds.
+◇ Test readBodyErrorsWrappedInSecond() started.
+✔ Test readBodyErrorsWrappedInSecond() passed after 0.001 seconds.
+◇ Test readPartialConsumptionRemainsVisibleOnNextRead() started.
+✔ Test readPartialConsumptionRemainsVisibleOnNextRead() passed after 0.135 seconds.
+◇ Test readResumesSuspendedProducersWhenWaterLevelDrops() started.
+✔ Test readResumesSuspendedProducersWhenWaterLevelDrops() passed after 0.116 seconds.
+◇ Test readWaterLevelForElementCalledPerElementInBatch() started.
+✔ Test readWaterLevelForElementCalledPerElementInBatch() passed after 0.178 seconds.
+◇ Test readBufferIsReusedAcrossReads() started.
+✔ Test readBufferIsReusedAcrossReads() passed after 0.001 seconds.
+◇ Test readDeliversFinalElementOnFinish() started.
+✔ Test readDeliversFinalElementOnFinish() passed after 0.001 seconds.
+◇ Test writeAppendsAllElementsAndClearsBuffer() started.
+✔ Test writeAppendsAllElementsAndClearsBuffer() passed after 0.001 seconds.
+◇ Test writeAfterFinishThrows() started.
+✔ Test writeAfterFinishThrows() passed after 0.001 seconds.
+◇ Test writeSuspendsOnBackpressureAndResumesAfterRead() started.
+✔ Test writeSuspendsOnBackpressureAndResumesAfterRead() passed after 0.001 seconds.
+◇ Test writeReadRoundtripPreservesOrder() started.
+✔ Test writeReadRoundtripPreservesOrder() passed after 0.082 seconds.
+✔ Suite MultiProducerSingleConsumerAsyncChannelTests passed after 1.519 seconds.
+✔ Test run with 94 tests in 15 suites passed after 1.519 seconds.
