@@ -1,0 +1,25 @@
+arguments: 
+0e39ebbe1f4960cdf3b477ef4cffba7237a4c30d
+
+Apple Swift version 6.4.4 (swiftlang-6.4.4.3.6 clang-2100.5.3.3)
+Target: arm64-apple-macosx27.0.0
+
+ProductName:		macOS
+ProductVersion:		27.0.1
+BuildVersion:		26A434
+
+{
+  "originHash" : "ef8396e9f0d14de95311a49a2aefa1a2292a3998cc594eca4aafc4fded1603e2",
+  "pins" : [
+    {
+      "identity" : "keychain",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/rule-codes/keychain",
+      "state" : {
+        "branch" : "main",
+        "revision" : "9ad3b1540b7bcb07433b8161f4db256b1682e4d2"
+      }
+    }
+  ],
+  "version" : 3
+}

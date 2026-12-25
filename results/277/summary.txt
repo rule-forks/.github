@@ -1,0 +1,12 @@
+===== SUMMARY (pkg rule-forks/auth0-SimpleKeychain, exit 0) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.004 (0.006) seconds
+	 Executed 41 tests, with 0 failures (0 unexpected) in 0.331 (0.341) seconds
+	 Executed 44 tests, with 0 failures (0 unexpected) in 0.010 (0.015) seconds
+	 Executed 96 tests, with 0 failures (0 unexpected) in 0.345 (0.363) seconds
+	 Executed 96 tests, with 0 failures (0 unexpected) in 0.345 (0.364) seconds
+rule-forks/auth0-SimpleKeychain 0e39ebb
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+✔ Test run with 4 tests in 1 suite passed after 0.001 seconds.
+----- failed expectations -----
+----- error lines -----

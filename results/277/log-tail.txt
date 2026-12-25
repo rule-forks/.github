@@ -1,0 +1,324 @@
+rule-forks/auth0-SimpleKeychain 0e39ebb
+$ swift package update
+Fetching https://github.com/rule-codes/keychain
+[1/257] Fetching keychain
+Fetched https://github.com/rule-codes/keychain (0.50s)
+Creating working copy for https://github.com/rule-codes/keychain
+Working copy of https://github.com/rule-codes/keychain resolved at main (9ad3b15)
+$ env -u MACOS_READ_RULE_CODES -u MACOS_READ_RULE_WORKS swift test
+Building for debugging...
+[Computing dependencies]
+[Pre-planning 1 / 221]
+[Planning deferred tasks]
+[55 / 118]
+[56 / 119] Keychain
+[58 / 125]
+[62 / 125] Keychain
+[63 / 125] Keychain
+[69 / 125] Keychain
+[71 / 126] Keychain
+[71 / 126] Keychain Security
+[75 / 155]
+[78 / 155]
+[79 / 155]
+[81 / 155]
+[83 / 155]
+[85 / 155]
+[87 / 155]
+[89 / 155]
+[90 / 155]
+[91 / 155]
+[92 / 155]
+[93 / 155]
+[95 / 155]
+[96 / 155]
+[100 / 155] Keychain Security
+[101 / 155] Keychain Security
+[109 / 156]
+[109 / 156] Keychain Local Authentication
+[113 / 170]
+[114 / 170]
+[115 / 170]
+[116 / 170]
+[117 / 170]
+[118 / 170]
+[119 / 170]
+[123 / 170] Keychain Local Authentication
+[124 / 170] Keychain Local Authentication
+[132 / 171] Keychain Local Authentication
+[132 / 171] SimpleKeychain
+[136 / 175] SimpleKeychain
+[137 / 175] SimpleKeychain
+[146 / 175] SimpleKeychain
+[154 / 177] SimpleKeychainTests-product
+[155 / 177] SimpleKeychain Adapter Tests-product
+[156 / 181]
+[159 / 181] SimpleKeychain Adapter Tests-product
+[160 / 183] SimpleKeychainTests-product
+[166 / 215]
+[167 / 215]
+[169 / 215]
+[170 / 215]
+[171 / 215]
+[172 / 215]
+[174 / 215]
+[176 / 215]
+[177 / 215]
+[179 / 215]
+[180 / 215]
+[181 / 215]
+[182 / 215]
+[183 / 215]
+[185 / 215]
+[188 / 215] SimpleKeychain Adapter Tests-product
+[191 / 215]
+[191 / 215] SimpleKeychain Adapter Tests-product
+[191 / 215]
+[192 / 215]
+[193 / 215]
+[195 / 215]
+[196 / 215]
+[199 / 215] SimpleKeychainTests-product
+[199 / 215] SimpleKeychain Adapter Tests-product
+[202 / 215] SimpleKeychainTests-product
+[206 / 215] AllIncludingTests
+/Users/runner/work/_temp/w/src/auth0-SimpleKeychain/SimpleKeychainTests/SimpleKeychainErrorSpec.swift:45:31: warning: 'init()' was deprecated in macOS 27.0: Use init(domain:code:userInfo:) to specify an error domain and code instead. [#DeprecatedDeclaration]
+ 43 |     func testOperators_shouldNotPatternMatchByCodeWithDifferentGenericError() {
+ 44 |         let sut = SimpleKeychainError(code: .operationNotImplemented)
+ 45 |         XCTAssertFalse(sut ~= NSError())
+    |                               `- warning: 'init()' was deprecated in macOS 27.0: Use init(domain:code:userInfo:) to specify an error domain and code instead. [#DeprecatedDeclaration]
+ 46 |     }
+ 47 |     
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[209 / 215] SimpleKeychain Adapter Tests-product
+[211 / 215] SimpleKeychainTests-product
+Build complete! (48.83 sec)
+Test Suite 'All tests' started at 2026-12-25 22:23:59.605.
+Test Suite 'SimpleKeychainTests.xctest' started at 2026-12-25 22:23:59.607.
+Test Suite 'AccessibilitySpec' started at 2026-12-25 22:23:59.607.
+Test Case '-[SimpleKeychainTests.AccessibilitySpec testAfterFirstUnlock]' started.
+Test Case '-[SimpleKeychainTests.AccessibilitySpec testAfterFirstUnlock]' passed (0.002 seconds).
+Test Case '-[SimpleKeychainTests.AccessibilitySpec testAfterFirstUnlockThisDeviceOnly]' started.
+Test Case '-[SimpleKeychainTests.AccessibilitySpec testAfterFirstUnlockThisDeviceOnly]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.AccessibilitySpec testKSecAttrAccessibleAfterFirstUnlock]' started.
+Test Case '-[SimpleKeychainTests.AccessibilitySpec testKSecAttrAccessibleAfterFirstUnlock]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.AccessibilitySpec testKSecAttrAccessibleAfterFirstUnlockThisDeviceOnly]' started.
+Test Case '-[SimpleKeychainTests.AccessibilitySpec testKSecAttrAccessibleAfterFirstUnlockThisDeviceOnly]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.AccessibilitySpec testKSecAttrAccessibleWhenPasscodeSetThisDeviceOnly]' started.
+Test Case '-[SimpleKeychainTests.AccessibilitySpec testKSecAttrAccessibleWhenPasscodeSetThisDeviceOnly]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.AccessibilitySpec testKSecAttrAccessibleWhenUnlocked]' started.
+Test Case '-[SimpleKeychainTests.AccessibilitySpec testKSecAttrAccessibleWhenUnlocked]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.AccessibilitySpec testKSecAttrAccessibleWhenUnlockedThisDeviceOnly]' started.
+Test Case '-[SimpleKeychainTests.AccessibilitySpec testKSecAttrAccessibleWhenUnlockedThisDeviceOnly]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.AccessibilitySpec testUnknownValues]' started.
+Test Case '-[SimpleKeychainTests.AccessibilitySpec testUnknownValues]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.AccessibilitySpec testWhenPasscodeSetThisDeviceOnly]' started.
+Test Case '-[SimpleKeychainTests.AccessibilitySpec testWhenPasscodeSetThisDeviceOnly]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.AccessibilitySpec testWhenUnlocked]' started.
+Test Case '-[SimpleKeychainTests.AccessibilitySpec testWhenUnlocked]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.AccessibilitySpec testWhenUnlockedThisDeviceOnly]' started.
+Test Case '-[SimpleKeychainTests.AccessibilitySpec testWhenUnlockedThisDeviceOnly]' passed (0.000 seconds).
+Test Suite 'AccessibilitySpec' passed at 2026-12-25 22:23:59.613.
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.004 (0.006) seconds
+Test Suite 'SimpleKeychainErrorSpec' started at 2026-12-25 22:23:59.613.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testDebugDescription_shouldMatchErrorDescription]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testDebugDescription_shouldMatchErrorDescription]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testDebugDescription_shouldMatchLocalizedMessage]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testDebugDescription_shouldMatchLocalizedMessage]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testErrorMessage_shouldReturnMessageForAuthFailed]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testErrorMessage_shouldReturnMessageForAuthFailed]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testErrorMessage_shouldReturnMessageForDecodeFailed]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testErrorMessage_shouldReturnMessageForDecodeFailed]' passed (0.001 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testErrorMessage_shouldReturnMessageForDuplicateItem]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testErrorMessage_shouldReturnMessageForDuplicateItem]' passed (0.001 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testErrorMessage_shouldReturnMessageForInteractionNotAllowed]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testErrorMessage_shouldReturnMessageForInteractionNotAllowed]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testErrorMessage_shouldReturnMessageForInvalidParameters]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testErrorMessage_shouldReturnMessageForInvalidParameters]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testErrorMessage_shouldReturnMessageForItemNotAvailable]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testErrorMessage_shouldReturnMessageForItemNotAvailable]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testErrorMessage_shouldReturnMessageForItemNotFound]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testErrorMessage_shouldReturnMessageForItemNotFound]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testErrorMessage_shouldReturnMessageForMissingEntitlement]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testErrorMessage_shouldReturnMessageForMissingEntitlement]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testErrorMessage_shouldReturnMessageForOperationNotImplemented]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testErrorMessage_shouldReturnMessageForOperationNotImplemented]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testErrorMessage_shouldReturnMessageForOtherError]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testErrorMessage_shouldReturnMessageForOtherError]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testErrorMessage_shouldReturnMessageForUnknownError]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testErrorMessage_shouldReturnMessageForUnknownError]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testErrorMessage_shouldReturnMessageForUserCanceled]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testErrorMessage_shouldReturnMessageForUserCanceled]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testInit]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testInit]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapAuthFailed]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapAuthFailed]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapDecodeFailed]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapDecodeFailed]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapDuplicateItem]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapDuplicateItem]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapErrSecAuthFailed]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapErrSecAuthFailed]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapErrSecDecode]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapErrSecDecode]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapErrSecDuplicateItem]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapErrSecDuplicateItem]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapErrSecInteractionNotAllowed]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapErrSecInteractionNotAllowed]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapErrSecItemNotFound]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapErrSecItemNotFound]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapErrSecMissingEntitlement]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapErrSecMissingEntitlement]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapErrSecNotAvailable]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapErrSecNotAvailable]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapErrSecParam]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapErrSecParam]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapErrSecUnimplemented]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapErrSecUnimplemented]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapErrSecUserCanceled]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapErrSecUserCanceled]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapInteractionNotAllowed]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapInteractionNotAllowed]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapInvalidParameters]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapInvalidParameters]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapItemNotAvailable]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapItemNotAvailable]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapMissingEntitlement]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapMissingEntitlement]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapOperationNotImplemented]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapOperationNotImplemented]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapOther]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapOther]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapOtherStatusValue]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapOtherStatusValue]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapUnknown]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapUnknown]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapUserCanceled]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testMapUserCanceled]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testOperators_shouldBeEqualByCode]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testOperators_shouldBeEqualByCode]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testOperators_shouldNotBeEqualToErrorWithDifferentCode]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testOperators_shouldNotBeEqualToErrorWithDifferentCode]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testOperators_shouldNotBeEqualToErrorWithDifferentDescription]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testOperators_shouldNotBeEqualToErrorWithDifferentDescription]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testOperators_shouldNotPatternMatchByCodeWithDifferentError]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testOperators_shouldNotPatternMatchByCodeWithDifferentError]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testOperators_shouldNotPatternMatchByCodeWithDifferentGenericError]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testOperators_shouldNotPatternMatchByCodeWithDifferentGenericError]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testOperators_shouldPatternMatchByCode]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testOperators_shouldPatternMatchByCode]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testOperators_shouldPatternMatchByCodeWithGenericError]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainErrorSpec testOperators_shouldPatternMatchByCodeWithGenericError]' passed (0.000 seconds).
+Test Suite 'SimpleKeychainErrorSpec' passed at 2026-12-25 22:23:59.628.
+	 Executed 44 tests, with 0 failures (0 unexpected) in 0.010 (0.015) seconds
+Test Suite 'SimpleKeychainTests' started at 2026-12-25 22:23:59.628.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testBaseQueryContainsDefaultAttributes]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testBaseQueryContainsDefaultAttributes]' passed (0.016 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testBaseQueryIncludesAccessGroupAttribute]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testBaseQueryIncludesAccessGroupAttribute]' passed (0.001 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testBaseQueryIncludesAccountAttribute]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testBaseQueryIncludesAccountAttribute]' passed (0.001 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testBaseQueryIncludesAdditionalAttributes]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testBaseQueryIncludesAdditionalAttributes]' passed (0.002 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testBaseQueryIncludesContextAttribute]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testBaseQueryIncludesContextAttribute]' passed (0.016 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testBaseQueryIncludesDataAttribute]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testBaseQueryIncludesDataAttribute]' passed (0.002 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testBaseQueryIncludesSynchronizableAttribute]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testBaseQueryIncludesSynchronizableAttribute]' passed (0.002 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testBaseQuerySupersedesAdditionalAttributes]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testBaseQuerySupersedesAdditionalAttributes]' passed (0.002 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testCheckingNonExistingItem]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testCheckingNonExistingItem]' passed (0.004 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testCheckingStoredItem]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testCheckingStoredItem]' passed (0.087 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testDeletingAllItems]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testDeletingAllItems]' passed (0.019 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testDeletingItem]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testDeletingItem]' passed (0.014 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testDeletingNonExistingItem]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testDeletingNonExistingItem]' passed (0.001 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testGetAllQueryContainsBaseQuery]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testGetAllQueryContainsBaseQuery]' passed (0.001 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testGetAllQueryContainsLimitAttribute]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testGetAllQueryContainsLimitAttribute]' passed (0.001 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testGetAllQueryContainsReturnAttribute]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testGetAllQueryContainsReturnAttribute]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testGetOneQueryContainsBaseQuery]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testGetOneQueryContainsBaseQuery]' passed (0.001 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testGetOneQueryContainsDataAttribute]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testGetOneQueryContainsDataAttribute]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testGetOneQueryContainsLimitAttribute]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testGetOneQueryContainsLimitAttribute]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testIncludingLimitAllAttributeWhenDeletingAllItems]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testIncludingLimitAllAttributeWhenDeletingAllItems]' passed (0.000 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testInitializationWithCustomLocalAuthenticationContext]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testInitializationWithCustomLocalAuthenticationContext]' passed (0.003 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testInitializationWithCustomValues]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testInitializationWithCustomValues]' passed (0.001 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testInitializationWithDefaultValues]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testInitializationWithDefaultValues]' passed (0.001 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testRetrievingDataItem]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testRetrievingDataItem]' passed (0.012 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testRetrievingEmptyKeys]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testRetrievingEmptyKeys]' passed (0.038 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testRetrievingInvalidAttributes]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testRetrievingInvalidAttributes]' passed (0.001 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testRetrievingInvalidDataItem]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testRetrievingInvalidDataItem]' passed (0.001 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testRetrievingKeys]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testRetrievingKeys]' passed (0.032 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testRetrievingNonExistingDataItem]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testRetrievingNonExistingDataItem]' passed (0.002 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testRetrievingNonExistingStringItem]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testRetrievingNonExistingStringItem]' passed (0.001 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testRetrievingStringItem]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testRetrievingStringItem]' passed (0.012 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testRetrievingStringItemThatCannotBeDecoded]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testRetrievingStringItemThatCannotBeDecoded]' passed (0.001 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testSetQueryContainsBaseQuery]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testSetQueryContainsBaseQuery]' passed (0.001 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testSetQueryDoesNotIncludeAccessibilityAttributeByDefault]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testSetQueryDoesNotIncludeAccessibilityAttributeByDefault]' passed (0.001 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testSetQueryIncludesAccessControlAttribute]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testSetQueryIncludesAccessControlAttribute]' passed (0.001 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testSetQueryIncludesAccessibilityAttributeWhenDataProtectionIsEnabled]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testSetQueryIncludesAccessibilityAttributeWhenDataProtectionIsEnabled]' passed (0.001 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testSetQueryIncludesAccessibilityAttributeWhenICloudSharingIsEnabled]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testSetQueryIncludesAccessibilityAttributeWhenICloudSharingIsEnabled]' passed (0.001 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testStoringDataItemUnderExistingKey]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testStoringDataItemUnderExistingKey]' passed (0.014 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testStoringDataItemUnderNewKey]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testStoringDataItemUnderNewKey]' passed (0.010 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testStoringStringItemUnderExistingKey]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testStoringStringItemUnderExistingKey]' passed (0.020 seconds).
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testStoringStringItemUnderNewKey]' started.
+Test Case '-[SimpleKeychainTests.SimpleKeychainTests testStoringStringItemUnderNewKey]' passed (0.009 seconds).
+Test Suite 'SimpleKeychainTests' passed at 2026-12-25 22:23:59.970.
+	 Executed 41 tests, with 0 failures (0 unexpected) in 0.331 (0.341) seconds
+Test Suite 'SimpleKeychainTests.xctest' passed at 2026-12-25 22:23:59.970.
+	 Executed 96 tests, with 0 failures (0 unexpected) in 0.345 (0.363) seconds
+Test Suite 'All tests' passed at 2026-12-25 22:23:59.970.
+	 Executed 96 tests, with 0 failures (0 unexpected) in 0.345 (0.364) seconds
+Test Suite 'All tests' started at 2026-12-25 22:24:00.134.
+Test Suite 'All tests' passed at 2026-12-25 22:24:00.135.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Adapter Tests" started.
+◇ Test "the original's query holds what rule.codes' keychain cannot" started.
+◇ Test "access control flags of one factor and an application password" started.
+◇ Test "access control flags that a requirement says exactly" started.
+◇ Test "access control flags that no requirement says stay the original's query" started.
+✔ Test "the original's query holds what rule.codes' keychain cannot" passed after 0.001 seconds.
+✔ Test "access control flags of one factor and an application password" passed after 0.001 seconds.
+✔ Test "access control flags that a requirement says exactly" passed after 0.001 seconds.
+✔ Test "access control flags that no requirement says stay the original's query" passed after 0.001 seconds.
+✔ Suite "Adapter Tests" passed after 0.001 seconds.
+✔ Test run with 4 tests in 1 suite passed after 0.001 seconds.
