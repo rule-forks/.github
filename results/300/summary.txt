@@ -1,0 +1,11 @@
+===== SUMMARY (pkg rule-codes/hash-table@job-6211 -c release, exit 1) =====
+rule-codes/hash-table ebd6852
+----- failed expectations -----
+----- error lines -----
+    |                |- error: struct 'Handle' has storage involving unsafe types [#StrictMemorySafety]
+    |  |         `- error: global function '__checkBinaryOperation(_:_:_:expression:comments:isRequired:sourceLocation:)' requires that 'Handle' conform to 'Copyable'
+/Users/runner/work/_temp/w/src/hash-table/Tests/Hash Table Tests/Hash.Indexed Tests.swift:50:16: error: struct 'Handle' has storage involving unsafe types [#StrictMemorySafety]
+error: Build failed
+error: SwiftCompile normal arm64 failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+error: fatalError
+macro expansion #expect:1:9: error: global function '__checkBinaryOperation(_:_:_:expression:comments:isRequired:sourceLocation:)' requires that 'Handle' conform to 'Copyable'

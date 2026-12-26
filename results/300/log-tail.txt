@@ -1,0 +1,399 @@
+Fetched https://github.com/rule-codes/bit (0.87s)
+Fetching https://github.com/rule-codes/link
+[1/118] Fetching link
+Fetched https://github.com/rule-codes/link (1.03s)
+Fetching https://github.com/rule-codes/cursor
+[1/224] Fetching cursor
+Fetched https://github.com/rule-codes/cursor (1.66s)
+Fetching https://github.com/rule-codes/byte
+[1/279] Fetching byte
+Fetched https://github.com/rule-codes/byte (0.48s)
+Fetching https://github.com/rule-codes/error
+[1/115] Fetching error
+Fetched https://github.com/rule-codes/error (0.45s)
+Fetching https://github.com/rule-codes/ratio
+[1/193] Fetching ratio
+Fetched https://github.com/rule-codes/ratio (0.62s)
+Fetching https://github.com/rule-codes/polarity
+[1/76] Fetching polarity
+Fetched https://github.com/rule-codes/polarity (0.41s)
+Fetching https://github.com/rule-codes/shear
+[1/85] Fetching shear
+Fetched https://github.com/rule-codes/shear (0.40s)
+Fetching https://github.com/rule-codes/empty
+[1/76] Fetching empty
+Fetched https://github.com/rule-codes/empty (0.71s)
+Fetching https://github.com/rule-codes/single
+[1/68] Fetching single
+Fetched https://github.com/rule-codes/single (0.45s)
+Fetching https://github.com/rule-codes/repetition
+[1/78] Fetching repetition
+Fetched https://github.com/rule-codes/repetition (0.40s)
+Fetching https://github.com/rule-codes/predicate
+[1/121] Fetching predicate
+Fetched https://github.com/rule-codes/predicate (2.33s)
+Fetching https://github.com/rule-codes/search
+[1/117] Fetching search
+Fetched https://github.com/rule-codes/search (0.44s)
+Fetching https://github.com/rule-codes/either
+[1/109] Fetching either
+Fetched https://github.com/rule-codes/either (0.52s)
+Fetching https://github.com/rule-codes/algebra
+[1/950] Fetching algebra
+Fetched https://github.com/rule-codes/algebra (0.47s)
+Fetching https://github.com/rule-codes/rational
+[1/183] Fetching rational
+Fetched https://github.com/rule-codes/rational (0.45s)
+Fetching https://github.com/rule-codes/indexed
+[1/226] Fetching indexed
+Fetched https://github.com/rule-codes/indexed (0.43s)
+Fetching https://github.com/rule-codes/checkpoint
+[1/166] Fetching checkpoint
+Fetched https://github.com/rule-codes/checkpoint (0.81s)
+Fetching https://github.com/rule-codes/collection
+[1/387] Fetching collection
+Fetched https://github.com/rule-codes/collection (0.46s)
+Fetching https://github.com/rule-codes/division
+[1/81] Fetching division
+Fetched https://github.com/rule-codes/division (0.40s)
+Fetching https://github.com/rule-codes/multiplication
+[1/105] Fetching multiplication
+Fetched https://github.com/rule-codes/multiplication (0.43s)
+Fetching https://github.com/rule-codes/pair
+[1/106] Fetching pair
+Fetched https://github.com/rule-codes/pair (0.84s)
+Fetching https://github.com/rule-codes/axis
+[1/137] Fetching axis
+Fetched https://github.com/rule-codes/axis (0.63s)
+Fetching https://github.com/rule-codes/scale
+[1/128] Fetching scale
+Fetched https://github.com/rule-codes/scale (0.43s)
+Fetching https://github.com/rule-codes/logic
+[1/123] Fetching logic
+Fetched https://github.com/rule-codes/logic (0.42s)
+Fetching https://github.com/rule-codes/contramap
+[1/61] Fetching contramap
+Fetched https://github.com/rule-codes/contramap (0.40s)
+Fetching https://github.com/rule-codes/always
+[1/72] Fetching always
+Fetched https://github.com/rule-codes/always (0.42s)
+Fetching https://github.com/rule-codes/optic
+[1/684] Fetching optic
+Fetched https://github.com/rule-codes/optic (0.48s)
+Fetching https://github.com/rule-codes/integer
+[1/274] Fetching integer
+Fetched https://github.com/rule-codes/integer (0.49s)
+Fetching https://github.com/rule-codes/order
+[1/140] Fetching order
+Fetched https://github.com/rule-codes/order (0.48s)
+Fetching https://github.com/rule-codes/rounding
+[1/93] Fetching rounding
+Fetched https://github.com/rule-codes/rounding (0.46s)
+Fetching https://github.com/rule-codes/parity
+[1/99] Fetching parity
+Fetched https://github.com/rule-codes/parity (0.45s)
+Fetching https://github.com/swiftlang/swift-syntax.git
+[1/82852] Fetching swift-syntax
+Fetched https://github.com/swiftlang/swift-syntax.git (6.46s)
+Computing version for https://github.com/swiftlang/swift-syntax.git
+Computed https://github.com/swiftlang/swift-syntax.git at 604.0.0 (11.33s)
+Computed https://github.com/swiftlang/swift-syntax.git at 604.0.0 (0.00s)
+Creating working copy for https://github.com/rule-codes/search
+Working copy of https://github.com/rule-codes/search resolved at main (c405d4e)
+Creating working copy for https://github.com/rule-codes/contramap
+Working copy of https://github.com/rule-codes/contramap resolved at main (6b7eb6a)
+Creating working copy for https://github.com/rule-codes/link
+Working copy of https://github.com/rule-codes/link resolved at main (7ca795f)
+Creating working copy for https://github.com/rule-codes/predicate
+Working copy of https://github.com/rule-codes/predicate resolved at main (9d30b9e)
+Creating working copy for https://github.com/rule-codes/order
+Working copy of https://github.com/rule-codes/order resolved at main (beb3e0a)
+Creating working copy for https://github.com/rule-codes/iterator
+Working copy of https://github.com/rule-codes/iterator resolved at main (44e199e)
+Creating working copy for https://github.com/rule-codes/sequence
+Working copy of https://github.com/rule-codes/sequence resolved at main (afe7a11)
+Creating working copy for https://github.com/rule-codes/carrier
+Working copy of https://github.com/rule-codes/carrier resolved at main (f2ea0ab)
+Creating working copy for https://github.com/rule-codes/checkpoint
+Working copy of https://github.com/rule-codes/checkpoint resolved at main (b1be67d)
+Creating working copy for https://github.com/rule-codes/addition
+Working copy of https://github.com/rule-codes/addition resolved at main (daff3e5)
+Creating working copy for https://github.com/rule-codes/parity
+Working copy of https://github.com/rule-codes/parity resolved at main (320471f)
+Creating working copy for https://github.com/rule-codes/ratio
+Working copy of https://github.com/rule-codes/ratio resolved at main (1fd5886)
+Creating working copy for https://github.com/rule-codes/collection
+Working copy of https://github.com/rule-codes/collection resolved at main (8456ed9)
+Creating working copy for https://github.com/rule-codes/pair
+Working copy of https://github.com/rule-codes/pair resolved at main (c82116a)
+Creating working copy for https://github.com/rule-codes/difference
+Working copy of https://github.com/rule-codes/difference resolved at main (0616dd5)
+Creating working copy for https://github.com/rule-codes/cyclic
+Working copy of https://github.com/rule-codes/cyclic resolved at main (28bc580)
+Creating working copy for https://github.com/rule-codes/property
+Working copy of https://github.com/rule-codes/property resolved at main (3606042)
+Creating working copy for https://github.com/rule-codes/logic
+Working copy of https://github.com/rule-codes/logic resolved at main (66ab04f)
+Creating working copy for https://github.com/rule-codes/rounding
+Working copy of https://github.com/rule-codes/rounding resolved at main (0119867)
+Creating working copy for https://github.com/rule-codes/storage
+Working copy of https://github.com/rule-codes/storage resolved at main (b69c144)
+Creating working copy for https://github.com/rule-codes/single
+Working copy of https://github.com/rule-codes/single resolved at main (148378a)
+Creating working copy for https://github.com/rule-codes/store
+Working copy of https://github.com/rule-codes/store resolved at main (5a964ff)
+Creating working copy for https://github.com/rule-codes/indexed
+Working copy of https://github.com/rule-codes/indexed resolved at main (416f933)
+Creating working copy for https://github.com/rule-codes/magnitude
+Working copy of https://github.com/rule-codes/magnitude resolved at main (8053d8a)
+Creating working copy for https://github.com/rule-codes/rational
+Working copy of https://github.com/rule-codes/rational resolved at main (3baf860)
+Creating working copy for https://github.com/rule-codes/repetition
+Working copy of https://github.com/rule-codes/repetition resolved at main (c68ddbc)
+Creating working copy for https://github.com/rule-codes/subtraction
+Working copy of https://github.com/rule-codes/subtraction resolved at main (a962567)
+Creating working copy for https://github.com/rule-codes/index
+Working copy of https://github.com/rule-codes/index resolved at main (1de8fac)
+Creating working copy for https://github.com/rule-codes/optic
+Working copy of https://github.com/rule-codes/optic resolved at main (f5e710f)
+Creating working copy for https://github.com/rule-codes/standard-library-extensions
+Working copy of https://github.com/rule-codes/standard-library-extensions resolved at main (b25aced)
+Creating working copy for https://github.com/rule-codes/ownership
+Working copy of https://github.com/rule-codes/ownership resolved at main (7eccefd)
+Creating working copy for https://github.com/rule-codes/span
+Working copy of https://github.com/rule-codes/span resolved at main (8cd089d)
+Creating working copy for https://github.com/rule-codes/always
+Working copy of https://github.com/rule-codes/always resolved at main (b5e6894)
+Creating working copy for https://github.com/rule-codes/tagged
+Working copy of https://github.com/rule-codes/tagged resolved at main (40f37c3)
+Creating working copy for https://github.com/rule-codes/ordinal
+Working copy of https://github.com/rule-codes/ordinal resolved at main (27b2d67)
+Creating working copy for https://github.com/rule-codes/cardinal
+Working copy of https://github.com/rule-codes/cardinal resolved at main (9beb7ea)
+Creating working copy for https://github.com/swiftlang/swift-syntax.git
+Working copy of https://github.com/swiftlang/swift-syntax.git resolved at 604.0.0
+Creating working copy for https://github.com/rule-codes/scale
+Working copy of https://github.com/rule-codes/scale resolved at main (effe905)
+Creating working copy for https://github.com/rule-codes/affine
+Working copy of https://github.com/rule-codes/affine resolved at main (24ed282)
+Creating working copy for https://github.com/rule-codes/buffer
+Working copy of https://github.com/rule-codes/buffer resolved at main (4bbe5e5)
+Creating working copy for https://github.com/rule-codes/axis
+Working copy of https://github.com/rule-codes/axis resolved at main (cff1ca9)
+Creating working copy for https://github.com/rule-codes/hash
+Working copy of https://github.com/rule-codes/hash resolved at main (8ec9616)
+Creating working copy for https://github.com/rule-codes/either
+Working copy of https://github.com/rule-codes/either resolved at main (cfa4b8f)
+Creating working copy for https://github.com/rule-codes/memory
+Working copy of https://github.com/rule-codes/memory resolved at main (867afe2)
+Creating working copy for https://github.com/rule-codes/error
+Working copy of https://github.com/rule-codes/error resolved at main (af6ded3)
+Creating working copy for https://github.com/rule-codes/shear
+Working copy of https://github.com/rule-codes/shear resolved at main (ee38460)
+Creating working copy for https://github.com/rule-codes/polarity
+Working copy of https://github.com/rule-codes/polarity resolved at main (ec6eaca)
+Creating working copy for https://github.com/rule-codes/finite
+Working copy of https://github.com/rule-codes/finite resolved at main (099b9f2)
+Creating working copy for https://github.com/rule-codes/vector
+Working copy of https://github.com/rule-codes/vector resolved at main (5b08645)
+Creating working copy for https://github.com/rule-codes/empty
+Working copy of https://github.com/rule-codes/empty resolved at main (f9fc5d4)
+Creating working copy for https://github.com/rule-codes/multiplication
+Working copy of https://github.com/rule-codes/multiplication resolved at main (b3264b9)
+Creating working copy for https://github.com/rule-codes/bit
+Working copy of https://github.com/rule-codes/bit resolved at main (64a0c31)
+Creating working copy for https://github.com/rule-codes/algebra
+Working copy of https://github.com/rule-codes/algebra resolved at main (7abbdb3)
+Creating working copy for https://github.com/rule-codes/integer
+Working copy of https://github.com/rule-codes/integer resolved at main (aa79f82)
+Creating working copy for https://github.com/rule-codes/byte
+Working copy of https://github.com/rule-codes/byte resolved at main (fe19807)
+Creating working copy for https://github.com/rule-codes/cursor
+Working copy of https://github.com/rule-codes/cursor resolved at main (cfd236b)
+Creating working copy for https://github.com/rule-codes/division
+Working copy of https://github.com/rule-codes/division resolved at main (43212d1)
+$ env -u MACOS_READ_RULE_CODES -u MACOS_READ_RULE_WORKS swift test --enable-all-traits -c release
+Building for production...
+[Computing dependencies]
+[Provisioning 137 / 141]
+[Constructing description]
+[Pre-planning 1 / 2352]
+[Planning 1 / 2352]
+[Planning 649 / 2352]
+[Planning 1093 / 2352]
+[Planning 1636 / 2352]
+[Planning 2042 / 2352]
+[Planning 2276 / 2352]
+[Planning deferred tasks]
+[Constructing 36 / 5426]
+[Constructing 2610 / 5426]
+[Constructing 5410 / 5426]
+[Starting]
+[23 / 974] Tagged
+[89 / 974] Scale
+[163 / 974] Order
+[242 / 974] Hash
+[325 / 974] Collection
+[445 / 974] Algebra
+[455 / 974]
+[459 / 988] Logic
+[465 / 996] Checkpoint
+[468 / 1000] Carrier
+[471 / 1003] Algebra
+[489 / 1004] Logic
+[490 / 1004] Standard Library Extensions Span
+[509 / 1004] Logic
+[514 / 1004] Error
+[525 / 1004] Checkpoint
+[526 / 1004] Contramap
+[528 / 1004] Either
+[539 / 1004] Checkpoint
+[547 / 1004] Carrier
+[560 / 1005] Tagged
+[561 / 1020] Standard Library Extensions Span
+[566 / 1020] Algebra
+[573 / 1020] Tagged
+[576 / 1021]
+[580 / 1022] Pair
+[585 / 1022] Contramap
+[591 / 1022]
+[593 / 1022] Logic
+[596 / 1024] Polarity
+[598 / 1024] Single
+[606 / 1026] Optic
+[608 / 1026] Standard Library Extensions
+[608 / 1026] Optic
+[621 / 1028] Predicate
+[622 / 1028] Predicate
+[633 / 1029] Integer
+[636 / 1031] Multiplication
+[644 / 1032] Multiplication-product
+[646 / 1033]
+[647 / 1034] Magnitude
+[654 / 1035]
+[660 / 1036]
+[664 / 1038] Property
+[672 / 1040] Hash-product
+[685 / 1040] Property-product
+[689 / 1042] Hash
+[693 / 1042] Subtraction
+[700 / 1043] Rational
+[702 / 1044] Standard Library Extensions
+[709 / 1045] Cardinal
+[711 / 1046] Cardinal
+[719 / 1048]
+[722 / 1050] Repetition
+[729 / 1051]
+[731 / 1052]
+[738 / 1052] Search
+[745 / 1053] Iterator
+[747 / 1054] Difference
+[754 / 1055] Ordinal
+[756 / 1056] Iterator
+[763 / 1057] Cursor
+[765 / 1058] Cursor
+[771 / 1058] Ordinal
+[780 / 1061] Ordinal
+[786 / 1064] Index
+[792 / 1065]
+[794 / 1066] Store
+[800 / 1067] Scale-product
+[801 / 1068] Span
+[809 / 1068] Scale
+[816 / 1070] Index
+[819 / 1072] Scale-product
+[826 / 1073] Indexed-product
+[836 / 1076] Parity
+[842 / 1077]
+[850 / 1079]
+[852 / 1080] Index
+[858 / 1080] Store
+[861 / 1080] Indexed
+[869 / 1082] Rounding
+[873 / 1084] Axis
+[879 / 1085] Indexed
+[881 / 1086] Indexed-product
+[889 / 1086] Order
+[891 / 1086] Shear
+[891 / 1086] Rounding
+[898 / 1087] Division
+[908 / 1090]
+[918 / 1092] Division-product
+[919 / 1093]
+[921 / 1094] Ratio
+[928 / 1095] Cyclic
+[935 / 1096]
+[939 / 1098] Affine
+[945 / 1098] Ratio
+[952 / 1099] Bit Vector
+[954 / 1100] Collection
+[961 / 1101] Byte
+[963 / 1102] Bit Vector
+[970 / 1103] Buffer
+[972 / 1104] Byte
+[986 / 1106] Buffer Slab
+[988 / 1107] Buffer Slab
+[996 / 1108] Memory
+[1004 / 1110] Storage
+[1008 / 1112] Memory Inline
+[1015 / 1113] Memory Small
+[1017 / 1114] Memory Small
+[1023 / 1114] Storage
+[1032 / 1117] Storage-product
+[1036 / 1120] Buffer Storage
+[1045 / 1121]
+[1053 / 1122] Buffer Ring
+[1059 / 1122] Buffer Linear
+[1067 / 1124] Buffer Sharing
+[1071 / 1126] Buffer Sharing
+[1080 / 1128] Buffer Linked
+[1087 / 1129] Hash Table
+[1097 / 1131] Hash Table-product
+[1097 / 1131] Hash Table Indexed
+[1099 / 1132] Hash Table Indexed
+[1107 / 1133] Hash Table Indexed-product
+[1107 / 1133] Hash Table Test Support
+[1109 / 1134] Buffer Test Support
+[1115 / 1134] Hash Table Test Support
+[1125 / 1135] Hash Table Tests-product
+[1127 / 1139]
+[1128 / 1139]
+[1129 / 1139]
+error: SwiftCompile normal arm64 failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+    
+/Users/runner/work/_temp/w/src/hash-table/Tests/Hash Table Tests/Hash.Indexed Tests.swift:50:16: error: struct 'Handle' has storage involving unsafe types [#StrictMemorySafety]
+ 48 | }
+ 49 | 
+ 50 | private struct Handle: ~Copyable, Swift::Hashable {
+    |                |- error: struct 'Handle' has storage involving unsafe types [#StrictMemorySafety]
+    |                |- note: add '@unsafe' if this type is also unsafe to use
+    |                `- note: add '@safe' if this type encapsulates the unsafe storage in a safe interface
+ 51 |     let id: Int
+ 52 |     let closed: UnsafeMutablePointer<Int>
+    |         `- note: property 'closed' involves unsafe type 'UnsafeMutablePointer<Int>'
+ 53 | 
+ 54 |     deinit { unsafe closed.pointee += 1 }
+
+macro expansion #expect:1:9: error: global function '__checkBinaryOperation(_:_:_:expression:comments:isRequired:sourceLocation:)' requires that 'Handle' conform to 'Copyable'
+`- /Users/runner/work/_temp/w/src/hash-table/Tests/Hash Table Tests/Hash.Indexed Tests.swift:420:37: note: expanded code originates here
+418 |         for id in 0..<40 {
+419 |             let rejected = unsafe column.insert(Handle(id: id, closed: closed))
+420 |             #expect(rejected == nil)
+    |             `- note: in expansion of macro 'expect' here
+    +--- macro expansion #expect ---------------------------------------
+    |1 | Testing.__checkBinaryOperation(rejected,{ $0 == $1() },nil,expression: .__fromBinaryOperation(.__fromSyntaxNode("rejected"),"==",.__fromSyntaxNode("nil")),comments: [],isRequired: false,sourceLocation: Testing.SourceLocation.__here()).__expected()
+    |  |         `- error: global function '__checkBinaryOperation(_:_:_:expression:comments:isRequired:sourceLocation:)' requires that 'Handle' conform to 'Copyable'
+    +-------------------------------------------------------------------
+421 |             #expect(unsafe closed.pointee == 0, "closed at insert \(id)")
+422 |         }
+
+Swift.Optional:1:11: note: requirement from conditional conformance of 'Handle?' to 'Copyable'
+1 | extension Optional : Copyable where Wrapped : Copyable, Wrapped : ~Escapable {
+  |           `- note: requirement from conditional conformance of 'Handle?' to 'Copyable'
+2 | }
+
+[#StrictMemorySafety]: <https://docs.swift.org/compiler/documentation/diagnostics/strict-memory-safety>
+Failed frontend command:
+/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -c /Users/runner/work/_temp/w/src/hash-table/.build/out/Intermediates.noindex/hash-table.build/Release/Hash\ Table\ Tests-p.build/DerivedSources/test_entry_point.swift /Users/runner/work/_temp/w/src/hash-table/Tests/Hash\ Table\ Tests/Buffer.Shared+Hash.Indexed\ Tests.swift /Users/runner/work/_temp/w/src/hash-table/Tests/Hash\ Table\ Tests/Hash.Indexed\ Model\ Tests.swift /Users/runner/work/_temp/w/src/hash-table/Tests/Hash\ Table\ Tests/Hash.Indexed\ Tests.swift /Users/runner/work/_temp/w/src/hash-table/Tests/Hash\ Table\ Tests/Hash.Table\ Tests.swift -supplementary-output-file-map /Users/runner/work/_temp/w/src/hash-table/.build/out/Intermediates.noindex/hash-table.build/Release/Hash\ Table\ Tests-p.build/Objects-normal/arm64/supplementaryOutputs-62 -target arm64-apple-macos27.0 -module-can-import-version Testing 2503 0 -module-can-import-version XCTest 25517 0 -disable-cross-import-overlay-search -swift-module-cross-import Testing /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/Testing.framework/Modules/Testing.swiftcrossimport/AppKit.swiftoverlay -swift-module-cross-import Testing /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/Testing.framework/Modules/Testing.swiftcrossimport/CoreGraphics.swiftoverlay -swift-module-cross-import Testing /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/Testing.framework/Modules/Testing.swiftcrossimport/CoreImage.swiftoverlay -swift-module-cross-import Testing /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/Testing.framework/Modules/Testing.swiftcrossimport/CoreTransferable.swiftoverlay -swift-module-cross-import Testing /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/Testing.framework/Modules/Testing.swiftcrossimport/Foundation.swiftoverlay -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libSwiftMacros.dylib\#/Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#SwiftMacros -load-resolved-plugin /Applications/Xcode_27.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing/libTestingMacros.dylib\#\#TestingMacros -disable-implicit-swift-modules -Xcc -fno-implicit-modules -Xcc -fno-implicit-module-maps -explicit-swift-module-map-file /Users/runner/work/_temp/w/src/hash-table/.build/out/Intermediates.noindex/hash-table.build/Release/Hash\ Table\ Tests-p.build/Objects-normal/arm64/Hash_Table_Tests-dependencies-1.json -Xllvm -aarch64-use-tbi -enable-objc-interop -stack-check -sdk /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -I /Users/runner/work/_temp/w/src/hash-table/.build/out/Products/Release -Isystem /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /Users/runner/work/_temp/w/src/hash-table/.build/out/Products/Release/PackageFrameworks -F /Users/runner/work/_temp/w/src/hash-table/.build/out/Products/Release -F /Applications/Xcode_27.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -module-cache-path /Users/runner/work/_temp/w/src/hash-table/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -color-diagnostics -Xcc -fcolor-diagnostics -enable-testing -g -debug-info-format\=dwarf -dwarf-version\=5 -warnings-as-errors -warnings-as-errors -swift-version 6 -O -D SWIFT_PACKAGE -D Xcode -serialize-debugging-options -enable-upcoming-feature ExistentialAny -enable-upcoming-feature InternalImportsByDefault -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-upcoming-feature InferIsolatedConformances -enable-experimental-feature Lifetimes -enable-experimental-feature DebugDescriptionMacro -strict-memory-safety -empty-abi-descriptor -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/w/src/hash-table/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -working-directory -Xcc /Users/runner/work/_temp/w/src -file-compilation-dir /Users/runner/work/_temp/w/src -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/w/src/hash-table/.build/out/SDKStatCaches.noindex/macosx27.3-26C57-a0facfad118c1a7a18f0aad9463f6549008fdbce4333eae4a4cf0161b16a1204.sdkstatcache -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -Xcc -I/Users/runner/work/_temp/w/src/hash-table/.build/out/Products/Release/include -Xcc -I/Users/runner/work/_temp/w/src/hash-table/.build/out/Intermediates.noindex/hash-table.build/Release/Hash\ Table\ Tests-p.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/w/src/hash-table/.build/out/Intermediates.noindex/hash-table.build/Release/Hash\ Table\ Tests-p.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/w/src/hash-table/.build/out/Intermediates.noindex/hash-table.build/Release/Hash\ Table\ Tests-p.build/DerivedSources -Xcc -DSWIFT_PACKAGE -no-auto-bridging-header-chaining -module-name Hash_Table_Tests -package-name hash_table -const-gather-protocols-file /Users/runner/work/_temp/w/src/hash-table/.build/out/Intermediates.noindex/hash-table.build/Release/Hash\ Table\ Tests-p.build/Objects-normal/arm64/Hash\ Table\ Tests_const_extract_protocols.json -disable-clang-spi -clang-target arm64-apple-macos27.3 -target-sdk-version 27.3 -target-sdk-name macosx27.3 -in-process-plugin-server-path /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -enable-default-cmo -parse-as-library -num-threads 3 -o /Users/runner/work/_temp/w/src/hash-table/.build/out/Intermediates.noindex/hash-table.build/Release/Hash\ Table\ Tests-p.build/Objects-normal/arm64/test_entry_point.o -o /Users/runner/work/_temp/w/src/hash-table/.build/out/Intermediates.noindex/hash-table.build/Release/Hash\ Table\ Tests-p.build/Objects-normal/arm64/Buffer.Shared+Hash.Indexed\ Tests.o -o /Users/runner/work/_temp/w/src/hash-table/.build/out/Intermediates.noindex/hash-table.build/Release/Hash\ Table\ Tests-p.build/Objects-normal/arm64/Hash.Indexed\ Model\ Tests.o -o /Users/runner/work/_temp/w/src/hash-table/.build/out/Intermediates.noindex/hash-table.build/Release/Hash\ Table\ Tests-p.build/Objects-normal/arm64/Hash.Indexed\ Tests.o -o /Users/runner/work/_temp/w/src/hash-table/.build/out/Intermediates.noindex/hash-table.build/Release/Hash\ Table\ Tests-p.build/Objects-normal/arm64/Hash.Table\ Tests.o -debug-module-path /Users/runner/work/_temp/w/src/hash-table/.build/out/Intermediates.noindex/hash-table.build/Release/Hash\ Table\ Tests-p.build/Objects-normal/arm64/Hash_Table_Tests.swiftmodule -index-unit-output-path /hash-table.build/Release/Hash\ Table\ Tests-p.build/Objects-normal/arm64/test_entry_point.o -index-unit-output-path /hash-table.build/Release/Hash\ Table\ Tests-p.build/Objects-normal/arm64/Buffer.Shared+Hash.Indexed\ Tests.o -index-unit-output-path /hash-table.build/Release/Hash\ Table\ Tests-p.build/Objects-normal/arm64/Hash.Indexed\ Model\ Tests.o -index-unit-output-path /hash-table.build/Release/Hash\ Table\ Tests-p.build/Objects-normal/arm64/Hash.Indexed\ Tests.o -index-unit-output-path /hash-table.build/Release/Hash\ Table\ Tests-p.build/Objects-normal/arm64/Hash.Table\ Tests.o
+error: Build failed
+error: fatalError

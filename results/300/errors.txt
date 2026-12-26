@@ -1,0 +1,1 @@
+hash-table/Tests/Hash Table Tests/Hash.Indexed Tests.swift:50:16: error: struct 'Handle' has storage involving unsafe types [#StrictMemorySafety]
