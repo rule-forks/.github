@@ -1,0 +1,399 @@
+Creating working copy for https://github.com/rule-codes/rational
+Working copy of https://github.com/rule-codes/rational resolved at main (3baf860)
+Creating working copy for https://github.com/rule-codes/memory
+Working copy of https://github.com/rule-codes/memory resolved at main (867afe2)
+Creating working copy for https://github.com/rule-codes/vector
+Working copy of https://github.com/rule-codes/vector resolved at main (5b08645)
+Creating working copy for https://github.com/rule-codes/always
+Working copy of https://github.com/rule-codes/always resolved at main (b5e6894)
+Creating working copy for https://github.com/rule-codes/indexed
+Working copy of https://github.com/rule-codes/indexed resolved at main (416f933)
+Creating working copy for https://github.com/rule-codes/cyclic
+Working copy of https://github.com/rule-codes/cyclic resolved at main (28bc580)
+Creating working copy for https://github.com/rule-codes/cursor
+Working copy of https://github.com/rule-codes/cursor resolved at main (cfd236b)
+Creating working copy for https://github.com/rule-codes/bit
+Working copy of https://github.com/rule-codes/bit resolved at main (64a0c31)
+Creating working copy for https://github.com/rule-codes/carrier
+Working copy of https://github.com/rule-codes/carrier resolved at main (f2ea0ab)
+Creating working copy for https://github.com/rule-codes/index
+Working copy of https://github.com/rule-codes/index resolved at main (1de8fac)
+Creating working copy for https://github.com/rule-codes/standard-library-extensions
+Working copy of https://github.com/rule-codes/standard-library-extensions resolved at main (b25aced)
+Creating working copy for https://github.com/rule-codes/storage
+Working copy of https://github.com/rule-codes/storage resolved at main (b69c144)
+Creating working copy for https://github.com/rule-codes/predicate
+Working copy of https://github.com/rule-codes/predicate resolved at main (9d30b9e)
+$ env -u MACOS_READ_RULE_CODES -u MACOS_READ_RULE_WORKS swift test --enable-all-traits -c release
+Building for production...
+[Computing dependencies]
+[Provisioning 2 / 141]
+[Constructing description]
+[Pre-planning 1 / 2352]
+[Planning 1 / 2352]
+[Planning 615 / 2352]
+[Planning 1204 / 2352]
+[Planning 1714 / 2352]
+[Planning 2102 / 2352]
+[Planning 2231 / 2352]
+[Planning deferred tasks]
+[Constructing 1 / 5426]
+[Constructing 2202 / 5426]
+[Starting]
+[115 / 974] Property
+[271 / 974] Finite
+[433 / 974] Axis
+[455 / 974]
+[459 / 988] Logic
+[465 / 996] Checkpoint
+[471 / 1002]
+[489 / 1004] Logic
+[490 / 1004] Standard Library Extensions Span
+[508 / 1004] Pair
+[519 / 1004] Contramap
+[520 / 1004] Error
+[521 / 1004] Either
+[537 / 1004] Bit
+[538 / 1004] Checkpoint
+[550 / 1004] Carrier
+[560 / 1005] Tagged
+[563 / 1020]
+[564 / 1020]
+[566 / 1020]
+[569 / 1020] Algebra
+[575 / 1021]
+[580 / 1022] Pair
+[586 / 1022]
+[589 / 1023] Single-product
+[592 / 1024] Polarity
+[593 / 1024]
+[601 / 1026]
+[603 / 1026] Standard Library Extensions
+[604 / 1026] Tagged
+[617 / 1026] Always
+[620 / 1027] Multiplication
+[624 / 1029] Integer
+[635 / 1031] Ownership
+[637 / 1031] Integer
+[646 / 1033]
+[647 / 1034] Magnitude
+[655 / 1036] Addition
+[657 / 1038] Addition
+[670 / 1039] Error
+[680 / 1041] Addition
+[682 / 1042] Subtraction
+[693 / 1042] Property
+[699 / 1043]
+[700 / 1043] Rational
+[702 / 1044] Standard Library Extensions
+[709 / 1045] Cardinal
+[711 / 1046] Cardinal
+[719 / 1048]
+[728 / 1050] Search
+[730 / 1051] Repetition
+[738 / 1052] Difference
+[738 / 1052] Search
+[745 / 1053] Iterator
+[747 / 1054] Difference
+[754 / 1055]
+[754 / 1055] Ordinal
+[756 / 1056] Iterator
+[763 / 1057] Cursor
+[765 / 1058] Cursor
+[771 / 1058] Ordinal
+[780 / 1061]
+[786 / 1064] Index
+[792 / 1065]
+[793 / 1066] Scale
+[800 / 1067]
+[802 / 1068]
+[808 / 1069] Span-product
+[815 / 1069]
+[818 / 1071]
+[820 / 1072] Finite
+[826 / 1073] Index
+[827 / 1074] Finite
+[843 / 1075] Bit Pattern
+[847 / 1078] Order
+[848 / 1079] Bit Pattern
+[850 / 1080] Parity
+[869 / 1081] Parity
+[871 / 1081] Parity
+[872 / 1082]
+[876 / 1084] Parity
+[882 / 1085] Shear
+[884 / 1086] Shear
+[891 / 1086] Rounding
+[905 / 1088] Sequence
+[906 / 1089]
+[910 / 1091] Vector
+[912 / 1092]
+[919 / 1093] Ratio
+[921 / 1094] Ratio
+[935 / 1096] Vector-product
+[937 / 1097] Affine
+[945 / 1098] Ratio
+[952 / 1099] Bit Vector
+[954 / 1100] Collection
+[961 / 1101]
+[961 / 1101] Byte
+[963 / 1102] Byte
+[970 / 1103] Bit Vector
+[979 / 1105] Buffer
+[981 / 1106] Buffer
+[990 / 1108] Buffer Slab
+[996 / 1108] Memory
+[1004 / 1110] Memory Inline
+[1008 / 1112] Memory Inline
+[1015 / 1113] Memory Small
+[1017 / 1114] Memory Small
+[1023 / 1114] Storage
+[1032 / 1117]
+[1036 / 1120] Storage-product
+[1045 / 1121]
+[1053 / 1122] Buffer Linear
+[1061 / 1123] Buffer Ring
+[1067 / 1124] Hash Table
+[1071 / 1126] Buffer Sharing
+[1080 / 1128] Buffer Linked
+[1087 / 1129] Hash Table
+[1095 / 1130] Hash Table Indexed
+[1095 / 1130] Buffer Test Support
+[1099 / 1132] Hash Table Indexed
+[1107 / 1133] Hash Table Test Support
+[1109 / 1134] Buffer Test Support
+[1115 / 1134] Hash Table Test Support
+[1125 / 1135] Hash Table Tests-product
+[1127 / 1139]
+[1128 / 1139]
+[1129 / 1139]
+[1130 / 1139] Hash Table Tests-product
+[1135 / 1139] Hash Table Tests-product
+[1137 / 1139] Hash Table Tests-product
+Build complete! (87.40 sec)
+Test Suite 'All tests' started at 2026-12-26 17:24:13.661.
+Test Suite 'All tests' passed at 2026-12-26 17:24:13.663.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Hash.Table Tests" started.
+◇ Suite "Hash.Indexed Model Tests" started.
+◇ Suite "Hash.Indexed Tests" started.
+◇ Suite "Shared+Hash.Indexed Tests" started.
+◇ Suite "Hash Indexed Law Tests" started.
+◇ Suite "Hash Table Storage Tests" started.
+◇ Suite "Hash Table Size Tests" started.
+◇ Suite "Hash.Indexed Model" started.
+◇ Suite "Hash Indexed Tests" started.
+◇ Suite "Hash Table Walk Tests" started.
+◇ Suite "Hash Table Clone Tests" started.
+◇ Suite "Hash Table Without Buckets Tests" started.
+◇ Suite "Hash Indexed Uniqueness Tests" started.
+◇ Suite "Hash Table Engine Tests" started.
+◇ Suite "Hash Indexed Teardown Tests" started.
+◇ Suite "A shared hash indexed column destroys its members exactly once" started.
+◇ Suite Integration started.
+◇ Suite Unit started.
+◇ Suite "Edge Case" started.
+◇ Test "the span holds the keys in their positions" started.
+◇ Test "every edit by position agrees with an array, and every key is found after it" started.
+◇ Test "a swap through the store finds both members at their new positions" started.
+◇ Test "a shared column is copied before it is edited by position" started.
+◇ Test "an empty column is rearranged to an empty column" started.
+◇ Test "an insert in place makes no new table and no new store while capacity is left" started.
+◇ Test "members that cannot be copied are rearranged, and each is destroyed once" started.
+◇ Test "the index-coherence laws hold through inserts and removals" started.
+◇ Test "a move between any two ranks keeps every member findable where the model has it" started.
+◇ Test "a replacement that is not equal is refused" started.
+◇ Test "a position past the last member is refused" started.
+◇ Test "An inserted member lives until the column ends" started.
+◇ Test "rearranging and removing make no new table" started.
+◇ Test "reserving a capacity keeps each key at its position and never shrinks" started.
+◇ Test "a member whose hash is zero is not taken for an empty bucket" started.
+◇ Test "every bucket of a new table is empty, and each table draws a seed of its own" started.
+◇ Test "each bucket keeps the hash and the position written to it, whatever the others hold" started.
+◇ Test "a table grows to twice its buckets only at the insert after seven tenths are taken" started.
+◇ Test "a table made for up to a thousand members takes them without growing and keeps a bucket empty" started.
+◇ Test "a clone holds the same seed and buckets, and a write to either leaves the other as it was" started.
+◇ Test "removing the only member clears lookup state" started.
+◇ Test "one run of equal hashes, starting at any bucket, is walked in order and no further than asked" started.
+◇ Test "an insert from any home takes the first empty bucket at or after it, past runs, gaps and the end" started.
+◇ Test "the bucket after the last is the first, and the distance back round the end is counted forward" started.
+◇ Test "the bucket count is the least power of two that keeps the requested members under seven tenths full" started.
+◇ Test "a clone of an empty table is empty and takes members" started.
+◇ Test "a lookup ends at the first empty bucket, although its hash is stored again past it" started.
+◇ Test "the insert that takes a context gives a table without buckets its first eight" started.
+◇ Test "removing any member of a run that goes round the end keeps every other one reachable from its home" started.
+◇ Test "a clone of a grown column holds every member in order, and removing from it leaves the original whole" started.
+◇ Test "a column made empty takes two hundred members in order and stays coherent" started.
+◇ Test "the unchecked insert gives a table without buckets its first eight" started.
+◇ Test "removing from a table without buckets removes nothing" started.
+◇ Test "a table made for no members has no buckets until its first insert gives it eight" started.
+◇ Test "every lookup in a table without buckets finds nothing" started.
+◇ Test "removing all while keeping capacity leaves a table without buckets as it was" started.
+◇ Test "composing over a non-empty dense store indexes its members" started.
+◇ Test "composing over a dense store that holds a member twice is refused" started.
+◇ Test "a subscript write equal to another member is refused" started.
+◇ Test "removing all without keeping capacity gives the buckets back, and the table takes members again" started.
+◇ Test "composing over a dense store finds each member whose hash collides, and keeps the store's capacity" started.
+◇ Test "a subscript write to a fresh value re-indexes the member" started.
+◇ Test "a collision cluster wrapping the table end: backward shift repairs wrapped-edge, head, and middle removes" started.
+◇ Test "backward shift keeps collision chains findable after removal" started.
+◇ Test "clone preserves seed and layout; the copies diverge independently" started.
+◇ Test "growth rehashes and re-seeds; entries stay findable" started.
+◇ Test "insert, position, duplicate rejection" started.
+◇ Test case passing 2 arguments seed → 1592590337, collisions → 4 to "every edit by position agrees with an array, and every key is found after it" started.
+◇ Test case passing 2 arguments seed → 1592590337, collisions → 1 to "every edit by position agrees with an array, and every key is found after it" started.
+◇ Test case passing 2 arguments seed → 1592590337, collisions → 1000000 to "every edit by position agrees with an array, and every key is found after it" started.
+◇ Test case passing 2 arguments seed → 3237998146, collisions → 1 to "every edit by position agrees with an array, and every key is found after it" started.
+◇ Test case passing 2 arguments seed → 3237998146, collisions → 4 to "every edit by position agrees with an array, and every key is found after it" started.
+◇ Test case passing 2 arguments seed → 3237998146, collisions → 1000000 to "every edit by position agrees with an array, and every key is found after it" started.
+◇ Test case passing 2 arguments seed → 3737837175, collisions → 1 to "every edit by position agrees with an array, and every key is found after it" started.
+◇ Test case passing 2 arguments seed → 3737837175, collisions → 4 to "every edit by position agrees with an array, and every key is found after it" started.
+◇ Test case passing 2 arguments seed → 3737837175, collisions → 1000000 to "every edit by position agrees with an array, and every key is found after it" started.
+◇ Test case passing 1 argument size → 1 to "a move between any two ranks keeps every member findable where the model has it" started.
+◇ Test case passing 1 argument size → 2 to "a move between any two ranks keeps every member findable where the model has it" started.
+◇ Test case passing 1 argument size → 5 to "a move between any two ranks keeps every member findable where the model has it" started.
+◇ Test case passing 1 argument size → 11 to "a move between any two ranks keeps every member findable where the model has it" started.
+◇ Test "move-only members insert, resolve, remove, and tear down exactly once" started.
+◇ Test case passing 1 argument size → 40 to "a move between any two ranks keeps every member findable where the model has it" started.
+◇ Test "the members outlive every copy but the last" started.
+◇ Test "a member moved out before the drop is destroyed by its new owner, the rest by the column" started.
+◇ Test "a write to one of two copies detaches it, and each member is still destroyed once" started.
+◇ Test "members that cannot be copied are destroyed once when the column is dropped" started.
+◇ Test "a column filled through the shared handle destroys every member once" started.
+◇ Test "dropping the only copy destroys every member once" started.
+◇ Test "move-only op stream stays equivalent and tears down exactly" started.
+◇ Test "bare engine op stream matches the position-map reference model" started.
+◇ Test "ordered column op stream matches the reference model under forced collisions" started.
+◇ Test "ordered column op stream matches the reference model with unique hashes" started.
+◇ Test "two instances, same ops: the lawful surface is seed-independent" started.
+◇ Test "growth re-seeds; every live member stays findable in insertion order" started.
+◇ Test case passing 1 argument size → 8 to "one run of equal hashes, starting at any bucket, is walked in order and no further than asked" started.
+◇ Test case passing 1 argument size → 32 to "one run of equal hashes, starting at any bucket, is walked in order and no further than asked" started.
+◇ Test case passing 1 argument size → 64 to "one run of equal hashes, starting at any bucket, is walked in order and no further than asked" started.
+◇ Test case passing 1 argument members → 1 to "a clone holds the same seed and buckets, and a write to either leaves the other as it was" started.
+◇ Test case passing 1 argument size → 8 to "the bucket after the last is the first, and the distance back round the end is counted forward" started.
+◇ Test case passing 1 argument size → 32 to "the bucket after the last is the first, and the distance back round the end is counted forward" started.
+◇ Test case passing 1 argument size → 64 to "the bucket after the last is the first, and the distance back round the end is counted forward" started.
+◇ Test case passing 1 argument members → 5 to "a clone holds the same seed and buckets, and a write to either leaves the other as it was" started.
+◇ Test case passing 1 argument size → 4096 to "the bucket after the last is the first, and the distance back round the end is counted forward" started.
+◇ Test "single-element column: both mutate branches stay coherent" started.
+◇ Test "empty column: misses, absent removals, wipes, coherence" started.
+◇ Test case passing 1 argument members → 22 to "a clone holds the same seed and buckets, and a write to either leaves the other as it was" started.
+◇ Test case passing 1 argument members → 200 to "a clone holds the same seed and buckets, and a write to either leaves the other as it was" started.
+◇ Test "a member is found and removed by a borrowed part of it" started.
+◇ Test "duplicate hand-back returns the argument instance, never the member" started.
+◇ Test case passing 1 argument members → 2000 to "a clone holds the same seed and buckets, and a write to either leaves the other as it was" started.
+✔ Test "the span holds the keys in their positions" passed after 0.129 seconds.
+✔ Test "a shared column is copied before it is edited by position" passed after 0.129 seconds.
+✔ Test "every edit by position agrees with an array, and every key is found after it" with 9 test cases passed after 0.129 seconds.
+✔ Test "a swap through the store finds both members at their new positions" passed after 0.129 seconds.
+✔ Test "an empty column is rearranged to an empty column" passed after 0.129 seconds.
+✔ Test "an insert in place makes no new table and no new store while capacity is left" passed after 0.129 seconds.
+✔ Test "members that cannot be copied are rearranged, and each is destroyed once" passed after 0.129 seconds.
+✔ Test "the index-coherence laws hold through inserts and removals" passed after 0.129 seconds.
+✔ Test "a move between any two ranks keeps every member findable where the model has it" with 5 test cases passed after 0.129 seconds.
+✔ Test "rearranging and removing make no new table" passed after 0.138 seconds.
+✔ Test "An inserted member lives until the column ends" passed after 0.138 seconds.
+◇ Test case passing 1 argument count → 0 to "dropping the only copy destroys every member once" started.
+◇ Test case passing 1 argument count → 1 to "dropping the only copy destroys every member once" started.
+◇ Test case passing 1 argument count → 5 to "dropping the only copy destroys every member once" started.
+◇ Test case passing 1 argument count → 200 to "dropping the only copy destroys every member once" started.
+✔ Test "reserving a capacity keeps each key at its position and never shrinks" passed after 0.139 seconds.
+✔ Test "a member whose hash is zero is not taken for an empty bucket" passed after 0.139 seconds.
+✔ Test "every bucket of a new table is empty, and each table draws a seed of its own" passed after 0.139 seconds.
+✔ Test "each bucket keeps the hash and the position written to it, whatever the others hold" passed after 0.139 seconds.
+◇ Test case passing 1 argument seed → 2125205489 to "move-only op stream stays equivalent and tears down exactly" started.
+◇ Test case passing 1 argument seed → 3521970638 to "move-only op stream stays equivalent and tears down exactly" started.
+◇ Test case passing 1 argument seed → 3801157121 to "bare engine op stream matches the position-map reference model" started.
+◇ Test case passing 1 argument seed → 3134983653 to "bare engine op stream matches the position-map reference model" started.
+◇ Test case passing 1 argument seed → 2058479479 to "bare engine op stream matches the position-map reference model" started.
+◇ Test case passing 1 argument seed → 1592590337 to "ordered column op stream matches the reference model under forced collisions" started.
+◇ Test case passing 1 argument seed → 3237998146 to "ordered column op stream matches the reference model under forced collisions" started.
+◇ Test case passing 1 argument seed → 3737837175 to "ordered column op stream matches the reference model under forced collisions" started.
+◇ Test case passing 1 argument seed → 232124117 to "ordered column op stream matches the reference model with unique hashes" started.
+◇ Test case passing 1 argument seed → 4207869677 to "ordered column op stream matches the reference model with unique hashes" started.
+◇ Test case passing 1 argument seed → 305419896 to "ordered column op stream matches the reference model with unique hashes" started.
+✔ Test "removing the only member clears lookup state" passed after 0.493 seconds.
+✔ Test "one run of equal hashes, starting at any bucket, is walked in order and no further than asked" with 3 test cases passed after 0.493 seconds.
+✔ Test "a table grows to twice its buckets only at the insert after seven tenths are taken" passed after 0.493 seconds.
+✔ Test "a clone holds the same seed and buckets, and a write to either leaves the other as it was" with 5 test cases passed after 0.493 seconds.
+✔ Test "the bucket after the last is the first, and the distance back round the end is counted forward" with 4 test cases passed after 0.493 seconds.
+✔ Test "an insert from any home takes the first empty bucket at or after it, past runs, gaps and the end" passed after 0.493 seconds.
+✔ Test "the bucket count is the least power of two that keeps the requested members under seven tenths full" passed after 0.493 seconds.
+✔ Test "a clone of an empty table is empty and takes members" passed after 0.493 seconds.
+✔ Test "a lookup ends at the first empty bucket, although its hash is stored again past it" passed after 0.493 seconds.
+✔ Test "the insert that takes a context gives a table without buckets its first eight" passed after 0.493 seconds.
+✔ Test "removing any member of a run that goes round the end keeps every other one reachable from its home" passed after 0.493 seconds.
+✔ Test "a table made for up to a thousand members takes them without growing and keeps a bucket empty" passed after 0.494 seconds.
+✔ Test "a column made empty takes two hundred members in order and stays coherent" passed after 0.493 seconds.
+✔ Test "the unchecked insert gives a table without buckets its first eight" passed after 0.493 seconds.
+✔ Test "removing from a table without buckets removes nothing" passed after 0.493 seconds.
+✔ Test "a table made for no members has no buckets until its first insert gives it eight" passed after 0.493 seconds.
+✔ Test "every lookup in a table without buckets finds nothing" passed after 0.493 seconds.
+✔ Test "removing all while keeping capacity leaves a table without buckets as it was" passed after 0.493 seconds.
+✔ Test "composing over a non-empty dense store indexes its members" passed after 0.493 seconds.
+✔ Test "removing all without keeping capacity gives the buckets back, and the table takes members again" passed after 0.515 seconds.
+✔ Test "composing over a dense store finds each member whose hash collides, and keeps the store's capacity" passed after 0.515 seconds.
+✔ Test "a clone of a grown column holds every member in order, and removing from it leaves the original whole" passed after 0.515 seconds.
+✔ Test "a subscript write to a fresh value re-indexes the member" passed after 0.515 seconds.
+✔ Test "backward shift keeps collision chains findable after removal" passed after 0.515 seconds.
+✔ Test "a collision cluster wrapping the table end: backward shift repairs wrapped-edge, head, and middle removes" passed after 0.515 seconds.
+✔ Test "clone preserves seed and layout; the copies diverge independently" passed after 0.515 seconds.
+✔ Test "insert, position, duplicate rejection" passed after 0.515 seconds.
+✔ Test "growth rehashes and re-seeds; entries stay findable" passed after 0.515 seconds.
+✔ Test "move-only members insert, resolve, remove, and tear down exactly once" passed after 0.431 seconds.
+✔ Test "the members outlive every copy but the last" passed after 0.420 seconds.
+✔ Test "a member moved out before the drop is destroyed by its new owner, the rest by the column" passed after 0.419 seconds.
+✔ Test "a write to one of two copies detaches it, and each member is still destroyed once" passed after 0.419 seconds.
+✔ Test "members that cannot be copied are destroyed once when the column is dropped" passed after 0.419 seconds.
+✔ Test "a column filled through the shared handle destroys every member once" passed after 0.419 seconds.
+✔ Test "dropping the only copy destroys every member once" with 4 test cases passed after 0.419 seconds.
+✔ Test "move-only op stream stays equivalent and tears down exactly" with 2 test cases passed after 0.413 seconds.
+✔ Test "bare engine op stream matches the position-map reference model" with 3 test cases passed after 0.413 seconds.
+✔ Test "ordered column op stream matches the reference model under forced collisions" with 3 test cases passed after 0.413 seconds.
+✔ Test "two instances, same ops: the lawful surface is seed-independent" passed after 0.413 seconds.
+✔ Test "growth re-seeds; every live member stays findable in insertion order" passed after 0.413 seconds.
+✔ Test "single-element column: both mutate branches stay coherent" passed after 0.394 seconds.
+✔ Test "empty column: misses, absent removals, wipes, coherence" passed after 0.394 seconds.
+✔ Test "a member is found and removed by a borrowed part of it" passed after 0.394 seconds.
+✔ Test "duplicate hand-back returns the argument instance, never the member" passed after 0.394 seconds.
+✔ Suite "Hash Indexed Law Tests" passed after 0.610 seconds.
+✔ Suite "Hash Table Storage Tests" passed after 0.610 seconds.
+✔ Suite "Hash Table Size Tests" passed after 0.610 seconds.
+✔ Test "a replacement that is not equal is refused" passed after 0.609 seconds.
+✔ Suite "Hash Table Walk Tests" passed after 0.617 seconds.
+✔ Suite "Hash Table Clone Tests" passed after 0.617 seconds.
+✔ Suite "Hash Table Without Buckets Tests" passed after 0.617 seconds.
+✔ Test "ordered column op stream matches the reference model with unique hashes" with 3 test cases passed after 0.513 seconds.
+✔ Suite "Hash Table Engine Tests" passed after 0.617 seconds.
+✔ Suite "Hash Indexed Teardown Tests" passed after 0.617 seconds.
+✔ Suite "A shared hash indexed column destroys its members exactly once" passed after 0.617 seconds.
+✔ Suite Unit passed after 0.962 seconds.
+✔ Suite "Edge Case" passed after 0.972 seconds.
+✔ Suite "Shared+Hash.Indexed Tests" passed after 0.972 seconds.
+◇ Test "insert, contains, duplicate hand-back, counts" started.
+✔ Suite Integration passed after 0.972 seconds.
+✔ Suite "Hash.Indexed Model" passed after 0.972 seconds.
+✔ Test "insert, contains, duplicate hand-back, counts" passed after 0.001 seconds.
+✔ Suite "Hash.Indexed Model Tests" passed after 0.973 seconds.
+◇ Test "removal preserves insertion order and stays coherent past growth" started.
+✔ Test "removal preserves insertion order and stays coherent past growth" passed after 0.002 seconds.
+◇ Test "interior removal rides the seam lawfully: sixteen inserts, then remove 9 and remove 0" started.
+✔ Test "interior removal rides the seam lawfully: sixteen inserts, then remove 9 and remove 0" passed after 0.001 seconds.
+◇ Test "draining a sixteen-element column in any order preserves insertion order and coherence" started.
+✔ Test "a subscript write equal to another member is refused" passed after 0.977 seconds.
+✔ Test "composing over a dense store that holds a member twice is refused" passed after 0.977 seconds.
+✔ Suite "Hash Indexed Uniqueness Tests" passed after 0.979 seconds.
+✔ Test "draining a sixteen-element column in any order preserves insertion order and coherence" passed after 0.199 seconds.
+◇ Test "removeAll empties both planes; reuse works" started.
+✔ Test "removeAll empties both planes; reuse works" passed after 0.001 seconds.
+◇ Test "clone detaches both planes" started.
+✔ Test "clone detaches both planes" passed after 0.001 seconds.
+✔ Suite "Hash Indexed Tests" passed after 1.176 seconds.
+✔ Suite "Hash.Table Tests" passed after 1.176 seconds.
+✔ Test "a position past the last member is refused" passed after 1.592 seconds.
+✔ Suite "Hash.Indexed Tests" passed after 1.593 seconds.
+✔ Test run with 70 tests in 19 suites passed after 1.593 seconds.

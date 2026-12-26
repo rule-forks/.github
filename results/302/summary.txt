@@ -1,0 +1,6 @@
+===== SUMMARY (pkg rule-codes/hash-table@eef07e541db70fa17e4bbd2d8b6293fc6823b9de -c release, exit 0) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+rule-codes/hash-table eef07e5
+✔ Test run with 70 tests in 19 suites passed after 1.593 seconds.
+----- failed expectations -----
+----- error lines -----
