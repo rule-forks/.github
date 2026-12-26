@@ -1,0 +1,33 @@
+===== SUMMARY (pkg rule-forks/groue-grdb.swift@0be920cb1ac8b07c6565ed5265cc7431c491945c -Xswiftc -DSQLITE_ENABLE_PREUPDATE_HOOK -Xcc -DGRDB_SQLITE_ENABLE_PREUPDATE_HOOK, exit 0) =====
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.005 (0.006) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.028 (0.029) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.041 (0.043) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.051 (0.053) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.106 (0.108) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.685 (0.688) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 3.578 (3.582) seconds
+	 Executed 10 tests, with 1 test skipped and 0 failures (0 unexpected) in 0.043 (0.045) seconds
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.014 (0.016) seconds
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.032 (0.036) seconds
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.046 (0.048) seconds
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.057 (0.059) seconds
+	 Executed 11 tests, with 0 failures (0 unexpected) in 8.487 (8.491) seconds
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.027 (0.029) seconds
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.037 (0.039) seconds
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.075 (0.078) seconds
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.077 (0.080) seconds
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.088 (0.091) seconds
+	 Executed 13 tests, with 0 failures (0 unexpected) in 1.017 (1.020) seconds
+	 Executed 13 tests, with 0 failures (0 unexpected) in 1.064 (1.067) seconds
+	 Executed 14 tests, with 0 failures (0 unexpected) in 0.012 (0.015) seconds
+	 Executed 14 tests, with 0 failures (0 unexpected) in 0.049 (0.051) seconds
+	 Executed 14 tests, with 0 failures (0 unexpected) in 0.079 (0.082) seconds
+	 Executed 14 tests, with 0 failures (0 unexpected) in 0.129 (0.132) seconds
+	 Executed 15 tests, with 0 failures (0 unexpected) in 0.103 (0.106) seconds
+	 Executed 15 tests, with 0 failures (0 unexpected) in 0.170 (0.172) seconds
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.073 (0.076) seconds
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.099 (0.102) seconds
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.127 (0.131) seconds
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.175 (0.179) seconds
+----- failed expectations -----
+----- error lines -----

@@ -1,0 +1,399 @@
+Test Case '-[GRDBTests.UpdateStatementTests testExecuteMultipleStatementWithReusedNamedArguments]' passed (0.003 seconds).
+Test Case '-[GRDBTests.UpdateStatementTests testExecuteMultipleStatementWithTooFewArguments]' started.
+Test Case '-[GRDBTests.UpdateStatementTests testExecuteMultipleStatementWithTooFewArguments]' passed (0.005 seconds).
+Test Case '-[GRDBTests.UpdateStatementTests testExecuteMultipleStatementWithTooManyArguments]' started.
+Test Case '-[GRDBTests.UpdateStatementTests testExecuteMultipleStatementWithTooManyArguments]' passed (0.004 seconds).
+Test Case '-[GRDBTests.UpdateStatementTests testExecuteMultipleStatementWithTrailingSemicolonAndWhiteSpace]' started.
+Test Case '-[GRDBTests.UpdateStatementTests testExecuteMultipleStatementWithTrailingSemicolonAndWhiteSpace]' passed (0.007 seconds).
+Test Case '-[GRDBTests.UpdateStatementTests testExecuteMultipleStatementWithTrailingWhiteSpace]' started.
+Test Case '-[GRDBTests.UpdateStatementTests testExecuteMultipleStatementWithTrailingWhiteSpace]' passed (0.005 seconds).
+Test Case '-[GRDBTests.UpdateStatementTests testExecuteNothing]' started.
+Test Case '-[GRDBTests.UpdateStatementTests testExecuteNothing]' passed (0.003 seconds).
+Test Case '-[GRDBTests.UpdateStatementTests testExecuteSQLLiteral]' started.
+Test Case '-[GRDBTests.UpdateStatementTests testExecuteSQLLiteral]' passed (0.003 seconds).
+Test Case '-[GRDBTests.UpdateStatementTests testExecuteSQLLiteralWithInterpolation]' started.
+Test Case '-[GRDBTests.UpdateStatementTests testExecuteSQLLiteralWithInterpolation]' passed (0.003 seconds).
+Test Case '-[GRDBTests.UpdateStatementTests testMultipleStatementsWithSecondOneInvalidError]' started.
+Test Case '-[GRDBTests.UpdateStatementTests testMultipleStatementsWithSecondOneInvalidError]' passed (0.003 seconds).
+Test Case '-[GRDBTests.UpdateStatementTests testMultipleValidStatementsError]' started.
+Test Case '-[GRDBTests.UpdateStatementTests testMultipleValidStatementsError]' passed (0.003 seconds).
+Test Case '-[GRDBTests.UpdateStatementTests testStatementArgumentsSetterWithArray]' started.
+Test Case '-[GRDBTests.UpdateStatementTests testStatementArgumentsSetterWithArray]' passed (0.005 seconds).
+Test Case '-[GRDBTests.UpdateStatementTests testStatementArgumentsSetterWithDictionary]' started.
+Test Case '-[GRDBTests.UpdateStatementTests testStatementArgumentsSetterWithDictionary]' passed (0.006 seconds).
+Test Case '-[GRDBTests.UpdateStatementTests testStatementSQL]' started.
+Test Case '-[GRDBTests.UpdateStatementTests testStatementSQL]' passed (0.004 seconds).
+Test Case '-[GRDBTests.UpdateStatementTests testTrailingSemicolonAndWhiteSpaceIsAcceptedAndOptional]' started.
+Test Case '-[GRDBTests.UpdateStatementTests testTrailingSemicolonAndWhiteSpaceIsAcceptedAndOptional]' passed (0.004 seconds).
+Test Case '-[GRDBTests.UpdateStatementTests testUpdateStatementAcceptsSelectQueriesAndConsumeAllRows]' started.
+Test Case '-[GRDBTests.UpdateStatementTests testUpdateStatementAcceptsSelectQueriesAndConsumeAllRows]' passed (0.004 seconds).
+Test Case '-[GRDBTests.UpdateStatementTests testUpdateStatementAcceptsSelectQueries]' started.
+Test Case '-[GRDBTests.UpdateStatementTests testUpdateStatementAcceptsSelectQueries]' passed (0.003 seconds).
+Test Suite 'UpdateStatementTests' passed at 2026-12-26 01:52:19.885.
+	 Executed 27 tests, with 0 failures (0 unexpected) in 0.121 (0.127) seconds
+Test Suite 'UtilsTests' started at 2026-12-26 01:52:19.885.
+Test Case '-[GRDBTests.UtilsTests testThrowingFirstError]' started.
+Test Case '-[GRDBTests.UtilsTests testThrowingFirstError]' passed (0.000 seconds).
+Test Suite 'UtilsTests' passed at 2026-12-26 01:52:19.885.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'ValueObservationCountTests' started at 2026-12-26 01:52:19.885.
+Test Case '-[GRDBTests.ValueObservationCountTests testCount]' started.
+Test Case '-[GRDBTests.ValueObservationCountTests testCount]' passed (0.114 seconds).
+Test Case '-[GRDBTests.ValueObservationCountTests testCountWithRemoveDuplicates]' started.
+Test Case '-[GRDBTests.ValueObservationCountTests testCountWithRemoveDuplicates]' passed (0.092 seconds).
+Test Suite 'ValueObservationCountTests' passed at 2026-12-26 01:52:20.091.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.205 (0.206) seconds
+Test Suite 'ValueObservationDatabaseValueConvertibleTests' started at 2026-12-26 01:52:20.091.
+Test Case '-[GRDBTests.ValueObservationDatabaseValueConvertibleTests testAll]' started.
+Test Case '-[GRDBTests.ValueObservationDatabaseValueConvertibleTests testAll]' passed (0.158 seconds).
+Test Case '-[GRDBTests.ValueObservationDatabaseValueConvertibleTests testAllOptional]' started.
+Test Case '-[GRDBTests.ValueObservationDatabaseValueConvertibleTests testAllOptional]' passed (0.177 seconds).
+Test Case '-[GRDBTests.ValueObservationDatabaseValueConvertibleTests testOne]' started.
+Test Case '-[GRDBTests.ValueObservationDatabaseValueConvertibleTests testOne]' passed (0.364 seconds).
+Test Case '-[GRDBTests.ValueObservationDatabaseValueConvertibleTests testOneOptional]' started.
+Test Case '-[GRDBTests.ValueObservationDatabaseValueConvertibleTests testOneOptional]' passed (0.244 seconds).
+Test Suite 'ValueObservationDatabaseValueConvertibleTests' passed at 2026-12-26 01:52:21.034.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.942 (0.943) seconds
+Test Suite 'ValueObservationFetchTests' started at 2026-12-26 01:52:21.034.
+Test Case '-[GRDBTests.ValueObservationFetchTests testCaseInsensitivityForFetch]' started.
+Test Case '-[GRDBTests.ValueObservationFetchTests testCaseInsensitivityForFetch]' passed (0.194 seconds).
+Test Case '-[GRDBTests.ValueObservationFetchTests testCaseInsensitivityForTable]' started.
+Test Case '-[GRDBTests.ValueObservationFetchTests testCaseInsensitivityForTable]' passed (0.182 seconds).
+Test Case '-[GRDBTests.ValueObservationFetchTests testCaseInsensitivityForUpdates]' started.
+Test Case '-[GRDBTests.ValueObservationFetchTests testCaseInsensitivityForUpdates]' passed (0.178 seconds).
+Test Case '-[GRDBTests.ValueObservationFetchTests testFetch]' started.
+Test Case '-[GRDBTests.ValueObservationFetchTests testFetch]' passed (0.168 seconds).
+Test Case '-[GRDBTests.ValueObservationFetchTests testRemoveDuplicates]' started.
+Test Case '-[GRDBTests.ValueObservationFetchTests testRemoveDuplicates]' passed (0.063 seconds).
+Test Case '-[GRDBTests.ValueObservationFetchTests testRemoveDuplicatesBy2]' started.
+Test Case '-[GRDBTests.ValueObservationFetchTests testRemoveDuplicatesBy2]' passed (0.057 seconds).
+Test Case '-[GRDBTests.ValueObservationFetchTests testRemoveDuplicatesBy]' started.
+Test Case '-[GRDBTests.ValueObservationFetchTests testRemoveDuplicatesBy]' passed (0.065 seconds).
+Test Suite 'ValueObservationFetchTests' passed at 2026-12-26 01:52:21.942.
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.906 (0.908) seconds
+Test Suite 'ValueObservationMapTests' started at 2026-12-26 01:52:21.942.
+Test Case '-[GRDBTests.ValueObservationMapTests testMap]' started.
+Test Case '-[GRDBTests.ValueObservationMapTests testMap]' passed (0.059 seconds).
+Test Case '-[GRDBTests.ValueObservationMapTests testMapPreservesConfiguration]' started.
+Test Case '-[GRDBTests.ValueObservationMapTests testMapPreservesConfiguration]' passed (0.001 seconds).
+Test Suite 'ValueObservationMapTests' passed at 2026-12-26 01:52:22.003.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.060 (0.060) seconds
+Test Suite 'ValueObservationPrintTests' started at 2026-12-26 01:52:22.003.
+Test Case '-[GRDBTests.ValueObservationPrintTests test_chain]' started.
+Test Case '-[GRDBTests.ValueObservationPrintTests test_chain]' passed (0.002 seconds).
+Test Case '-[GRDBTests.ValueObservationPrintTests test_concurrent_success_asynchronousScheduling]' started.
+Test Case '-[GRDBTests.ValueObservationPrintTests test_concurrent_success_asynchronousScheduling]' passed (0.004 seconds).
+Test Case '-[GRDBTests.ValueObservationPrintTests test_concurrent_success_immediateScheduling]' started.
+Test Case '-[GRDBTests.ValueObservationPrintTests test_concurrent_success_immediateScheduling]' passed (0.004 seconds).
+Test Case '-[GRDBTests.ValueObservationPrintTests test_handleEvents]' started.
+Test Case '-[GRDBTests.ValueObservationPrintTests test_handleEvents]' passed (0.019 seconds).
+Test Case '-[GRDBTests.ValueObservationPrintTests test_prefix]' started.
+Test Case '-[GRDBTests.ValueObservationPrintTests test_prefix]' passed (0.003 seconds).
+Test Case '-[GRDBTests.ValueObservationPrintTests test_readonly_failure_asynchronousScheduling]' started.
+Test Case '-[GRDBTests.ValueObservationPrintTests test_readonly_failure_asynchronousScheduling]' passed (0.007 seconds).
+Test Case '-[GRDBTests.ValueObservationPrintTests test_readonly_failure_immediateScheduling]' started.
+Test Case '-[GRDBTests.ValueObservationPrintTests test_readonly_failure_immediateScheduling]' passed (0.007 seconds).
+Test Case '-[GRDBTests.ValueObservationPrintTests test_readonly_success_asynchronousScheduling]' started.
+Test Case '-[GRDBTests.ValueObservationPrintTests test_readonly_success_asynchronousScheduling]' passed (0.011 seconds).
+Test Case '-[GRDBTests.ValueObservationPrintTests test_readonly_success_immediateScheduling]' started.
+Test Case '-[GRDBTests.ValueObservationPrintTests test_readonly_success_immediateScheduling]' passed (0.010 seconds).
+Test Case '-[GRDBTests.ValueObservationPrintTests test_varyingRegion]' started.
+Test Case '-[GRDBTests.ValueObservationPrintTests test_varyingRegion]' passed (0.005 seconds).
+Test Case '-[GRDBTests.ValueObservationPrintTests test_writeonly_immediateFailure_asynchronousScheduling]' started.
+Test Case '-[GRDBTests.ValueObservationPrintTests test_writeonly_immediateFailure_asynchronousScheduling]' passed (0.006 seconds).
+Test Case '-[GRDBTests.ValueObservationPrintTests test_writeonly_immediateFailure_immediateScheduling]' started.
+Test Case '-[GRDBTests.ValueObservationPrintTests test_writeonly_immediateFailure_immediateScheduling]' passed (0.007 seconds).
+Test Case '-[GRDBTests.ValueObservationPrintTests test_writeonly_lateFailure_asynchronousScheduling]' started.
+Test Case '-[GRDBTests.ValueObservationPrintTests test_writeonly_lateFailure_asynchronousScheduling]' passed (0.013 seconds).
+Test Case '-[GRDBTests.ValueObservationPrintTests test_writeonly_lateFailure_immediateScheduling]' started.
+Test Case '-[GRDBTests.ValueObservationPrintTests test_writeonly_lateFailure_immediateScheduling]' passed (0.012 seconds).
+Test Case '-[GRDBTests.ValueObservationPrintTests test_writeonly_success_asynchronousScheduling]' started.
+Test Case '-[GRDBTests.ValueObservationPrintTests test_writeonly_success_asynchronousScheduling]' passed (0.007 seconds).
+Test Case '-[GRDBTests.ValueObservationPrintTests test_writeonly_success_immediateScheduling]' started.
+Test Case '-[GRDBTests.ValueObservationPrintTests test_writeonly_success_immediateScheduling]' passed (0.010 seconds).
+Test Suite 'ValueObservationPrintTests' passed at 2026-12-26 01:52:22.134.
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.127 (0.131) seconds
+Test Suite 'ValueObservationPublisherTests' started at 2026-12-26 01:52:22.134.
+Test Case '-[GRDBTests.ValueObservationPublisherTests testDefaultSchedulerChangesNotifications]' started.
+Test Case '-[GRDBTests.ValueObservationPublisherTests testDefaultSchedulerChangesNotifications]' passed (1.029 seconds).
+Test Case '-[GRDBTests.ValueObservationPublisherTests testDefaultSchedulerError]' started.
+Test Case '-[GRDBTests.ValueObservationPublisherTests testDefaultSchedulerError]' passed (0.016 seconds).
+Test Case '-[GRDBTests.ValueObservationPublisherTests testDefaultSchedulerFirstValueIsEmittedAsynchronously]' started.
+Test Case '-[GRDBTests.ValueObservationPublisherTests testDefaultSchedulerFirstValueIsEmittedAsynchronously]' passed (0.012 seconds).
+Test Case '-[GRDBTests.ValueObservationPublisherTests testDemandNoneReceivesNoElement]' started.
+Test Case '-[GRDBTests.ValueObservationPublisherTests testDemandNoneReceivesNoElement]' passed (3.054 seconds).
+Test Case '-[GRDBTests.ValueObservationPublisherTests testDemandOneDoesNotReceiveTwoElements]' started.
+Test Case '-[GRDBTests.ValueObservationPublisherTests testDemandOneDoesNotReceiveTwoElements]' passed (3.168 seconds).
+Test Case '-[GRDBTests.ValueObservationPublisherTests testDemandOneReceivesOneElement]' started.
+Test Case '-[GRDBTests.ValueObservationPublisherTests testDemandOneReceivesOneElement]' passed (0.013 seconds).
+Test Case '-[GRDBTests.ValueObservationPublisherTests testDemandTwoReceivesTwoElements]' started.
+Test Case '-[GRDBTests.ValueObservationPublisherTests testDemandTwoReceivesTwoElements]' passed (0.009 seconds).
+Test Case '-[GRDBTests.ValueObservationPublisherTests testImmediateSchedulerChangesNotifications]' started.
+Test Case '-[GRDBTests.ValueObservationPublisherTests testImmediateSchedulerChangesNotifications]' passed (1.156 seconds).
+Test Case '-[GRDBTests.ValueObservationPublisherTests testImmediateSchedulerEmitsFirstValueSynchronously]' started.
+Test Case '-[GRDBTests.ValueObservationPublisherTests testImmediateSchedulerEmitsFirstValueSynchronously]' passed (0.015 seconds).
+Test Case '-[GRDBTests.ValueObservationPublisherTests testImmediateSchedulerError]' started.
+Test Case '-[GRDBTests.ValueObservationPublisherTests testImmediateSchedulerError]' passed (0.012 seconds).
+Test Case '-[GRDBTests.ValueObservationPublisherTests testIssue1194]' started.
+Test Case '-[GRDBTests.ValueObservationPublisherTests testIssue1194]' passed (0.002 seconds).
+Test Suite 'ValueObservationPublisherTests' passed at 2026-12-26 01:52:30.625.
+	 Executed 11 tests, with 0 failures (0 unexpected) in 8.487 (8.491) seconds
+Test Suite 'ValueObservationQueryInterfaceRequestTests' started at 2026-12-26 01:52:30.625.
+Test Case '-[GRDBTests.ValueObservationQueryInterfaceRequestTests testAllRecordsWithPrefetchedRows]' started.
+Test Case '-[GRDBTests.ValueObservationQueryInterfaceRequestTests testAllRecordsWithPrefetchedRows]' passed (0.297 seconds).
+Test Case '-[GRDBTests.ValueObservationQueryInterfaceRequestTests testAllRowsWithPrefetchedRows]' started.
+Test Case '-[GRDBTests.ValueObservationQueryInterfaceRequestTests testAllRowsWithPrefetchedRows]' passed (0.038 seconds).
+Test Case '-[GRDBTests.ValueObservationQueryInterfaceRequestTests testOneRecordWithPrefetchedRows]' started.
+Test Case '-[GRDBTests.ValueObservationQueryInterfaceRequestTests testOneRecordWithPrefetchedRows]' passed (0.323 seconds).
+Test Case '-[GRDBTests.ValueObservationQueryInterfaceRequestTests testOneRowWithPrefetchedRows]' started.
+Test Case '-[GRDBTests.ValueObservationQueryInterfaceRequestTests testOneRowWithPrefetchedRows]' passed (0.017 seconds).
+Test Suite 'ValueObservationQueryInterfaceRequestTests' passed at 2026-12-26 01:52:31.301.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.675 (0.676) seconds
+Test Suite 'ValueObservationReadonlyTests' started at 2026-12-26 01:52:31.301.
+Test Case '-[GRDBTests.ValueObservationReadonlyTests testReadOnlyObservation]' started.
+Test Case '-[GRDBTests.ValueObservationReadonlyTests testReadOnlyObservation]' passed (0.067 seconds).
+Test Case '-[GRDBTests.ValueObservationReadonlyTests testWriteObservation]' started.
+Test Case '-[GRDBTests.ValueObservationReadonlyTests testWriteObservation]' passed (0.071 seconds).
+Test Case '-[GRDBTests.ValueObservationReadonlyTests testWriteObservationFailsByDefaultWithErrorHandling]' started.
+Test Case '-[GRDBTests.ValueObservationReadonlyTests testWriteObservationFailsByDefaultWithErrorHandling]' passed (0.036 seconds).
+Test Case '-[GRDBTests.ValueObservationReadonlyTests testWriteObservationIsWrappedInSavepointWithErrorHandling]' started.
+Test Case '-[GRDBTests.ValueObservationReadonlyTests testWriteObservationIsWrappedInSavepointWithErrorHandling]' passed (0.049 seconds).
+Test Suite 'ValueObservationReadonlyTests' passed at 2026-12-26 01:52:31.525.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.223 (0.224) seconds
+Test Suite 'ValueObservationRecordTests' started at 2026-12-26 01:52:31.525.
+Test Case '-[GRDBTests.ValueObservationRecordTests testAll]' started.
+Test Case '-[GRDBTests.ValueObservationRecordTests testAll]' passed (0.348 seconds).
+Test Case '-[GRDBTests.ValueObservationRecordTests testOne]' started.
+Test Case '-[GRDBTests.ValueObservationRecordTests testOne]' passed (0.222 seconds).
+Test Suite 'ValueObservationRecordTests' passed at 2026-12-26 01:52:32.095.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.570 (0.570) seconds
+Test Suite 'ValueObservationRecorderTests' started at 2026-12-26 01:52:32.095.
+Test Case '-[GRDBTests.ValueObservationRecorderTests testAssertValueObservationRecordingMatch]' started.
+Test Case '-[GRDBTests.ValueObservationRecorderTests testAssertValueObservationRecordingMatch]' passed (0.001 seconds).
+Test Case '-[GRDBTests.ValueObservationRecorderTests testFailureNotFailed]' started.
+Test Case '-[GRDBTests.ValueObservationRecorderTests testFailureNotFailed]' passed (0.001 seconds).
+Test Case '-[GRDBTests.ValueObservationRecorderTests testFailureSuccess]' started.
+Test Case '-[GRDBTests.ValueObservationRecorderTests testFailureSuccess]' passed (0.000 seconds).
+Test Case '-[GRDBTests.ValueObservationRecorderTests testFailureTimeout]' started.
+Test Case '-[GRDBTests.ValueObservationRecorderTests testFailureTimeout]' passed (3.921 seconds).
+Test Case '-[GRDBTests.ValueObservationRecorderTests testNextError]' started.
+Test Case '-[GRDBTests.ValueObservationRecorderTests testNextError]' passed (0.050 seconds).
+Test Case '-[GRDBTests.ValueObservationRecorderTests testNextNotEnoughElement]' started.
+Test Case '-[GRDBTests.ValueObservationRecorderTests testNextNotEnoughElement]' passed (0.000 seconds).
+Test Case '-[GRDBTests.ValueObservationRecorderTests testNextOneError]' started.
+Test Case '-[GRDBTests.ValueObservationRecorderTests testNextOneError]' passed (0.050 seconds).
+Test Case '-[GRDBTests.ValueObservationRecorderTests testNextOneInvertedError]' started.
+Test Case '-[GRDBTests.ValueObservationRecorderTests testNextOneInvertedError]' passed (0.000 seconds).
+Test Case '-[GRDBTests.ValueObservationRecorderTests testNextOneInvertedSuccess]' started.
+Test Case '-[GRDBTests.ValueObservationRecorderTests testNextOneInvertedSuccess]' passed (0.592 seconds).
+Test Case '-[GRDBTests.ValueObservationRecorderTests testNextOneInvertedTimeout]' started.
+Test Case '-[GRDBTests.ValueObservationRecorderTests testNextOneInvertedTimeout]' passed (0.161 seconds).
+Test Case '-[GRDBTests.ValueObservationRecorderTests testNextOneNotEnoughElement]' started.
+Test Case '-[GRDBTests.ValueObservationRecorderTests testNextOneNotEnoughElement]' passed (0.000 seconds).
+Test Case '-[GRDBTests.ValueObservationRecorderTests testNextOneSuccess]' started.
+Test Case '-[GRDBTests.ValueObservationRecorderTests testNextOneSuccess]' passed (0.069 seconds).
+Test Case '-[GRDBTests.ValueObservationRecorderTests testNextOneTimeout]' started.
+Test Case '-[GRDBTests.ValueObservationRecorderTests testNextOneTimeout]' passed (0.685 seconds).
+Test Case '-[GRDBTests.ValueObservationRecorderTests testNextSuccess]' started.
+Test Case '-[GRDBTests.ValueObservationRecorderTests testNextSuccess]' passed (0.027 seconds).
+Test Case '-[GRDBTests.ValueObservationRecorderTests testNextTimeout]' started.
+Test Case '-[GRDBTests.ValueObservationRecorderTests testNextTimeout]' passed (0.874 seconds).
+Test Case '-[GRDBTests.ValueObservationRecorderTests testPrefixMaxLengthError]' started.
+Test Case '-[GRDBTests.ValueObservationRecorderTests testPrefixMaxLengthError]' passed (0.060 seconds).
+Test Case '-[GRDBTests.ValueObservationRecorderTests testPrefixMaxLengthInvertedError]' started.
+Test Case '-[GRDBTests.ValueObservationRecorderTests testPrefixMaxLengthInvertedError]' passed (0.001 seconds).
+Test Case '-[GRDBTests.ValueObservationRecorderTests testPrefixMaxLengthInvertedSuccess]' started.
+Test Case '-[GRDBTests.ValueObservationRecorderTests testPrefixMaxLengthInvertedSuccess]' passed (0.641 seconds).
+Test Case '-[GRDBTests.ValueObservationRecorderTests testPrefixMaxLengthInvertedTimeout]' started.
+Test Case '-[GRDBTests.ValueObservationRecorderTests testPrefixMaxLengthInvertedTimeout]' passed (0.381 seconds).
+Test Case '-[GRDBTests.ValueObservationRecorderTests testPrefixMaxLengthSuccess]' started.
+Test Case '-[GRDBTests.ValueObservationRecorderTests testPrefixMaxLengthSuccess]' passed (0.103 seconds).
+Test Case '-[GRDBTests.ValueObservationRecorderTests testPrefixMaxLengthTimeout]' started.
+Test Case '-[GRDBTests.ValueObservationRecorderTests testPrefixMaxLengthTimeout]' passed (0.890 seconds).
+Test Case '-[GRDBTests.ValueObservationRecorderTests testPrefixUntilError]' started.
+Test Case '-[GRDBTests.ValueObservationRecorderTests testPrefixUntilError]' passed (0.051 seconds).
+Test Case '-[GRDBTests.ValueObservationRecorderTests testPrefixUntilSuccess]' started.
+Test Case '-[GRDBTests.ValueObservationRecorderTests testPrefixUntilSuccess]' passed (0.092 seconds).
+Test Case '-[GRDBTests.ValueObservationRecorderTests testPrefixUntilTimeout]' started.
+Test Case '-[GRDBTests.ValueObservationRecorderTests testPrefixUntilTimeout]' passed (0.908 seconds).
+Test Suite 'ValueObservationRecorderTests' passed at 2026-12-26 01:52:41.658.
+	 Executed 24 tests, with 0 failures (0 unexpected) in 9.557 (9.563) seconds
+Test Suite 'ValueObservationRegionRecordingTests' started at 2026-12-26 01:52:41.658.
+Test Case '-[GRDBTests.ValueObservationRegionRecordingTests testRecordingSelectedRegion]' started.
+Test Case '-[GRDBTests.ValueObservationRegionRecordingTests testRecordingSelectedRegion]' passed (0.007 seconds).
+Test Case '-[GRDBTests.ValueObservationRegionRecordingTests testTupleObservation]' started.
+Test Case '-[GRDBTests.ValueObservationRegionRecordingTests testTupleObservation]' passed (0.004 seconds).
+Test Case '-[GRDBTests.ValueObservationRegionRecordingTests testVaryingRegionTrackingAsyncScheduling]' started.
+Test Case '-[GRDBTests.ValueObservationRegionRecordingTests testVaryingRegionTrackingAsyncScheduling]' passed (0.017 seconds).
+Test Case '-[GRDBTests.ValueObservationRegionRecordingTests testVaryingRegionTrackingImmediateScheduling]' started.
+Test Case '-[GRDBTests.ValueObservationRegionRecordingTests testVaryingRegionTrackingImmediateScheduling]' passed (0.015 seconds).
+Test Suite 'ValueObservationRegionRecordingTests' passed at 2026-12-26 01:52:41.702.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.043 (0.044) seconds
+Test Suite 'ValueObservationRowTests' started at 2026-12-26 01:52:41.702.
+Test Case '-[GRDBTests.ValueObservationRowTests testAll]' started.
+Test Case '-[GRDBTests.ValueObservationRowTests testAll]' passed (0.239 seconds).
+Test Case '-[GRDBTests.ValueObservationRowTests testFTS4Observation]' started.
+Test Case '-[GRDBTests.ValueObservationRowTests testFTS4Observation]' passed (0.072 seconds).
+Test Case '-[GRDBTests.ValueObservationRowTests testJoinedFTS4Observation]' started.
+Test Case '-[GRDBTests.ValueObservationRowTests testJoinedFTS4Observation]' passed (0.073 seconds).
+Test Case '-[GRDBTests.ValueObservationRowTests testOne]' started.
+Test Case '-[GRDBTests.ValueObservationRowTests testOne]' passed (0.455 seconds).
+Test Case '-[GRDBTests.ValueObservationRowTests testSynchronizedFTS4Observation]' started.
+Test Case '-[GRDBTests.ValueObservationRowTests testSynchronizedFTS4Observation]' passed (0.113 seconds).
+Test Suite 'ValueObservationRowTests' passed at 2026-12-26 01:52:42.656.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.953 (0.954) seconds
+Test Suite 'ValueObservationTests' started at 2026-12-26 01:52:42.656.
+Test Case '-[GRDBTests.ValueObservationTests test_mainActor_observation]' started.
+Test Case '-[GRDBTests.ValueObservationTests test_mainActor_observation]' passed (0.006 seconds).
+Test Case '-[GRDBTests.ValueObservationTests test_ValueObservation_is_triggered_by_explicit_change_notification]' started.
+Test Case '-[GRDBTests.ValueObservationTests test_ValueObservation_is_triggered_by_explicit_change_notification]' passed (2.096 seconds).
+Test Case '-[GRDBTests.ValueObservationTests testAllowedSnapshotOptimizationWithAsyncScheduler]' started.
+Test Case '-[GRDBTests.ValueObservationTests testAllowedSnapshotOptimizationWithAsyncScheduler]' passed (1.050 seconds).
+Test Case '-[GRDBTests.ValueObservationTests testAllowedSnapshotOptimizationWithImmediateScheduler]' started.
+Test Case '-[GRDBTests.ValueObservationTests testAllowedSnapshotOptimizationWithImmediateScheduler]' passed (1.033 seconds).
+Test Case '-[GRDBTests.ValueObservationTests testAsyncAwait_values_break]' started.
+Test Case '-[GRDBTests.ValueObservationTests testAsyncAwait_values_break]' passed (0.039 seconds).
+Test Case '-[GRDBTests.ValueObservationTests testAsyncAwait_values_cancelled]' started.
+Test Case '-[GRDBTests.ValueObservationTests testAsyncAwait_values_cancelled]' passed (0.031 seconds).
+Test Case '-[GRDBTests.ValueObservationTests testAsyncAwait_values_prefix]' started.
+Test Case '-[GRDBTests.ValueObservationTests testAsyncAwait_values_prefix]' passed (0.029 seconds).
+Test Case '-[GRDBTests.ValueObservationTests testCancellableExplicitCancellation]' started.
+Test Case '-[GRDBTests.ValueObservationTests testCancellableExplicitCancellation]' passed (0.007 seconds).
+Test Case '-[GRDBTests.ValueObservationTests testCancellableInvalidation1]' started.
+Test Case '-[GRDBTests.ValueObservationTests testCancellableInvalidation1]' passed (4.077 seconds).
+Test Case '-[GRDBTests.ValueObservationTests testCancellableInvalidation2]' started.
+Test Case '-[GRDBTests.ValueObservationTests testCancellableInvalidation2]' passed (4.104 seconds).
+Test Case '-[GRDBTests.ValueObservationTests testCancellableLifetime]' started.
+Test Case '-[GRDBTests.ValueObservationTests testCancellableLifetime]' passed (0.017 seconds).
+Test Case '-[GRDBTests.ValueObservationTests testDatabaseSnapshotPoolObservation]' started.
+Test Case '-[GRDBTests.ValueObservationTests testDatabaseSnapshotPoolObservation]' passed (0.026 seconds).
+Test Case '-[GRDBTests.ValueObservationTests testDisallowedSnapshotOptimizationWithAsyncScheduler]' started.
+Test Case '-[GRDBTests.ValueObservationTests testDisallowedSnapshotOptimizationWithAsyncScheduler]' passed (0.017 seconds).
+Test Case '-[GRDBTests.ValueObservationTests testDisallowedSnapshotOptimizationWithImmediateScheduler]' started.
+Test Case '-[GRDBTests.ValueObservationTests testDisallowedSnapshotOptimizationWithImmediateScheduler]' passed (0.009 seconds).
+Test Case '-[GRDBTests.ValueObservationTests testErrorCompletesTheObservation]' started.
+Test Case '-[GRDBTests.ValueObservationTests testErrorCompletesTheObservation]' passed (4.203 seconds).
+Test Case '-[GRDBTests.ValueObservationTests testImmediateError]' started.
+Test Case '-[GRDBTests.ValueObservationTests testImmediateError]' passed (0.063 seconds).
+Test Case '-[GRDBTests.ValueObservationTests testIssue1209]' started.
+Test Case '-[GRDBTests.ValueObservationTests testIssue1209]' passed (0.902 seconds).
+Test Case '-[GRDBTests.ValueObservationTests testIssue1362]' started.
+Test Case '-[GRDBTests.ValueObservationTests testIssue1362]' passed (0.579 seconds).
+Test Case '-[GRDBTests.ValueObservationTests testIssue1383_async]' started.
+Test Case '-[GRDBTests.ValueObservationTests testIssue1383_async]' passed (0.018 seconds).
+Test Case '-[GRDBTests.ValueObservationTests testIssue1383_createWal]' started.
+Test Case '-[GRDBTests.ValueObservationTests testIssue1383_createWal]' passed (0.008 seconds).
+Test Case '-[GRDBTests.ValueObservationTests testIssue1383]' started.
+Test Case '-[GRDBTests.ValueObservationTests testIssue1383]' passed (0.011 seconds).
+Test Case '-[GRDBTests.ValueObservationTests testIssue1500]' started.
+Test Case '-[GRDBTests.ValueObservationTests testIssue1500]' passed (0.008 seconds).
+Test Case '-[GRDBTests.ValueObservationTests testIssue1550]' started.
+Test Case '-[GRDBTests.ValueObservationTests testIssue1550]' passed (0.012 seconds).
+Test Case '-[GRDBTests.ValueObservationTests testIssue1746]' started.
+Test Case '-[GRDBTests.ValueObservationTests testIssue1746]' passed (0.006 seconds).
+Test Case '-[GRDBTests.ValueObservationTests testManyObservations]' started.
+Test Case '-[GRDBTests.ValueObservationTests testManyObservations]' passed (0.521 seconds).
+Test Case '-[GRDBTests.ValueObservationTests testManyObservationsWithLongConcurrentWrite]' started.
+Test Case '-[GRDBTests.ValueObservationTests testManyObservationsWithLongConcurrentWrite]' passed (3.996 seconds).
+Test Case '-[GRDBTests.ValueObservationTests testPragmaTableOptimization]' started.
+Test Case '-[GRDBTests.ValueObservationTests testPragmaTableOptimization]' passed (0.007 seconds).
+Test Case '-[GRDBTests.ValueObservationTests testTrackingExplicitRegion]' started.
+Test Case '-[GRDBTests.ValueObservationTests testTrackingExplicitRegion]' passed (0.120 seconds).
+Test Case '-[GRDBTests.ValueObservationTests testViewOptimization]' started.
+Test Case '-[GRDBTests.ValueObservationTests testViewOptimization]' passed (0.003 seconds).
+Test Suite 'ValueObservationTests' passed at 2026-12-26 01:53:05.668.
+	 Executed 29 tests, with 0 failures (0 unexpected) in 22.997 (23.012) seconds
+Test Suite 'VirtualTableModuleTests' started at 2026-12-26 01:53:05.669.
+Test Case '-[GRDBTests.VirtualTableModuleTests testCustomVirtualTableModule]' started.
+Test Case '-[GRDBTests.VirtualTableModuleTests testCustomVirtualTableModule]' passed (0.003 seconds).
+Test Case '-[GRDBTests.VirtualTableModuleTests testThrowingCustomVirtualTableModule]' started.
+Test Case '-[GRDBTests.VirtualTableModuleTests testThrowingCustomVirtualTableModule]' passed (0.013 seconds).
+Test Suite 'VirtualTableModuleTests' passed at 2026-12-26 01:53:05.685.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.015 (0.016) seconds
+Test Suite 'GRDBTests.xctest' passed at 2026-12-26 01:53:05.685.
+	 Executed 2899 tests, with 31 tests skipped and 0 failures (0 unexpected) in 177.362 (178.029) seconds
+Test Suite 'All tests' passed at 2026-12-26 01:53:05.686.
+	 Executed 2899 tests, with 31 tests skipped and 0 failures (0 unexpected) in 177.362 (178.035) seconds
+SQL > SELECT * FROM sqlite_master LIMIT 1
+SQL > BEGIN IMMEDIATE TRANSACTION
+SQL > CREATE TABLE "muscleGroup" ("id" TEXT PRIMARY KEY NOT NULL)
+SQL > CREATE TABLE "exercise" ("id" TEXT PRIMARY KEY NOT NULL)
+SQL > PRAGMA database_list
+SQL > SELECT type, name, tbl_name, sql FROM sqlite_master
+SQL > PRAGMA main.table_xinfo("muscleGroup")
+SQL > PRAGMA main.table_list("muscleGroup")
+SQL > PRAGMA main.table_xinfo("exercise")
+SQL > PRAGMA main.table_list("exercise")
+SQL > CREATE TABLE "primaryMuscleGroup" ("muscleGroupId" TEXT NOT NULL REFERENCES "muscleGroup"("id") ON DELETE CASCADE, "exerciseId" TEXT NOT NULL REFERENCES "exercise"("id") ON DELETE CASCADE, PRIMARY KEY ("muscleGroupId", "exerciseId"))
+SQL > INSERT INTO muscleGroup (id) VALUES ('1')
+SQL > INSERT INTO exercise (id) VALUES ('2')
+SQL > INSERT INTO primaryMuscleGroup (muscleGroupId, exerciseId) VALUES ('1', '2')
+SQL > PRAGMA database_list
+SQL > SELECT type, name, tbl_name, sql FROM sqlite_master
+SQL > PRAGMA main.foreign_key_list("primaryMuscleGroup")
+SQL > SELECT * FROM "exercise"
+SQL > PRAGMA main.table_xinfo("muscleGroup")
+SQL > SELECT "muscleGroup".*, "primaryMuscleGroup"."exerciseId" AS "grdb_exerciseId" FROM "muscleGroup" JOIN "primaryMuscleGroup" ON ("primaryMuscleGroup"."muscleGroupId" = "muscleGroup"."id") AND ("primaryMuscleGroup"."exerciseId" = ?)
+SQL > COMMIT TRANSACTION
+sqlite_master
+CREATE TABLE "player" ("id" INTEGER PRIMARY KEY AUTOINCREMENT);
+
+player
+
+sqlite_master
+CREATE TABLE "document" ("id" INTEGER PRIMARY KEY AUTOINCREMENT, "body");
+CREATE TRIGGER "__document_ft_ai" AFTER INSERT ON "document" BEGIN
+    INSERT INTO "document_ft"("docid", "body") VALUES(new."id", new."body");
+END;
+CREATE TRIGGER "__document_ft_au" AFTER UPDATE ON "document" BEGIN
+    INSERT INTO "document_ft"("docid", "body") VALUES(new."id", new."body");
+END;
+CREATE TRIGGER "__document_ft_bd" BEFORE DELETE ON "document" BEGIN
+    DELETE FROM "document_ft" WHERE docid=old."id";
+END;
+CREATE TRIGGER "__document_ft_bu" BEFORE UPDATE ON "document" BEGIN
+    DELETE FROM "document_ft" WHERE docid=old."id";
+END;
+CREATE VIRTUAL TABLE "document_ft" USING fts4(body, content="document");
+
+document
+1|Hello world!
+
+document_ft
+Hello world!
+
+sqlite_master
+CREATE TABLE "player" ("id" INTEGER PRIMARY KEY AUTOINCREMENT);
+
+sqlite_master
+CREATE TABLE "document" ("id" INTEGER PRIMARY KEY AUTOINCREMENT, "body");
+CREATE TRIGGER "__document_ft_ai" AFTER INSERT ON "document" BEGIN
+    INSERT INTO "document_ft"("docid", "body") VALUES(new."id", new."body");
+END;
+CREATE TRIGGER "__document_ft_au" AFTER UPDATE ON "document" BEGIN
+    INSERT INTO "document_ft"("docid", "body") VALUES(new."id", new."body");
+END;
+CREATE TRIGGER "__document_ft_bd" BEFORE DELETE ON "document" BEGIN
+    DELETE FROM "document_ft" WHERE docid=old."id";
+END;
+CREATE TRIGGER "__document_ft_bu" BEFORE UPDATE ON "document" BEGIN
+    DELETE FROM "document_ft" WHERE docid=old."id";
+END;
+CREATE VIRTUAL TABLE "document_ft" USING fts4(body, content="document");
+
+team
+blue|Blue
+red|Red
+
+player
+alice|Alice|red|1
+bob|Bob|blue|1
+craig|Craig|blue|0
+
+captain
+bob|Bob|blue
+alice|Alice|red
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
