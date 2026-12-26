@@ -1,0 +1,399 @@
+[4767 / 5099] IETF RFC 3986
+[4770 / 5099] IETF RFC 3986
+[4771 / 5099] OrderedCollections
+[4772 / 5099] PerceptionCore-product
+[4774 / 5099] ISO 9945 Kernel Socket
+[4776 / 5099] POSIX Kernel Socket
+[4777 / 5099] IETF RFC 3986
+[4778 / 5099] ISO 9945 Kernel Socket
+[4781 / 5101] IETF RFC 5321
+[4781 / 5101] Graph
+[4784 / 5103] Apple Darwin Kernel
+[4786 / 5111] IETF RFC 5321
+[4787 / 5111] POSIX Kernel Socket
+[4789 / 5115] POSIX Kernel Socket
+[4796 / 5115] IETF RFC 5321
+[4803 / 5115] IETF RFC 5321
+[4803 / 5117] CustomDump
+[4803 / 5141] POSIX Kernel Socket
+[4812 / 5141]
+[4815 / 5141]
+[4817 / 5141]
+[4819 / 5141]
+[4821 / 5141]
+[4823 / 5141]
+[4824 / 5141] POSIX Kernel Socket-product
+[4827 / 5141]
+[4829 / 5141]
+[4829 / 5141] POSIX Kernel Socket-product
+[4830 / 5141] POSIX Kernel Socket-product
+[4832 / 5141]
+[4834 / 5141]
+[4837 / 5141] CustomDump
+[4838 / 5141] CustomDump
+[4840 / 5141] Apple Darwin Kernel
+[4841 / 5141] CustomDump
+[4846 / 5141] CustomDump
+[4847 / 5141] CustomDump-product
+[4848 / 5141] CustomDump-product
+[4849 / 5142] IdentifiedCollections
+[4850 / 5142] Graph-product
+[4852 / 5142]
+[4854 / 5147] Apple Darwin Kernel System
+[4855 / 5147] Parser
+[4857 / 5151] Apple Darwin Kernel System
+[4870 / 5151] IdentifiedCollections-product
+[4871 / 5151] IETF RFC 5646-product
+[4872 / 5151] IETF RFC 5646-product
+[4873 / 5151] IETF RFC 5646-product
+[4874 / 5151] IETF BCP 47
+[4876 / 5152]
+[4878 / 5153]
+[4880 / 5157] IETF BCP 47
+[4881 / 5157] IETF BCP 47
+[4890 / 5161] Darwin Kernel
+[4892 / 5161] Darwin Kernel
+[4895 / 5161] Darwin Kernel
+[4904 / 5163] Binary-product
+[4905 / 5163]
+[4908 / 5163] Binary Parser
+[4911 / 5167] Locale
+[4913 / 5171] Locale
+[4918 / 5171] Locale
+[4929 / 5171] Kernel
+[4932 / 5174] Kernel System
+[4936 / 5182] Kernel Event
+[4938 / 5186] Kernel System
+[4940 / 5186] Kernel System
+[4941 / 5186] Kernel System
+[4950 / 5186] Kernel Event
+[4951 / 5186] Kernel File
+[4957 / 5186] Kernel Event
+[4964 / 5186] Kernel File-product
+[4965 / 5186] Kernel Event
+[4967 / 5188] Path
+[4970 / 5196] Environment
+[4972 / 5196] Synchronizer
+[4973 / 5196] Kernel Event
+[4982 / 5196] Environment
+[4989 / 5196] File
+[4993 / 5196] Synchronizer
+[4994 / 5197] Coder
+[4997 / 5198] Source
+[4999 / 5201] Locale Dependency
+[5002 / 5213] Environment Test
+[5012 / 5217] Kernel Completion
+[5019 / 5217] Environment Test
+[5030 / 5217] Locale Dependency-product
+[5031 / 5217] Kernel Thread
+[5032 / 5217] Locale Dependency
+[5033 / 5217] Locale Dependency-product
+[5036 / 5217] ConcurrencyExtras
+[5037 / 5221] Kernel Thread-product
+[5041 / 5221] ConcurrencyExtras
+[5048 / 5221] Environment Test
+[5050 / 5221] ConcurrencyExtras
+[5051 / 5221] Environment Test
+[5051 / 5221] Kernel Completion-product
+[5053 / 5221] Thread
+[5054 / 5221] ConcurrencyExtras
+[5059 / 5221] ISO 9945 Kernel Terminal
+[5064 / 5221] ISO 9945 Kernel Memory
+[5068 / 5221] ISO 9945 Kernel File
+[5073 / 5223] Environment Dependency
+[5073 / 5223] POSIX
+[5074 / 5223] ConcurrencyExtras
+[5075 / 5224] POSIX
+[5078 / 5233] Environment Dependency
+[5079 / 5233] Thread
+[5091 / 5233] Thread
+[5093 / 5237] CombineSchedulers
+[5093 / 5237] Thread-product
+[5095 / 5241] Clocks
+[5096 / 5241] CombineSchedulers
+[5104 / 5241] Clocks
+[5108 / 5241] ISO 9945 Kernel Directory
+[5110 / 5241] Environment Dependency
+[5111 / 5241] CombineSchedulers
+[5112 / 5241] Environment Dependency
+[5112 / 5241] Environment Dependency-product
+[5115 / 5241] Clocks
+[5115 / 5241] Thread
+[5116 / 5241] Thread
+[5117 / 5241] CombineSchedulers-product
+[5118 / 5241] Apple Darwin Kernel Event
+[5118 / 5241] CombineSchedulers
+[5121 / 5241] IETF RFC 4291
+[5123 / 5241] IETF RFC 791
+[5124 / 5242] Test
+[5126 / 5243] Test
+[5126 / 5243] POSIX-product
+[5129 / 5243] ISO 9945 Kernel Terminal-product
+[5131 / 5243] ISO 9945 Kernel Lock
+[5133 / 5243] ISO 9945 Kernel Process-product
+[5135 / 5243] POSIX Kernel Identity
+[5137 / 5243] POSIX Kernel Environment
+[5139 / 5243] Test Apple
+[5141 / 5251] Test Apple
+[5143 / 5255] Dependencies
+[5144 / 5255] File System
+[5145 / 5255] File System
+[5151 / 5255] File System
+[5154 / 5255] Dependencies
+[5156 / 5255] Dependencies
+[5162 / 5255] Dependencies
+[5164 / 5255] File System
+[5164 / 5255] Dependencies
+[5167 / 5256] IETF RFC 5952
+[5168 / 5256] POSIX Kernel Identity-product
+[5171 / 5256] POSIX Kernel Terminal
+[5173 / 5257] POSIX Kernel Directory
+[5176 / 5257] POSIX Kernel Terminal
+[5178 / 5257]
+[5180 / 5257]
+[5182 / 5257] CustomDump
+[5184 / 5257] ISO 9945 Kernel Socket Address-product
+[5186 / 5257] POSIX Kernel Socket
+[5188 / 5257]
+[5191 / 5257]
+[5193 / 5257] Synchronizer
+[5196 / 5257] Kernel Event
+[5197 / 5257] Synchronizer
+[5199 / 5257]
+[5201 / 5257] Locale Dependency
+[5203 / 5257] Environment Test
+[5205 / 5257] ConcurrencyExtras
+[5207 / 5257]
+[5208 / 5257] DependenciesTestSupport
+[5208 / 5258] DependenciesTestSupport
+[5212 / 5265] Sharing
+[5215 / 5265] Sharing
+[5215 / 5265] DependenciesTestSupport
+[5216 / 5265] DependenciesTestSupport
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Internal/Reference.swift:15:3: warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+ 13 |   CustomStringConvertible,
+ 14 |   Sendable,
+ 15 |   Perceptible
+    |   |- warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+    |   `- note: use 'Observable' instead
+ 16 | {
+ 17 |   associatedtype Value
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Internal/Reference.swift:46:39: warning: 'PerceptionRegistrar' was deprecated in macOS 26: renamed to 'ObservationRegistrar' [#DeprecatedDeclaration]
+ 44 | 
+ 45 | final class _BoxReference<Value>: MutableReference, Observable, Perceptible, @unchecked Sendable {
+ 46 |   private let _$perceptionRegistrar = PerceptionRegistrar(isPerceptionCheckingEnabled: false)
+    |                                       |- warning: 'PerceptionRegistrar' was deprecated in macOS 26: renamed to 'ObservationRegistrar' [#DeprecatedDeclaration]
+    |                                       `- note: use 'ObservationRegistrar' instead
+ 47 |   private let lock = NSRecursiveLock()
+ 48 | 
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Internal/Reference.swift:45:65: warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+ 43 | }
+ 44 | 
+ 45 | final class _BoxReference<Value>: MutableReference, Observable, Perceptible, @unchecked Sendable {
+    |                                                                 |- warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+    |                                                                 `- note: use 'Observable' instead
+ 46 |   private let _$perceptionRegistrar = PerceptionRegistrar(isPerceptionCheckingEnabled: false)
+ 47 |   private let lock = NSRecursiveLock()
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Internal/Reference.swift:174:39: warning: 'PerceptionRegistrar' was deprecated in macOS 26: renamed to 'ObservationRegistrar' [#DeprecatedDeclaration]
+172 |   Reference, Observable, Perceptible, @unchecked Sendable
+173 | {
+174 |   private let _$perceptionRegistrar = PerceptionRegistrar(isPerceptionCheckingEnabled: false)
+    |                                       |- warning: 'PerceptionRegistrar' was deprecated in macOS 26: renamed to 'ObservationRegistrar' [#DeprecatedDeclaration]
+    |                                       `- note: use 'ObservationRegistrar' instead
+175 |   private let key: Key
+176 |   private let lock = NSRecursiveLock()
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Internal/Reference.swift:172:26: warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+170 | 
+171 | final class _PersistentReference<Key: SharedReaderKey>:
+172 |   Reference, Observable, Perceptible, @unchecked Sendable
+    |                          |- warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+    |                          `- note: use 'Observable' instead
+173 | {
+174 |   private let _$perceptionRegistrar = PerceptionRegistrar(isPerceptionCheckingEnabled: false)
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Shared.swift:474:19: warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+472 | #endif
+473 | 
+474 | extension Shared: Perceptible {}
+    |                   |- warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+    |                   `- note: use 'Observable' instead
+475 | 
+476 | #if canImport(SwiftUI)
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/SharedReader.swift:345:25: warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+343 | #endif
+344 | 
+345 | extension SharedReader: Perceptible {}
+    |                         |- warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+    |                         `- note: use 'Observable' instead
+346 | 
+347 | #if canImport(SwiftUI)
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/SharedReader.swift:345:25: warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+343 | #endif
+344 | 
+345 | extension SharedReader: Perceptible {}
+    |                         |- warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+    |                         `- note: use 'Observable' instead
+346 | 
+347 | #if canImport(SwiftUI)
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[5227 / 5265] Sharing-product
+[5228 / 5265] Sharing-product
+[5232 / 5265] DependenciesTestSupport-product
+[5234 / 5265] Sharing
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Shared.swift:474:19: warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+472 | #endif
+473 | 
+474 | extension Shared: Perceptible {}
+    |                   |- warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+    |                   `- note: use 'Observable' instead
+475 | 
+476 | #if canImport(SwiftUI)
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Internal/Reference.swift:15:3: warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+ 13 |   CustomStringConvertible,
+ 14 |   Sendable,
+ 15 |   Perceptible
+    |   |- warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+    |   `- note: use 'Observable' instead
+ 16 | {
+ 17 |   associatedtype Value
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Internal/Reference.swift:46:39: warning: 'PerceptionRegistrar' was deprecated in macOS 26: renamed to 'ObservationRegistrar' [#DeprecatedDeclaration]
+ 44 | 
+ 45 | final class _BoxReference<Value>: MutableReference, Observable, Perceptible, @unchecked Sendable {
+ 46 |   private let _$perceptionRegistrar = PerceptionRegistrar(isPerceptionCheckingEnabled: false)
+    |                                       |- warning: 'PerceptionRegistrar' was deprecated in macOS 26: renamed to 'ObservationRegistrar' [#DeprecatedDeclaration]
+    |                                       `- note: use 'ObservationRegistrar' instead
+ 47 |   private let lock = NSRecursiveLock()
+ 48 | 
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Internal/Reference.swift:45:65: warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+ 43 | }
+ 44 | 
+ 45 | final class _BoxReference<Value>: MutableReference, Observable, Perceptible, @unchecked Sendable {
+    |                                                                 |- warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+    |                                                                 `- note: use 'Observable' instead
+ 46 |   private let _$perceptionRegistrar = PerceptionRegistrar(isPerceptionCheckingEnabled: false)
+ 47 |   private let lock = NSRecursiveLock()
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Internal/Reference.swift:174:39: warning: 'PerceptionRegistrar' was deprecated in macOS 26: renamed to 'ObservationRegistrar' [#DeprecatedDeclaration]
+172 |   Reference, Observable, Perceptible, @unchecked Sendable
+173 | {
+174 |   private let _$perceptionRegistrar = PerceptionRegistrar(isPerceptionCheckingEnabled: false)
+    |                                       |- warning: 'PerceptionRegistrar' was deprecated in macOS 26: renamed to 'ObservationRegistrar' [#DeprecatedDeclaration]
+    |                                       `- note: use 'ObservationRegistrar' instead
+175 |   private let key: Key
+176 |   private let lock = NSRecursiveLock()
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Internal/Reference.swift:172:26: warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+170 | 
+171 | final class _PersistentReference<Key: SharedReaderKey>:
+172 |   Reference, Observable, Perceptible, @unchecked Sendable
+    |                          |- warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+    |                          `- note: use 'Observable' instead
+173 | {
+174 |   private let _$perceptionRegistrar = PerceptionRegistrar(isPerceptionCheckingEnabled: false)
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[5236 / 5265] Sharing
+[5243 / 5267] SharingTests-product
+[5245 / 5267]
+[5245 / 5267] Sharing Fork Tests-product
+[5248 / 5278]
+[5252 / 5278] SharingTests-product
+[5253 / 5278] SharingTests-product
+[5253 / 5278] Sharing Fork Tests-product
+[5254 / 5278] Sharing Fork Tests-product
+[5256 / 5278] Sharing Fork Tests-product
+[5265 / 5278] Sharing Fork Tests-product
+[5266 / 5278] AllIncludingTests
+[5266 / 5278] Sharing Fork Tests-product
+[5268 / 5278] Sharing Fork Tests-product
+[5269 / 5278] Sharing Fork Tests-product
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Tests/SharingTests/DefaultTests.swift:177:11: warning: initialization of immutable value 'value' was never used; consider replacing with assignment to '_' or removing it [#NoUsage]
+175 |       let defaultKey = SubscriptionCountingKey.Default[key, default: 0]
+176 | 
+177 |       let value = try await SharedReader(require: defaultKey)
+    |           `- warning: initialization of immutable value 'value' was never used; consider replacing with assignment to '_' or removing it [#NoUsage]
+178 |       @SharedReader(defaultKey) var otherValue
+179 | 
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Tests/SharingTests/DefaultTests.swift:206:11: warning: initialization of immutable value 'value' was never used; consider replacing with assignment to '_' or removing it [#NoUsage]
+204 |       let defaultKey = SubscriptionCountingKey.Default[key, default: 0]
+205 | 
+206 |       let value = try await Shared(require: defaultKey)
+    |           `- warning: initialization of immutable value 'value' was never used; consider replacing with assignment to '_' or removing it [#NoUsage]
+207 |       @Shared(defaultKey) var otherValue
+208 | 
+
+[#NoUsage]: <https://docs.swift.org/compiler/documentation/diagnostics/no-usage>
+[5271 / 5278] SharingTests-product
+[5274 / 5278] Sharing Fork Tests-product
+[5274 / 5278] SharingTests-product
+[5276 / 5278] SharingTests-product
+Build complete! (360.87 sec)
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite Probe started.
+◇ Test probe() started.
+PROBE write folder
+PROBE   ours   NSCocoaErrorDomain#512[NSFilePath=F/target,NSURL=file://F/target,NSUnderlyingError=NSPOSIXErrorDomain#21[] msg=The operation couldn’t be completed. Is a directory] msg=The file “target” couldn’t be saved in the folder “L”.
+PROBE   theirs NSCocoaErrorDomain#4[NSFilePath=F/target,NSURL=file://F/target,NSUnderlyingError=NSPOSIXErrorDomain#2[] msg=The operation couldn’t be completed. No such file or directory] msg=The file “target” doesn’t exist.
+PROBE write below
+PROBE   ours   NSCocoaErrorDomain#512[NSFilePath=F/target/file,NSURL=file://F/target/file,NSUnderlyingError=NSPOSIXErrorDomain#20[] msg=The operation couldn’t be completed. Not a directory,NSUserStringVariant=["Folder"]] msg=The file “file” couldn’t be saved in the folder “target”.
+PROBE   theirs NSCocoaErrorDomain#512[NSFilePath=F/target/file,NSURL=file://F/target/file,NSUnderlyingError=NSPOSIXErrorDomain#20[] msg=The operation couldn’t be completed. Not a directory] msg=The file “file” couldn’t be saved in the folder “target”.
+PROBE write orphan
+PROBE   ours   NSCocoaErrorDomain#4[NSFilePath=F/absent/file,NSURL=file://F/absent/file,NSUnderlyingError=NSPOSIXErrorDomain#2[] msg=The operation couldn’t be completed. No such file or directory,NSUserStringVariant=["Folder"]] msg=The folder “file” doesn’t exist.
+PROBE   theirs NSCocoaErrorDomain#4[NSDebugDescription=Creating a temporary file via mktemp failed. Creating the temporary file via _amkrtemp previously also failed with errno 2,NSFilePath=F/absent/file,NSURL=file://F/absent/file,NSUnderlyingError=NSPOSIXErrorDomain#2[] msg=The operation couldn’t be completed. No such file or directory,NSUserStringVariant=(
+    Folder
+)] msg=The folder “file” doesn’t exist.
+PROBE write full
+PROBE   ours   NSCocoaErrorDomain#512[NSFilePath=F/target,NSURL=file://F/target,NSUnderlyingError=NSPOSIXErrorDomain#21[] msg=The operation couldn’t be completed. Is a directory] msg=The file “target” couldn’t be saved in the folder “L”.
+PROBE   theirs NSCocoaErrorDomain#4[NSFilePath=F/target,NSURL=file://F/target,NSUnderlyingError=NSPOSIXErrorDomain#2[] msg=The operation couldn’t be completed. No such file or directory] msg=The file “target” doesn’t exist.
+PROBE write sealed
+PROBE   ours   NSCocoaErrorDomain#513[NSFilePath=F/target,NSURL=file://F/target,NSUnderlyingError=NSPOSIXErrorDomain#13[] msg=The operation couldn’t be completed. Permission denied,NSUserStringVariant=["Folder"]] msg=You don’t have permission to save the file “target” in the folder “L”.
+PROBE   theirs NSCocoaErrorDomain#513[NSDebugDescription=Creating a temporary file via mktemp failed. Creating the temporary file via _amkrtemp previously also failed with errno 13,NSFilePath=F/target,NSURL=file://F/target,NSUnderlyingError=NSPOSIXErrorDomain#13[] msg=The operation couldn’t be completed. Permission denied,NSUserStringVariant=(
+    Folder
+)] msg=You don’t have permission to save the file “target” in the folder “L”.
+PROBE write sealedMissing
+PROBE   ours   NSCocoaErrorDomain#513[NSFilePath=F/target,NSURL=file://F/target,NSUnderlyingError=NSPOSIXErrorDomain#13[] msg=The operation couldn’t be completed. Permission denied,NSUserStringVariant=["Folder"]] msg=You don’t have permission to save the file “target” in the folder “L”.
+PROBE   theirs NSCocoaErrorDomain#513[NSDebugDescription=Creating a temporary file via mktemp failed. Creating the temporary file via _amkrtemp previously also failed with errno 13,NSFilePath=F/target,NSURL=file://F/target,NSUnderlyingError=NSPOSIXErrorDomain#13[] msg=The operation couldn’t be completed. Permission denied,NSUserStringVariant=(
+    Folder
+)] msg=You don’t have permission to save the file “target” in the folder “L”.
+PROBE write sealedDeep
+PROBE   ours   NSCocoaErrorDomain#4[NSFilePath=F/a/target,NSURL=file://F/a/target,NSUnderlyingError=NSPOSIXErrorDomain#2[] msg=The operation couldn’t be completed. No such file or directory,NSUserStringVariant=["Folder"]] msg=The folder “target” doesn’t exist.
+PROBE   theirs NSCocoaErrorDomain#4[NSDebugDescription=Creating a temporary file via mktemp failed. Creating the temporary file via _amkrtemp previously also failed with errno 2,NSFilePath=F/a/target,NSURL=file://F/a/target,NSUnderlyingError=NSPOSIXErrorDomain#2[] msg=The operation couldn’t be completed. No such file or directory,NSUserStringVariant=(
+    Folder
+)] msg=The folder “target” doesn’t exist.
+PROBE write belowDeep
+PROBE   ours   NSCocoaErrorDomain#512[NSFilePath=F/target/a/b,NSURL=file://F/target/a/b,NSUnderlyingError=NSPOSIXErrorDomain#20[] msg=The operation couldn’t be completed. Not a directory,NSUserStringVariant=["Folder"]] msg=The file “b” couldn’t be saved in the folder “a”.
+PROBE   theirs NSCocoaErrorDomain#512[NSFilePath=F/target/a/b,NSURL=file://F/target/a/b,NSUnderlyingError=NSPOSIXErrorDomain#20[] msg=The operation couldn’t be completed. Not a directory] msg=The file “b” couldn’t be saved in the folder “a”.
+PROBE mkdirs dangling
+PROBE   ours   NSCocoaErrorDomain#516[NSFilePath=F/target,NSURL=file://F/target,NSUnderlyingError=NSPOSIXErrorDomain#17[] msg=The operation couldn’t be completed. File exists] msg=The file “target” couldn’t be saved in the folder “L” because a file with the same name already exists.
+PROBE   theirs NSCocoaErrorDomain#512[NSFilePath=F/target,NSURL=file://F/target,NSUnderlyingError=NSPOSIXErrorDomain#5[] msg=The operation couldn’t be completed. Input/output error] msg=The file “target” couldn’t be saved in the folder “L”.
+PROBE mkdirs below
+PROBE   ours   NSCocoaErrorDomain#512[NSFilePath=F/target/file,NSURL=file://F/target/file,NSUnderlyingError=NSPOSIXErrorDomain#20[] msg=The operation couldn’t be completed. Not a directory] msg=The file “file” couldn’t be saved in the folder “target”.
+PROBE   theirs NSCocoaErrorDomain#512[NSFilePath=F/target,NSURL=file://F/target,NSUnderlyingError=NSPOSIXErrorDomain#20[] msg=The operation couldn’t be completed. Not a directory] msg=The file “target” couldn’t be saved in the folder “L”.
+PROBE mkdirs belowDeep
+PROBE   ours   NSCocoaErrorDomain#512[NSFilePath=F/target/a/b,NSURL=file://F/target/a/b,NSUnderlyingError=NSPOSIXErrorDomain#20[] msg=The operation couldn’t be completed. Not a directory] msg=The file “b” couldn’t be saved in the folder “a”.
+PROBE   theirs NSCocoaErrorDomain#512[NSFilePath=F/target,NSURL=file://F/target,NSUnderlyingError=NSPOSIXErrorDomain#20[] msg=The operation couldn’t be completed. Not a directory] msg=The file “target” couldn’t be saved in the folder “L”.
+PROBE end Version 27.0.1 (Build 26A434)
+✘ Test probe() recorded an issue at Probe.swift:78:9: Expectation failed: Bool(false)
+↳ end of the probe
+↳ Bool(false) → false
+↳   false → ()
+✘ Test probe() failed after 0.452 seconds with 1 issue.
+✘ Suite Probe failed after 0.453 seconds with 1 issue.
+✘ Test run with 1 test in 1 suite failed after 0.453 seconds with 1 issue.
+Note: Some test targets reported failures:
+  - Sharing Fork Tests (Swift Testing)
