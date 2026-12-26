@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/pointfreeco-swift-navigation@13f26e83ec0c232449dbc43c7e9e31871f7b6822, exit 1) =====
+lint --fix on rule-forks/pointfreeco-swift-navigation@13f26e83ec0c232449dbc43c7e9e31871f7b6822: exit 0, 0 files changed in a copy
+rule codes fork surface exit 1
+rule-forks/pointfreeco-swift-navigation 13f26e8
+----- failed expectations -----
+----- error lines -----

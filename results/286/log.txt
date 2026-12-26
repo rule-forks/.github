@@ -1,0 +1,7 @@
+rule-forks/pointfreeco-swift-navigation 13f26e8
+rule codes fork surface: rule-forks/pointfreeco-swift-navigation: the original has 9 symbols only below macOS 27.0, the version the fork declares, so a fork without them lacks nothing: AppKitNavigation.Bindable, AppKitNavigation.Bindable.id, AppKitNavigation.Bindable.init(_:), AppKitNavigation.Bindable.init(projectedValue:), AppKitNavigation.Bindable.init(wrappedValue:), AppKitNavigation.Bindable.projectedValue, AppKitNavigation.Bindable.subscript(dynamicMember:), AppKitNavigation.Bindable.subscript(dynamicMember:), AppKitNavigation.Bindable.wrappedValue
+rule codes fork surface: rule-forks/pointfreeco-swift-navigation@13f26e83ec0c against https://github.com/pointfreeco/swift-navigation 2.11.2: 521 upstream symbols, 3 missing, 5 different, 1 relationships missing, 5 added, 0 SPI
+rule codes fork surface: rule-forks/pointfreeco-swift-navigation: 14 gaps not listed in the README, 0 listed without a gap, 0 README differences not checked
+rule codes fork surface: the gaps are in /Users/runner/work/_temp/w/out/surface.jsonl
+rule codes fork surface exit 1
+lint --fix on rule-forks/pointfreeco-swift-navigation@13f26e83ec0c232449dbc43c7e9e31871f7b6822: exit 0, 0 files changed in a copy
