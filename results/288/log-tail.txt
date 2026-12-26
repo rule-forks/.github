@@ -1,0 +1,4 @@
+rule-forks/nicklockwood-euclid fa4e764
+$ swift package update
+$ env -u MACOS_READ_RULE_CODES -u MACOS_READ_RULE_WORKS swift test
+error: 'nicklockwood-euclid': product 'Euclid' required by package 'nicklockwood-euclid' target 'UserTests' not found in package 'nicklockwood-Euclid'.

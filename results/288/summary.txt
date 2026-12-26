@@ -1,0 +1,6 @@
+===== SUMMARY (pkg rule-forks/nicklockwood-euclid@fa4e7644d3ed179717cede0770b9604b138b0b3d, exit 1) =====
+error: 'nicklockwood-euclid': product 'Euclid' required by package 'nicklockwood-euclid' target 'UserTests' not found in package 'nicklockwood-Euclid'.
+rule-forks/nicklockwood-euclid fa4e764
+----- failed expectations -----
+----- error lines -----
+error: 'nicklockwood-euclid': product 'Euclid' required by package 'nicklockwood-euclid' target 'UserTests' not found in package 'nicklockwood-Euclid'.
