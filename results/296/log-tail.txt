@@ -1,0 +1,399 @@
+[3158 / 3746] Deque-product
+[3161 / 3746] Deque
+[3162 / 3746] Async Waiter-product
+[3165 / 3746] Async Waiter
+[3165 / 3746] Array
+[3167 / 3747]
+[3169 / 3749] Dictionary
+[3171 / 3758]
+[3173 / 3762] Set Ordered
+[3175 / 3762] Set Ordered
+[3186 / 3762] Set Ordered
+[3189 / 3762] Executor
+[3195 / 3762] Executor
+[3197 / 3762] Set Ordered
+[3198 / 3762] Set Ordered
+[3199 / 3762] Executor-product
+[3202 / 3762] Executor
+[3204 / 3763]
+[3206 / 3764] Pool Bounded
+[3209 / 3772] Graph
+[3210 / 3772] Pool Bounded
+[3222 / 3772] Pool Bounded
+[3223 / 3772] Product Macro Plugin
+[3225 / 3772] Pool Bounded-product
+[3227 / 3772] Pool Bounded
+[3229 / 3774] Product Macro Plugin
+[3235 / 3778] Buffer Linear
+[3237 / 3778] Deque Stealing
+[3238 / 3782] Async Channel
+[3240 / 3782] Deque Stealing
+[3241 / 3782] Deque Stealing
+[3243 / 3782] Deque Stealing
+[3255 / 3782]
+[3256 / 3783] Async Channel
+[3257 / 3783]
+[3264 / 3788] Machine
+[3265 / 3792] Product Macro
+[3267 / 3792] Machine
+[3281 / 3792] Product Macro-product
+[3286 / 3793] Heap
+[3289 / 3793] Fixed
+[3291 / 3793]
+[3298 / 3793] Async Waiter
+[3304 / 3793]
+[3306 / 3793] Parser
+[3310 / 3799] Parser
+[3311 / 3799] Parser
+[3312 / 3799] Parser
+[3319 / 3800]
+[3319 / 3800] Parser
+[3325 / 3804] Binary
+[3326 / 3804] Binary
+[3333 / 3806] Binary
+[3336 / 3814] Binary Parser
+[3338 / 3814] Path
+[3339 / 3814] Path
+[3350 / 3814] Path-product
+[3354 / 3814] ISO 9945
+[3355 / 3814] ISO 9945
+[3357 / 3815] Binary Parser-product
+[3360 / 3820] Coder
+[3361 / 3820] Coder
+[3364 / 3827] ISO 9945
+[3365 / 3827] Coder
+[3371 / 3827] ISO 9945
+[3372 / 3827] ISO 9945
+[3373 / 3827] ISO 9945
+[3374 / 3827] ISO 9945
+[3375 / 3827] ISO 9945
+[3380 / 3827] ISO 9945
+[3383 / 3827]
+[3386 / 3843] ISO 9945 Kernel Thread
+[3388 / 3851] ISO 9945 Kernel Time
+[3391 / 3855] POSIX
+[3405 / 3855] ISO 9945 Kernel Thread
+[3412 / 3864] ISO 9945 Kernel System
+[3414 / 3873] ISO 9945 Kernel Poll
+[3415 / 3873] ISO 9945 Kernel Memory
+[3417 / 3877] ISO 9945 Kernel Signal
+[3425 / 3877] ISO 9945 Kernel Signal
+[3431 / 3881] ISO 9945 Kernel Environment
+[3433 / 3885] ISO 9945 Kernel Poll
+[3443 / 3893] ISO 9945 Kernel Identity
+[3450 / 3901] ISO 9945 Kernel Clock
+[3452 / 3905] ISO 9945 Kernel Directory
+[3465 / 3905]
+[3467 / 3910] ISO 9945 Kernel Memory
+[3470 / 3910] ISO 9945 Kernel Terminal
+[3483 / 3910] Apple Darwin Kernel Event
+[3503 / 3910] POSIX
+[3512 / 3910] ISO 9945 Kernel Time
+[3515 / 3910] POSIX
+[3518 / 3910] ISO 9945 Kernel Time
+[3520 / 3910] ISO 9945 Kernel Thread-product
+[3523 / 3910] ASCII Grammar
+[3531 / 3910] ISO 9945 Kernel Terminal
+[3531 / 3910] ISO 9945 Kernel System
+[3533 / 3910] ISO 9945 Kernel Terminal
+[3536 / 3910] ISO 9945 Kernel System
+[3536 / 3910] ISO 9945 Kernel System-product
+[3539 / 3910] ISO 9945 Kernel Signal
+[3539 / 3910] POSIX Kernel System
+[3541 / 3910] ISO 9945 Kernel Process-product
+[3542 / 3910] POSIX Kernel Process
+[3544 / 3910] ISO 9945 Kernel Process
+[3546 / 3910] ISO 9945 Kernel Process
+[3549 / 3910] ISO 9945 Kernel Poll
+[3550 / 3910] ISO 9945 Kernel Poll
+[3553 / 3910] ISO 9945 Kernel Memory
+[3556 / 3910] ISO 9945 Kernel Identity
+[3556 / 3910] POSIX Kernel Identity
+[3558 / 3910] ISO 9945 Kernel Identity
+[3559 / 3910] POSIX Kernel File
+[3562 / 3910] ISO 9945 Kernel Directory
+[3565 / 3910] ISO 9945 Kernel Environment
+[3568 / 3910] ISO 9945 Kernel Lock
+[3571 / 3910] ISO 9945 Kernel Clock-product
+[3573 / 3910] ISO 9945 Kernel Clock
+[3574 / 3910] ISO 9945 Kernel Clock
+[3575 / 3910] Apple Darwin Kernel Event-product
+[3578 / 3910] ASCII Grammar
+[3578 / 3910]
+[3581 / 3916] POSIX Loader
+[3585 / 3919] POSIX Loader
+[3597 / 3919] POSIX Loader-product
+[3600 / 3919] POSIX Loader
+[3604 / 3919] Coder
+[3606 / 3921]
+[3608 / 3924] POSIX Kernel System
+[3610 / 3928] POSIX Kernel System
+[3612 / 3928] POSIX Kernel System
+[3618 / 3928] POSIX Kernel System
+[3622 / 3928]
+[3622 / 3928] POSIX Kernel Signal
+[3630 / 3931] POSIX Kernel Process
+[3632 / 3935] POSIX Kernel Signal
+[3635 / 3943] POSIX Kernel File
+[3648 / 3943] POSIX Kernel Signal-product
+[3649 / 3943] POSIX Kernel Signal-product
+[3650 / 3943] POSIX Kernel Process-product
+[3654 / 3943] POSIX Kernel File
+[3655 / 3943] POSIX Kernel File
+[3662 / 3943] POSIX Kernel Identity-product
+[3665 / 3947] POSIX Kernel Descriptor
+[3666 / 3947] POSIX Kernel File
+[3667 / 3947] IETF RFC 791
+[3670 / 3959] ISO 9945 Kernel Lock
+[3679 / 3963] POSIX Kernel Descriptor
+[3686 / 3963] POSIX Kernel Environment
+[3688 / 3963] ISO 9945 Kernel Lock
+[3694 / 3963] POSIX Kernel Environment-product
+[3697 / 3963] POSIX Kernel Terminal
+[3699 / 3963] ISO 9945
+[3703 / 3963] IETF RFC 791
+[3708 / 3963] ISO 9945 Kernel Lock-product
+[3709 / 3963] ISO 9945 Kernel Lock-product
+[3710 / 3963] POSIX Kernel Lock
+[3712 / 3963] IETF RFC 791-product
+[3712 / 3963]
+[3713 / 3964]
+[3716 / 3969] POSIX Kernel Terminal
+[3724 / 3972] POSIX Kernel Terminal
+[3726 / 3972] POSIX Kernel Terminal-product
+[3737 / 3974] POSIX Kernel Lock
+[3737 / 3974] POSIX Kernel Memory
+[3741 / 3979] POSIX Kernel Memory
+[3744 / 3983] POSIX Kernel Memory
+[3752 / 3983] POSIX Kernel Lock
+[3758 / 3983] POSIX Kernel Memory-product
+[3762 / 3987] POSIX Kernel Lock
+[3766 / 3987] POSIX Kernel Lock-product
+[3776 / 3988] ISO 9945 Kernel Thread
+[3780 / 3988] ISO 9945 Kernel Process
+[3786 / 3988] ISO 9945 Kernel Directory
+[3791 / 3988] POSIX-product
+[3798 / 3988] POSIX Kernel Environment
+[3804 / 3988] POSIX Kernel Terminal
+[3805 / 3988] IETF RFC 768
+[3809 / 3992] IETF RFC 768
+[3810 / 3992] IETF RFC 768
+[3817 / 3993] ISO 9945 Kernel Socket Address
+[3818 / 3993] ISO 9945 Kernel Socket Address
+[3822 / 3997] ISO 9945 Kernel Socket Address
+[3829 / 3998]
+[3829 / 3998] ISO 9945 Kernel Socket
+[3832 / 4002] ISO 9945 Kernel Socket
+[3835 / 4002] ISO 9945 Kernel Socket
+[3840 / 4002] ISO 9945 Kernel Socket Address
+[3843 / 4004] Apple Darwin Kernel
+[3845 / 4008] POSIX Kernel Socket
+[3847 / 4008] POSIX Kernel Socket
+[3849 / 4008] ISO 9945 Kernel Socket
+[3851 / 4013] POSIX Kernel Socket
+[3857 / 4013] POSIX Kernel Socket-product
+[3858 / 4013] POSIX Kernel Socket-product
+[3866 / 4013] Apple Darwin Kernel
+[3866 / 4013] Apple Darwin Kernel-product
+[3868 / 4014]
+[3869 / 4014] Apple Darwin Kernel System
+[3872 / 4018] Apple Darwin Kernel System
+[3874 / 4018] Apple Darwin Kernel System
+[3881 / 4019] Darwin Kernel
+[3884 / 4023] Darwin Kernel
+[3886 / 4023] Darwin Kernel
+[3896 / 4024] Apple Darwin Kernel System
+[3897 / 4024] Kernel
+[3901 / 4028] Kernel
+[3902 / 4028] Kernel
+[3909 / 4030]
+[3912 / 4039] Kernel System
+[3913 / 4039] Synchronizer
+[3926 / 4039] Synchronizer-product
+[3928 / 4043] Kernel Event
+[3930 / 4043] Kernel
+[3933 / 4043] Kernel System
+[3934 / 4043] Synchronizer
+[3936 / 4043] Synchronizer
+[3944 / 4043] Kernel Event-product
+[3944 / 4043] Kernel Event
+[3946 / 4045] Kernel
+[3948 / 4053] Kernel-product
+[3952 / 4053] Synchronizer
+[3960 / 4053] Kernel Completion
+[3967 / 4053] Kernel Completion
+[3968 / 4053] Kernel System
+[3969 / 4053] Kernel Thread-product
+[3971 / 4053] Kernel Completion-product
+[3971 / 4053] Kernel Completion
+[3973 / 4055] Kernel Event
+[3978 / 4059] Thread Lease
+[3980 / 4063] Thread Lease
+[3982 / 4063] Thread
+[3983 / 4063] Thread Lease
+[3994 / 4063] Thread Lease
+[3995 / 4063] Thread Event
+[3997 / 4064]
+[3999 / 4064] Thread
+[4004 / 4068] Thread
+[4006 / 4068] Thread Event
+[4012 / 4069] Thread Event
+[4014 / 4069] Subprocess
+[4015 / 4074]
+[4019 / 4074] Subprocess
+[4020 / 4074] Subprocess
+[4031 / 4074] Subprocess
+[4039 / 4075]
+[4042 / 4077] Diagnose-product
+[4042 / 4077] Subprocess-product
+[4048 / 4096]
+[4051 / 4096]
+[4052 / 4096]
+[4056 / 4096] Subprocess Fork Tests-product
+[4057 / 4096] SubprocessTests-product
+[4060 / 4096] SubprocessTests-product
+[4067 / 4096] Diagnose-product
+[4076 / 4096] SubprocessTests-product
+[4078 / 4096] Subprocess Fork Tests-product
+[4079 / 4096] Subprocess Fork Tests-product
+[4080 / 4096] Diagnose-product
+[4080 / 4096] Subprocess Fork Tests-product
+[4082 / 4096] Subprocess Fork Tests-product
+[4083 / 4096] AllIncludingTests
+[4085 / 4096]
+[4088 / 4096] Diagnose-product
+[4090 / 4096] SubprocessTests-product
+/Users/runner/work/_temp/w/src/swiftlang-swift-subprocess/Tests/SubprocessTests/DarwinTests.swift:61:21: warning: 'posix_spawn_file_actions_addchdir_np' was deprecated in macOS 26.0: posix_spawn_file_actions_addchdir(3) has replaced posix_spawn_file_actions_addchdir_np(3) [#DeprecatedDeclaration]
+59 |             // Change the working directory
+60 |             intendedWorkingDir.withCString { path in
+61 |                 _ = posix_spawn_file_actions_addchdir_np(&fileAttr, path)
+   |                     `- warning: 'posix_spawn_file_actions_addchdir_np' was deprecated in macOS 26.0: posix_spawn_file_actions_addchdir(3) has replaced posix_spawn_file_actions_addchdir_np(3) [#DeprecatedDeclaration]
+62 |             }
+63 |         }
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[4092 / 4096] SubprocessTests-product
+[4094 / 4096] SubprocessTests-product
+Build complete! (264.61 sec)
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite Diagnose started.
+➜ Test exits() skipped: "answered by run 294"
+◇ Test hangs() started.
+HANGS record 2
+HANGS build exit 1
+input: input 0 without any cause, dialogue: the original gives exited(0) 32 [239, 191, 189, 10, 239, 191, 189, 239, 191, 189, 12, 239, 191, 189, 12, 108, 105, 110, 101, 108, 105, 110, 101, 239, 191, 189, 13, 10, 226, 128, 168, 12]; the fork refuses Failed to monitor the process's exit status with un
+rule codes fork input: rule-forks/swiftlang-swift-subprocess@393cd5f93863 beside https://github.com/swiftlang/swift-subprocess 1.0.3: inputs 0 to 0 of seed 1, 4 operations, 1 inputs differ, 0 accepted causes, 1 gaps, 0 listed without an input, in 745 s to build and 20 s to run
+/var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/tmp.dyrJ9tAEat/rule-forks-swiftlang-swift-subprocess/fork/.build/out/Products/Release/Same
+/var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/tmp.dyrJ9tAEat/rule-forks-swiftlang-swift-subprocess/original/.build/out/Products/Release/Same
+HANGS mode record
+HANGS faults 6
+FAULT kevent failed fd 6, then who opened it last and who closed it last
+REC 24 kevent read fd 6 = -1 errno 9 thread 16bbcf000TRACE Instant(_value: 1421.461621166 seconds) read waits on 3
+TRACE Instant(_value: 1421.462022916 seconds) remove registration 7
+ < $s5AppleAAO0A7_DarwinE0B0O6KernelO0a1_b1_C6_EventE0D0O5QueueV6wakeupyyYbcyAL5ErrorOYKFyyYb < $s5AppleAAO0A7_DarwinE0B0O6KernelO0a1_b1_C6_EventE0D0O5QueueV8register6eventsySayAlIVG_tAL < $s5POSIXAAO6KernelO0B6_EventE0C0V6SourceV6kqueue7maximumAI6TaggedALVyAG8CardinalANVG_tAG6D < $s5POSIXAAO6KernelO0B6_EventE0C0V6SourceV6kqueue7maximumAI6TaggedALVyAG8CardinalANVG_tAG6D < $s5POSIXAAO6KernelO0B6_EventE0C0V6DriverV4_armyy6TaggedAKVyAGSuG_AG8InterestVtAI5ErrorOYKF < $s5POSIXAAO6KernelO0B6_EventE0C0V6SourceV3arm2id8interesty6TaggedAMVyAGSuG_AG8InterestVtAG < $s5POSIXAAO6KernelO0B6_EventE0C0V07Thread_C0E5ActorC4wait3for8interesty6TaggedANVyAGSuG_AG < _ZN5swift34runJobInEstablishedExecutorContextEPNS_3JobENS_17SerialExecutorRefENS_15TaskExe < _ZL17swift_job_runImplPN5swift3JobENS_17SerialExecutorRefE
+--
+FAULT close failed fd 6, then who opened it last and who closed it last
+REC 26 close fd 6 = -1 errno 9 thread 16bbcf000 < $s4HashAAO0A6_TableE0B0VACRi_zrlE8position03forA07context6equals6TaggedAJVyx7OrdinalALVGSg < $s18Hash_Table_Indexed02__aC0VAARi_zrlE6insertyqd__Sgqd__n6BufferAFO0E7_Linear5Store02__G8 < $s10Dictionary02__A0VAARi_zrlE6insert3key5valueqd_0_Sgqd__n_qd_0_nt18Hash_Table_Indexed02_ < $s5POSIXAAO6KernelO0B6_EventE0C0V6DriverV4_armyy6TaggedAKVyAGSuG_AG8InterestVtAI5ErrorOYKF < $s5POSIXAAO6KernelO0B6_EventE0C0V6SourceV3arm2id8interesty6TaggedAMVyAGSuG_AG8InterestVtAG < $s5POSIXAAO6KernelO0B6_EventE0C0V07Thread_C0E5ActorC4wait3for8interesty6TaggedANVyAGSuG_AG < _ZN5swift34runJobInEstablishedExecutorContextEPNS_3JobENS_17SerialExecutorRefENS_15TaskExe < _ZL17swift_job_runImplPN5swift3JobENS_17SerialExecutorRefE < $s6ThreadAAO8ExecutorC7PollingC4LoopC7runJobs33_73A509D7B50E83FDEF6D0700D2BF23D1LLyyF
+REC 20 kqueue fd -1 = 6 errno 0 thread 16bbcf000 < my_kqueue < $s5AppleAAO0A7_DarwinE0B0O6KernelO7ProcessO0a1_b1_C6_EventE10DescriptorV6create3pidAL3ISOA < $s5POSIXAAO6KernelO0B6_EventE0C0V07Thread_C0E5ActorC4wait4exity3ISOAMO0H5_9945E0011_9945_E < _ZN5swift34runJobInEstablishedExecutorContextEPNS_3JobENS_17SerialExecutorRefENS_15TaskExe < _ZL17swift_job_runImplPN5swift3JobENS_17SerialExecutorRefE < $s6ThreadAAO8ExecutorC7PollingC4LoopC7runJobs33_73A509D7B50E83FDEF6D0700D2BF23D1LLyyF < $s6ThreadAAO8ExecutorC7PollingC4LoopC3runyyF < $s6ThreadAAO8ExecutorC7PollingC6source16maxEventsPerPoll8override6thread4tickAF5POSIXALO6K < $s5POSIXAAO6KernelO0a1_B7_ThreadE0C0O0b1_C0E5SpawnV14callAsFunctiony3ISOALO0H5_9945E0011_9
+REC 23 close fd 6 = 0 errno 0 thread 16bbcf000 < $s4HashAAO0A6_TableE0B0VACRi_zrlE8position03forA07context6equals6TaggedAJVyx7OrdinalALVGSg < $s18Hash_Table_Indexed02__aC0VAARi_zrlE6insertyqd__Sgqd__n6BufferAFO0E7_Linear5Store02__G8 < $s10Dictionary02__A0VAARi_zrlE6insert3key5valueqd_0_Sgqd__n_qd_0_nt18Hash_Table_Indexed02_ < $s5POSIXAAO6KernelO0B6_EventE0C0V6SourceV8register10descriptor8interest7trigger6TaggedANVy < $s5POSIXAAO6KernelO0B6_EventE0C0V07Thread_C0E5ActorC4wait4exity3ISOAMO0H5_9945E0011_9945_E < _ZN5swift34runJobInEstablishedExecutorContextEPNS_3JobENS_17SerialExecutorRefENS_15TaskExe < _ZL17swift_job_runImplPN5swift3JobENS_17SerialExecutorRefE < $s6ThreadAAO8ExecutorC7PollingC4LoopC7runJobs33_73A509D7B50E83FDEF6D0700D2BF23D1LLyyF < $s6ThreadAAO8ExecutorC7PollingC4LoopC3runyyF
+FAULT kevent failed fd 6, then who opened it last and who closed it last
+REC 27 delete fd 6 = -1 errno 2 thread 16bbcf000 < $s5AppleAAO0A7_DarwinE0B0O6KernelO0a1_b1_C6_EventE0D0O5QueueV6wakeupyyYbcyAL5ErrorOYKFyyYb < $s5AppleAAO0A7_DarwinE0B0O6KernelO0a1_b1_C6_EventE0D0O5QueueV8register6eventsySayAlIVG_tAL < $s5POSIXAAO6KernelO0B6_EventE0C0V6SourceV6kqueue7maximumAI6TaggedALVyAG8CardinalANVG_tAG6D < $s5POSIXAAO6KernelO0B6_EventE0C0V6SourceV6kqueue7maximumAI6TaggedALVyAG8CardinalANVG_tAG6D < $s5POSIXAAO6KernelO0B6_EventE0C0V6DriverV11_deregisteryy6TaggedAKVyAGSuGAI5ErrorOYKF < $s5POSIXAAO6KernelO0B6_EventE0C0V6SourceV10deregister2idy6TaggedALVyAGSuG_tAG6DriverV5Erro < $s5POSIXAAO6KernelO0B6_EventE0C0V07Thread_C0E5ActorC10deregisteryy6TaggedALVyAGSuGF < $s5POSIXAAO6KernelO0B6_EventE0C0V07Thread_C0E5ActorC4wait4exity3ISOAMO0H5_9945E0011_9945_E < _ZN5swift34runJobInEstablishedExecutorContextEPNS_3JobENS_17SerialExecutorRefENS_15TaskExe
+REC 20 kqueue fd -1 = 6 errno 0 thread 16bbcf000 < my_kqueue < $s5AppleAAO0A7_DarwinE0B0O6KernelO7ProcessO0a1_b1_C6_EventE10DescriptorV6create3pidAL3ISOA < $s5POSIXAAO6KernelO0B6_EventE0C0V07Thread_C0E5ActorC4wait4exity3ISOAMO0H5_9945E0011_9945_E < _ZN5swift34runJobInEstablishedExecutorContextEPNS_3JobENS_17SerialExecutorRefENS_15TaskExe < _ZL17swift_job_runImplPN5swift3JobENS_17SerialExecutorRefE < $s6ThreadAAO8ExecutorC7PollingC4LoopC7runJobs33_73A509D7B50E83FDEF6D0700D2BF23D1LLyyF < $s6ThreadAAO8ExecutorC7PollingC4LoopC3runyyF < $s6ThreadAAO8ExecutorC7PollingC6source16maxEventsPerPoll8override6thread4tickAF5POSIXALO6K < $s5POSIXAAO6KernelO0a1_B7_ThreadE0C0O0b1_C0E5SpawnV14callAsFunctiony3ISOALO0H5_9945E0011_9
+REC 23 close fd 6 = 0 errno 0 thread 16bbcf000 < $s4HashAAO0A6_TableE0B0VACRi_zrlE8position03forA07context6equals6TaggedAJVyx7OrdinalALVGSg < $s18Hash_Table_Indexed02__aC0VAARi_zrlE6insertyqd__Sgqd__n6BufferAFO0E7_Linear5Store02__G8 < $s10Dictionary02__A0VAARi_zrlE6insert3key5valueqd_0_Sgqd__n_qd_0_nt18Hash_Table_Indexed02_ < $s5POSIXAAO6KernelO0B6_EventE0C0V6SourceV8register10descriptor8interest7trigger6TaggedANVy < $s5POSIXAAO6KernelO0B6_EventE0C0V07Thread_C0E5ActorC4wait4exity3ISOAMO0H5_9945E0011_9945_E < _ZN5swift34runJobInEstablishedExecutorContextEPNS_3JobENS_17SerialExecutorRefENS_15TaskExe < _ZL17swift_job_runImplPN5swift3JobENS_17SerialExecutorRefE < $s6ThreadAAO8ExecutorC7PollingC4LoopC7runJobs33_73A509D7B50E83FDEF6D0700D2BF23D1LLyyF < $s6ThreadAAO8ExecutorC7PollingC4LoopC3runyyF
+FAULT close failed fd 6, then who opened it last and who closed it last
+REC 28 close fd 6 = -1 errno 9 thread 16bbcf000 < $s5POSIXAAO6KernelO0B6_EventE0C0V6DriverV11_deregisteryy6TaggedAKVyAGSuGAI5ErrorOYKF < $s5POSIXAAO6KernelO0B6_EventE0C0V6SourceV10deregister2idy6TaggedALVyAGSuG_tAG6DriverV5Erro < $s5POSIXAAO6KernelO0B6_EventE0C0V07Thread_C0E5ActorC10deregisteryy6TaggedALVyAGSuGF < $s5POSIXAAO6KernelO0B6_EventE0C0V07Thread_C0E5ActorC4wait4exity3ISOAMO0H5_9945E0011_9945_E < _ZN5swift34runJobInEstablishedExecutorContextEPNS_3JobENS_17SerialExecutorRefENS_15TaskExe < _ZL17swift_job_runImplPN5swift3JobENS_17SerialExecutorRefE < $s6ThreadAAO8ExecutorC7PollingC4LoopC7runJobs33_73A509D7B50E83FDEF6D0700D2BF23D1LLyyF < $s6ThreadAAO8ExecutorC7PollingC4LoopC3runyyF < $s6ThreadAAO8ExecutorC7PollingC6source16maxEventsPerPoll8override6thread4tickAF5POSIXALO6K
+REC 20 kqueue fd -1 = 6 errno 0 thread 16bbcf000 < my_kqueue < $s5AppleAAO0A7_DarwinE0B0O6KernelO7ProcessO0a1_b1_C6_EventE10DescriptorV6create3pidAL3ISOA < $s5POSIXAAO6KernelO0B6_EventE0C0V07Thread_C0E5ActorC4wait4exity3ISOAMO0H5_9945E0011_9945_E < _ZN5swift34runJobInEstablishedExecutorContextEPNS_3JobENS_17SerialExecutorRefENS_15TaskExe < _ZL17swift_job_runImplPN5swift3JobENS_17SerialExecutorRefE < $s6ThreadAAO8ExecutorC7PollingC4LoopC7runJobs33_73A509D7B50E83FDEF6D0700D2BF23D1LLyyF < $s6ThreadAAO8ExecutorC7PollingC4LoopC3runyyF < $s6ThreadAAO8ExecutorC7PollingC6source16maxEventsPerPoll8override6thread4tickAF5POSIXALO6K < $s5POSIXAAO6KernelO0a1_B7_ThreadE0C0O0b1_C0E5SpawnV14callAsFunctiony3ISOALO0H5_9945E0011_9
+REC 23 close fd 6 = 0 errno 0 thread 16bbcf000 < $s4HashAAO0A6_TableE0B0VACRi_zrlE8position03forA07context6equals6TaggedAJVyx7OrdinalALVGSg < $s18Hash_Table_Indexed02__aC0VAARi_zrlE6insertyqd__Sgqd__n6BufferAFO0E7_Linear5Store02__G8 < $s10Dictionary02__A0VAARi_zrlE6insert3key5valueqd_0_Sgqd__n_qd_0_nt18Hash_Table_Indexed02_ < $s5POSIXAAO6KernelO0B6_EventE0C0V6SourceV8register10descriptor8interest7trigger6TaggedANVy < $s5POSIXAAO6KernelO0B6_EventE0C0V07Thread_C0E5ActorC4wait4exity3ISOAMO0H5_9945E0011_9945_E < _ZN5swift34runJobInEstablishedExecutorContextEPNS_3JobENS_17SerialExecutorRefENS_15TaskExe < _ZL17swift_job_runImplPN5swift3JobENS_17SerialExecutorRefE < $s6ThreadAAO8ExecutorC7PollingC4LoopC7runJobs33_73A509D7B50E83FDEF6D0700D2BF23D1LLyyF < $s6ThreadAAO8ExecutorC7PollingC4LoopC3runyyF
+FAULT kevent failed fd 6, then who opened it last and who closed it last
+TRACE Instant(_value: 1421.730968625 seconds) exit wait failed 95468 right(Platform error (posix(9)))
+TRACE Instant(_value: 1421.731794833 seconds) exit wait ends 95468
+REC 33 kevent read fd 6 = -1 errno 9 thread 16bbcf000TRACE Instant(_value: 1421.732308125 seconds) cancelAsyncIO 95468
+--
+FAULT close failed fd 6, then who opened it last and who closed it last
+REC 34 close fd 6 = -1 errno 9 thread 16bbcf000 < $s4HashAAO0A6_TableE0B0VACRi_zrlE8position03forA07context6equals6TaggedAJVyx7OrdinalALVGSg < $s18Hash_Table_Indexed02__aC0VAARi_zrlE6insertyqd__Sgqd__n6BufferAFO0E7_Linear5Store02__G8 < $s10Dictionary02__A0VAARi_zrlE6insert3key5valueqd_0_Sgqd__n_qd_0_nt18Hash_Table_Indexed02_ < $s5POSIXAAO6KernelO0B6_EventE0C0V6DriverV4_armyy6TaggedAKVyAGSuG_AG8InterestVtAI5ErrorOYKF < $s5POSIXAAO6KernelO0B6_EventE0C0V6SourceV3arm2id8interesty6TaggedAMVyAGSuG_AG8InterestVtAG < $s5POSIXAAO6KernelO0B6_EventE0C0V07Thread_C0E5ActorC4wait3for8interesty6TaggedANVyAGSuG_AG < _ZN5swift34runJobInEstablishedExecutorContextEPNS_3JobENS_17SerialExecutorRefENS_15TaskExe < _ZL17swift_job_runImplPN5swift3JobENS_17SerialExecutorRefE < $s6ThreadAAO8ExecutorC7PollingC4LoopC7runJobs33_73A509D7B50E83FDEF6D0700D2BF23D1LLyyF
+REC 29 kqueue fd -1 = 6 errno 0 thread 16bbcf000 < my_kqueue < $s5AppleAAO0A7_DarwinE0B0O6KernelO7ProcessO0a1_b1_C6_EventE10DescriptorV6create3pidAL3ISOA < $s5POSIXAAO6KernelO0B6_EventE0C0V07Thread_C0E5ActorC4wait4exity3ISOAMO0H5_9945E0011_9945_E < _ZN5swift34runJobInEstablishedExecutorContextEPNS_3JobENS_17SerialExecutorRefENS_15TaskExe < _ZL17swift_job_runImplPN5swift3JobENS_17SerialExecutorRefE < $s6ThreadAAO8ExecutorC7PollingC4LoopC7runJobs33_73A509D7B50E83FDEF6D0700D2BF23D1LLyyF < $s6ThreadAAO8ExecutorC7PollingC4LoopC3runyyF < $s6ThreadAAO8ExecutorC7PollingC6source16maxEventsPerPoll8override6thread4tickAF5POSIXALO6K < $s5POSIXAAO6KernelO0a1_B7_ThreadE0C0O0b1_C0E5SpawnV14callAsFunctiony3ISOALO0H5_9945E0011_9
+REC 32 close fd 6 = 0 errno 0 thread 16bbcf000 < $s4HashAAO0A6_TableE0B0VACRi_zrlE8position03forA07context6equals6TaggedAJVyx7OrdinalALVGSg < $s18Hash_Table_Indexed02__aC0VAARi_zrlE6insertyqd__Sgqd__n6BufferAFO0E7_Linear5Store02__G8 < $s10Dictionary02__A0VAARi_zrlE6insert3key5valueqd_0_Sgqd__n_qd_0_nt18Hash_Table_Indexed02_ < $s5POSIXAAO6KernelO0B6_EventE0C0V6SourceV8register10descriptor8interest7trigger6TaggedANVy < $s5POSIXAAO6KernelO0B6_EventE0C0V07Thread_C0E5ActorC4wait4exity3ISOAMO0H5_9945E0011_9945_E < _ZN5swift34runJobInEstablishedExecutorContextEPNS_3JobENS_17SerialExecutorRefENS_15TaskExe < _ZL17swift_job_runImplPN5swift3JobENS_17SerialExecutorRefE < $s6ThreadAAO8ExecutorC7PollingC4LoopC7runJobs33_73A509D7B50E83FDEF6D0700D2BF23D1LLyyF < $s6ThreadAAO8ExecutorC7PollingC4LoopC3runyyF
+HANGS fork: 0 up to input 150 of 150 in 54 s
+HANGS mode plain
+HANGS fork hang input 0 operation bytes bytes 212 separator: nil, limit: Optional(8), wide: false, code: 210, signal: nil)	
+0	input	Talk(pieces: [[226, 10], [226, 226, 128, 12, 226, 12], [108, 105, 110, 101, 108, 1
+-- trace
+TRACE Instant(_value: 1477.0041484160001 seconds) exit wait begins 98226
+TRACE Instant(_value: 1477.004173708 seconds) exit wait begins 98226
+TRACE Instant(_value: 1477.0041450410001 seconds) attach 5
+TRACE Instant(_value: 1477.0042670829998 seconds) remove registration 9
+TRACE Instant(_value: 1477.004337208 seconds) read waits on 3
+TRACE Instant(_value: 1477.0043878749998 seconds) failedToReadFromProcess 5 Bad file descriptor
+TRACE Instant(_value: 1477.004438208 seconds) remove registration 5
+TRACE Instant(_value: 1477.004352833 seconds) exit wait failed 98226 right(Platform error (posix(9)))
+TRACE Instant(_value: 1477.0044955409999 seconds) read cancelled 3
+TRACE Instant(_value: 1477.004518625 seconds) remove registration 3
+TRACE Instant(_value: 1477.0045050830001 seconds) exit wait ends 98226
+TRACE Instant(_value: 1477.004662416 seconds) exit wait begins 98226
+TRACE Instant(_value: 1477.0047525409998 seconds) exit wait failed 98226 right(Platform error (posix(9)))
+TRACE Instant(_value: 1477.004783958 seconds) exit wait ends 98226
+-- record
+-- ps
+98226 98221 Z<   <defunct>
+-- lsof
+Same    98221 runner    8u  KQUEUE                                     count=0, state=0xa
+-- sample
+Call graph:
+    653 Thread_213390   DispatchQueue_1: com.apple.main-thread  (serial)
+    + 653 start  (in dyld) + 6688  [0x190cc3e80]
+    +   653 main  (in Same) + 92  [0x10445d34c]  main.swift:23
+HANGS fork hang input 0 operation dialogue bytes 212 separator: nil, limit: Optional(8), wide: false, code: 210, signal: nil)	
+0	input	Talk(pieces: [[226, 10], [226, 226, 128, 12, 226, 12], [108, 105, 110, 101, 108, 1
+-- trace
+TRACE Instant(_value: 1487.411968916 seconds) remove registration 6
+TRACE Instant(_value: 1487.412558791 seconds) remove registration 4
+TRACE Instant(_value: 1487.412580083 seconds) remove registration 5
+TRACE Instant(_value: 1487.412891458 seconds) attach 7
+TRACE Instant(_value: 1487.41315675 seconds) exit wait begins 98746
+TRACE Instant(_value: 1487.414774708 seconds) attach 3
+TRACE Instant(_value: 1487.415885333 seconds) failedToReadFromProcess 3 Bad file descriptor
+TRACE Instant(_value: 1487.415961166 seconds) remove registration 3
+TRACE Instant(_value: 1487.41598275 seconds) remove registration 7
+TRACE Instant(_value: 1487.416119458 seconds) exit wait begins 98746
+TRACE Instant(_value: 1487.416619208 seconds) exit wait failed 98746 right(Platform error (posix(9)))
+TRACE Instant(_value: 1487.416900375 seconds) exit wait ends 98746
+-- record
+-- ps
+98746 98737 Z<   <defunct>
+-- lsof
+Same    98737 runner    8u  KQUEUE                                     count=0, state=0xa
+-- sample
+Call graph:
+    543 Thread_214416   DispatchQueue_1: com.apple.main-thread  (serial)
+    + 543 start  (in dyld) + 6688  [0x190cc3e80]
+    +   543 main  (in Same) + 92  [0x104cc534c]  main.swift:23
+HANGS fork hang input 12 operation dialogue bytes 187 separator: Optional(["-", "-"]), limit: Optional(131072), wide: false, code: 90, signal: nil)	
+HANGS fork hang input 29 operation bytes bytes 580195 separator: Optional(["\\n"]), limit: Optional(131072), wide: false, code: 105, signal: nil)	
+HANGS fork hang input 29 operation dialogue bytes 580195 separator: Optional(["\\n"]), limit: Optional(131072), wide: false, code: 105, signal: nil)	
+HANGS fork hang input 34 operation dialogue bytes 152 separator: nil, limit: Optional(2), wide: false, code: 60, signal: nil)	
+HANGS fork hang input 45 operation dialogue bytes 485 separator: Optional(["a", "\\n"]), limit: Optional(16), wide: false, code: 111, signal: nil)	
+HANGS fork hang input 90 operation bytes bytes 1000092 separator: nil, limit: nil, wide: false, code: 171, signal: nil)	
+HANGS faults 0
+HANGS fork: 8 up to input 45 of 150 in 68 s
+== all hangs
+HANGS record 2
+HANGS build exit 1
+HANGS mode record
+HANGS faults 6
+HANGS fork: 0 up to input 150 of 150 in 54 s
+HANGS mode plain
+HANGS fork hang input 0 operation bytes bytes 212 separator: nil, limit: Optional(8), wide: false, code: 210, signal: nil)	
+HANGS fork hang input 0 operation dialogue bytes 212 separator: nil, limit: Optional(8), wide: false, code: 210, signal: nil)	
+HANGS fork hang input 12 operation dialogue bytes 187 separator: Optional(["-", "-"]), limit: Optional(131072), wide: false, code: 90, signal: nil)	
+HANGS fork hang input 29 operation bytes bytes 580195 separator: Optional(["\\n"]), limit: Optional(131072), wide: false, code: 105, signal: nil)	
+HANGS fork hang input 29 operation dialogue bytes 580195 separator: Optional(["\\n"]), limit: Optional(131072), wide: false, code: 105, signal: nil)	
+HANGS fork hang input 34 operation dialogue bytes 152 separator: nil, limit: Optional(2), wide: false, code: 60, signal: nil)	
+HANGS fork hang input 45 operation dialogue bytes 485 separator: Optional(["a", "\\n"]), limit: Optional(16), wide: false, code: 111, signal: nil)	
+HANGS fork hang input 90 operation bytes bytes 1000092 separator: nil, limit: nil, wide: false, code: 171, signal: nil)	
+HANGS faults 0
+HANGS fork: 8 up to input 45 of 150 in 68 s
+✔ Test hangs() passed after 893.729 seconds.
+✔ Suite Diagnose passed after 893.730 seconds.
+✔ Test run with 2 tests in 1 suite passed after 893.730 seconds.
