@@ -1,0 +1,12 @@
+===== SUMMARY (pkg rule-forks/swift-configuration@job-8988 --filter probeFoundation, exit 1) =====
+rule-forks/swift-configuration c68f99c
+✘ Test probeFoundation() failed after 0.014 seconds with 1 issue.
+✘ Test probeFoundation() recorded an issue at ProbeTests.swift:55:17: Issue recorded
+✘ Test run with 1 test in 0 suites failed after 0.016 seconds with 1 issue.
+----- failed expectations -----
+✘ Test probeFoundation() recorded an issue at ProbeTests.swift:55:17: Issue recorded
+↳ PROBE
+  json "{\"k\":1,\"k\":2}": {"k": <__NSCFNumber '1' S=false I=1 D=1.0 B=true data=false date=false>}
+  json "{\"k\":1,\"k\":2,\"k\":3}": {"k": <__NSCFNumber '1' S=false I=1 D=1.0 B=true data=false date=false>}
+  json "{\"k\":{\"a\":1},\"k\":{\"b\":2}}": {"k": {"a": <__NSCFNumber '1' S=false I=1 D=1.0 B=true data=false date=false>}}
+----- error lines -----

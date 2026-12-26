@@ -1,0 +1,399 @@
+[2811 / 3692] String
+[2812 / 3696] Storage
+[2814 / 3700] Token
+[2828 / 3704] Memory Allocation
+[2831 / 3708] Memory Inline
+[2852 / 3708] ASCII
+[2860 / 3708] Token-product
+[2864 / 3712] ASCII
+[2866 / 3712] Token
+[2870 / 3712] Storage
+[2871 / 3712] ASCII
+[2874 / 3712] ASCII
+[2881 / 3712] Memory Small
+[2883 / 3712] Memory Allocation-product
+[2886 / 3712] Memory Allocation
+[2891 / 3712] Affine
+[2892 / 3712] ASCII-product
+[2894 / 3712] Buffer
+[2895 / 3713] Ordinal
+[2896 / 3714] Cursor
+[2898 / 3715] Cursor-product
+[2902 / 3727] Time
+[2903 / 3727] Buffer Storage
+[2906 / 3731] Terminal
+[2907 / 3731] Memory Small
+[2927 / 3731] Buffer Storage
+[2932 / 3731] Time-product
+[2933 / 3731] Time-product
+[2936 / 3731] Time
+[2937 / 3731] Cursor-product
+[2940 / 3731] Memory Small
+[2944 / 3734] Buffer Slots
+[2947 / 3742] Terminal
+[2952 / 3746] Sequence
+[2960 / 3746] Sequence
+[2962 / 3746] Lexer
+[2977 / 3746] Lexer
+[2980 / 3746] Buffer Slots-product
+[2985 / 3748] Buffer Linear
+[2987 / 3748]
+[2991 / 3756] Buffer Linear
+[2994 / 3756] Buffer Ring
+[3006 / 3756] Buffer Ring-product
+[3007 / 3756] Buffer Sharing
+[3010 / 3758] Clock Concurrency
+[3012 / 3762] Stack
+[3014 / 3762] Stack
+[3021 / 3766] Stack
+[3022 / 3766] Stack
+[3024 / 3766] Clock Concurrency
+[3031 / 3766] Clock Concurrency-product
+[3034 / 3768]
+[3035 / 3769] Radix
+[3040 / 3781] Heap
+[3040 / 3781] Radix-product
+[3058 / 3781] Buffer Sharing
+[3062 / 3781] Heap-product
+[3064 / 3781] Hash Table-product
+[3066 / 3781] Heap
+[3068 / 3782] Queue
+[3074 / 3783] Indexed
+[3076 / 3783] Cyclic
+[3081 / 3791] Fixed
+[3083 / 3791] Fixed
+[3085 / 3791] Fixed
+[3092 / 3791] Fixed-product
+[3100 / 3791] DequeModule-product
+[3102 / 3793]
+[3105 / 3801] Store
+[3109 / 3801] Queue
+[3123 / 3801] Deque
+[3126 / 3803]
+[3129 / 3811] Set
+[3132 / 3811] Array
+[3140 / 3811] Hash Table Indexed
+[3149 / 3811]
+[3152 / 3812] Parity
+[3156 / 3815] Dictionary
+[3158 / 3819] Set Ordered
+[3161 / 3831] Async Waiter
+[3181 / 3831] Set Ordered-product
+[3189 / 3831] Graph
+[3192 / 3831] Set Ordered
+[3195 / 3831] Dictionary-product
+[3199 / 3831] Async Waiter
+[3205 / 3835] Async Semaphore
+[3208 / 3843] Async Channel
+[3209 / 3847] Async Semaphore
+[3216 / 3847] Graph
+[3231 / 3851] Graph-product
+[3232 / 3851] Graph-product
+[3233 / 3851] Machine
+[3238 / 3851] Collection
+[3246 / 3851] Dictionary Ordered-product
+[3247 / 3851] Shear
+[3250 / 3851] Dictionary Ordered
+[3252 / 3851] Async Channel
+[3254 / 3852]
+[3257 / 3857] Machine
+[3259 / 3861] Machine
+[3262 / 3861] Machine
+[3273 / 3861] Async Broadcast
+[3276 / 3861] Async Broadcast
+[3278 / 3861] Division
+[3282 / 3862]
+[3284 / 3862]
+[3295 / 3863]
+[3298 / 3863] Stream
+[3303 / 3869] Parser
+[3304 / 3873] Product Macro Plugin
+[3306 / 3873] Parser
+[3315 / 3873] Parser
+[3318 / 3873] Product Macro Plugin
+[3320 / 3873] ASCII
+[3321 / 3873] Stream
+[3327 / 3874] Buffer
+[3330 / 3875]
+[3333 / 3883] Async Sequence
+[3334 / 3883] Binary
+[3336 / 3883] Binary
+[3343 / 3883] Async Sequence
+[3348 / 3883] Async Sequence
+[3349 / 3883] Async Sequence-product
+[3351 / 3883] Binary
+[3354 / 3885] Async Sequence
+[3357 / 3893] IETF RFC 4648
+[3360 / 3893] Path
+[3371 / 3893] Path-product
+[3372 / 3893] Source
+[3373 / 3893] Source
+[3375 / 3893] Path
+[3378 / 3893] Buffer Linear
+[3380 / 3895] Product Macro Plugin
+[3385 / 3905] Binary Parser
+[3387 / 3913] Async Sequence Clock
+[3394 / 3913] Source
+[3400 / 3913] Source
+[3404 / 3913] Async Sequence Clock
+[3409 / 3913] Log
+[3414 / 3913] Binary Parser
+[3420 / 3913] Binary Parser
+[3422 / 3913] Coder
+[3424 / 3913] Binary Parser-product
+[3425 / 3913] Binary Parser-product
+[3431 / 3913] Buffer Linear
+[3433 / 3914]
+[3435 / 3916] ASCII Grammar
+[3436 / 3920] Log
+[3437 / 3924] AsyncAlgorithms
+[3440 / 3929] Log
+[3446 / 3929] Log
+[3447 / 3929] Log-product
+[3464 / 3929] Log
+[3465 / 3929] ASCII Grammar
+[3467 / 3929] ASCII Grammar-product
+[3469 / 3929] AsyncAlgorithms
+[3472 / 3931] Logging
+[3473 / 3935] Product Macro
+[3475 / 3939] Logging
+[3477 / 3939] Product Macro
+[3484 / 3939] Product Macro
+[3485 / 3939] Product Macro-product
+[3493 / 3939] Logging-product
+[3496 / 3939] Buffer Ring-product
+[3500 / 3939] Fixed
+[3502 / 3942] ISO 9945
+[3504 / 3946] IETF RFC 8259
+[3505 / 3946] Logging
+[3508 / 3957] ISO 9945
+[3522 / 3957] ISO 9945
+[3523 / 3957] ISO 9945
+[3524 / 3957] ISO 9945
+[3525 / 3957] ISO 9945
+[3526 / 3957] ISO 9945
+[3531 / 3957] ISO 9945
+[3532 / 3957] ISO 9945-product
+[3533 / 3957] IETF RFC 8259-product
+[3534 / 3957] IETF RFC 8259-product
+[3535 / 3957] JSON
+[3537 / 3957] JSON
+[3539 / 3957] IETF RFC 8259
+[3541 / 3972] POSIX
+[3542 / 3972] JSON
+[3543 / 3972] ISO 9945 Kernel Time
+[3544 / 3976] POSIX
+[3545 / 3980] JSON
+[3548 / 3984] POSIX
+[3555 / 3984] ISO 9945 Kernel Time
+[3561 / 3984] ISO 9945 Kernel System
+[3562 / 3988] ISO 9945 Kernel Thread
+[3563 / 3993] ISO 9945 Kernel Signal
+[3564 / 3997] ISO 9945 Kernel System
+[3567 / 4001] ISO 9945 Kernel Thread
+[3574 / 4001] ISO 9945 Kernel System
+[3586 / 4001] ISO 9945 Kernel Memory
+[3587 / 4005] ISO 9945 Kernel Poll
+[3590 / 4010] ISO 9945 Kernel Signal
+[3597 / 4018] ISO 9945 Kernel Identity
+[3611 / 4022] ISO 9945 Kernel File
+[3615 / 4034] ISO 9945 Kernel Clock
+[3619 / 4034] ISO 9945 Kernel File
+[3647 / 4034] ISO 9945 Kernel Clock
+[3654 / 4034] ISO 9945 Kernel Environment
+[3662 / 4034] JSON-product
+[3664 / 4034] ISO 9945 Kernel File
+[3665 / 4034] ISO 9945 Kernel File
+[3673 / 4034] ISO 9945 Kernel Thread
+[3673 / 4034] ISO 9945 Kernel Time-product
+[3674 / 4034] ISO 9945 Kernel Time-product
+[3678 / 4034] JSON
+[3679 / 4034] ISO 9945 Kernel Terminal-product
+[3681 / 4034] ISO 9945 Kernel System
+[3682 / 4034] ISO 9945 Kernel System-product
+[3686 / 4034] ISO 9945 Kernel Signal
+[3687 / 4034] ISO 9945 Kernel Signal-product
+[3690 / 4034] ISO 9945 Kernel System
+[3691 / 4034] POSIX Kernel Signal
+[3693 / 4034] ISO 9945 Kernel Signal
+[3694 / 4034] POSIX Kernel Process
+[3697 / 4034] POSIX Kernel Process
+[3701 / 4034] ISO 9945 Kernel Memory-product
+[3703 / 4034] ISO 9945 Kernel Memory
+[3704 / 4034] ISO 9945 Kernel Memory-product
+[3706 / 4034] POSIX Kernel Identity
+[3709 / 4034] ISO 9945 Kernel Identity
+[3711 / 4034] ISO 9945 Kernel File
+[3712 / 4034] POSIX Kernel File
+[3716 / 4034] ISO 9945 Kernel Directory
+[3718 / 4034] ISO 9945 Kernel Environment
+[3720 / 4034] ISO 9945 Kernel Clock-product
+[3727 / 4040] POSIX Loader
+[3733 / 4043] POSIX Loader
+[3739 / 4043] POSIX Kernel Thread
+[3749 / 4046] POSIX Kernel Signal
+[3751 / 4053] Apple Darwin Kernel Event
+[3754 / 4057] POSIX Kernel System
+[3761 / 4057] POSIX Kernel Signal
+[3768 / 4057] Apple Darwin Kernel Event
+[3776 / 4057] POSIX Kernel Signal-product
+[3778 / 4057] POSIX Kernel Signal-product
+[3780 / 4057] POSIX Kernel Signal-product
+[3783 / 4059] Apple Darwin Kernel Event
+[3786 / 4067] POSIX Kernel Identity
+[3789 / 4067] POSIX Kernel Process
+[3801 / 4067] POSIX Kernel Process-product
+[3804 / 4067]
+[3805 / 4068] POSIX Kernel Identity-product
+[3808 / 4071] POSIX Kernel Environment
+[3810 / 4079] POSIX Kernel File
+[3813 / 4087] POSIX Kernel Descriptor
+[3827 / 4087] POSIX Kernel File
+[3831 / 4087] POSIX Kernel File
+[3840 / 4087] POSIX Kernel File-product
+[3841 / 4087] POSIX Kernel File-product
+[3843 / 4087] POSIX Kernel Environment
+[3844 / 4087] POSIX Kernel File-product
+[3846 / 4087] POSIX Kernel Environment
+[3851 / 4087] IETF RFC 768-product
+[3853 / 4087] Heap
+[3853 / 4087] Heap-product
+[3854 / 4088] Heap-product
+[3857 / 4092] Queue
+[3860 / 4092] ISO 9945 Kernel Lock
+[3870 / 4096] POSIX Kernel Memory
+[3872 / 4103] POSIX Kernel Terminal
+[3874 / 4103] POSIX Kernel Poll
+[3877 / 4107] POSIX Kernel Terminal
+[3886 / 4111] POSIX Kernel Terminal
+[3900 / 4111] POSIX Kernel Terminal
+[3909 / 4111] POSIX Kernel Poll
+[3912 / 4111] POSIX Kernel Memory-product
+[3918 / 4113] Clock Concurrency-product
+[3919 / 4114] Queue-product
+[3923 / 4126] POSIX Kernel Lock
+[3931 / 4126] Kernel Signal
+[3937 / 4126] POSIX Kernel Lock-product
+[3940 / 4126] POSIX Kernel Lock
+[3949 / 4126] ISO 9945 Kernel Socket Address
+[3949 / 4126] Kernel Signal-product
+[3951 / 4126] Async Waiter
+[3953 / 4126] Async Waiter
+[3954 / 4127]
+[3957 / 4127] Set-product
+[3962 / 4131] ISO 9945 Kernel Socket
+[3963 / 4131] ISO 9945 Kernel Socket
+[3964 / 4131] ISO 9945 Kernel Socket
+[3965 / 4131] ISO 9945 Kernel Socket
+[3966 / 4131] ISO 9945 Kernel Socket Address
+[3973 / 4132]
+[3975 / 4132]
+[3977 / 4133]
+[3979 / 4137] POSIX Kernel Socket
+[3980 / 4137] POSIX Kernel Socket
+[3988 / 4142] POSIX Kernel Socket
+[3989 / 4142] POSIX Kernel Socket
+[3991 / 4142] POSIX Kernel Socket-product
+[3992 / 4142] POSIX Kernel Socket-product
+[3996 / 4142] Apple Darwin Kernel
+[4000 / 4142] Apple Darwin Kernel
+[4003 / 4143]
+[4006 / 4143] IETF RFC 4648
+[4008 / 4143] Path
+[4011 / 4143] Source
+[4013 / 4143]
+[4015 / 4143] POSIX
+[4018 / 4147] ISO 9945 Kernel Thread
+[4025 / 4147] ISO 9945 Kernel Identity
+[4028 / 4147] ISO 9945 Kernel Directory
+[4033 / 4147] Apple Darwin Kernel System
+[4034 / 4147] Apple Darwin Kernel System
+[4043 / 4147] Apple Darwin Kernel System
+[4048 / 4148] Logging
+[4051 / 4148]
+[4054 / 4148] ISO 9945 Kernel Lock
+[4060 / 4148] POSIX Kernel File-product
+[4064 / 4148] ISO 9945 Kernel Socket
+[4067 / 4148] Darwin Kernel
+[4071 / 4152] Darwin Kernel
+[4072 / 4152] Darwin Kernel
+[4080 / 4153] Kernel
+[4084 / 4157] Kernel
+[4085 / 4157] Kernel
+[4092 / 4159]
+[4094 / 4163] UnixSignals
+[4095 / 4168]
+[4101 / 4168] UnixSignals
+[4103 / 4168] UnixSignals
+[4105 / 4168] UnixSignals
+[4106 / 4168] SystemPackage
+[4107 / 4168] UnixSignals
+[4108 / 4168] UnixSignals
+[4108 / 4168] ServiceLifecycle
+[4116 / 4168] SystemPackage
+[4117 / 4169] ServiceLifecycle
+[4119 / 4174] Configuration
+[4120 / 4174] ServiceLifecycle
+[4122 / 4174] ServiceLifecycle
+[4128 / 4174] Configuration
+[4129 / 4189]
+[4130 / 4189]
+[4134 / 4189] ServiceLifecycle
+[4136 / 4189]
+[4139 / 4189]
+[4140 / 4189]
+[4141 / 4189]
+[4142 / 4189]
+[4145 / 4189] Configuration
+[4146 / 4189] Configuration
+[4147 / 4189] Configuration
+[4148 / 4189] Configuration
+[4153 / 4190]
+[4154 / 4190] ConfigurationTestingInternal
+[4159 / 4196] Configuration-product
+[4159 / 4196]
+[4164 / 4196] ConfigurationTestingInternal
+[4165 / 4196] ConfigurationTestingInternal
+[4173 / 4197] ConfigurationTestingInternal
+[4173 / 4197] ConfigurationTesting
+[4175 / 4199] ConfigurationTesting
+[4183 / 4199] ConfigurationTesting
+[4184 / 4199] ConfigurationTesting
+[4189 / 4200] ConfigurationTests-product
+[4193 / 4204] ConfigurationTests-product
+[4194 / 4204] ConfigurationTests-product
+[4198 / 4204] ConfigurationTests-product
+[4200 / 4204] ConfigurationTests-product
+[4202 / 4204] ConfigurationTests-product
+Build complete! (248.56 sec)
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Test probeFoundation() started.
+✘ Test probeFoundation() recorded an issue at ProbeTests.swift:55:17: Issue recorded
+↳ PROBE
+  json "{\"k\":1,\"k\":2}": {"k": <__NSCFNumber '1' S=false I=1 D=1.0 B=true data=false date=false>}
+  json "{\"k\":1,\"k\":2,\"k\":3}": {"k": <__NSCFNumber '1' S=false I=1 D=1.0 B=true data=false date=false>}
+  json "{\"k\":{\"a\":1},\"k\":{\"b\":2}}": {"k": {"a": <__NSCFNumber '1' S=false I=1 D=1.0 B=true data=false date=false>}}
+  json "{\"k\":null,\"k\":2}": {"k": <NSNull '<null>' S=false I=- D=- B=- data=false date=false>}
+  json "{\"k\":2,\"k\":null}": {"k": <__NSCFNumber '2' S=false I=2 D=2.0 B=- data=false date=false>}
+  json "{\"k\":1e400,\"k\":2}": refused
+  json "{\"k\":2,\"k\":1e400}": refused
+  json "{\"k\":1e400}": refused
+  json "{\"é\":1,\"é\":2}": {"é": <__NSCFNumber '2' S=false I=2 D=2.0 B=- data=false date=false>}
+  json "{\"s\":\"x\",\"i\":1,\"d\":1.5,\"w\":1.0,\"t\":true,\"f\":false,\"n\":null,\"a\":[1,true,\"x\"],\"e\":[],\"big\":18446744073709551615,\"huge\":123456789012345678901234567890,\"min\":-9223372036854775808,\"z\":-0.0,\"l\":0.1000000000000000055511151231257827}": {"a": <__NSArrayI '(
+      1,
+      1,
+      x
+  )' S=false I=- D=- B=- data=false date=false> [<__NSCFNumber '1' S=false I=1 D=1.0 B=true data=false date=false>, <__NSCFBoolean '1' S=false I=1 D=1.0 B=true data=false date=false>, <NSTaggedPointerString 'x' S=true I=- D=- B=- data=false date=false>], "big": <__NSCFNumber '18446744073709551615' S=false I=- D=- B=- data=false date=false>, "d": <__NSCFNumber '1.5' S=false I=- D=1.5 B=- data=false date=false>, "e": <__NSArray0 '(
+  )' S=false I=- D=- B=- data=false date=false> [], "f": <__NSCFBoolean '0' S=false I=0 D=0.0 B=false data=false date=false>, "huge": <NSDecimalNumber '123456789012345678901234567890' S=false I=- D=1.2345678901234568e+29 B=- data=false date=false>, "i": <__NSCFNumber '1' S=false I=1 D=1.0 B=true data=false date=false>, "l": <NSDecimalNumber '0.1000000000000000055511151231257827' S=false I=- D=0.10000000000000005 B=- data=false date=false>, "min": <__NSCFNumber '-9223372036854775808' S=false I=-9223372036854775808 D=-9.223372036854776e+18 B=- data=false date=false>, "n": <NSNull '<null>' S=false I=- D=- B=- data=false date=false>, "s": <NSTaggedPointerString 'x' S=true I=- D=- B=- data=false date=false>, "t": <__NSCFBoolean '1' S=false I=1 D=1.0 B=true data=false date=false>, "w": <__NSCFNumber '1' S=false I=1 D=1.0 B=true data=false date=false>, "z": <__NSCFNumber '-0' S=false I=0 D=-0.0 B=false data=false date=false>}
+  plist xml dup: {"k": <__NSCFNumber '2' S=false I=2 D=2.0 B=- data=false date=false>}
+  plist xml types: {"a": <__NSArrayM '(
+      {length = 3, bytes = 0x010203},
+      1
+  )' S=false I=- D=- B=- data=false date=false> [<__NSCFData '{length = 3, bytes = 0x010203}' S=false I=- D=- B=- data=true date=false>, <__NSCFBoolean '1' S=false I=1 D=1.0 B=true data=false date=false>], "big": <__NSCFNumber '18446744073709551615' S=false I=- D=- B=- data=false date=false>, "d": <__NSCFData '{length = 3, bytes = 0x010203}' S=false I=- D=- B=- data=true date=false>, "date": <__NSTaggedDate '2001-01-01 00:00:00 +0000' S=false I=- D=- B=- data=false date=true>, "e": <__NSCFData '{length = 0, bytes = 0x}' S=false I=- D=- B=- data=true date=false>, "i": <__NSCFNumber '1' S=false I=1 D=1.0 B=true data=false date=false>, "inf": <__NSCFNumber 'inf' S=false I=- D=inf B=- data=false date=false>, "nan": <__NSCFNumber 'nan' S=false I=- D=nan B=- data=false date=false>, "r": <__NSCFNumber '2.5' S=false I=- D=2.5 B=- data=false date=false>, "s": <NSTaggedPointerString 'x' S=true I=- D=- B=- data=false date=false>, "t": <__NSCFBoolean '1' S=false I=1 D=1.0 B=true data=false date=false>, "w": <__NSCFNumber '1' S=false I=1 D=1.0 B=true data=false date=false>}
+  plist binary dup two objects: {"k": <__NSCFNumber '1' S=false I=1 D=1.0 B=true data=false date=false>}
+✘ Test probeFoundation() failed after 0.014 seconds with 1 issue.
+✘ Test run with 1 test in 0 suites failed after 0.016 seconds with 1 issue.
+Note: Some test targets reported failures:
+  - ConfigurationTests (Swift Testing)
