@@ -1,0 +1,399 @@
+    280: has id=262
+    281: has id=252
+    282: has id=237
+    283: insert id=264 g=66
+    284: remove id=242 @5
+    285: insert id=265 g=66
+    286: insert id=266 g=66
+    287: mutate@20 262→267 g65→g66
+    288: has id=245
+    289: insert id=268 g=67
+    290: dup id=258
+    291: insert id=269 g=67
+    292: insert id=270 g=67
+    293: insert id=271 g=67
+    294: remove id=263 @21
+    295: pos id=258 @8
+    296: absent id=272
+    297: has id=238
+    298: insert id=273 g=68
+    299: insert id=274 g=68
+    300: insert id=275 g=68
+    301: wipe keep=true
+    302: insert id=276 g=69
+    303: pos id=276 @0
+    304: remove id=276 @0
+    305: insert id=277 g=69
+    306: has id=277
+    307: burst ×8 ids 278..285
+    308: insert id=286 g=71
+    309: remove id=281 @4
+    310: has id=286
+    311: has id=285
+    312: insert id=287 g=71
+    313: mutate@6 284→288 g71→g72
+    314: dup id=280
+    315: insert id=289 g=72
+    316: has id=289
+    317: insert id=290 g=72
+    318: mutate@0 277→291 g69→g72
+    319: pos id=289 @10
+    320: has id=289
+    321: miss id=292
+    322: insert id=293 g=73
+    323: has id=289
+    324: insert id=294 g=73
+    325: pos id=288 @6
+    326: insert id=295 g=73
+    327: remove id=278 @1
+    328: mutate@1 279→296 g69→g74
+    329: insert id=297 g=74
+    330: dup id=291
+    331: insert id=298 g=74
+    332: has id=285
+    333: remove id=288 @5
+    334: absent id=299
+    335: absent id=300
+    336: remove id=290 @9
+    337: has id=286
+    338: remove id=280 @2
+    339: remove id=286 @5
+    340: pos id=295 @9
+    341: has id=282
+    342: has id=289
+    343: insert id=301 g=75
+    344: insert id=302 g=75
+    345: absent id=303
+    346: dup id=302
+    347: remove id=287 @5
+    348: wipe keep=false
+    349: insert id=304 g=76
+    350: burst ×8 ids 305..312
+    351: remove id=306 @2
+    352: absent id=313
+    353: remove id=305 @1
+    354: has id=311
+    355: remove id=308 @2
+    356: dup id=309
+    357: burst ×8 ids 314..321
+    358: mutate@10 318→322 g79→g80
+    359: insert id=323 g=80
+    360: remove id=314 @6
+    361: mutate@7 316→324 g79→g81
+    362: pos id=310 @3
+    363: insert id=325 g=81
+    364: miss id=326
+    365: mutate@11 320→327 g80→g81
+    366: insert id=328 g=82
+    367: pos id=328 @15
+    368: dup id=328
+    369: pos id=325 @14
+    370: insert id=329 g=82
+    371: insert id=330 g=82
+    372: insert id=331 g=82
+    373: insert id=332 g=83
+    374: pos id=330 @17
+    375: insert id=333 g=83
+    376: dup id=322
+    377: mutate@2 309→334 g77→g83
+    378: mutate@9 322→335 g80→g83
+    379: mutate@19 332→336 g83→g84
+    380: dup id=323
+    381: has id=324
+    382: insert id=337 g=84
+    383: has id=334
+    384: insert id=338 g=84
+    385: mutate@22 338→339 g84→g84
+    386: absent id=340
+    387: has id=315
+    388: dup id=319
+    389: pos id=311 @4
+    390: insert id=341 g=85
+    391: has id=333
+    392: has id=310
+    393: remove id=307 @1
+    394: pos id=329 @15
+    395: has id=329
+    396: has id=337
+    397: insert id=342 g=85
+    398: insert id=343 g=85
+    399: remove id=321 @11
+    400: remove id=331 @16
+    401: has id=334
+    402: pos id=343 @22
+    403: insert id=344 g=86
+    404: has id=311
+    405: dup id=315
+    406: insert id=345 g=86
+    407: remove id=336 @16
+    408: dup id=339
+    409: remove id=333 @16
+    410: has id=304
+    411: insert id=346 g=86
+    412: insert id=347 g=86
+    413: pos id=317 @7
+    414: insert id=348 g=87
+    415: mutate@4 312→349 g78→g87
+    416: insert id=350 g=87
+    417: has id=339
+    418: burst ×8 ids 351..358
+    419: remove id=310 @2
+    420: insert id=359 g=89
+    421: dup id=343
+    422: dup id=337
+    423: remove id=327 @9
+    424: remove id=337 @14
+    425: insert id=360 g=90
+    426: remove id=347 @21
+    427: insert id=361 g=90
+    428: insert id=362 g=90
+    429: mutate@2 311→363 g77→g90
+    430: has id=357
+    431: remove id=342 @16
+    432: has id=350
+    433: has id=317
+    434: has id=361
+    435: remove id=354 @25
+    436: has id=358
+    437: dup id=352
+    438: miss id=364
+    439: burst ×8 ids 365..372
+    440: mutate@8 319→373 g79→g93
+    441: pos id=315 @4
+    442: remove id=304 @0
+    443: pos id=344 @16
+    444: miss id=374
+    445: dup id=345
+    446: remove id=330 @12
+    447: remove id=317 @5
+    448: has id=362
+    449: insert id=375 g=93
+    450: has id=371
+    451: remove id=373 @6
+    452: remove id=358 @24
+    453: insert id=376 g=94
+    454: has id=367
+    455: remove id=353 @20
+    456: dup id=356
+    457: miss id=377
+    458: insert id=378 g=94
+    459: mutate@26 362→379 g90→g94
+    460: insert id=380 g=95
+    461: burst ×8 ids 381..388
+    462: burst ×8 ids 389..396
+    463: insert id=397 g=99
+    464: remove id=355 @20
+    465: burst ×8 ids 398..405
+    466: remove id=376 @35
+    467: insert id=406 g=101
+    468: insert id=407 g=101
+    469: wipe keep=false
+    470: insert id=408 g=102
+    471: burst ×8 ids 409..416
+    472: insert id=417 g=104
+    473: has id=410
+    474: insert id=418 g=104
+    475: insert id=419 g=104
+    476: absent id=420
+    477: burst ×8 ids 421..428
+    478: insert id=429 g=107
+    479: absent id=430
+    480: remove id=427 @18
+    481: has id=425
+    482: insert id=431 g=107
+    483: dup id=408
+    484: insert id=432 g=108
+    485: mutate@18 428→433 g107→g108
+    486: dup id=418
+    487: remove id=416 @8
+    488: has id=432
+    489: remove id=426 @16
+    490: absent id=434
+    491: pos id=423 @13
+    492: insert id=435 g=108
+    493: miss id=436
+    494: remove id=433 @16
+    495: burst ×8 ids 437..444
+    496: remove id=443 @26
+    497: has id=415
+    498: remove id=418 @9
+    499: mutate@3 411→445 g102→g111
+    500: pos id=415 @7
+    501: insert id=446 g=111
+    502: insert id=447 g=111
+    503: insert id=448 g=112
+    504: insert id=449 g=112
+    505: remove id=435 @18
+    506: insert id=450 g=112
+    507: dup id=432
+    508: dup id=417
+    509: pos id=412 @4
+    510: has id=442
+    511: insert id=451 g=112
+    512: mutate@16 431→452 g107→g113
+    513: insert id=453 g=113
+    514: mutate@15 429→454 g107→g113
+    515: mutate@2 410→455 g102→g113
+    516: insert id=456 g=114
+    517: has id=413
+    518: burst ×8 ids 457..464
+    519: pos id=450 @29
+    520: mutate@16 452→465 g113→g116
+    521: has id=439
+    522: dup id=451
+    523: pos id=454 @15
+    524: remove id=456 @32
+    525: has id=422
+    526: wipe keep=true
+    527: insert id=466 g=116
+    528: dup id=466
+    529: remove id=466 @0
+    530: insert id=467 g=116
+    531: remove id=467 @0
+    532: insert id=468 g=117
+    533: remove id=468 @0
+    534: insert id=469 g=117
+    535: insert id=470 g=117
+    536: remove id=469 @0
+    537: remove id=470 @0
+    538: insert id=471 g=117
+    539: mutate@0 471→472 g117→g118
+    540: remove id=472 @0
+    541: insert id=473 g=118
+    542: mutate@0 473→474 g118→g118
+    543: insert id=475 g=118
+    544: burst ×8 ids 476..483
+    545: miss id=484
+    546: insert id=485 g=121
+    547: mutate@6 480→486 g120→g121
+    548: mutate@4 478→487 g119→g121
+    549: insert id=488 g=122
+    550: insert id=489 g=122
+    551: miss id=490
+    552: remove id=474 @0
+    553: absent id=491
+    554: has id=489
+    555: remove id=486 @5
+    556: mutate@7 483→492 g120→g123
+    557: mutate@8 485→493 g121→g123
+    558: insert id=494 g=123
+    559: insert id=495 g=123
+    560: remove id=489 @10
+    561: remove id=495 @11
+    562: has id=493
+    563: insert id=496 g=124
+    564: dup id=481
+    565: insert id=497 g=124
+    566: burst ×8 ids 498..505
+    567: pos id=494 @10
+    568: absent id=506
+    569: mutate@15 500→507 g125→g126
+    570: has id=496
+    571: insert id=508 g=127
+    572: insert id=509 g=127
+    573: remove id=492 @7
+    574: remove id=499 @13
+    575: has id=476
+    576: insert id=510 g=127
+    577: pos id=497 @11
+    578: wipe keep=false
+    579: insert id=511 g=127
+    580: burst ×8 ids 512..519
+    581: miss id=520
+    582: dup id=518
+    583: mutate@5 516→521 g129→g130
+    584: insert id=522 g=130
+    585: remove id=519 @8
+    586: mutate@5 521→523 g130→g130
+    587: pos id=518 @7
+    588: insert id=524 g=131
+    589: insert id=525 g=131
+    590: has id=513
+    591: remove id=515 @4
+    592: has id=512
+    593: pos id=522 @7
+    594: pos id=524 @8
+    595: absent id=526
+    596: burst ×8 ids 527..534
+    597: has id=525
+    598: dup id=534
+    599: has id=512
+↳ verdict.isClean → false
+↳   verdict → Verdict(seed: 3521970638, transcript: ["insert id=0 g=0", "has id=0", "insert id=1 g=0", "remove id=1 @1", "insert id=2 g=0", "remove id=2 @1", "has id=0", "insert id=3 g=0", "has id=0", "burst ×8 ids 4..11", "remove id=7 @5", "wipe keep=false", "insert id=12 g=3", "insert id=13 g=3", "mutate@1 13→14 g3→g3", "miss id=15", "remove id=12 @0", "absent id=16", "insert id=17 g=4", "burst ×8 ids 18..25", "insert id=26 g=6", "burst ×8 ids 27..34", "has id=28", "mutate@0 14→35 g3→g8", "absent id=36", "wipe keep=false", "insert id=37 g=9", "pos id=37 @0", "mutate@0 37→38 g9→g9", "has id=38", "burst ×8 ids 39..46", "insert id=47 g=11", "miss id=48", "insert id=49 g=12", "insert id=50 g=12", "insert id=51 g=12", "mutate@4 42→52 g10→g13", "pos id=46 @8", "absent id=53", "remove id=45 @7", "has id=51", "remove id=47 @8", "insert id=54 g=13", "insert id=55 g=13", "has id=51", "has id=38", "remove id=43 @5", "has id=38", "insert id=56 g=14", "burst ×8 ids 57..64", "dup id=62", "burst ×8 ids 65..72", "dup id=64", "remove id=63 @19", "remove id=52 @4", "remove id=58 @13", "remove id=60 @14", "insert id=73 g=18", "absent id=74", "insert id=75 g=18", "insert id=76 g=19", "insert id=77 g=19", "has id=66", "insert id=78 g=19", "dup id=71", "has id=41", "remove id=55 @10", "remove id=73 @24", "has id=64", "miss id=79", "miss id=80", "has id=38", "insert id=81 g=20", "insert id=82 g=20", "pos id=72 @23", "mutate@5 46→83 g11→g20", "pos id=66 @17", "has id=83", "remove id=78 @27", "insert id=84 g=21", "insert id=85 g=21", "insert id=86 g=21", "dup id=61", "has id=49", "remove id=85 @30", "burst ×8 ids 87..94", "insert id=95 g=23", "dup id=51", "insert id=96 g=24", "burst ×8 ids 97..104", "remove id=91 @35", "mutate@46 103→105 g25→g26", "remove id=88 @32", "miss id=106", "has id=69", "pos id=54 @9", "pos id=39 @1", "insert id=107 g=26", "has id=84", "insert id=108 g=27", "insert id=109 g=27", "insert id=110 g=27", "has id=61", "remove id=59 @12", "burst ×8 ids 111..118", "burst ×8 ids 119..126", "absent id=127", "insert id=128 g=32", "remove id=89 @31", "insert id=129 g=32", "insert id=130 g=32", "insert id=131 g=32", "insert id=132 g=33", "remove id=51 @8", "insert id=133 g=33", "insert id=134 g=33", "pos id=119 @56", "burst ×8 ids 135..142", "remove id=81 @25", "burst ×8 ids 143..150", "pos id=136 @71", "insert id=151 g=37", "dup id=131", "insert id=152 g=38", "remove id=122 @58", "insert id=153 g=38", "has id=147", "insert id=154 g=38", "dup id=146", "pos id=83 @5", "remove id=56 @9", "remove id=90 @28", "remove id=104 @40", "remove id=70 @18", "dup id=143", "absent id=155", "has id=153", "insert id=156 g=39", "insert id=157 g=39", "insert id=158 g=39", "remove id=105 @38", "insert id=159 g=39", "has id=110", "insert id=160 g=40", "has id=141", "remove id=50 @7", "mutate@11 64→161 g16→g40", "remove id=137 @65", "mutate@40 110→162 g27→g40", "insert id=163 g=40", "remove id=130 @58", "dup id=84", "insert id=164 g=41", "insert id=165 g=41", "pos id=92 @26", "pos id=158 @83", "insert id=166 g=41", "insert id=167 g=41", "remove id=157 @82", "absent id=168", "remove id=86 @24", "insert id=169 g=42", "remove id=98 @31", "has id=82", "dup id=147", "insert id=170 g=42", "insert id=171 g=42", "absent id=172", "absent id=173", "remove id=170 @89", "pos id=66 @13", "insert id=174 g=43", "insert id=175 g=43", "remove id=164 @84", "remove id=149 @73", "insert id=176 g=44", "insert id=177 g=44", "miss id=178", "pos id=140 @64", "has id=83", "mutate@77 154→179 g38→g44", "pos id=62 @10", "burst ×8 ids 180..187", "insert id=188 g=47", "wipe keep=true", "insert id=189 g=47", "has id=189", "insert id=190 g=47", "mutate@1 190→191 g47→g47", "dup id=189", "insert id=192 g=48", "pos id=191 @1", "remove id=189 @0", "insert id=193 g=48", "mutate@2 193→194 g48→g48", "insert id=195 g=48", "dup id=194", "insert id=196 g=49", "mutate@4 196→197 g49→g49", "insert id=198 g=49", "pos id=198 @5", "insert id=199 g=49", "remove id=198 @5", "has id=195", "insert id=200 g=50", "has id=194", "insert id=201 g=50", "insert id=202 g=50", "dup id=194", "dup id=191", "dup id=197", "has id=199", "insert id=203 g=50", "remove id=192 @1", "mutate@6 201→204 g50→g51", "dup id=194", "dup id=195", "insert id=205 g=51", "has id=194", "has id=194", "pos id=199 @4", "mutate@3 197→206 g49→g51", "has id=200", "dup id=204", "absent id=207", "remove id=195 @2", "insert id=208 g=52", "insert id=209 g=52", "burst ×8 ids 210..217", "remove id=208 @9", "insert id=218 g=54", "pos id=212 @12", "miss id=219", "insert id=220 g=55", "insert id=221 g=55", "remove id=213 @13", "has id=216", "mutate@4 200→222 g50→g55", "remove id=211 @11", "insert id=223 g=55", "insert id=224 g=56", "insert id=225 g=56", "remove id=218 @16", "insert id=226 g=56", "remove id=221 @17", "remove id=216 @14", "insert id=227 g=56", "remove id=224 @17", "insert id=228 g=57", "remove id=204 @5", "insert id=229 g=57", "miss id=230", "remove id=227 @18", "pos id=202 @5", "remove id=202 @5", "wipe keep=false", "insert id=231 g=57", "insert id=232 g=58", "insert id=233 g=58", "insert id=234 g=58", "mutate@0 231→235 g57→g58", "insert id=236 g=59", "wipe keep=false", "insert id=237 g=59", "insert id=238 g=59", "insert id=239 g=59", "dup id=238", "insert id=240 g=60", "pos id=240 @3", "burst ×8 ids 241..248", "burst ×8 ids 249..256", "insert id=257 g=64", "pos id=256 @19", "mutate@10 247→258 g61→g64", "insert id=259 g=64", "remove id=243 @6", "insert id=260 g=65", "mutate@16 254→261 g63→g65", "mutate@21 260→262 g65→g65", "insert id=263 g=65", "has id=262", "has id=252", "has id=237", "insert id=264 g=66", "remove id=242 @5", "insert id=265 g=66", "insert id=266 g=66", "mutate@20 262→267 g65→g66", "has id=245", "insert id=268 g=67", "dup id=258", "insert id=269 g=67", "insert id=270 g=67", "insert id=271 g=67", "remove id=263 @21", "pos id=258 @8", "absent id=272", "has id=238", "insert id=273 g=68", "insert id=274 g=68", "insert id=275 g=68", "wipe keep=true", "insert id=276 g=69", "pos id=276 @0", "remove id=276 @0", "insert id=277 g=69", "has id=277", "burst ×8 ids 278..285", "insert id=286 g=71", "remove id=281 @4", "has id=286", "has id=285", "insert id=287 g=71", "mutate@6 284→288 g71→g72", "dup id=280", "insert id=289 g=72", "has id=289", "insert id=290 g=72", "mutate@0 277→291 g69→g72", "pos id=289 @10", "has id=289", "miss id=292", "insert id=293 g=73", "has id=289", "insert id=294 g=73", "pos id=288 @6", "insert id=295 g=73", "remove id=278 @1", "mutate@1 279→296 g69→g74", "insert id=297 g=74", "dup id=291", "insert id=298 g=74", "has id=285", "remove id=288 @5", "absent id=299", "absent id=300", "remove id=290 @9", "has id=286", "remove id=280 @2", "remove id=286 @5", "pos id=295 @9", "has id=282", "has id=289", "insert id=301 g=75", "insert id=302 g=75", "absent id=303", "dup id=302", "remove id=287 @5", "wipe keep=false", "insert id=304 g=76", "burst ×8 ids 305..312", "remove id=306 @2", "absent id=313", "remove id=305 @1", "has id=311", "remove id=308 @2", "dup id=309", "burst ×8 ids 314..321", "mutate@10 318→322 g79→g80", "insert id=323 g=80", "remove id=314 @6", "mutate@7 316→324 g79→g81", "pos id=310 @3", "insert id=325 g=81", "miss id=326", "mutate@11 320→327 g80→g81", "insert id=328 g=82", "pos id=328 @15", "dup id=328", "pos id=325 @14", "insert id=329 g=82", "insert id=330 g=82", "insert id=331 g=82", "insert id=332 g=83", "pos id=330 @17", "insert id=333 g=83", "dup id=322", "mutate@2 309→334 g77→g83", "mutate@9 322→335 g80→g83", "mutate@19 332→336 g83→g84", "dup id=323", "has id=324", "insert id=337 g=84", "has id=334", "insert id=338 g=84", "mutate@22 338→339 g84→g84", "absent id=340", "has id=315", "dup id=319", "pos id=311 @4", "insert id=341 g=85", "has id=333", "has id=310", "remove id=307 @1", "pos id=329 @15", "has id=329", "has id=337", "insert id=342 g=85", "insert id=343 g=85", "remove id=321 @11", "remove id=331 @16", "has id=334", "pos id=343 @22", "insert id=344 g=86", "has id=311", "dup id=315", "insert id=345 g=86", "remove id=336 @16", "dup id=339", "remove id=333 @16", "has id=304", "insert id=346 g=86", "insert id=347 g=86", "pos id=317 @7", "insert id=348 g=87", "mutate@4 312→349 g78→g87", "insert id=350 g=87", "has id=339", "burst ×8 ids 351..358", "remove id=310 @2", "insert id=359 g=89", "dup id=343", "dup id=337", "remove id=327 @9", "remove id=337 @14", "insert id=360 g=90", "remove id=347 @21", "insert id=361 g=90", "insert id=362 g=90", "mutate@2 311→363 g77→g90", "has id=357", "remove id=342 @16", "has id=350", "has id=317", "has id=361", "remove id=354 @25", "has id=358", "dup id=352", "miss id=364", "burst ×8 ids 365..372", "mutate@8 319→373 g79→g93", "pos id=315 @4", "remove id=304 @0", "pos id=344 @16", "miss id=374", "dup id=345", "remove id=330 @12", "remove id=317 @5", "has id=362", "insert id=375 g=93", "has id=371", "remove id=373 @6", "remove id=358 @24", "insert id=376 g=94", "has id=367", "remove id=353 @20", "dup id=356", "miss id=377", "insert id=378 g=94", "mutate@26 362→379 g90→g94", "insert id=380 g=95", "burst ×8 ids 381..388", "burst ×8 ids 389..396", "insert id=397 g=99", "remove id=355 @20", "burst ×8 ids 398..405", "remove id=376 @35", "insert id=406 g=101", "insert id=407 g=101", "wipe keep=false", "insert id=408 g=102", "burst ×8 ids 409..416", "insert id=417 g=104", "has id=410", "insert id=418 g=104", "insert id=419 g=104", "absent id=420", "burst ×8 ids 421..428", "insert id=429 g=107", "absent id=430", "remove id=427 @18", "has id=425", "insert id=431 g=107", "dup id=408", "insert id=432 g=108", "mutate@18 428→433 g107→g108", "dup id=418", "remove id=416 @8", "has id=432", "remove id=426 @16", "absent id=434", "pos id=423 @13", "insert id=435 g=108", "miss id=436", "remove id=433 @16", "burst ×8 ids 437..444", "remove id=443 @26", "has id=415", "remove id=418 @9", "mutate@3 411→445 g102→g111", "pos id=415 @7", "insert id=446 g=111", "insert id=447 g=111", "insert id=448 g=112", "insert id=449 g=112", "remove id=435 @18", "insert id=450 g=112", "dup id=432", "dup id=417", "pos id=412 @4", "has id=442", "insert id=451 g=112", "mutate@16 431→452 g107→g113", "insert id=453 g=113", "mutate@15 429→454 g107→g113", "mutate@2 410→455 g102→g113", "insert id=456 g=114", "has id=413", "burst ×8 ids 457..464", "pos id=450 @29", "mutate@16 452→465 g113→g116", "has id=439", "dup id=451", "pos id=454 @15", "remove id=456 @32", "has id=422", "wipe keep=true", "insert id=466 g=116", "dup id=466", "remove id=466 @0", "insert id=467 g=116", "remove id=467 @0", "insert id=468 g=117", "remove id=468 @0", "insert id=469 g=117", "insert id=470 g=117", "remove id=469 @0", "remove id=470 @0", "insert id=471 g=117", "mutate@0 471→472 g117→g118", "remove id=472 @0", "insert id=473 g=118", "mutate@0 473→474 g118→g118", "insert id=475 g=118", "burst ×8 ids 476..483", "miss id=484", "insert id=485 g=121", "mutate@6 480→486 g120→g121", "mutate@4 478→487 g119→g121", "insert id=488 g=122", "insert id=489 g=122", "miss id=490", "remove id=474 @0", "absent id=491", "has id=489", "remove id=486 @5", "mutate@7 483→492 g120→g123", "mutate@8 485→493 g121→g123", "insert id=494 g=123", "insert id=495 g=123", "remove id=489 @10", "remove id=495 @11", "has id=493", "insert id=496 g=124", "dup id=481", "insert id=497 g=124", "burst ×8 ids 498..505", "pos id=494 @10", "absent id=506", "mutate@15 500→507 g125→g126", "has id=496", "insert id=508 g=127", "insert id=509 g=127", "remove id=492 @7", "remove id=499 @13", "has id=476", "insert id=510 g=127", "pos id=497 @11", "wipe keep=false", "insert id=511 g=127", "burst ×8 ids 512..519", "miss id=520", "dup id=518", "mutate@5 516→521 g129→g130", "insert id=522 g=130", "remove id=519 @8", "mutate@5 521→523 g130→g130", "pos id=518 @7", "insert id=524 g=131", "insert id=525 g=131", "has id=513", "remove id=515 @4", "has id=512", "pos id=522 @7", "pos id=524 @8", "absent id=526", "burst ×8 ids 527..534", "has id=525", "dup id=534", "has id=512"], findings: ["teardown inexact: 17679 born, 35292 died"])
+↳     seed → 3521970638
+↳     transcript → ["insert id=0 g=0", "has id=0", "insert id=1 g=0", "remove id=1 @1", "insert id=2 g=0", "remove id=2 @1", "has id=0", "insert id=3 g=0", "has id=0", "burst ×8 ids 4..11", "remove id=7 @5", "wipe keep=false", "insert id=12 g=3", "insert id=13 g=3", "mutate@1 13→14 g3→g3", "miss id=15", "remove id=12 @0", "absent id=16", "insert id=17 g=4", "burst ×8 ids 18..25", "insert id=26 g=6", "burst ×8 ids 27..34", "has id=28", "mutate@0 14→35 g3→g8", "absent id=36", "wipe keep=false", "insert id=37 g=9", "pos id=37 @0", "mutate@0 37→38 g9→g9", "has id=38", "burst ×8 ids 39..46", "insert id=47 g=11", "miss id=48", "insert id=49 g=12", "insert id=50 g=12", "insert id=51 g=12", "mutate@4 42→52 g10→g13", "pos id=46 @8", "absent id=53", "remove id=45 @7", "has id=51", "remove id=47 @8", "insert id=54 g=13", "insert id=55 g=13", "has id=51", "has id=38", "remove id=43 @5", "has id=38", "insert id=56 g=14", "burst ×8 ids 57..64", "dup id=62", "burst ×8 ids 65..72", "dup id=64", "remove id=63 @19", "remove id=52 @4", "remove id=58 @13", "remove id=60 @14", "insert id=73 g=18", "absent id=74", "insert id=75 g=18", "insert id=76 g=19", "insert id=77 g=19", "has id=66", "insert id=78 g=19", "dup id=71", "has id=41", "remove id=55 @10", "remove id=73 @24", "has id=64", "miss id=79", "miss id=80", "has id=38", "insert id=81 g=20", "insert id=82 g=20", "pos id=72 @23", "mutate@5 46→83 g11→g20", "pos id=66 @17", "has id=83", "remove id=78 @27", "insert id=84 g=21", "insert id=85 g=21", "insert id=86 g=21", "dup id=61", "has id=49", "remove id=85 @30", "burst ×8 ids 87..94", "insert id=95 g=23", "dup id=51", "insert id=96 g=24", "burst ×8 ids 97..104", "remove id=91 @35", "mutate@46 103→105 g25→g26", "remove id=88 @32", "miss id=106", "has id=69", "pos id=54 @9", "pos id=39 @1", "insert id=107 g=26", "has id=84", "insert id=108 g=27", "insert id=109 g=27", "insert id=110 g=27", "has id=61", "remove id=59 @12", "burst ×8 ids 111..118", "burst ×8 ids 119..126", "absent id=127", "insert id=128 g=32", "remove id=89 @31", "insert id=129 g=32", "insert id=130 g=32", "insert id=131 g=32", "insert id=132 g=33", "remove id=51 @8", "insert id=133 g=33", "insert id=134 g=33", "pos id=119 @56", "burst ×8 ids 135..142", "remove id=81 @25", "burst ×8 ids 143..150", "pos id=136 @71", "insert id=151 g=37", "dup id=131", "insert id=152 g=38", "remove id=122 @58", "insert id=153 g=38", "has id=147", "insert id=154 g=38", "dup id=146", "pos id=83 @5", "remove id=56 @9", "remove id=90 @28", "remove id=104 @40", "remove id=70 @18", "dup id=143", "absent id=155", "has id=153", "insert id=156 g=39", "insert id=157 g=39", "insert id=158 g=39", "remove id=105 @38", "insert id=159 g=39", "has id=110", "insert id=160 g=40", "has id=141", "remove id=50 @7", "mutate@11 64→161 g16→g40", "remove id=137 @65", "mutate@40 110→162 g27→g40", "insert id=163 g=40", "remove id=130 @58", "dup id=84", "insert id=164 g=41", "insert id=165 g=41", "pos id=92 @26", "pos id=158 @83", "insert id=166 g=41", "insert id=167 g=41", "remove id=157 @82", "absent id=168", "remove id=86 @24", "insert id=169 g=42", "remove id=98 @31", "has id=82", "dup id=147", "insert id=170 g=42", "insert id=171 g=42", "absent id=172", "absent id=173", "remove id=170 @89", "pos id=66 @13", "insert id=174 g=43", "insert id=175 g=43", "remove id=164 @84", "remove id=149 @73", "insert id=176 g=44", "insert id=177 g=44", "miss id=178", "pos id=140 @64", "has id=83", "mutate@77 154→179 g38→g44", "pos id=62 @10", "burst ×8 ids 180..187", "insert id=188 g=47", "wipe keep=true", "insert id=189 g=47", "has id=189", "insert id=190 g=47", "mutate@1 190→191 g47→g47", "dup id=189", "insert id=192 g=48", "pos id=191 @1", "remove id=189 @0", "insert id=193 g=48", "mutate@2 193→194 g48→g48", "insert id=195 g=48", "dup id=194", "insert id=196 g=49", "mutate@4 196→197 g49→g49", "insert id=198 g=49", "pos id=198 @5", "insert id=199 g=49", "remove id=198 @5", "has id=195", "insert id=200 g=50", "has id=194", "insert id=201 g=50", "insert id=202 g=50", "dup id=194", "dup id=191", "dup id=197", "has id=199", "insert id=203 g=50", "remove id=192 @1", "mutate@6 201→204 g50→g51", "dup id=194", "dup id=195", "insert id=205 g=51", "has id=194", "has id=194", "pos id=199 @4", "mutate@3 197→206 g49→g51", "has id=200", "dup id=204", "absent id=207", "remove id=195 @2", "insert id=208 g=52", "insert id=209 g=52", "burst ×8 ids 210..217", "remove id=208 @9", "insert id=218 g=54", "pos id=212 @12", "miss id=219", "insert id=220 g=55", "insert id=221 g=55", "remove id=213 @13", "has id=216", "mutate@4 200→222 g50→g55", "remove id=211 @11", "insert id=223 g=55", "insert id=224 g=56", "insert id=225 g=56", "remove id=218 @16", "insert id=226 g=56", "remove id=221 @17", "remove id=216 @14", "insert id=227 g=56", "remove id=224 @17", "insert id=228 g=57", "remove id=204 @5", "insert id=229 g=57", "miss id=230", "remove id=227 @18", "pos id=202 @5", "remove id=202 @5", "wipe keep=false", "insert id=231 g=57", "insert id=232 g=58", "insert id=233 g=58", "insert id=234 g=58", "mutate@0 231→235 g57→g58", "insert id=236 g=59", "wipe keep=false", "insert id=237 g=59", "insert id=238 g=59", "insert id=239 g=59", "dup id=238", "insert id=240 g=60", "pos id=240 @3", "burst ×8 ids 241..248", "burst ×8 ids 249..256", "insert id=257 g=64", "pos id=256 @19", "mutate@10 247→258 g61→g64", "insert id=259 g=64", "remove id=243 @6", "insert id=260 g=65", "mutate@16 254→261 g63→g65", "mutate@21 260→262 g65→g65", "insert id=263 g=65", "has id=262", "has id=252", "has id=237", "insert id=264 g=66", "remove id=242 @5", "insert id=265 g=66", "insert id=266 g=66", "mutate@20 262→267 g65→g66", "has id=245", "insert id=268 g=67", "dup id=258", "insert id=269 g=67", "insert id=270 g=67", "insert id=271 g=67", "remove id=263 @21", "pos id=258 @8", "absent id=272", "has id=238", "insert id=273 g=68", "insert id=274 g=68", "insert id=275 g=68", "wipe keep=true", "insert id=276 g=69", "pos id=276 @0", "remove id=276 @0", "insert id=277 g=69", "has id=277", "burst ×8 ids 278..285", "insert id=286 g=71", "remove id=281 @4", "has id=286", "has id=285", "insert id=287 g=71", "mutate@6 284→288 g71→g72", "dup id=280", "insert id=289 g=72", "has id=289", "insert id=290 g=72", "mutate@0 277→291 g69→g72", "pos id=289 @10", "has id=289", "miss id=292", "insert id=293 g=73", "has id=289", "insert id=294 g=73", "pos id=288 @6", "insert id=295 g=73", "remove id=278 @1", "mutate@1 279→296 g69→g74", "insert id=297 g=74", "dup id=291", "insert id=298 g=74", "has id=285", "remove id=288 @5", "absent id=299", "absent id=300", "remove id=290 @9", "has id=286", "remove id=280 @2", "remove id=286 @5", "pos id=295 @9", "has id=282", "has id=289", "insert id=301 g=75", "insert id=302 g=75", "absent id=303", "dup id=302", "remove id=287 @5", "wipe keep=false", "insert id=304 g=76", "burst ×8 ids 305..312", "remove id=306 @2", "absent id=313", "remove id=305 @1", "has id=311", "remove id=308 @2", "dup id=309", "burst ×8 ids 314..321", "mutate@10 318→322 g79→g80", "insert id=323 g=80", "remove id=314 @6", "mutate@7 316→324 g79→g81", "pos id=310 @3", "insert id=325 g=81", "miss id=326", "mutate@11 320→327 g80→g81", "insert id=328 g=82", "pos id=328 @15", "dup id=328", "pos id=325 @14", "insert id=329 g=82", "insert id=330 g=82", "insert id=331 g=82", "insert id=332 g=83", "pos id=330 @17", "insert id=333 g=83", "dup id=322", "mutate@2 309→334 g77→g83", "mutate@9 322→335 g80→g83", "mutate@19 332→336 g83→g84", "dup id=323", "has id=324", "insert id=337 g=84", "has id=334", "insert id=338 g=84", "mutate@22 338→339 g84→g84", "absent id=340", "has id=315", "dup id=319", "pos id=311 @4", "insert id=341 g=85", "has id=333", "has id=310", "remove id=307 @1", "pos id=329 @15", "has id=329", "has id=337", "insert id=342 g=85", "insert id=343 g=85", "remove id=321 @11", "remove id=331 @16", "has id=334", "pos id=343 @22", "insert id=344 g=86", "has id=311", "dup id=315", "insert id=345 g=86", "remove id=336 @16", "dup id=339", "remove id=333 @16", "has id=304", "insert id=346 g=86", "insert id=347 g=86", "pos id=317 @7", "insert id=348 g=87", "mutate@4 312→349 g78→g87", "insert id=350 g=87", "has id=339", "burst ×8 ids 351..358", "remove id=310 @2", "insert id=359 g=89", "dup id=343", "dup id=337", "remove id=327 @9", "remove id=337 @14", "insert id=360 g=90", "remove id=347 @21", "insert id=361 g=90", "insert id=362 g=90", "mutate@2 311→363 g77→g90", "has id=357", "remove id=342 @16", "has id=350", "has id=317", "has id=361", "remove id=354 @25", "has id=358", "dup id=352", "miss id=364", "burst ×8 ids 365..372", "mutate@8 319→373 g79→g93", "pos id=315 @4", "remove id=304 @0", "pos id=344 @16", "miss id=374", "dup id=345", "remove id=330 @12", "remove id=317 @5", "has id=362", "insert id=375 g=93", "has id=371", "remove id=373 @6", "remove id=358 @24", "insert id=376 g=94", "has id=367", "remove id=353 @20", "dup id=356", "miss id=377", "insert id=378 g=94", "mutate@26 362→379 g90→g94", "insert id=380 g=95", "burst ×8 ids 381..388", "burst ×8 ids 389..396", "insert id=397 g=99", "remove id=355 @20", "burst ×8 ids 398..405", "remove id=376 @35", "insert id=406 g=101", "insert id=407 g=101", "wipe keep=false", "insert id=408 g=102", "burst ×8 ids 409..416", "insert id=417 g=104", "has id=410", "insert id=418 g=104", "insert id=419 g=104", "absent id=420", "burst ×8 ids 421..428", "insert id=429 g=107", "absent id=430", "remove id=427 @18", "has id=425", "insert id=431 g=107", "dup id=408", "insert id=432 g=108", "mutate@18 428→433 g107→g108", "dup id=418", "remove id=416 @8", "has id=432", "remove id=426 @16", "absent id=434", "pos id=423 @13", "insert id=435 g=108", "miss id=436", "remove id=433 @16", "burst ×8 ids 437..444", "remove id=443 @26", "has id=415", "remove id=418 @9", "mutate@3 411→445 g102→g111", "pos id=415 @7", "insert id=446 g=111", "insert id=447 g=111", "insert id=448 g=112", "insert id=449 g=112", "remove id=435 @18", "insert id=450 g=112", "dup id=432", "dup id=417", "pos id=412 @4", "has id=442", "insert id=451 g=112", "mutate@16 431→452 g107→g113", "insert id=453 g=113", "mutate@15 429→454 g107→g113", "mutate@2 410→455 g102→g113", "insert id=456 g=114", "has id=413", "burst ×8 ids 457..464", "pos id=450 @29", "mutate@16 452→465 g113→g116", "has id=439", "dup id=451", "pos id=454 @15", "remove id=456 @32", "has id=422", "wipe keep=true", "insert id=466 g=116", "dup id=466", "remove id=466 @0", "insert id=467 g=116", "remove id=467 @0", "insert id=468 g=117", "remove id=468 @0", "insert id=469 g=117", "insert id=470 g=117", "remove id=469 @0", "remove id=470 @0", "insert id=471 g=117", "mutate@0 471→472 g117→g118", "remove id=472 @0", "insert id=473 g=118", "mutate@0 473→474 g118→g118", "insert id=475 g=118", "burst ×8 ids 476..483", "miss id=484", "insert id=485 g=121", "mutate@6 480→486 g120→g121", "mutate@4 478→487 g119→g121", "insert id=488 g=122", "insert id=489 g=122", "miss id=490", "remove id=474 @0", "absent id=491", "has id=489", "remove id=486 @5", "mutate@7 483→492 g120→g123", "mutate@8 485→493 g121→g123", "insert id=494 g=123", "insert id=495 g=123", "remove id=489 @10", "remove id=495 @11", "has id=493", "insert id=496 g=124", "dup id=481", "insert id=497 g=124", "burst ×8 ids 498..505", "pos id=494 @10", "absent id=506", "mutate@15 500→507 g125→g126", "has id=496", "insert id=508 g=127", "insert id=509 g=127", "remove id=492 @7", "remove id=499 @13", "has id=476", "insert id=510 g=127", "pos id=497 @11", "wipe keep=false", "insert id=511 g=127", "burst ×8 ids 512..519", "miss id=520", "dup id=518", "mutate@5 516→521 g129→g130", "insert id=522 g=130", "remove id=519 @8", "mutate@5 521→523 g130→g130", "pos id=518 @7", "insert id=524 g=131", "insert id=525 g=131", "has id=513", "remove id=515 @4", "has id=512", "pos id=522 @7", "pos id=524 @8", "absent id=526", "burst ×8 ids 527..534", "has id=525", "dup id=534", "has id=512"]
+↳     findings → ["teardown inexact: 17679 born, 35292 died"]
+↳   isClean → false
+✔ Test "a write to one of two copies detaches it, and each member is still destroyed once" passed after 0.929 seconds.
+✔ Test "the members outlive every copy but the last" passed after 0.929 seconds.
+✔ Test "composing over a non-empty dense store indexes its members" passed after 0.929 seconds.
+✘ Test "move-only members insert, resolve, remove, and tear down exactly once" failed after 0.929 seconds with 1 issue.
+✔ Test "composing over a dense store finds each member whose hash collides, and keeps the store's capacity" passed after 0.929 seconds.
+✔ Test "a subscript write to a fresh value re-indexes the member" passed after 0.945 seconds.
+✔ Test "the bucket after the last is the first, and the distance back round the end is counted forward" with 4 test cases passed after 0.945 seconds.
+✔ Test "an insert from any home takes the first empty bucket at or after it, past runs, gaps and the end" passed after 0.945 seconds.
+✔ Test "removing any member of a run that goes round the end keeps every other one reachable from its home" passed after 0.945 seconds.
+✔ Test "a lookup ends at the first empty bucket, although its hash is stored again past it" passed after 0.945 seconds.
+✔ Test "one run of equal hashes, starting at any bucket, is walked in order and no further than asked" with 3 test cases passed after 0.945 seconds.
+✔ Test "removing the only member clears lookup state" passed after 0.945 seconds.
+✔ Test "each bucket keeps the hash and the position written to it, whatever the others hold" passed after 0.945 seconds.
+✔ Test "a table grows to twice its buckets only at the insert after seven tenths are taken" passed after 0.945 seconds.
+✔ Test "a collision cluster wrapping the table end: backward shift repairs wrapped-edge, head, and middle removes" passed after 0.945 seconds.
+✔ Test "clone preserves seed and layout; the copies diverge independently" passed after 0.944 seconds.
+✔ Test "backward shift keeps collision chains findable after removal" passed after 0.944 seconds.
+✔ Test "growth rehashes and re-seeds; entries stay findable" passed after 0.944 seconds.
+✔ Test "insert, position, duplicate rejection" passed after 0.944 seconds.
+✔ Test "the index-coherence laws hold through inserts and removals" passed after 0.944 seconds.
+✔ Test "a clone of a grown column holds every member in order, and removing from it leaves the original whole" passed after 0.944 seconds.
+✔ Test "a clone of an empty table is empty and takes members" passed after 0.944 seconds.
+✔ Test "the bucket count is the least power of two that keeps the requested members under seven tenths full" passed after 0.944 seconds.
+✔ Test "every bucket of a new table is empty, and each table draws a seed of its own" passed after 0.945 seconds.
+✔ Test "growth re-seeds; every live member stays findable in insertion order" passed after 0.923 seconds.
+✔ Test "two instances, same ops: the lawful surface is seed-independent" passed after 0.929 seconds.
+✔ Test "single-element column: both mutate branches stay coherent" passed after 0.888 seconds.
+✔ Test "a member is found and removed by a borrowed part of it" passed after 0.856 seconds.
+✔ Test "empty column: misses, absent removals, wipes, coherence" passed after 0.841 seconds.
+✘ Test "duplicate hand-back returns the argument instance, never the member" failed after 0.841 seconds with 2 issues.
+✔ Test "a table made for up to a thousand members takes them without growing and keeps a bucket empty" passed after 0.968 seconds.
+✔ Test "ordered column op stream matches the reference model under forced collisions" with 3 test cases passed after 0.830 seconds.
+✔ Test "bare engine op stream matches the position-map reference model" with 3 test cases passed after 0.830 seconds.
+✘ Test "move-only op stream stays equivalent and tears down exactly" with 2 test cases failed after 0.830 seconds with 2 issues.
+✘ Suite "A shared hash indexed column destroys its members exactly once" failed after 1.263 seconds with 2 issues.
+✔ Suite "Hash Table Without Buckets Tests" passed after 1.264 seconds.
+✔ Suite "Hash Table Storage Tests" passed after 1.264 seconds.
+✔ Test "a replacement that is not equal is refused" passed after 1.263 seconds.
+✘ Suite "Hash Indexed Teardown Tests" failed after 1.264 seconds with 1 issue.
+✔ Test "ordered column op stream matches the reference model with unique hashes" with 3 test cases passed after 1.123 seconds.
+✔ Suite "Hash Table Walk Tests" passed after 1.264 seconds.
+✔ Suite "Hash Table Size Tests" passed after 1.265 seconds.
+✔ Suite "Hash Table Engine Tests" passed after 1.265 seconds.
+✔ Suite "Hash Indexed Law Tests" passed after 1.265 seconds.
+✔ Suite "Hash Table Clone Tests" passed after 1.265 seconds.
+✔ Suite Unit passed after 1.265 seconds.
+✘ Suite "Shared+Hash.Indexed Tests" failed after 1.265 seconds with 2 issues.
+✘ Suite "Edge Case" failed after 1.265 seconds with 2 issues.
+✘ Suite Integration failed after 1.265 seconds with 2 issues.
+◇ Test "insert, contains, duplicate hand-back, counts" started.
+✘ Suite "Hash.Indexed Model" failed after 1.266 seconds with 4 issues.
+✘ Suite "Hash.Indexed Model Tests" failed after 1.266 seconds with 4 issues.
+✔ Test "insert, contains, duplicate hand-back, counts" passed after 0.001 seconds.
+✔ Test "composing over a dense store that holds a member twice is refused" passed after 1.265 seconds.
+◇ Test "removal preserves insertion order and stays coherent past growth" started.
+✔ Test "removal preserves insertion order and stays coherent past growth" passed after 0.001 seconds.
+◇ Test "interior removal rides the seam lawfully: sixteen inserts, then remove 9 and remove 0" started.
+✔ Test "interior removal rides the seam lawfully: sixteen inserts, then remove 9 and remove 0" passed after 0.001 seconds.
+◇ Test "draining a sixteen-element column in any order preserves insertion order and coherence" started.
+✔ Test "a subscript write equal to another member is refused" passed after 1.432 seconds.
+✔ Suite "Hash Indexed Uniqueness Tests" passed after 1.433 seconds.
+✔ Test "draining a sixteen-element column in any order preserves insertion order and coherence" passed after 0.181 seconds.
+◇ Test "removeAll empties both planes; reuse works" started.
+✔ Test "removeAll empties both planes; reuse works" passed after 0.001 seconds.
+◇ Test "clone detaches both planes" started.
+✔ Test "clone detaches both planes" passed after 0.001 seconds.
+✔ Suite "Hash Indexed Tests" passed after 1.448 seconds.
+✘ Suite "Hash.Table Tests" failed after 1.449 seconds with 1 issue.
+✔ Test "a position past the last member is refused" passed after 1.781 seconds.
+✘ Suite "Hash.Indexed Tests" failed after 1.782 seconds with 41 issues.
+✘ Test run with 70 tests in 19 suites failed after 1.783 seconds with 48 issues.
+Note: Some test targets reported failures:
+  - Hash Table Tests (Swift Testing)

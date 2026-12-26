@@ -1,0 +1,82 @@
+===== SUMMARY (pkg rule-codes/hash-table@f69790cbec09b01c23e300a6d3398e078a6543a5 -c release, exit 1) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+rule-codes/hash-table f69790c
+✘ Test "An inserted member lives until the column ends" failed after 0.194 seconds with 40 issues.
+✘ Test "An inserted member lives until the column ends" recorded an issue at Hash.Indexed Tests.swift:423:13: Expectation failed: unsafe closed.pointee == 0
+✘ Test "An inserted member lives until the column ends" recorded an issue at Hash.Indexed Tests.swift:426:9: Expectation failed: unsafe closed.pointee == 40
+✘ Test "duplicate hand-back returns the argument instance, never the member" failed after 0.841 seconds with 2 issues.
+✘ Test "duplicate hand-back returns the argument instance, never the member" recorded an issue at Hash.Indexed Model Tests.swift:933:13: Expectation failed: diedMid == [1]
+✘ Test "duplicate hand-back returns the argument instance, never the member" recorded an issue at Hash.Indexed Model Tests.swift:941:9: Expectation failed: born == died
+✘ Test "members that cannot be copied are destroyed once when the column is dropped" failed after 0.198 seconds with 2 issues.
+✘ Test "members that cannot be copied are destroyed once when the column is dropped" recorded an issue at Buffer.Shared+Hash.Indexed Tests.swift:160:17: Expectation failed: alive
+✘ Test "members that cannot be copied are destroyed once when the column is dropped" recorded an issue at Buffer.Shared+Hash.Indexed Tests.swift:163:13: Expectation failed: census.destroyed.sorted() == Array(0..<5)
+✘ Test "members that cannot be copied are rearranged, and each is destroyed once" failed after 0.191 seconds with 1 issue.
+✘ Test "members that cannot be copied are rearranged, and each is destroyed once" recorded an issue at Hash.Indexed Tests.swift:363:9: Expectation failed: census.born.sorted() == census.died.sorted()
+✘ Test "move-only members insert, resolve, remove, and tear down exactly once" failed after 0.929 seconds with 1 issue.
+✘ Test "move-only members insert, resolve, remove, and tear down exactly once" recorded an issue at Hash.Table Tests.swift:510:13: Expectation failed: threes == 1
+✘ Test "move-only op stream stays equivalent and tears down exactly" recorded an issue with 1 argument seed → 2125205489 at Hash.Indexed Model Tests.swift:831:9: Expectation failed: verdict.isClean
+✘ Test "move-only op stream stays equivalent and tears down exactly" recorded an issue with 1 argument seed → 3521970638 at Hash.Indexed Model Tests.swift:831:9: Expectation failed: verdict.isClean
+✘ Test "move-only op stream stays equivalent and tears down exactly" with 2 test cases failed after 0.830 seconds with 2 issues.
+✘ Test run with 70 tests in 19 suites failed after 1.783 seconds with 48 issues.
+----- failed expectations -----
+✘ Test "members that cannot be copied are rearranged, and each is destroyed once" recorded an issue at Hash.Indexed Tests.swift:363:9: Expectation failed: census.born.sorted() == census.died.sorted()
+↳ census.born.sorted() == census.died.sorted() → false
+↳   census.born.sorted() → [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+↳   census.died.sorted() → [0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 11, 11, 12, 12, 13, 13, 14, 14, 15, 15, 16, 16, 17, 17, 18, 18, 19, 19, 20, 21, 21]
+◇ Test "growth rehashes and re-seeds; entries stay findable" started.
+✘ Test "An inserted member lives until the column ends" recorded an issue at Hash.Indexed Tests.swift:423:13: Expectation failed: unsafe closed.pointee == 0
+↳ closed at insert 1
+↳ unsafe closed.pointee == 0 → false
+✘ Test "An inserted member lives until the column ends" recorded an issue at Hash.Indexed Tests.swift:423:13: Expectation failed: unsafe closed.pointee == 0
+↳ closed at insert 2
+✘ Test "An inserted member lives until the column ends" recorded an issue at Hash.Indexed Tests.swift:423:13: Expectation failed: unsafe closed.pointee == 0
+↳ closed at insert 2
+↳ unsafe closed.pointee == 0 → false
+✘ Test "An inserted member lives until the column ends" recorded an issue at Hash.Indexed Tests.swift:423:13: Expectation failed: unsafe closed.pointee == 0
+↳ closed at insert 3
+✘ Test "An inserted member lives until the column ends" recorded an issue at Hash.Indexed Tests.swift:423:13: Expectation failed: unsafe closed.pointee == 0
+↳ closed at insert 3
+↳ unsafe closed.pointee == 0 → false
+✘ Test "An inserted member lives until the column ends" recorded an issue at Hash.Indexed Tests.swift:423:13: Expectation failed: unsafe closed.pointee == 0
+↳ closed at insert 4
+✘ Test "An inserted member lives until the column ends" recorded an issue at Hash.Indexed Tests.swift:423:13: Expectation failed: unsafe closed.pointee == 0
+↳ closed at insert 4
+↳ unsafe closed.pointee == 0 → false
+✘ Test "An inserted member lives until the column ends" recorded an issue at Hash.Indexed Tests.swift:423:13: Expectation failed: unsafe closed.pointee == 0
+↳ closed at insert 5
+✘ Test "An inserted member lives until the column ends" recorded an issue at Hash.Indexed Tests.swift:423:13: Expectation failed: unsafe closed.pointee == 0
+↳ closed at insert 5
+↳ unsafe closed.pointee == 0 → false
+✘ Test "An inserted member lives until the column ends" recorded an issue at Hash.Indexed Tests.swift:423:13: Expectation failed: unsafe closed.pointee == 0
+↳ closed at insert 6
+✘ Test "An inserted member lives until the column ends" recorded an issue at Hash.Indexed Tests.swift:423:13: Expectation failed: unsafe closed.pointee == 0
+↳ closed at insert 6
+↳ unsafe closed.pointee == 0 → false
+✘ Test "An inserted member lives until the column ends" recorded an issue at Hash.Indexed Tests.swift:423:13: Expectation failed: unsafe closed.pointee == 0
+↳ closed at insert 7
+✘ Test "An inserted member lives until the column ends" recorded an issue at Hash.Indexed Tests.swift:423:13: Expectation failed: unsafe closed.pointee == 0
+↳ closed at insert 7
+↳ unsafe closed.pointee == 0 → false
+✘ Test "An inserted member lives until the column ends" recorded an issue at Hash.Indexed Tests.swift:423:13: Expectation failed: unsafe closed.pointee == 0
+↳ closed at insert 8
+✘ Test "An inserted member lives until the column ends" recorded an issue at Hash.Indexed Tests.swift:423:13: Expectation failed: unsafe closed.pointee == 0
+↳ closed at insert 8
+↳ unsafe closed.pointee == 0 → false
+✘ Test "An inserted member lives until the column ends" recorded an issue at Hash.Indexed Tests.swift:423:13: Expectation failed: unsafe closed.pointee == 0
+↳ closed at insert 9
+✘ Test "An inserted member lives until the column ends" recorded an issue at Hash.Indexed Tests.swift:423:13: Expectation failed: unsafe closed.pointee == 0
+↳ closed at insert 9
+↳ unsafe closed.pointee == 0 → false
+✘ Test "An inserted member lives until the column ends" recorded an issue at Hash.Indexed Tests.swift:423:13: Expectation failed: unsafe closed.pointee == 0
+↳ closed at insert 10
+✘ Test "An inserted member lives until the column ends" recorded an issue at Hash.Indexed Tests.swift:423:13: Expectation failed: unsafe closed.pointee == 0
+↳ closed at insert 10
+↳ unsafe closed.pointee == 0 → false
+✘ Test "An inserted member lives until the column ends" recorded an issue at Hash.Indexed Tests.swift:423:13: Expectation failed: unsafe closed.pointee == 0
+↳ closed at insert 11
+✘ Test "An inserted member lives until the column ends" recorded an issue at Hash.Indexed Tests.swift:423:13: Expectation failed: unsafe closed.pointee == 0
+↳ closed at insert 11
+↳ unsafe closed.pointee == 0 → false
+✘ Test "An inserted member lives until the column ends" recorded an issue at Hash.Indexed Tests.swift:423:13: Expectation failed: unsafe closed.pointee == 0
+↳ closed at insert 12
+----- error lines -----
