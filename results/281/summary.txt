@@ -1,0 +1,9 @@
+===== SUMMARY (pkg rule-forks/apple-swift-nio@5ba5bfe4ec66dd1ad187f9626bfe2ae75d502ef9 --disable-xctest --no-parallel, exit 0) =====
+rule-forks/apple-swift-nio 5ba5bfe4
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+✔ Test run with 218 tests in 10 suites passed after 17.825 seconds.
+✔ Test run with 33 tests in 3 suites passed after 1.860 seconds.
+✔ Test run with 66 tests in 6 suites passed after 19.918 seconds.
+✔ Test run with 9 tests in 1 suite passed after 0.038 seconds.
+----- failed expectations -----
+----- error lines -----
