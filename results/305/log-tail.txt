@@ -1,0 +1,399 @@
+[48/53] Testing BodegaTests.SQLiteBackedObjectStorageTests/testUpdatedAtDate
+[49/53] Testing BodegaTests.SQLiteBackedObjectStorageTests/testWritingObjectSucceeds
+[50/53] Testing BodegaTests.SQLiteBackedObjectStorageTests/testWritingObjectsAndKeysSucceeds
+[51/53] Testing BodegaTests.StringFormattingTests/testCacheKeyURLHashing
+[52/53] Testing BodegaTests.StringFormattingTests/testMD5Hash
+[53/53] Testing BodegaTests.StringFormattingTests/testUUIDFormatting
+Test Suite 'Selected tests' started at 2026-12-26 18:03:30.557.
+Test Suite 'BodegaTests.xctest' started at 2026-12-26 18:03:30.560.
+Test Suite 'DiskBackedObjectStorageTests' started at 2026-12-26 18:03:30.560.
+Test Case '-[BodegaTests.DiskBackedObjectStorageTests testAllKeys]' started.
+/Users/runner/work/_temp/w/src/mergesort-Bodega/Sources/Bodega/Internal/FileSystem.swift:88: error: -[BodegaTests.DiskBackedObjectStorageTests testAllKeys] : failed: caught error: "Error Domain=NSCocoaErrorDomain Code=512 "The file “5” couldn’t be saved in the folder “DiskStorageTests”." UserInfo={NSFilePath=/var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/DiskStorageTests/5, NSUnderlyingError=0x7ad7134380 {Error Domain=(extension in File_System):File.File.System.Write.Atomic.Error Code=7 "(null)"}}"
+Test Case '-[BodegaTests.DiskBackedObjectStorageTests testAllKeys]' failed (0.108 seconds).
+Test Suite 'DiskBackedObjectStorageTests' failed at 2026-12-26 18:03:30.669.
+	 Executed 1 test, with 1 failure (1 unexpected) in 0.108 (0.109) seconds
+Test Suite 'BodegaTests.xctest' failed at 2026-12-26 18:03:30.669.
+	 Executed 1 test, with 1 failure (1 unexpected) in 0.108 (0.109) seconds
+Test Suite 'Selected tests' failed at 2026-12-26 18:03:30.669.
+	 Executed 1 test, with 1 failure (1 unexpected) in 0.108 (0.111) seconds
+
+Test Suite 'Selected tests' started at 2026-12-26 18:03:30.555.
+Test Suite 'BodegaTests.xctest' started at 2026-12-26 18:03:30.557.
+Test Suite 'DiskBackedObjectStorageTests' started at 2026-12-26 18:03:30.557.
+Test Case '-[BodegaTests.DiskBackedObjectStorageTests testCreatedAtDate]' started.
+/Users/runner/work/_temp/w/src/mergesort-Bodega/Sources/Bodega/Internal/FileSystem.swift:88: error: -[BodegaTests.DiskBackedObjectStorageTests testCreatedAtDate] : failed: caught error: "Error Domain=NSCocoaErrorDomain Code=512 "The file “53136271-C432-A1AF-377C-3806C3112DDF” couldn’t be saved in the folder “DiskStorageTests”." UserInfo={NSUnderlyingError=0x76ef134380 {Error Domain=(extension in File_System):File.File.System.Write.Atomic.Error Code=7 "(null)"}, NSFilePath=/var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/DiskStorageTests/53136271-C432-A1AF-377C-3806C3112DDF}"
+Test Case '-[BodegaTests.DiskBackedObjectStorageTests testCreatedAtDate]' failed (0.116 seconds).
+Test Suite 'DiskBackedObjectStorageTests' failed at 2026-12-26 18:03:30.673.
+	 Executed 1 test, with 1 failure (1 unexpected) in 0.116 (0.116) seconds
+Test Suite 'BodegaTests.xctest' failed at 2026-12-26 18:03:30.673.
+	 Executed 1 test, with 1 failure (1 unexpected) in 0.116 (0.116) seconds
+Test Suite 'Selected tests' failed at 2026-12-26 18:03:30.673.
+	 Executed 1 test, with 1 failure (1 unexpected) in 0.116 (0.118) seconds
+
+Test Suite 'Selected tests' started at 2026-12-26 18:03:30.783.
+Test Suite 'BodegaTests.xctest' started at 2026-12-26 18:03:30.784.
+Test Suite 'DiskBackedObjectStorageTests' started at 2026-12-26 18:03:30.784.
+Test Case '-[BodegaTests.DiskBackedObjectStorageTests testReadingAllObjectsSucceeds]' started.
+Swift/ContiguousArrayBuffer.swift:695: Fatal error: Index out of range
+
+Test Suite 'Selected tests' started at 2026-12-26 18:03:30.794.
+Test Suite 'BodegaTests.xctest' started at 2026-12-26 18:03:30.795.
+Test Suite 'DiskBackedObjectStorageTests' started at 2026-12-26 18:03:30.795.
+Test Case '-[BodegaTests.DiskBackedObjectStorageTests testReadingAllObjectsAndKeysSucceeds]' started.
+/Users/runner/work/_temp/w/src/mergesort-Bodega/Sources/Bodega/Internal/FileSystem.swift:113: error: -[BodegaTests.DiskBackedObjectStorageTests testReadingAllObjectsAndKeysSucceeds] : failed: caught error: "Error Domain=NSCocoaErrorDomain Code=512 "The file “DiskStorageTests” couldn’t be saved in the folder “T”." UserInfo={NSUnderlyingError=0x77b30a8820 {Error Domain=(extension in File_System):File.File.System.Delete.Error Code=2 "(null)"}, NSFilePath=/var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/DiskStorageTests}"
+<unknown>:0: -[BodegaTests.DiskBackedObjectStorageTests testReadingAllObjectsAndKeysSucceeds] : Test skipped: threw error "The file “DiskStorageTests” couldn’t be saved in the folder “T”."
+Test Case '-[BodegaTests.DiskBackedObjectStorageTests testReadingAllObjectsAndKeysSucceeds]' failed (0.089 seconds).
+Test Suite 'DiskBackedObjectStorageTests' failed at 2026-12-26 18:03:30.884.
+	 Executed 1 test, with 1 test skipped and 1 failure (1 unexpected) in 0.089 (0.090) seconds
+Test Suite 'BodegaTests.xctest' failed at 2026-12-26 18:03:30.884.
+	 Executed 1 test, with 1 test skipped and 1 failure (1 unexpected) in 0.089 (0.090) seconds
+Test Suite 'Selected tests' failed at 2026-12-26 18:03:30.884.
+	 Executed 1 test, with 1 test skipped and 1 failure (1 unexpected) in 0.089 (0.091) seconds
+
+Test Suite 'Selected tests' started at 2026-12-26 18:03:31.481.
+Test Suite 'BodegaTests.xctest' started at 2026-12-26 18:03:31.485.
+Test Suite 'DiskBackedObjectStorageTests' started at 2026-12-26 18:03:31.485.
+Test Case '-[BodegaTests.DiskBackedObjectStorageTests testWritingObjectsAndKeysSucceeds]' started.
+/Users/runner/work/_temp/w/src/mergesort-Bodega/Sources/Bodega/Internal/FileSystem.swift:88: error: -[BodegaTests.DiskBackedObjectStorageTests testWritingObjectsAndKeysSucceeds] : failed: caught error: "Error Domain=NSCocoaErrorDomain Code=512 "The file “3” couldn’t be saved in the folder “DiskStorageTests”." UserInfo={NSFilePath=/var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/DiskStorageTests/3, NSUnderlyingError=0x75eb134580 {Error Domain=(extension in File_System):File.File.System.Write.Atomic.Error Code=7 "(null)"}}"
+Test Case '-[BodegaTests.DiskBackedObjectStorageTests testWritingObjectsAndKeysSucceeds]' failed (0.103 seconds).
+Test Suite 'DiskBackedObjectStorageTests' failed at 2026-12-26 18:03:31.589.
+	 Executed 1 test, with 1 failure (1 unexpected) in 0.103 (0.104) seconds
+Test Suite 'BodegaTests.xctest' failed at 2026-12-26 18:03:31.589.
+	 Executed 1 test, with 1 failure (1 unexpected) in 0.103 (0.104) seconds
+Test Suite 'Selected tests' failed at 2026-12-26 18:03:31.589.
+	 Executed 1 test, with 1 failure (1 unexpected) in 0.103 (0.108) seconds
+
+Test Suite 'Selected tests' started at 2026-12-26 18:03:31.715.
+Test Suite 'BodegaTests.xctest' started at 2026-12-26 18:03:31.716.
+Test Suite 'ObjectStorageTests' started at 2026-12-26 18:03:31.716.
+Test Case '-[BodegaTests.ObjectStorageTests testAllKeys]' started.
+Swift/ContiguousArrayBuffer.swift:695: Fatal error: Index out of range
+
+Test Suite 'Selected tests' started at 2026-12-26 18:03:31.729.
+Test Suite 'BodegaTests.xctest' started at 2026-12-26 18:03:31.732.
+Test Suite 'ObjectStorageTests' started at 2026-12-26 18:03:31.732.
+Test Case '-[BodegaTests.ObjectStorageTests testKeyCount]' started.
+/Users/runner/work/_temp/w/src/mergesort-Bodega/Sources/Bodega/Internal/FileSystem.swift:113: error: -[BodegaTests.ObjectStorageTests testKeyCount] : failed: caught error: "Error Domain=NSCocoaErrorDomain Code=512 "The file “FileSystemTests” couldn’t be saved in the folder “T”." UserInfo={NSUnderlyingError=0x76ed0a4820 {Error Domain=(extension in File_System):File.File.System.Delete.Error Code=2 "(null)"}, NSFilePath=/var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/FileSystemTests}"
+<unknown>:0: -[BodegaTests.ObjectStorageTests testKeyCount] : Test skipped: threw error "The file “FileSystemTests” couldn’t be saved in the folder “T”."
+Test Case '-[BodegaTests.ObjectStorageTests testKeyCount]' failed (0.088 seconds).
+Test Suite 'ObjectStorageTests' failed at 2026-12-26 18:03:31.821.
+	 Executed 1 test, with 1 test skipped and 1 failure (1 unexpected) in 0.088 (0.089) seconds
+Test Suite 'BodegaTests.xctest' failed at 2026-12-26 18:03:31.821.
+	 Executed 1 test, with 1 test skipped and 1 failure (1 unexpected) in 0.088 (0.089) seconds
+Test Suite 'Selected tests' failed at 2026-12-26 18:03:31.821.
+	 Executed 1 test, with 1 test skipped and 1 failure (1 unexpected) in 0.088 (0.092) seconds
+
+Test Suite 'Selected tests' started at 2026-12-26 18:03:32.289.
+Test Suite 'BodegaTests.xctest' started at 2026-12-26 18:03:32.290.
+Test Suite 'ObjectStorageTests' started at 2026-12-26 18:03:32.290.
+Test Case '-[BodegaTests.ObjectStorageTests testReadingObjectsAndNonExistentKeys]' started.
+/Users/runner/work/_temp/w/src/mergesort-Bodega/Sources/Bodega/Internal/FileSystem.swift:88: error: -[BodegaTests.ObjectStorageTests testReadingObjectsAndNonExistentKeys] : failed: caught error: "Error Domain=NSCocoaErrorDomain Code=512 "The file “0” couldn’t be saved in the folder “FileSystemTests”." UserInfo={NSFilePath=/var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/FileSystemTests/0, NSUnderlyingError=0x7aab134580 {Error Domain=(extension in File_System):File.File.System.Write.Atomic.Error Code=7 "(null)"}}"
+Test Case '-[BodegaTests.ObjectStorageTests testReadingObjectsAndNonExistentKeys]' failed (0.101 seconds).
+Test Suite 'ObjectStorageTests' failed at 2026-12-26 18:03:32.392.
+	 Executed 1 test, with 1 failure (1 unexpected) in 0.101 (0.102) seconds
+Test Suite 'BodegaTests.xctest' failed at 2026-12-26 18:03:32.392.
+	 Executed 1 test, with 1 failure (1 unexpected) in 0.101 (0.102) seconds
+Test Suite 'Selected tests' failed at 2026-12-26 18:03:32.392.
+	 Executed 1 test, with 1 failure (1 unexpected) in 0.101 (0.103) seconds
+
+Test Suite 'Selected tests' started at 2026-12-26 18:03:32.648.
+Test Suite 'BodegaTests.xctest' started at 2026-12-26 18:03:32.649.
+Test Suite 'ObjectStorageTests' started at 2026-12-26 18:03:32.649.
+Test Case '-[BodegaTests.ObjectStorageTests testWritingObjectSucceeds]' started.
+/Users/runner/work/_temp/w/src/mergesort-Bodega/Sources/Bodega/Internal/FileSystem.swift:88: error: -[BodegaTests.ObjectStorageTests testWritingObjectSucceeds] : failed: caught error: "Error Domain=NSCocoaErrorDomain Code=512 "The file “53136271-C432-A1AF-377C-3806C3112DDF” couldn’t be saved in the folder “FileSystemTests”." UserInfo={NSFilePath=/var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/FileSystemTests/53136271-C432-A1AF-377C-3806C3112DDF, NSUnderlyingError=0x79bb134400 {Error Domain=(extension in File_System):File.File.System.Write.Atomic.Error Code=2 "(null)"}}"
+Test Case '-[BodegaTests.ObjectStorageTests testWritingObjectSucceeds]' failed (0.095 seconds).
+Test Suite 'ObjectStorageTests' failed at 2026-12-26 18:03:32.744.
+	 Executed 1 test, with 1 failure (1 unexpected) in 0.095 (0.095) seconds
+Test Suite 'BodegaTests.xctest' failed at 2026-12-26 18:03:32.744.
+	 Executed 1 test, with 1 failure (1 unexpected) in 0.095 (0.095) seconds
+Test Suite 'Selected tests' failed at 2026-12-26 18:03:32.744.
+	 Executed 1 test, with 1 failure (1 unexpected) in 0.095 (0.096) seconds
+
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite StorageEngineTests started.
+◇ Test diskExposesLastAccessDate() started.
+◇ Test clearingSQLiteReclaimsSpace() started.
+◇ Test singleWriteOverwritesOneRecord(_:) started.
+◇ Test batchReadsPreserveKeyAndDataPairs(_:) started.
+◇ Test removalsLeaveUnrelatedRecordsIntact(_:) started.
+◇ Test overwritesUpdateTimestamps(_:) started.
+◇ Test case passing 1 argument engine → .disk to singleWriteOverwritesOneRecord(_:) started.
+◇ Test case passing 1 argument engine → .sqlite to singleWriteOverwritesOneRecord(_:) started.
+◇ Test case passing 1 argument engine → .disk to removalsLeaveUnrelatedRecordsIntact(_:) started.
+◇ Test case passing 1 argument engine → .sqlite to removalsLeaveUnrelatedRecordsIntact(_:) started.
+◇ Test case passing 1 argument engine → .disk to batchReadsPreserveKeyAndDataPairs(_:) started.
+◇ Test case passing 1 argument engine → .sqlite to batchReadsPreserveKeyAndDataPairs(_:) started.
+◇ Test case passing 1 argument engine → .disk to overwritesUpdateTimestamps(_:) started.
+◇ Test case passing 1 argument engine → .sqlite to overwritesUpdateTimestamps(_:) started.
+✔ Test diskExposesLastAccessDate() passed after 0.032 seconds.
+✔ Test singleWriteOverwritesOneRecord(_:) with 2 test cases passed after 0.032 seconds.
+✔ Test clearingSQLiteReclaimsSpace() passed after 0.032 seconds.
+✔ Test removalsLeaveUnrelatedRecordsIntact(_:) with 2 test cases passed after 0.032 seconds.
+✔ Test batchReadsPreserveKeyAndDataPairs(_:) with 2 test cases passed after 0.038 seconds.
+✔ Test overwritesUpdateTimestamps(_:) with 2 test cases passed after 0.059 seconds.
+✔ Suite StorageEngineTests passed after 0.060 seconds.
+✔ Test run with 6 tests in 1 suite passed after 0.060 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite NameTests started.
+◇ Suite ReadFailureTests started.
+◇ Suite RemovalTests started.
+◇ Test enginesOverOneFolderEmptyItTogether() started.
+◇ Test diskKeepsAFileUnderAnyName(name:) started.
+◇ Test objectStoragePropagatesCorruptJSONInsteadOfMissingOrPartialObjects() started.
+◇ Test sqliteMissingValuesDifferFromQueryFailures() started.
+◇ Test diskCollectionReadPropagatesAnIndividualReadFailure() started.
+◇ Test diskMissingDirectoryDiffersFromInvalidStoragePath() started.
+◇ Test sqliteFullReadsExceedTheSQLParameterLimit() started.
+◇ Test case passing 1 argument name → "a
+b" to diskKeepsAFileUnderAnyName(name:) started.
+◇ Test case passing 1 argument name → "tab	" to diskKeepsAFileUnderAnyName(name:) started.
+◇ Test case passing 1 argument name → "\" to diskKeepsAFileUnderAnyName(name:) started.
+◇ Test case passing 1 argument name → "\ b
+#" to diskKeepsAFileUnderAnyName(name:) started.
+◇ Test case passing 1 argument name → "key\" to diskKeepsAFileUnderAnyName(name:) started.
+◇ Test case passing 1 argument name → "é🏪" to diskKeepsAFileUnderAnyName(name:) started.
+◇ Test case passing 1 argument name → "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn" to diskKeepsAFileUnderAnyName(name:) started.
+✔ Test diskKeepsAFileUnderAnyName(name:) with 7 test cases passed after 0.047 seconds.
+✔ Test objectStoragePropagatesCorruptJSONInsteadOfMissingOrPartialObjects() passed after 0.047 seconds.
+✔ Test sqliteMissingValuesDifferFromQueryFailures() passed after 0.047 seconds.
+✔ Test diskCollectionReadPropagatesAnIndividualReadFailure() passed after 0.047 seconds.
+✔ Test diskMissingDirectoryDiffersFromInvalidStoragePath() passed after 0.047 seconds.
+✔ Suite NameTests passed after 0.048 seconds.
+✔ Test enginesOverOneFolderEmptyItTogether() passed after 1.447 seconds.
+✔ Suite RemovalTests passed after 1.447 seconds.
+✔ Test sqliteFullReadsExceedTheSQLParameterLimit() passed after 11.935 seconds.
+✔ Suite ReadFailureTests passed after 11.936 seconds.
+✔ Test run with 7 tests in 3 suites passed after 11.936 seconds.
+Note: Some test targets reported failures:
+  - BodegaTests (XCTest)
+repeat: run 40 of 40, exit 1
+[1/53] Testing BodegaTests.CacheKeyTests/testCacheKeyValues
+[2/53] Testing BodegaTests.CacheKeyTests/testCacheKeyURLHashing
+[3/53] Testing BodegaTests.CacheKeyTests/testCacheKeyRawValue
+[4/53] Testing BodegaTests.DiskBackedObjectStorageTests/testInvalidRemoveErrors
+[5/53] Testing BodegaTests.DiskBackedObjectStorageTests/testAllKeys
+[6/53] Testing BodegaTests.DiskBackedObjectStorageTests/testCreatedAtDate
+error: Process '/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/usr/bin/xctest -XCTest BodegaTests.DiskBackedObjectStorageTests/testReadingAllObjectsSucceeds /Users/runner/work/_temp/w/src/mergesort-Bodega/.build/out/Products/Debug/BodegaTests.xctest' exited with unexpected signal code 5
+[7/53] Testing BodegaTests.DiskBackedObjectStorageTests/testReadingAllObjectsSucceeds
+[8/53] Testing BodegaTests.DiskBackedObjectStorageTests/testReadingAllObjectsAndKeysSucceeds
+[9/53] Testing BodegaTests.DiskBackedObjectStorageTests/testKeyCount
+[10/53] Testing BodegaTests.DiskBackedObjectStorageTests/testReadingMissingObject
+[11/53] Testing BodegaTests.DiskBackedObjectStorageTests/testReadingArrayOfObjectsSucceeds
+[12/53] Testing BodegaTests.DiskBackedObjectStorageTests/testReadingObjectsAndKeysSucceeds
+[13/53] Testing BodegaTests.DiskBackedObjectStorageTests/testReadingObjectsAndNonExistentKeys
+[14/53] Testing BodegaTests.DiskBackedObjectStorageTests/testReadingObjectSucceeds
+[15/53] Testing BodegaTests.DiskBackedObjectStorageTests/testRemoveAllObjects
+[16/53] Testing BodegaTests.DiskBackedObjectStorageTests/testRemoveObjectSucceeds
+[17/53] Testing BodegaTests.DiskBackedObjectStorageTests/testUpdatedAtDate
+[18/53] Testing BodegaTests.DiskBackedObjectStorageTests/testWritingObjectsAndKeysSucceeds
+[19/53] Testing BodegaTests.DiskBackedObjectStorageTests/testWritingObjectSucceeds
+[20/53] Testing BodegaTests.ObjectStorageTests/testAllKeys
+[21/53] Testing BodegaTests.ObjectStorageTests/testInvalidRemoveErrors
+[22/53] Testing BodegaTests.ObjectStorageTests/testKeyCount
+[23/53] Testing BodegaTests.ObjectStorageTests/testReadingAllObjectsAndKeysSucceeds
+[24/53] Testing BodegaTests.ObjectStorageTests/testReadingAllObjectsSucceeds
+[25/53] Testing BodegaTests.ObjectStorageTests/testReadingArrayOfObjectsSucceeds
+[26/53] Testing BodegaTests.ObjectStorageTests/testReadingMissingObject
+[27/53] Testing BodegaTests.ObjectStorageTests/testReadingObjectsAndKeysSucceeds
+[28/53] Testing BodegaTests.ObjectStorageTests/testReadingObjectSucceeds
+[29/53] Testing BodegaTests.ObjectStorageTests/testReadingObjectsAndNonExistentKeys
+[30/53] Testing BodegaTests.ObjectStorageTests/testRemoveAllObjects
+[31/53] Testing BodegaTests.ObjectStorageTests/testWritingObjectsAndKeysSucceeds
+[32/53] Testing BodegaTests.ObjectStorageTests/testRemoveObjectSucceeds
+[33/53] Testing BodegaTests.ObjectStorageTests/testUpdatedAtDate
+[34/53] Testing BodegaTests.ObjectStorageTests/testWritingObjectSucceeds
+[35/53] Testing BodegaTests.SQLiteBackedObjectStorageTests/testCreatedAtDate
+[36/53] Testing BodegaTests.SQLiteBackedObjectStorageTests/testAllKeys
+[37/53] Testing BodegaTests.SQLiteBackedObjectStorageTests/testInvalidRemoveErrors
+[38/53] Testing BodegaTests.SQLiteBackedObjectStorageTests/testKeyCount
+[39/53] Testing BodegaTests.SQLiteBackedObjectStorageTests/testReadingAllObjectsAndKeysSucceeds
+[40/53] Testing BodegaTests.SQLiteBackedObjectStorageTests/testReadingAllObjectsSucceeds
+[41/53] Testing BodegaTests.SQLiteBackedObjectStorageTests/testReadingArrayOfObjectsSucceeds
+[42/53] Testing BodegaTests.SQLiteBackedObjectStorageTests/testReadingMissingObject
+[43/53] Testing BodegaTests.SQLiteBackedObjectStorageTests/testReadingObjectsAndKeysSucceeds
+[44/53] Testing BodegaTests.SQLiteBackedObjectStorageTests/testReadingObjectsAndNonExistentKeys
+[45/53] Testing BodegaTests.SQLiteBackedObjectStorageTests/testReadingObjectSucceeds
+[46/53] Testing BodegaTests.SQLiteBackedObjectStorageTests/testRemoveAllObjects
+[47/53] Testing BodegaTests.SQLiteBackedObjectStorageTests/testRemoveObjectSucceeds
+[48/53] Testing BodegaTests.SQLiteBackedObjectStorageTests/testUpdatedAtDate
+[49/53] Testing BodegaTests.SQLiteBackedObjectStorageTests/testWritingObjectsAndKeysSucceeds
+[50/53] Testing BodegaTests.StringFormattingTests/testCacheKeyURLHashing
+[51/53] Testing BodegaTests.SQLiteBackedObjectStorageTests/testWritingObjectSucceeds
+[52/53] Testing BodegaTests.StringFormattingTests/testMD5Hash
+[53/53] Testing BodegaTests.StringFormattingTests/testUUIDFormatting
+Test Suite 'Selected tests' started at 2026-12-26 18:03:50.012.
+Test Suite 'BodegaTests.xctest' started at 2026-12-26 18:03:50.013.
+Test Suite 'DiskBackedObjectStorageTests' started at 2026-12-26 18:03:50.013.
+Test Case '-[BodegaTests.DiskBackedObjectStorageTests testInvalidRemoveErrors]' started.
+/Users/runner/work/_temp/w/src/mergesort-Bodega/Sources/Bodega/Internal/FileSystem.swift:88: error: -[BodegaTests.DiskBackedObjectStorageTests testInvalidRemoveErrors] : failed: caught error: "Error Domain=NSCocoaErrorDomain Code=512 "The file “53136271-C432-A1AF-377C-3806C3112DDF” couldn’t be saved in the folder “DiskStorageTests”." UserInfo={NSFilePath=/var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/DiskStorageTests/53136271-C432-A1AF-377C-3806C3112DDF, NSUnderlyingError=0x7a11134380 {Error Domain=(extension in File_System):File.File.System.Write.Atomic.Error Code=7 "(null)"}}"
+Test Case '-[BodegaTests.DiskBackedObjectStorageTests testInvalidRemoveErrors]' failed (0.106 seconds).
+Test Suite 'DiskBackedObjectStorageTests' failed at 2026-12-26 18:03:50.120.
+	 Executed 1 test, with 1 failure (1 unexpected) in 0.106 (0.107) seconds
+Test Suite 'BodegaTests.xctest' failed at 2026-12-26 18:03:50.120.
+	 Executed 1 test, with 1 failure (1 unexpected) in 0.106 (0.107) seconds
+Test Suite 'Selected tests' failed at 2026-12-26 18:03:50.120.
+	 Executed 1 test, with 1 failure (1 unexpected) in 0.106 (0.109) seconds
+
+Test Suite 'Selected tests' started at 2026-12-26 18:03:50.016.
+Test Suite 'BodegaTests.xctest' started at 2026-12-26 18:03:50.017.
+Test Suite 'DiskBackedObjectStorageTests' started at 2026-12-26 18:03:50.017.
+Test Case '-[BodegaTests.DiskBackedObjectStorageTests testCreatedAtDate]' started.
+/Users/runner/work/_temp/w/src/mergesort-Bodega/Sources/Bodega/Internal/FileSystem.swift:88: error: -[BodegaTests.DiskBackedObjectStorageTests testCreatedAtDate] : failed: caught error: "Error Domain=NSCocoaErrorDomain Code=512 "The file “53136271-C432-A1AF-377C-3806C3112DDF” couldn’t be saved in the folder “DiskStorageTests”." UserInfo={NSFilePath=/var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/DiskStorageTests/53136271-C432-A1AF-377C-3806C3112DDF, NSUnderlyingError=0x77a9134400 {Error Domain=(extension in File_System):File.File.System.Write.Atomic.Error Code=7 "(null)"}}"
+Test Case '-[BodegaTests.DiskBackedObjectStorageTests testCreatedAtDate]' failed (0.103 seconds).
+Test Suite 'DiskBackedObjectStorageTests' failed at 2026-12-26 18:03:50.120.
+	 Executed 1 test, with 1 failure (1 unexpected) in 0.103 (0.103) seconds
+Test Suite 'BodegaTests.xctest' failed at 2026-12-26 18:03:50.120.
+	 Executed 1 test, with 1 failure (1 unexpected) in 0.103 (0.103) seconds
+Test Suite 'Selected tests' failed at 2026-12-26 18:03:50.120.
+	 Executed 1 test, with 1 failure (1 unexpected) in 0.103 (0.105) seconds
+
+Test Suite 'Selected tests' started at 2026-12-26 18:03:50.219.
+Test Suite 'BodegaTests.xctest' started at 2026-12-26 18:03:50.220.
+Test Suite 'DiskBackedObjectStorageTests' started at 2026-12-26 18:03:50.220.
+Test Case '-[BodegaTests.DiskBackedObjectStorageTests testReadingAllObjectsSucceeds]' started.
+Swift/ContiguousArrayBuffer.swift:695: Fatal error: Index out of range
+
+Test Suite 'Selected tests' started at 2026-12-26 18:03:50.228.
+Test Suite 'BodegaTests.xctest' started at 2026-12-26 18:03:50.230.
+Test Suite 'DiskBackedObjectStorageTests' started at 2026-12-26 18:03:50.230.
+Test Case '-[BodegaTests.DiskBackedObjectStorageTests testReadingAllObjectsAndKeysSucceeds]' started.
+/Users/runner/work/_temp/w/src/mergesort-Bodega/Sources/Bodega/Internal/FileSystem.swift:113: error: -[BodegaTests.DiskBackedObjectStorageTests testReadingAllObjectsAndKeysSucceeds] : failed: caught error: "Error Domain=NSCocoaErrorDomain Code=512 "The file “DiskStorageTests” couldn’t be saved in the folder “T”." UserInfo={NSUnderlyingError=0x799b0a8820 {Error Domain=(extension in File_System):File.File.System.Delete.Error Code=2 "(null)"}, NSFilePath=/var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/DiskStorageTests}"
+<unknown>:0: -[BodegaTests.DiskBackedObjectStorageTests testReadingAllObjectsAndKeysSucceeds] : Test skipped: threw error "The file “DiskStorageTests” couldn’t be saved in the folder “T”."
+Test Case '-[BodegaTests.DiskBackedObjectStorageTests testReadingAllObjectsAndKeysSucceeds]' failed (0.104 seconds).
+Test Suite 'DiskBackedObjectStorageTests' failed at 2026-12-26 18:03:50.334.
+	 Executed 1 test, with 1 test skipped and 1 failure (1 unexpected) in 0.104 (0.104) seconds
+Test Suite 'BodegaTests.xctest' failed at 2026-12-26 18:03:50.334.
+	 Executed 1 test, with 1 test skipped and 1 failure (1 unexpected) in 0.104 (0.104) seconds
+Test Suite 'Selected tests' failed at 2026-12-26 18:03:50.334.
+	 Executed 1 test, with 1 test skipped and 1 failure (1 unexpected) in 0.104 (0.106) seconds
+
+Test Suite 'Selected tests' started at 2026-12-26 18:03:50.229.
+Test Suite 'BodegaTests.xctest' started at 2026-12-26 18:03:50.230.
+Test Suite 'DiskBackedObjectStorageTests' started at 2026-12-26 18:03:50.230.
+Test Case '-[BodegaTests.DiskBackedObjectStorageTests testKeyCount]' started.
+/Users/runner/work/_temp/w/src/mergesort-Bodega/Sources/Bodega/Internal/FileSystem.swift:113: error: -[BodegaTests.DiskBackedObjectStorageTests testKeyCount] : failed: caught error: "Error Domain=NSCocoaErrorDomain Code=512 "The file “DiskStorageTests” couldn’t be saved in the folder “T”." UserInfo={NSUnderlyingError=0x7af70a4820 {Error Domain=(extension in File_System):File.File.System.Delete.Error Code=2 "(null)"}, NSFilePath=/var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/DiskStorageTests}"
+<unknown>:0: -[BodegaTests.DiskBackedObjectStorageTests testKeyCount] : Test skipped: threw error "The file “DiskStorageTests” couldn’t be saved in the folder “T”."
+Test Case '-[BodegaTests.DiskBackedObjectStorageTests testKeyCount]' failed (0.110 seconds).
+Test Suite 'DiskBackedObjectStorageTests' failed at 2026-12-26 18:03:50.340.
+	 Executed 1 test, with 1 test skipped and 1 failure (1 unexpected) in 0.110 (0.111) seconds
+Test Suite 'BodegaTests.xctest' failed at 2026-12-26 18:03:50.340.
+	 Executed 1 test, with 1 test skipped and 1 failure (1 unexpected) in 0.110 (0.111) seconds
+Test Suite 'Selected tests' failed at 2026-12-26 18:03:50.340.
+	 Executed 1 test, with 1 test skipped and 1 failure (1 unexpected) in 0.110 (0.112) seconds
+
+Test Suite 'Selected tests' started at 2026-12-26 18:03:51.809.
+Test Suite 'BodegaTests.xctest' started at 2026-12-26 18:03:51.812.
+Test Suite 'SQLiteBackedObjectStorageTests' started at 2026-12-26 18:03:51.812.
+Test Case '-[BodegaTests.SQLiteBackedObjectStorageTests testAllKeys]' started.
+/Users/runner/work/_temp/w/src/mergesort-Bodega/Tests/BodegaTests/ObjectStorageTests.swift:232: error: -[BodegaTests.SQLiteBackedObjectStorageTests testAllKeys] : XCTAssertEqual failed: ("11") is not equal to ("10")
+Test Case '-[BodegaTests.SQLiteBackedObjectStorageTests testAllKeys]' failed (0.101 seconds).
+Test Suite 'SQLiteBackedObjectStorageTests' failed at 2026-12-26 18:03:51.914.
+	 Executed 1 test, with 1 failure (0 unexpected) in 0.101 (0.102) seconds
+Test Suite 'BodegaTests.xctest' failed at 2026-12-26 18:03:51.914.
+	 Executed 1 test, with 1 failure (0 unexpected) in 0.101 (0.102) seconds
+Test Suite 'Selected tests' failed at 2026-12-26 18:03:51.914.
+	 Executed 1 test, with 1 failure (0 unexpected) in 0.101 (0.105) seconds
+
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite StorageEngineTests started.
+◇ Test removalsLeaveUnrelatedRecordsIntact(_:) started.
+◇ Test overwritesUpdateTimestamps(_:) started.
+◇ Test batchReadsPreserveKeyAndDataPairs(_:) started.
+◇ Test clearingSQLiteReclaimsSpace() started.
+◇ Test diskExposesLastAccessDate() started.
+◇ Test singleWriteOverwritesOneRecord(_:) started.
+◇ Test case passing 1 argument engine → .sqlite to removalsLeaveUnrelatedRecordsIntact(_:) started.
+◇ Test case passing 1 argument engine → .disk to removalsLeaveUnrelatedRecordsIntact(_:) started.
+◇ Test case passing 1 argument engine → .disk to overwritesUpdateTimestamps(_:) started.
+◇ Test case passing 1 argument engine → .disk to batchReadsPreserveKeyAndDataPairs(_:) started.
+◇ Test case passing 1 argument engine → .sqlite to overwritesUpdateTimestamps(_:) started.
+◇ Test case passing 1 argument engine → .disk to singleWriteOverwritesOneRecord(_:) started.
+◇ Test case passing 1 argument engine → .sqlite to batchReadsPreserveKeyAndDataPairs(_:) started.
+◇ Test case passing 1 argument engine → .sqlite to singleWriteOverwritesOneRecord(_:) started.
+✔ Test removalsLeaveUnrelatedRecordsIntact(_:) with 2 test cases passed after 0.034 seconds.
+✔ Test clearingSQLiteReclaimsSpace() passed after 0.035 seconds.
+✔ Test diskExposesLastAccessDate() passed after 0.035 seconds.
+✔ Test singleWriteOverwritesOneRecord(_:) with 2 test cases passed after 0.038 seconds.
+✔ Test batchReadsPreserveKeyAndDataPairs(_:) with 2 test cases passed after 0.038 seconds.
+✔ Test overwritesUpdateTimestamps(_:) with 2 test cases passed after 0.119 seconds.
+✔ Suite StorageEngineTests passed after 0.120 seconds.
+✔ Test run with 6 tests in 1 suite passed after 0.120 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite RemovalTests started.
+◇ Test enginesOverOneFolderEmptyItTogether() started.
+◇ Suite NameTests started.
+◇ Suite ReadFailureTests started.
+◇ Test diskKeepsAFileUnderAnyName(name:) started.
+◇ Test sqliteMissingValuesDifferFromQueryFailures() started.
+◇ Test diskMissingDirectoryDiffersFromInvalidStoragePath() started.
+◇ Test diskCollectionReadPropagatesAnIndividualReadFailure() started.
+◇ Test sqliteFullReadsExceedTheSQLParameterLimit() started.
+◇ Test objectStoragePropagatesCorruptJSONInsteadOfMissingOrPartialObjects() started.
+◇ Test case passing 1 argument name → "a
+b" to diskKeepsAFileUnderAnyName(name:) started.
+◇ Test case passing 1 argument name → "tab	" to diskKeepsAFileUnderAnyName(name:) started.
+◇ Test case passing 1 argument name → "\" to diskKeepsAFileUnderAnyName(name:) started.
+◇ Test case passing 1 argument name → "\ b
+#" to diskKeepsAFileUnderAnyName(name:) started.
+◇ Test case passing 1 argument name → "key\" to diskKeepsAFileUnderAnyName(name:) started.
+◇ Test case passing 1 argument name → "é🏪" to diskKeepsAFileUnderAnyName(name:) started.
+◇ Test case passing 1 argument name → "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn" to diskKeepsAFileUnderAnyName(name:) started.
+✔ Test diskKeepsAFileUnderAnyName(name:) with 7 test cases passed after 0.059 seconds.
+✔ Test sqliteMissingValuesDifferFromQueryFailures() passed after 0.059 seconds.
+✔ Test diskMissingDirectoryDiffersFromInvalidStoragePath() passed after 0.059 seconds.
+✔ Test diskCollectionReadPropagatesAnIndividualReadFailure() passed after 0.059 seconds.
+✔ Test objectStoragePropagatesCorruptJSONInsteadOfMissingOrPartialObjects() passed after 0.059 seconds.
+✔ Suite NameTests passed after 0.059 seconds.
+✔ Test enginesOverOneFolderEmptyItTogether() passed after 1.409 seconds.
+✔ Suite RemovalTests passed after 1.409 seconds.
+✔ Test sqliteFullReadsExceedTheSQLParameterLimit() passed after 11.601 seconds.
+✔ Suite ReadFailureTests passed after 11.602 seconds.
+✔ Test run with 7 tests in 3 suites passed after 11.602 seconds.
+Note: Some test targets reported failures:
+  - BodegaTests (XCTest)
+repeat: 40 of 40 runs failed
+repeat: failed in 33 of 40 runs: -[BodegaTests.DiskBackedObjectStorageTests testAllKeys]
+repeat: failed in 14 of 40 runs: -[BodegaTests.DiskBackedObjectStorageTests testCreatedAtDate]
+repeat: failed in 11 of 40 runs: -[BodegaTests.DiskBackedObjectStorageTests testInvalidRemoveErrors]
+repeat: failed in 20 of 40 runs: -[BodegaTests.DiskBackedObjectStorageTests testKeyCount]
+repeat: failed in 17 of 40 runs: -[BodegaTests.DiskBackedObjectStorageTests testReadingAllObjectsAndKeysSucceeds]
+repeat: failed in 15 of 40 runs: -[BodegaTests.DiskBackedObjectStorageTests testReadingAllObjectsSucceeds]
+repeat: failed in 17 of 40 runs: -[BodegaTests.DiskBackedObjectStorageTests testReadingArrayOfObjectsSucceeds]
+repeat: failed in 5 of 40 runs: -[BodegaTests.DiskBackedObjectStorageTests testReadingMissingObject]
+repeat: failed in 3 of 40 runs: -[BodegaTests.DiskBackedObjectStorageTests testReadingObjectSucceeds]
+repeat: failed in 8 of 40 runs: -[BodegaTests.DiskBackedObjectStorageTests testReadingObjectsAndKeysSucceeds]
+repeat: failed in 12 of 40 runs: -[BodegaTests.DiskBackedObjectStorageTests testReadingObjectsAndNonExistentKeys]
+repeat: failed in 8 of 40 runs: -[BodegaTests.DiskBackedObjectStorageTests testRemoveAllObjects]
+repeat: failed in 11 of 40 runs: -[BodegaTests.DiskBackedObjectStorageTests testRemoveObjectSucceeds]
+repeat: failed in 7 of 40 runs: -[BodegaTests.DiskBackedObjectStorageTests testUpdatedAtDate]
+repeat: failed in 1 of 40 runs: -[BodegaTests.DiskBackedObjectStorageTests testWritingObjectSucceeds]
+repeat: failed in 15 of 40 runs: -[BodegaTests.DiskBackedObjectStorageTests testWritingObjectsAndKeysSucceeds]
+repeat: failed in 1 of 40 runs: -[BodegaTests.ObjectStorageTests testAllKeys]
+repeat: failed in 4 of 40 runs: -[BodegaTests.ObjectStorageTests testKeyCount]
+repeat: failed in 2 of 40 runs: -[BodegaTests.ObjectStorageTests testReadingAllObjectsAndKeysSucceeds]
+repeat: failed in 3 of 40 runs: -[BodegaTests.ObjectStorageTests testReadingAllObjectsSucceeds]
+repeat: failed in 3 of 40 runs: -[BodegaTests.ObjectStorageTests testReadingArrayOfObjectsSucceeds]
+repeat: failed in 1 of 40 runs: -[BodegaTests.ObjectStorageTests testReadingMissingObject]
+repeat: failed in 2 of 40 runs: -[BodegaTests.ObjectStorageTests testReadingObjectsAndKeysSucceeds]
+repeat: failed in 5 of 40 runs: -[BodegaTests.ObjectStorageTests testReadingObjectsAndNonExistentKeys]
+repeat: failed in 1 of 40 runs: -[BodegaTests.ObjectStorageTests testRemoveAllObjects]
+repeat: failed in 1 of 40 runs: -[BodegaTests.ObjectStorageTests testRemoveObjectSucceeds]
+repeat: failed in 2 of 40 runs: -[BodegaTests.ObjectStorageTests testUpdatedAtDate]
+repeat: failed in 1 of 40 runs: -[BodegaTests.ObjectStorageTests testWritingObjectSucceeds]
+repeat: failed in 2 of 40 runs: -[BodegaTests.ObjectStorageTests testWritingObjectsAndKeysSucceeds]
+repeat: failed in 3 of 40 runs: -[BodegaTests.SQLiteBackedObjectStorageTests testAllKeys]
+repeat: failed in 2 of 40 runs: -[BodegaTests.SQLiteBackedObjectStorageTests testCreatedAtDate]
+repeat: failed in 1 of 40 runs: -[BodegaTests.SQLiteBackedObjectStorageTests testKeyCount]
+repeat: failed in 2 of 40 runs: -[BodegaTests.SQLiteBackedObjectStorageTests testReadingArrayOfObjectsSucceeds]
+repeat: failed in 1 of 40 runs: -[BodegaTests.SQLiteBackedObjectStorageTests testReadingObjectsAndKeysSucceeds]
+repeat: failed in 2 of 40 runs: -[BodegaTests.SQLiteBackedObjectStorageTests testReadingObjectsAndNonExistentKeys]
+repeat: failed in 1 of 40 runs: -[BodegaTests.SQLiteBackedObjectStorageTests testRemoveObjectSucceeds]
+repeat: failed in 1 of 40 runs: -[BodegaTests.SQLiteBackedObjectStorageTests testWritingObjectsAndKeysSucceeds]

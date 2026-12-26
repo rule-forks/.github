@@ -1,0 +1,48 @@
+===== SUMMARY (pkg rule-forks/mergesort-Bodega --parallel --repeat 40, exit 1) =====
+repeat: 40 of 40 runs failed
+repeat: failed in 1 of 40 runs: -[BodegaTests.DiskBackedObjectStorageTests testWritingObjectSucceeds]
+repeat: failed in 1 of 40 runs: -[BodegaTests.ObjectStorageTests testAllKeys]
+repeat: failed in 1 of 40 runs: -[BodegaTests.ObjectStorageTests testReadingMissingObject]
+repeat: failed in 1 of 40 runs: -[BodegaTests.ObjectStorageTests testRemoveAllObjects]
+repeat: failed in 1 of 40 runs: -[BodegaTests.ObjectStorageTests testRemoveObjectSucceeds]
+repeat: failed in 1 of 40 runs: -[BodegaTests.ObjectStorageTests testWritingObjectSucceeds]
+repeat: failed in 1 of 40 runs: -[BodegaTests.SQLiteBackedObjectStorageTests testKeyCount]
+repeat: failed in 1 of 40 runs: -[BodegaTests.SQLiteBackedObjectStorageTests testReadingObjectsAndKeysSucceeds]
+repeat: failed in 1 of 40 runs: -[BodegaTests.SQLiteBackedObjectStorageTests testRemoveObjectSucceeds]
+repeat: failed in 1 of 40 runs: -[BodegaTests.SQLiteBackedObjectStorageTests testWritingObjectsAndKeysSucceeds]
+repeat: failed in 11 of 40 runs: -[BodegaTests.DiskBackedObjectStorageTests testInvalidRemoveErrors]
+repeat: failed in 11 of 40 runs: -[BodegaTests.DiskBackedObjectStorageTests testRemoveObjectSucceeds]
+repeat: failed in 12 of 40 runs: -[BodegaTests.DiskBackedObjectStorageTests testReadingObjectsAndNonExistentKeys]
+repeat: failed in 14 of 40 runs: -[BodegaTests.DiskBackedObjectStorageTests testCreatedAtDate]
+repeat: failed in 15 of 40 runs: -[BodegaTests.DiskBackedObjectStorageTests testReadingAllObjectsSucceeds]
+repeat: failed in 15 of 40 runs: -[BodegaTests.DiskBackedObjectStorageTests testWritingObjectsAndKeysSucceeds]
+repeat: failed in 17 of 40 runs: -[BodegaTests.DiskBackedObjectStorageTests testReadingAllObjectsAndKeysSucceeds]
+repeat: failed in 17 of 40 runs: -[BodegaTests.DiskBackedObjectStorageTests testReadingArrayOfObjectsSucceeds]
+repeat: failed in 2 of 40 runs: -[BodegaTests.ObjectStorageTests testReadingAllObjectsAndKeysSucceeds]
+repeat: failed in 2 of 40 runs: -[BodegaTests.ObjectStorageTests testReadingObjectsAndKeysSucceeds]
+repeat: failed in 2 of 40 runs: -[BodegaTests.ObjectStorageTests testUpdatedAtDate]
+repeat: failed in 2 of 40 runs: -[BodegaTests.ObjectStorageTests testWritingObjectsAndKeysSucceeds]
+repeat: failed in 2 of 40 runs: -[BodegaTests.SQLiteBackedObjectStorageTests testCreatedAtDate]
+repeat: failed in 2 of 40 runs: -[BodegaTests.SQLiteBackedObjectStorageTests testReadingArrayOfObjectsSucceeds]
+repeat: failed in 2 of 40 runs: -[BodegaTests.SQLiteBackedObjectStorageTests testReadingObjectsAndNonExistentKeys]
+repeat: failed in 20 of 40 runs: -[BodegaTests.DiskBackedObjectStorageTests testKeyCount]
+repeat: failed in 3 of 40 runs: -[BodegaTests.DiskBackedObjectStorageTests testReadingObjectSucceeds]
+repeat: failed in 3 of 40 runs: -[BodegaTests.ObjectStorageTests testReadingAllObjectsSucceeds]
+repeat: failed in 3 of 40 runs: -[BodegaTests.ObjectStorageTests testReadingArrayOfObjectsSucceeds]
+----- failed expectations -----
+----- error lines -----
+/Users/runner/work/_temp/w/src/mergesort-Bodega/Tests/BodegaTests/ObjectStorageTests.swift:95: error: -[BodegaTests.DiskBackedObjectStorageTests testReadingObjectsAndNonExistentKeys] : XCTAssertEqual failed: ("[BodegaTests.(unknown context at $10ea616f8).CodableObject(value: "default-value"), Bodega
+/Users/runner/work/_temp/w/src/mergesort-Bodega/Tests/BodegaTests/ObjectStorageTests.swift:95: error: -[BodegaTests.DiskBackedObjectStorageTests testReadingObjectsAndNonExistentKeys] : XCTAssertEqual failed: ("[BodegaTests.(unknown context at $10eebd6f8).CodableObject(value: "default-value"), Bodega
+/Users/runner/work/_temp/w/src/mergesort-Bodega/Tests/BodegaTests/ObjectStorageTests.swift:95: error: -[BodegaTests.DiskBackedObjectStorageTests testReadingObjectsAndNonExistentKeys] : XCTAssertEqual failed: ("[BodegaTests.(unknown context at $10f1896f8).CodableObject(value: "Value 4"), BodegaTests.
+/Users/runner/work/_temp/w/src/mergesort-Bodega/Tests/BodegaTests/ObjectStorageTests.swift:95: error: -[BodegaTests.DiskBackedObjectStorageTests testReadingObjectsAndNonExistentKeys] : XCTAssertEqual failed: ("[BodegaTests.(unknown context at $10f2d56f8).CodableObject(value: "default-value"), Bodega
+/Users/runner/work/_temp/w/src/mergesort-Bodega/Tests/BodegaTests/ObjectStorageTests.swift:95: error: -[BodegaTests.ObjectStorageTests testReadingObjectsAndNonExistentKeys] : XCTAssertEqual failed: ("[BodegaTests.(unknown context at $10ba516f8).CodableObject(value: "default-value"), BodegaTests.(unk
+/Users/runner/work/_temp/w/src/mergesort-Bodega/Tests/BodegaTests/ObjectStorageTests.swift:95: error: -[BodegaTests.ObjectStorageTests testReadingObjectsAndNonExistentKeys] : XCTAssertEqual failed: ("[BodegaTests.(unknown context at $10d1456f8).CodableObject(value: "default-value"), BodegaTests.(unk
+/Users/runner/work/_temp/w/src/mergesort-Bodega/Tests/BodegaTests/ObjectStorageTests.swift:95: error: -[BodegaTests.SQLiteBackedObjectStorageTests testReadingObjectsAndNonExistentKeys] : XCTAssertEqual failed: ("[BodegaTests.(unknown context at $10b7096f8).CodableObject(value: "Value 4"), BodegaTest
+/Users/runner/work/_temp/w/src/mergesort-Bodega/Tests/BodegaTests/ObjectStorageTests.swift:95: error: -[BodegaTests.SQLiteBackedObjectStorageTests testReadingObjectsAndNonExistentKeys] : XCTAssertEqual failed: ("[BodegaTests.(unknown context at $10efc96f8).CodableObject(value: "default-value"), Bode
+Swift/ContiguousArrayBuffer.swift:695: Fatal error: Index out of range
+error: Process '/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/usr/bin/xctest -XCTest BodegaTests.DiskBackedObjectStorageTests/testReadingAllObjectsAndKeysSucceeds /Users/runner/work/_temp/w/src/mergesort-Bodega/.build/out/Products/Debug/BodegaTests.xctest' exited with unexpected 
+error: Process '/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/usr/bin/xctest -XCTest BodegaTests.DiskBackedObjectStorageTests/testReadingAllObjectsSucceeds /Users/runner/work/_temp/w/src/mergesort-Bodega/.build/out/Products/Debug/BodegaTests.xctest' exited with unexpected signal 
+error: Process '/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/usr/bin/xctest -XCTest BodegaTests.DiskBackedObjectStorageTests/testRemoveObjectSucceeds /Users/runner/work/_temp/w/src/mergesort-Bodega/.build/out/Products/Debug/BodegaTests.xctest' exited with unexpected signal code 
+error: Process '/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/usr/bin/xctest -XCTest BodegaTests.ObjectStorageTests/testAllKeys /Users/runner/work/_temp/w/src/mergesort-Bodega/.build/out/Products/Debug/BodegaTests.xctest' exited with unexpected signal code 5
+error: Process '/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/usr/bin/xctest -XCTest BodegaTests.ObjectStorageTests/testReadingAllObjectsAndKeysSucceeds /Users/runner/work/_temp/w/src/mergesort-Bodega/.build/out/Products/Debug/BodegaTests.xctest' exited with unexpected signal cod
+error: Process '/Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/usr/bin/xctest -XCTest BodegaTests.ObjectStorageTests/testReadingAllObjectsSucceeds /Users/runner/work/_temp/w/src/mergesort-Bodega/.build/out/Products/Debug/BodegaTests.xctest' exited with unexpected signal code 5
