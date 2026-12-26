@@ -1,0 +1,399 @@
+[2606 / 3342] Buffer Sharing
+[2607 / 3343] Fixed
+[2608 / 3344] Buffer Sharing
+[2621 / 3345]
+[2623 / 3346] Stack Atomic
+[2629 / 3347]
+[2637 / 3349]
+[2639 / 3350] Queue
+[2645 / 3351] Heap Bucket
+[2654 / 3352] Stack
+[2657 / 3352]
+[2660 / 3353]
+[2661 / 3355] Fixed
+[2662 / 3355] Fixed-product
+[2669 / 3356]
+[2671 / 3357] Set
+[2677 / 3358] Set
+[2686 / 3360]
+[2688 / 3361] Set Ordered
+[2694 / 3362]
+[2695 / 3363] Executor
+[2702 / 3364]
+[2703 / 3365] Dictionary
+[2710 / 3366]
+[2712 / 3367] Deque
+[2718 / 3368]
+[2726 / 3370] Machine
+[2728 / 3371] Deque Stealing
+[2735 / 3371] Hash Table Indexed
+[2736 / 3371]
+[2737 / 3372]
+[2739 / 3373]
+[2746 / 3373] Set
+[2748 / 3374]
+[2756 / 3375] Async Waiter
+[2757 / 3376] Pool Bounded
+[2760 / 3377] Pool Bounded
+[2766 / 3378] Async Channel
+[2768 / 3379] Set Ordered-product
+[2777 / 3380] Machine
+[2778 / 3380] Machine
+[2779 / 3381] Deque Stealing
+[2787 / 3381] Parser
+[2787 / 3381] Binary
+[2794 / 3382]
+[2795 / 3383]
+[2798 / 3385] Formatter
+[2806 / 3387] Binary Parser
+[2807 / 3388] Coder
+[2808 / 3389] Binary Parser
+[2809 / 3389] Path
+[2821 / 3389] Formatter
+[2823 / 3389]
+[2824 / 3390] Coder-product
+[2826 / 3391] Coder-product
+[2833 / 3392]
+[2835 / 3393]
+[2841 / 3393] ASCII Grammar
+[2848 / 3394] IETF RFC 791
+[2850 / 3395] IETF RFC 791
+[2857 / 3396]
+[2857 / 3396] IETF RFC 768
+[2859 / 3397] IETF RFC 768
+[2865 / 3397] IETF RFC 768
+[2865 / 3397] SwiftSyntax
+[2874 / 3400] SwiftBasicFormat
+[2874 / 3400] SwiftSyntax
+[2879 / 3403] SwiftParser
+[2886 / 3403] SwiftBasicFormat
+[2886 / 3403] SwiftDiagnostics
+[2892 / 3403] SwiftParser
+[2900 / 3405]
+[2900 / 3405] SwiftOperators
+[2904 / 3407] SwiftOperators
+[2910 / 3407]
+[2910 / 3407] SwiftParserDiagnostics
+[2917 / 3408] SwiftSyntaxBuilder
+[2920 / 3417]
+[2921 / 3417]
+[2923 / 3417]
+[2924 / 3417]
+[2925 / 3417]
+[2926 / 3417]
+[2927 / 3417] SwiftSyntaxBuilder
+[2935 / 3419]
+[2935 / 3419] SwiftIfConfig
+[2939 / 3421] SwiftIfConfig
+[2946 / 3422] SwiftSyntaxMacros
+[2948 / 3423] SwiftSyntaxMacros
+[2955 / 3424] SwiftSyntaxMacroExpansion
+[2957 / 3425] Algebra Shape Syntax
+[2964 / 3426] Operation Syntax
+[2966 / 3427] SwiftSyntaxMacroExpansion
+[2973 / 3428] SwiftCompilerPluginMessageHandling
+[2975 / 3429] Operation Syntax
+[2982 / 3430] Product Syntax
+[2984 / 3431] Product Syntax
+[2990 / 3431] SwiftCompilerPluginMessageHandling
+[2997 / 3432] SwiftCompilerPlugin
+[2999 / 3433] SwiftCompilerPlugin
+[3010 / 3434] Product Macro Plugin
+[3012 / 3435] Product Macro Plugin
+[3014 / 3435] Product Macro Plugin
+[3015 / 3435] Product Macro Plugin
+[3017 / 3436] Product Macro
+[3019 / 3437] Product Macro
+[3026 / 3438] ISO 9945
+[3028 / 3439] ISO 9945
+[3036 / 3442] ISO 9945 Kernel Thread
+[3037 / 3445] ISO 9945 Kernel Thread
+[3038 / 3445] ISO 9945 Kernel Terminal
+[3040 / 3447] POSIX
+[3040 / 3448] ISO 9945 Kernel Terminal
+[3042 / 3450] ISO 9945 Kernel System
+[3043 / 3450] POSIX
+[3044 / 3451] ISO 9945 Kernel Time
+[3051 / 3451] ISO 9945 Kernel Time
+[3055 / 3452] ISO 9945 Kernel Thread
+[3057 / 3452] ISO 9945 Kernel Thread
+[3059 / 3452] ISO 9945 Kernel Thread
+[3075 / 3464] POSIX Kernel Thread
+[3076 / 3465] POSIX Loader
+[3080 / 3466] ISO 9945 Kernel Terminal
+[3089 / 3466] ISO 9945 Kernel Process
+[3089 / 3466] ISO 9945 Kernel Signal
+[3097 / 3469] ISO 9945 Kernel Memory
+[3098 / 3470] ISO 9945 Kernel Poll
+[3099 / 3471] ISO 9945 Kernel Memory
+[3099 / 3471] ISO 9945 Kernel Signal
+[3111 / 3471] ISO 9945 Kernel File
+[3112 / 3471] ISO 9945 Kernel Poll
+[3120 / 3472] ISO 9945 Kernel Memory
+[3125 / 3473] ISO 9945 Kernel Directory
+[3126 / 3474] ISO 9945 Kernel Environment
+[3127 / 3475] ISO 9945 Kernel Directory
+[3128 / 3475] ISO 9945 Kernel Identity
+[3139 / 3475] Apple Darwin Kernel Event
+[3140 / 3476] ISO 9945 Kernel Clock
+[3141 / 3477] Apple Darwin Kernel Event
+[3153 / 3477] POSIX Loader
+[3154 / 3477] POSIX Loader
+[3171 / 3478] ISO 9945
+[3178 / 3480] POSIX Kernel Descriptor
+[3187 / 3482] POSIX Kernel System
+[3191 / 3485] POSIX Kernel Signal
+[3192 / 3485] POSIX Kernel Signal
+[3193 / 3487] POSIX Kernel File
+[3194 / 3487] POSIX Kernel File
+[3206 / 3487] ISO 9945 Kernel Process
+[3213 / 3489] POSIX Kernel Environment
+[3219 / 3491] POSIX Kernel Memory
+[3227 / 3492] POSIX Kernel Process
+[3229 / 3493] POSIX Kernel Environment-product
+[3236 / 3493] ISO 9945 Kernel Thread
+[3239 / 3493] ISO 9945 Kernel Socket Address
+[3243 / 3493] ISO 9945 Kernel Memory
+[3245 / 3493] ISO 9945 Kernel File
+[3247 / 3493] ISO 9945 Kernel Directory
+[3248 / 3493] POSIX Kernel File
+[3250 / 3493]
+[3252 / 3497] POSIX Kernel Poll
+[3253 / 3497] POSIX Kernel Memory
+[3254 / 3498] POSIX Kernel Terminal
+[3254 / 3499] POSIX Kernel Memory
+[3256 / 3500] POSIX Kernel Memory
+[3257 / 3500] POSIX Kernel Terminal
+[3277 / 3500] ISO 9945 Kernel Lock
+[3281 / 3501]
+[3285 / 3503] POSIX Kernel Process
+[3293 / 3504] ISO 9945 Kernel Memory
+[3303 / 3505] ISO 9945 Kernel System-product
+[3305 / 3505]
+[3313 / 3505]
+[3318 / 3505] POSIX Kernel Lock
+[3318 / 3505] ISO 9945 Kernel Socket
+[3326 / 3507] POSIX Kernel Socket
+[3330 / 3510]
+[3331 / 3510] POSIX Kernel Socket
+[3337 / 3510] Apple Darwin Kernel
+[3344 / 3511] Apple Darwin Kernel
+[3344 / 3511] Apple Darwin Kernel System
+[3346 / 3512] Apple Darwin Kernel System
+[3353 / 3513]
+[3353 / 3513] Darwin Kernel
+[3355 / 3514] Darwin Kernel
+[3362 / 3515] Darwin Kernel
+[3362 / 3515] Kernel
+[3364 / 3516] Kernel
+[3373 / 3519] Kernel
+[3375 / 3521] Kernel-product
+[3377 / 3522] Synchronizer
+[3385 / 3522]
+[3386 / 3523]
+[3388 / 3525] Kernel Event
+[3389 / 3525] Synchronizer
+[3390 / 3526] Kernel Thread
+[3402 / 3526] Synchronizer-product
+[3403 / 3526] Kernel File
+[3409 / 3526] Kernel Event
+[3417 / 3528] Kernel Completion
+[3421 / 3531]
+[3422 / 3531] Kernel Completion
+[3430 / 3533] Thread Lease
+[3432 / 3538]
+[3435 / 3540]
+[3437 / 3540] Thread
+[3443 / 3540]
+[3445 / 3540] Thread Lease
+[3452 / 3540] Thread Lease-product
+[3452 / 3540] Thread
+[3460 / 3542]
+[3463 / 3544] Thread
+[3469 / 3544] Thread Factory
+[3471 / 3545]
+[3472 / 3546] Thread Factory Fixture-product
+[3480 / 3548] Thread Factory Fixture-product
+[3480 / 3548] Thread Factory-product
+[3482 / 3548] Thread Factory Fixture-product
+[3486 / 3549] Thread Completion
+[3490 / 3554]
+[3493 / 3554] Thread Tests-product
+[3500 / 3554] Thread Event Stream
+[3504 / 3555] Thread Event
+[3505 / 3555] Thread Event Stream
+[3506 / 3556] Thread Event Stream
+[3510 / 3558]
+[3517 / 3558] Thread Completion Stream
+[3520 / 3559] Thread Event Tests-product
+[3526 / 3559]
+[3527 / 3559] Thread Event Stream-product
+[3529 / 3560] Thread Event Tests-product
+[3534 / 3562] Thread Event Stream Tests-product
+[3536 / 3562] Thread Event Stream Tests-product
+[3540 / 3562] Thread Event Stream Tests-product
+[3541 / 3562] Thread Event Stream-product
+[3544 / 3562]
+[3544 / 3562] Thread Event Tests-product
+[3549 / 3562] Thread Event Tests-product
+[3551 / 3562] Thread Event Tests-product
+[3553 / 3562] Thread Tests-product
+[3558 / 3562] Thread Tests-product
+[3560 / 3562] Thread Tests-product
+Build complete! (557.06 sec)
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Kernel.Event.Actor.Edge Tests" started.
+◇ Suite "Kernel.Event.Actor Tests" started.
+◇ Suite "Kernel.Event.Actor.Waiting Tests" started.
+◇ Suite POSIX started.
+◇ Suite Unit started.
+◇ Suite Kernel started.
+◇ Test "a cancelled wait for another interest than read or write leaves no registration behind" started.
+◇ Test "an event delivered before a registration's wait is kept for it" started.
+◇ Test "a registration waits until its descriptor is ready" started.
+◇ Test "waits on the ids of running processes end once each process ends" started.
+◇ Test "a read that fails on a broken pipe says that the read end closed" started.
+◇ Test "a delivered event is kept for the wait that follows it" started.
+◇ Suite Event started.
+◇ Test "the actor runs on its executor and counts the jobs that hop to it" started.
+◇ Test "a wait after the registration makes no driver call" started.
+◇ Suite Actor started.
+◇ Suite Pending started.
+◇ Suite "Edge Case" started.
+◇ Suite Test started.
+◇ Suite "Concurrent Ready" started.
+◇ Suite State started.
+◇ Suite Recovery started.
+◇ Suite Performance started.
+◇ Suite Senders started.
+◇ Suite Performance started.
+◇ Suite Test started.
+◇ Suite Test started.
+◇ Suite Test started.
+◇ Test "explicit repeated shutdown rejects register and wait" started.
+◇ Test "a wait on a descriptor leaves no registration behind" started.
+◇ Test "two tasks wait on one registration with one system call and no duplicate" started.
+◇ Test "a descriptor number that is used again waits on the new file" started.
+◇ Test "cancelling a registration ends every wait on it, now and later, and leaves its descriptor open" started.
+◇ Test "deregister ends a pending wait with deregistered" started.
+◇ Test "registering one descriptor twice gives two registrations" started.
+◇ Test "cancellation racing dispatch completes exactly once" started.
+◇ Test "fatal poll error: wait fails fast instead of hanging" started.
+◇ Test "arm failure propagates typed error and rolls back sender" started.
+◇ Test "fatal poll error: actor leaves running and register fails fast" started.
+◇ Test "cancellation racing shutdown closes waiter and clears tables" started.
+◇ Test "an event that comes before the first wait is kept for it" started.
+◇ Test "ready then write+read composes: explicit readiness before syscall" started.
+◇ Test "IO.events witness carries a non-default unownedExecutor" started.
+◇ Test "two IO.events witnesses from the same Events share a reactor thread" started.
+◇ Test "ready on a pipe write-end returns immediately when writable" started.
+◇ Test "pipe round-trip: write then read returns the bytes written" started.
+◇ Test "sequential io.ready calls on the same fd" started.
+◇ Test "two concurrent awaits on the same registration ID" started.
+◇ Suite Unit started.
+◇ Suite Unit started.
+◇ Test "a pipe round is a hop per operation, and the lent form is one hop" started.
+◇ Suite Unit started.
+◇ Suite "Edge Case" started.
+✔ Suite "Edge Case" passed after 0.001 seconds.
+◇ Suite Integration started.
+✔ Suite Integration passed after 0.001 seconds.
+◇ Test "cancelled wait removes only its sender and preserves a same-interest survivor" started.
+◇ Test "benchmark: a write and a read of one byte on the event loop" started.
+◇ Test "a tick after cleanup puts the executor at rest" started.
+◇ Test "a fatal poll error shuts the state down and puts the executor at rest" started.
+◇ Test "an event with no waiter is kept on its registration" started.
+◇ Test "a tick of a running state goes on" started.
+◇ Test "ENOMEM yields before retry" started.
+◇ Test "invalidDescriptor halts" started.
+◇ Test "notRegistered halts" started.
+◇ Test "Unknown platform code halts" started.
+◇ Test "EAGAIN is classified as retry" started.
+◇ Test "EINTR is classified as retry" started.
+◇ Test "remove closes only the exact sender and preserves ordered survivors" started.
+◇ Test "drain gives back the matched interest when no sender waits" started.
+✔ Test "a read that fails on a broken pipe says that the read end closed" passed after 0.005 seconds.
+✔ Test "a tick after cleanup puts the executor at rest" passed after 0.001 seconds.
+✔ Test "an event with no waiter is kept on its registration" passed after 0.001 seconds.
+✔ Test "a tick of a running state goes on" passed after 0.001 seconds.
+✔ Test "ENOMEM yields before retry" passed after 0.001 seconds.
+✔ Test "invalidDescriptor halts" passed after 0.001 seconds.
+✔ Test "notRegistered halts" passed after 0.001 seconds.
+✔ Test "Unknown platform code halts" passed after 0.001 seconds.
+✔ Test "EAGAIN is classified as retry" passed after 0.001 seconds.
+✔ Test "EINTR is classified as retry" passed after 0.001 seconds.
+✔ Test "drain gives back the matched interest when no sender waits" passed after 0.001 seconds.
+✔ Test "a fatal poll error shuts the state down and puts the executor at rest" passed after 0.001 seconds.
+✔ Test "IO.events witness carries a non-default unownedExecutor" passed after 0.003 seconds.
+✔ Test "two IO.events witnesses from the same Events share a reactor thread" passed after 0.003 seconds.
+✔ Suite Unit passed after 0.003 seconds.
+✔ Suite Test passed after 0.004 seconds.
+✔ Suite Unit passed after 0.003 seconds.
+✔ Suite Recovery passed after 0.004 seconds.
+✔ Suite Test passed after 0.004 seconds.
+✔ Test "remove closes only the exact sender and preserves ordered survivors" passed after 0.001 seconds.
+✔ Test "the actor runs on its executor and counts the jobs that hop to it" passed after 0.006 seconds.
+✔ Test "ready on a pipe write-end returns immediately when writable" passed after 0.004 seconds.
+✔ Suite State passed after 0.004 seconds.
+✔ Suite Unit passed after 0.004 seconds.
+✔ Suite Test passed after 0.004 seconds.
+✔ Suite Senders passed after 0.004 seconds.
+✔ Suite Pending passed after 0.005 seconds.
+✔ Test "pipe round-trip: write then read returns the bytes written" passed after 0.004 seconds.
+✔ Test "a wait on a descriptor leaves no registration behind" passed after 0.005 seconds.
+✔ Test "a descriptor number that is used again waits on the new file" passed after 0.005 seconds.
+✔ Test "two concurrent awaits on the same registration ID" passed after 0.006 seconds.
+✔ Test "fatal poll error: wait fails fast instead of hanging" passed after 0.006 seconds.
+✔ Test "ready then write+read composes: explicit readiness before syscall" passed after 0.006 seconds.
+✔ Test "waits on the ids of running processes end once each process ends" passed after 0.009 seconds.
+✔ Test "sequential io.ready calls on the same fd" passed after 0.007 seconds.
+✔ Suite "Kernel.Event.Actor Tests" passed after 0.010 seconds.
+✔ Test "an event delivered before a registration's wait is kept for it" passed after 0.009 seconds.
+✔ Suite "Concurrent Ready" passed after 0.008 seconds.
+✔ Test "explicit repeated shutdown rejects register and wait" passed after 0.008 seconds.
+✔ Test "fatal poll error: actor leaves running and register fails fast" passed after 0.008 seconds.
+✔ Test "a delivered event is kept for the wait that follows it" passed after 0.014 seconds.
+✔ Test "arm failure propagates typed error and rolls back sender" passed after 0.012 seconds.
+✔ Test "a cancelled wait for another interest than read or write leaves no registration behind" passed after 0.016 seconds.
+✔ Test "a registration waits until its descriptor is ready" passed after 0.017 seconds.
+✔ Suite "Kernel.Event.Actor.Waiting Tests" passed after 0.018 seconds.
+✔ Test "an event that comes before the first wait is kept for it" passed after 0.020 seconds.
+✔ Test "registering one descriptor twice gives two registrations" passed after 0.020 seconds.
+✔ Test "cancellation racing dispatch completes exactly once" passed after 0.021 seconds.
+✔ Test "cancellation racing shutdown closes waiter and clears tables" passed after 0.021 seconds.
+✔ Test "deregister ends a pending wait with deregistered" passed after 0.039 seconds.
+✔ Test "cancelled wait removes only its sender and preserves a same-interest survivor" passed after 0.042 seconds.
+✔ Test "two tasks wait on one registration with one system call and no duplicate" passed after 0.043 seconds.
+✔ Test "cancelling a registration ends every wait on it, now and later, and leaves its descriptor open" passed after 0.061 seconds.
+✔ Suite "Edge Case" passed after 0.061 seconds.
+✔ Test "a pipe round is a hop per operation, and the lent form is one hop" passed after 0.678 seconds.
+✔ Suite Performance passed after 0.679 seconds.
+benchmark event loop, write and read: 66145.208 ns per operation, median of 10 runs of 1000
+✔ Test "benchmark: a write and a read of one byte on the event loop" passed after 0.688 seconds.
+◇ Test "benchmark: 8 producers call the event loop's actor" started.
+benchmark event loop executor, 8 producers: 7.0365 ns per operation, median of 10 runs of 8000
+✔ Test "benchmark: 8 producers call the event loop's actor" passed after 0.001 seconds.
+✔ Suite Performance passed after 0.690 seconds.
+✔ Suite Test passed after 0.691 seconds.
+✔ Suite Actor passed after 0.692 seconds.
+✔ Suite Event passed after 0.692 seconds.
+✔ Suite Kernel passed after 0.693 seconds.
+✔ Suite POSIX passed after 0.693 seconds.
+✔ Test "a wait after the registration makes no driver call" passed after 1.752 seconds.
+◇ Test "an edge that comes before the wait is latched, once" started.
+✔ Test "an edge that comes before the wait is latched, once" passed after 0.048 seconds.
+✔ Suite Unit passed after 1.801 seconds.
+◇ Suite Integration started.
+◇ Test "one registration serves many reads of a pipe" started.
+✔ Test "one registration serves many reads of a pipe" passed after 0.001 seconds.
+◇ Test "a cancelled wait ends with cancelled and empties its slot" started.
+✔ Test "a cancelled wait ends with cancelled and empties its slot" passed after 0.013 seconds.
+◇ Test "deregister ends a waiter with deregistered" started.
+✔ Test "deregister ends a waiter with deregistered" passed after 0.014 seconds.
+◇ Test "shutdown ends a waiter with shutdown" started.
+✔ Test "shutdown ends a waiter with shutdown" passed after 0.014 seconds.
+✔ Suite Integration passed after 0.045 seconds.
+✔ Suite "Kernel.Event.Actor.Edge Tests" passed after 1.847 seconds.
+✔ Test run with 49 tests in 26 suites passed after 1.848 seconds.

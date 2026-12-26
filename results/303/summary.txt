@@ -1,0 +1,9 @@
+===== SUMMARY (pkg rule-codes/thread@ed97ae9a908fd1d2cf0747d893ed2123254f6082 -c release --filter Kernel.Event.Actor, exit 0) =====
+rule-codes/thread ed97ae9
+✔ Test run with 49 tests in 26 suites passed after 1.848 seconds.
+----- failed expectations -----
+----- error lines -----
+◇ Test "fatal poll error: actor leaves running and register fails fast" started.
+◇ Test "fatal poll error: wait fails fast instead of hanging" started.
+✔ Test "fatal poll error: actor leaves running and register fails fast" passed after 0.008 seconds.
+✔ Test "fatal poll error: wait fails fast instead of hanging" passed after 0.006 seconds.
