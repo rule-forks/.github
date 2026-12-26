@@ -1,0 +1,5 @@
+===== SUMMARY (pkg rule-forks/pointfreeco-swift-sharing@5ead3248e07b5dd9538b4a6f8ea70159e729e0e1 --filter Files.Tests, exit 0) =====
+rule-forks/pointfreeco-swift-sharing 5ead324
+✔ Test run with 7 tests in 1 suite passed after 0.203 seconds.
+----- failed expectations -----
+----- error lines -----

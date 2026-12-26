@@ -1,0 +1,399 @@
+[4813 / 5136]
+[4815 / 5136]
+[4818 / 5136]
+[4820 / 5136]
+[4822 / 5136]
+[4823 / 5136]
+[4825 / 5136]
+[4826 / 5137]
+[4827 / 5137] IETF RFC 5646-product
+[4829 / 5141] POSIX Kernel Socket
+[4831 / 5141] POSIX Kernel Socket
+[4832 / 5141] IETF RFC 5646-product
+[4840 / 5143] Apple Darwin Kernel
+[4842 / 5143]
+[4844 / 5147] POSIX Kernel Socket
+[4854 / 5151] IETF BCP 47
+[4855 / 5151] IETF BCP 47-product
+[4856 / 5151] IETF BCP 47-product
+[4865 / 5151] CustomDump
+[4866 / 5151] CustomDump
+[4867 / 5151] CustomDump
+[4868 / 5151] CustomDump
+[4873 / 5151] CustomDump
+[4875 / 5151] CustomDump-product
+[4876 / 5151] CustomDump-product
+[4877 / 5151] CustomDump
+[4879 / 5152] Path
+[4881 / 5156] Path
+[4889 / 5156] Locale
+[4890 / 5156] IETF RFC 4648
+[4892 / 5156] IETF RFC 4648
+[4895 / 5157] ISO 9945
+[4898 / 5157] File
+[4899 / 5157] Path Foundation Integration-product
+[4902 / 5157] ISO 9945 Loader
+[4904 / 5157] ISO 9945 Kernel Identity
+[4908 / 5161] ISO 9945 Kernel Signal
+[4909 / 5161] Apple Darwin Kernel System
+[4915 / 5161] ISO 9945 Kernel Directory
+[4919 / 5161] IETF RFC 4648-product
+[4921 / 5161] Apple Darwin Kernel System
+[4922 / 5161] Apple Darwin Kernel System
+[4927 / 5161] Apple Darwin Kernel System
+[4935 / 5161]
+[4940 / 5162] ISO 9945 Kernel Identity
+[4946 / 5162] POSIX Kernel Directory
+[4951 / 5162] IETF RFC 3339
+[4954 / 5162] IETF RFC 768
+[4959 / 5162] ISO 9945 Kernel Socket Address
+[4965 / 5162] Apple Darwin Kernel
+[4968 / 5162] IETF BCP 47
+[4969 / 5162] Darwin Kernel
+[4973 / 5166] Darwin Kernel
+[4974 / 5166] Darwin Kernel
+[4982 / 5167] Kernel
+[4986 / 5171] Kernel
+[4987 / 5171] Kernel
+[4994 / 5173]
+[4999 / 5181] Kernel
+[5003 / 5181] Synchronizer
+[5011 / 5181] Kernel System
+[5017 / 5182]
+[5022 / 5183] Kernel System
+[5024 / 5185] Environment
+[5024 / 5189] Kernel File
+[5026 / 5193] Kernel File
+[5027 / 5197] Kernel Event
+[5030 / 5201] Kernel Thread
+[5041 / 5201] Kernel Thread-product
+[5043 / 5201] Environment
+[5055 / 5201] Kernel System
+[5057 / 5201] Kernel File
+[5059 / 5201] Kernel Thread
+[5060 / 5201] Kernel Thread
+[5061 / 5201] Kernel File-product
+[5063 / 5201] Kernel File
+[5065 / 5201] Kernel Event
+[5065 / 5201] Kernel Event-product
+[5066 / 5201] Environment
+[5070 / 5202]
+[5071 / 5202]
+[5073 / 5205] Environment Test
+[5074 / 5205] ConcurrencyExtras
+[5075 / 5209] Locale Dependency
+[5076 / 5213] Kernel Completion
+[5077 / 5217] Environment Test
+[5078 / 5217] Locale Dependency
+[5091 / 5217] Locale Dependency
+[5092 / 5217] Kernel Completion
+[5094 / 5217] Kernel Completion
+[5096 / 5217] Kernel Completion
+[5096 / 5217] Locale Dependency
+[5097 / 5221] Kernel Completion
+[5102 / 5221] Locale Dependency-product
+[5106 / 5221] Environment
+[5107 / 5221] Kernel Completion
+[5114 / 5221] ConcurrencyExtras
+[5116 / 5221] ConcurrencyExtras
+[5118 / 5221] Environment Test
+[5118 / 5221] Thread
+[5119 / 5221] ConcurrencyExtras
+[5123 / 5223]
+[5124 / 5223]
+[5125 / 5225] Environment Dependency
+[5128 / 5229] ConcurrencyExtras
+[5131 / 5233] Environment Dependency
+[5133 / 5237] Environment Dependency
+[5144 / 5237] Thread
+[5146 / 5237] CombineSchedulers
+[5152 / 5241] Clocks
+[5159 / 5241] Locale Dependency
+[5162 / 5241] Environment Dependency
+[5164 / 5241] CombineSchedulers
+[5164 / 5241] Environment Dependency
+[5164 / 5241] File System
+[5166 / 5241] Environment Dependency
+[5168 / 5241] CombineSchedulers
+[5169 / 5241] Thread
+[5171 / 5241]
+[5171 / 5241] Dependencies
+[5173 / 5242]
+[5177 / 5243] Clocks
+[5178 / 5243] File System
+[5181 / 5251] File System
+[5182 / 5255] Dependencies
+[5183 / 5255] File System
+[5185 / 5255] File System
+[5186 / 5255] File System
+[5193 / 5255] Dependencies
+[5198 / 5255] File System-product
+[5199 / 5255] File System-product
+[5201 / 5255] Dependencies
+[5202 / 5255] Dependencies
+[5203 / 5255] File System
+[5204 / 5255] Dependencies-product
+[5205 / 5256]
+[5206 / 5257]
+[5210 / 5261] Dependencies
+[5213 / 5261] DependenciesTestSupport
+[5218 / 5261] Dependencies-product
+[5220 / 5261] DependenciesTestSupport
+[5220 / 5261] Sharing
+[5224 / 5265] Sharing
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Internal/Reference.swift:15:3: warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+ 13 |   CustomStringConvertible,
+ 14 |   Sendable,
+ 15 |   Perceptible
+    |   |- warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+    |   `- note: use 'Observable' instead
+ 16 | {
+ 17 |   associatedtype Value
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Internal/Reference.swift:46:39: warning: 'PerceptionRegistrar' was deprecated in macOS 26: renamed to 'ObservationRegistrar' [#DeprecatedDeclaration]
+ 44 | 
+ 45 | final class _BoxReference<Value>: MutableReference, Observable, Perceptible, @unchecked Sendable {
+ 46 |   private let _$perceptionRegistrar = PerceptionRegistrar(isPerceptionCheckingEnabled: false)
+    |                                       |- warning: 'PerceptionRegistrar' was deprecated in macOS 26: renamed to 'ObservationRegistrar' [#DeprecatedDeclaration]
+    |                                       `- note: use 'ObservationRegistrar' instead
+ 47 |   private let lock = NSRecursiveLock()
+ 48 | 
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Internal/Reference.swift:45:65: warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+ 43 | }
+ 44 | 
+ 45 | final class _BoxReference<Value>: MutableReference, Observable, Perceptible, @unchecked Sendable {
+    |                                                                 |- warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+    |                                                                 `- note: use 'Observable' instead
+ 46 |   private let _$perceptionRegistrar = PerceptionRegistrar(isPerceptionCheckingEnabled: false)
+ 47 |   private let lock = NSRecursiveLock()
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Internal/Reference.swift:174:39: warning: 'PerceptionRegistrar' was deprecated in macOS 26: renamed to 'ObservationRegistrar' [#DeprecatedDeclaration]
+172 |   Reference, Observable, Perceptible, @unchecked Sendable
+173 | {
+174 |   private let _$perceptionRegistrar = PerceptionRegistrar(isPerceptionCheckingEnabled: false)
+    |                                       |- warning: 'PerceptionRegistrar' was deprecated in macOS 26: renamed to 'ObservationRegistrar' [#DeprecatedDeclaration]
+    |                                       `- note: use 'ObservationRegistrar' instead
+175 |   private let key: Key
+176 |   private let lock = NSRecursiveLock()
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Internal/Reference.swift:172:26: warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+170 | 
+171 | final class _PersistentReference<Key: SharedReaderKey>:
+172 |   Reference, Observable, Perceptible, @unchecked Sendable
+    |                          |- warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+    |                          `- note: use 'Observable' instead
+173 | {
+174 |   private let _$perceptionRegistrar = PerceptionRegistrar(isPerceptionCheckingEnabled: false)
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Shared.swift:474:19: warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+472 | #endif
+473 | 
+474 | extension Shared: Perceptible {}
+    |                   |- warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+    |                   `- note: use 'Observable' instead
+475 | 
+476 | #if canImport(SwiftUI)
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/SharedReader.swift:345:25: warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+343 | #endif
+344 | 
+345 | extension SharedReader: Perceptible {}
+    |                         |- warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+    |                         `- note: use 'Observable' instead
+346 | 
+347 | #if canImport(SwiftUI)
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[5225 / 5265] Sharing
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/SharedReader.swift:345:25: warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+343 | #endif
+344 | 
+345 | extension SharedReader: Perceptible {}
+    |                         |- warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+    |                         `- note: use 'Observable' instead
+346 | 
+347 | #if canImport(SwiftUI)
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[5234 / 5265] Sharing
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Shared.swift:474:19: warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+472 | #endif
+473 | 
+474 | extension Shared: Perceptible {}
+    |                   |- warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+    |                   `- note: use 'Observable' instead
+475 | 
+476 | #if canImport(SwiftUI)
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Internal/Reference.swift:15:3: warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+ 13 |   CustomStringConvertible,
+ 14 |   Sendable,
+ 15 |   Perceptible
+    |   |- warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+    |   `- note: use 'Observable' instead
+ 16 | {
+ 17 |   associatedtype Value
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Internal/Reference.swift:46:39: warning: 'PerceptionRegistrar' was deprecated in macOS 26: renamed to 'ObservationRegistrar' [#DeprecatedDeclaration]
+ 44 | 
+ 45 | final class _BoxReference<Value>: MutableReference, Observable, Perceptible, @unchecked Sendable {
+ 46 |   private let _$perceptionRegistrar = PerceptionRegistrar(isPerceptionCheckingEnabled: false)
+    |                                       |- warning: 'PerceptionRegistrar' was deprecated in macOS 26: renamed to 'ObservationRegistrar' [#DeprecatedDeclaration]
+    |                                       `- note: use 'ObservationRegistrar' instead
+ 47 |   private let lock = NSRecursiveLock()
+ 48 | 
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Internal/Reference.swift:45:65: warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+ 43 | }
+ 44 | 
+ 45 | final class _BoxReference<Value>: MutableReference, Observable, Perceptible, @unchecked Sendable {
+    |                                                                 |- warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+    |                                                                 `- note: use 'Observable' instead
+ 46 |   private let _$perceptionRegistrar = PerceptionRegistrar(isPerceptionCheckingEnabled: false)
+ 47 |   private let lock = NSRecursiveLock()
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Internal/Reference.swift:174:39: warning: 'PerceptionRegistrar' was deprecated in macOS 26: renamed to 'ObservationRegistrar' [#DeprecatedDeclaration]
+172 |   Reference, Observable, Perceptible, @unchecked Sendable
+173 | {
+174 |   private let _$perceptionRegistrar = PerceptionRegistrar(isPerceptionCheckingEnabled: false)
+    |                                       |- warning: 'PerceptionRegistrar' was deprecated in macOS 26: renamed to 'ObservationRegistrar' [#DeprecatedDeclaration]
+    |                                       `- note: use 'ObservationRegistrar' instead
+175 |   private let key: Key
+176 |   private let lock = NSRecursiveLock()
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Sources/Sharing/Internal/Reference.swift:172:26: warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+170 | 
+171 | final class _PersistentReference<Key: SharedReaderKey>:
+172 |   Reference, Observable, Perceptible, @unchecked Sendable
+    |                          |- warning: 'Perceptible' was deprecated in macOS 26: renamed to 'Observable' [#DeprecatedDeclaration]
+    |                          `- note: use 'Observable' instead
+173 | {
+174 |   private let _$perceptionRegistrar = PerceptionRegistrar(isPerceptionCheckingEnabled: false)
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[5239 / 5265] SharingTests-product
+[5243 / 5267] SharingTests-product
+[5244 / 5267] Sharing Fork Tests-product
+[5245 / 5267] SharingTests-product
+[5248 / 5277]
+[5252 / 5277] SharingTests-product
+[5253 / 5277] SharingTests-product
+[5253 / 5277] Sharing Fork Tests-product
+[5254 / 5277] Sharing Fork Tests-product
+[5255 / 5277] SharingTests-product
+[5265 / 5277] SharingTests-product
+[5266 / 5277] Sharing Fork Tests-product
+[5267 / 5277] AllIncludingTests
+[5268 / 5277]
+[5269 / 5277] Sharing Fork Tests-product
+[5271 / 5277] SharingTests-product
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Tests/SharingTests/DefaultTests.swift:177:11: warning: initialization of immutable value 'value' was never used; consider replacing with assignment to '_' or removing it [#NoUsage]
+175 |       let defaultKey = SubscriptionCountingKey.Default[key, default: 0]
+176 | 
+177 |       let value = try await SharedReader(require: defaultKey)
+    |           `- warning: initialization of immutable value 'value' was never used; consider replacing with assignment to '_' or removing it [#NoUsage]
+178 |       @SharedReader(defaultKey) var otherValue
+179 | 
+
+/Users/runner/work/_temp/w/src/pointfreeco-swift-sharing/Tests/SharingTests/DefaultTests.swift:206:11: warning: initialization of immutable value 'value' was never used; consider replacing with assignment to '_' or removing it [#NoUsage]
+204 |       let defaultKey = SubscriptionCountingKey.Default[key, default: 0]
+205 | 
+206 |       let value = try await Shared(require: defaultKey)
+    |           `- warning: initialization of immutable value 'value' was never used; consider replacing with assignment to '_' or removing it [#NoUsage]
+207 |       @Shared(defaultKey) var otherValue
+208 | 
+
+[#NoUsage]: <https://docs.swift.org/compiler/documentation/diagnostics/no-usage>
+[5273 / 5277] SharingTests-product
+[5274 / 5277] SharingTests-product
+[5275 / 5277] SharingTests-product
+Build complete! (381.11 sec)
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Files Tests" started.
+◇ Test "creating a folder leaves what Foundation leaves" started.
+◇ Test "reading gives what Foundation gives" started.
+◇ Test "writing over a folder says that it is one" started.
+◇ Test "a file is there where Foundation sees one" started.
+◇ Test "creating a folder over a link to nothing says that something is there" started.
+◇ Test "the date of a file is the one Foundation gives" started.
+◇ Test "writing leaves what Foundation leaves" started.
+◇ Test case passing 2 arguments state → .missing, intermediates → true to "creating a folder leaves what Foundation leaves" started.
+◇ Test case passing 2 arguments state → .missing, intermediates → false to "creating a folder leaves what Foundation leaves" started.
+◇ Test case passing 1 argument state → .missing to "reading gives what Foundation gives" started.
+◇ Test case passing 1 argument state → .empty to "reading gives what Foundation gives" started.
+◇ Test case passing 2 arguments state → .empty, intermediates → true to "creating a folder leaves what Foundation leaves" started.
+◇ Test case passing 1 argument state → .plain to "reading gives what Foundation gives" started.
+◇ Test case passing 1 argument state → .folder to "reading gives what Foundation gives" started.
+◇ Test case passing 2 arguments state → .empty, intermediates → false to "creating a folder leaves what Foundation leaves" started.
+◇ Test case passing 1 argument state → .link to "reading gives what Foundation gives" started.
+◇ Test case passing 2 arguments state → .plain, intermediates → true to "creating a folder leaves what Foundation leaves" started.
+◇ Test case passing 1 argument state → .dangling to "reading gives what Foundation gives" started.
+◇ Test case passing 1 argument state → .hard to "reading gives what Foundation gives" started.
+◇ Test case passing 2 arguments state → .plain, intermediates → false to "creating a folder leaves what Foundation leaves" started.
+◇ Test case passing 1 argument state → .executable to "reading gives what Foundation gives" started.
+◇ Test case passing 1 argument state → .missing to "a file is there where Foundation sees one" started.
+◇ Test case passing 1 argument state → .closed to "reading gives what Foundation gives" started.
+◇ Test case passing 2 arguments state → .folder, intermediates → true to "creating a folder leaves what Foundation leaves" started.
+◇ Test case passing 1 argument state → .empty to "a file is there where Foundation sees one" started.
+◇ Test case passing 2 arguments state → .folder, intermediates → false to "creating a folder leaves what Foundation leaves" started.
+◇ Test case passing 1 argument state → .plain to "a file is there where Foundation sees one" started.
+◇ Test case passing 1 argument state → .below to "reading gives what Foundation gives" started.
+◇ Test case passing 1 argument state → .folder to "a file is there where Foundation sees one" started.
+◇ Test case passing 1 argument state → .link to "a file is there where Foundation sees one" started.
+◇ Test case passing 1 argument state → .dangling to "a file is there where Foundation sees one" started.
+◇ Test case passing 2 arguments state → .link, intermediates → true to "creating a folder leaves what Foundation leaves" started.
+◇ Test case passing 1 argument state → .hard to "a file is there where Foundation sees one" started.
+◇ Test case passing 1 argument state → .executable to "a file is there where Foundation sees one" started.
+◇ Test case passing 2 arguments state → .link, intermediates → false to "creating a folder leaves what Foundation leaves" started.
+◇ Test case passing 1 argument state → .deep to "reading gives what Foundation gives" started.
+◇ Test case passing 1 argument state → .closed to "a file is there where Foundation sees one" started.
+◇ Test case passing 1 argument state → .below to "a file is there where Foundation sees one" started.
+◇ Test case passing 1 argument state → .orphan to "reading gives what Foundation gives" started.
+◇ Test case passing 2 arguments state → .dangling, intermediates → false to "creating a folder leaves what Foundation leaves" started.
+◇ Test case passing 1 argument state → .long to "reading gives what Foundation gives" started.
+◇ Test case passing 1 argument state → .deep to "a file is there where Foundation sees one" started.
+◇ Test case passing 1 argument state → .orphan to "a file is there where Foundation sees one" started.
+◇ Test case passing 1 argument state → .long to "a file is there where Foundation sees one" started.
+◇ Test case passing 2 arguments state → .hard, intermediates → true to "creating a folder leaves what Foundation leaves" started.
+◇ Test case passing 2 arguments state → .hard, intermediates → false to "creating a folder leaves what Foundation leaves" started.
+◇ Test case passing 2 arguments state → .executable, intermediates → true to "creating a folder leaves what Foundation leaves" started.
+◇ Test case passing 2 arguments state → .executable, intermediates → false to "creating a folder leaves what Foundation leaves" started.
+◇ Test case passing 2 arguments state → .closed, intermediates → true to "creating a folder leaves what Foundation leaves" started.
+◇ Test case passing 2 arguments state → .closed, intermediates → false to "creating a folder leaves what Foundation leaves" started.
+◇ Test case passing 1 argument state → .empty to "the date of a file is the one Foundation gives" started.
+◇ Test case passing 2 arguments state → .below, intermediates → true to "creating a folder leaves what Foundation leaves" started.
+◇ Test case passing 1 argument state → .plain to "the date of a file is the one Foundation gives" started.
+◇ Test case passing 1 argument state → .folder to "the date of a file is the one Foundation gives" started.
+◇ Test case passing 2 arguments state → .below, intermediates → false to "creating a folder leaves what Foundation leaves" started.
+◇ Test case passing 1 argument state → .link to "the date of a file is the one Foundation gives" started.
+◇ Test case passing 2 arguments state → .deep, intermediates → true to "creating a folder leaves what Foundation leaves" started.
+◇ Test case passing 1 argument state → .dangling to "the date of a file is the one Foundation gives" started.
+◇ Test case passing 1 argument state → .hard to "the date of a file is the one Foundation gives" started.
+◇ Test case passing 2 arguments state → .deep, intermediates → false to "creating a folder leaves what Foundation leaves" started.
+◇ Test case passing 2 arguments state → .orphan, intermediates → true to "creating a folder leaves what Foundation leaves" started.
+◇ Test case passing 2 arguments state → .orphan, intermediates → false to "creating a folder leaves what Foundation leaves" started.
+◇ Test case passing 2 arguments state → .long, intermediates → true to "creating a folder leaves what Foundation leaves" started.
+◇ Test case passing 2 arguments state → .long, intermediates → false to "creating a folder leaves what Foundation leaves" started.
+◇ Test case passing 1 argument state → .missing to "writing leaves what Foundation leaves" started.
+◇ Test case passing 1 argument state → .empty to "writing leaves what Foundation leaves" started.
+◇ Test case passing 1 argument state → .plain to "writing leaves what Foundation leaves" started.
+◇ Test case passing 1 argument state → .hard to "writing leaves what Foundation leaves" started.
+◇ Test case passing 1 argument state → .executable to "writing leaves what Foundation leaves" started.
+◇ Test case passing 1 argument state → .closed to "writing leaves what Foundation leaves" started.
+◇ Test case passing 1 argument state → .below to "writing leaves what Foundation leaves" started.
+◇ Test case passing 1 argument state → .deep to "writing leaves what Foundation leaves" started.
+◇ Test case passing 1 argument state → .orphan to "writing leaves what Foundation leaves" started.
+◇ Test case passing 1 argument state → .long to "writing leaves what Foundation leaves" started.
+✔ Test "creating a folder leaves what Foundation leaves" with 25 test cases passed after 0.199 seconds.
+✔ Test "reading gives what Foundation gives" with 13 test cases passed after 0.200 seconds.
+✔ Test "writing over a folder says that it is one" passed after 0.200 seconds.
+✔ Test "a file is there where Foundation sees one" with 13 test cases passed after 0.200 seconds.
+✔ Test "creating a folder over a link to nothing says that something is there" passed after 0.199 seconds.
+✔ Test "the date of a file is the one Foundation gives" with 6 test cases passed after 0.199 seconds.
+✔ Test "writing leaves what Foundation leaves" with 10 test cases passed after 0.201 seconds.
+✔ Suite "Files Tests" passed after 0.202 seconds.
+✔ Test run with 7 tests in 1 suite passed after 0.203 seconds.
