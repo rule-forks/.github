@@ -1,0 +1,399 @@
+[3819 / 3997] ISO 9945 Kernel Socket Address
+[3820 / 3997] ISO 9945 Kernel Socket Address
+[3821 / 3997] ISO 9945 Kernel Socket Address
+[3822 / 3997] IETF RFC 768
+[3828 / 3997] ISO 9945 Kernel Socket
+[3829 / 3998]
+[3829 / 3998] ISO 9945 Kernel Socket Address
+[3835 / 4002] ISO 9945 Kernel Socket
+[3836 / 4002] ISO 9945 Kernel Socket
+[3842 / 4003]
+[3843 / 4004]
+[3845 / 4008] POSIX Kernel Socket
+[3847 / 4008] POSIX Kernel Socket
+[3849 / 4013] POSIX Kernel Socket
+[3855 / 4013]
+[3860 / 4013] POSIX Kernel Socket-product
+[3862 / 4013] Apple Darwin Kernel
+[3868 / 4014]
+[3870 / 4018] Apple Darwin Kernel System
+[3872 / 4018] Apple Darwin Kernel System
+[3873 / 4018]
+[3879 / 4018] Darwin Kernel
+[3881 / 4019] Darwin Kernel
+[3884 / 4023] Darwin Kernel
+[3886 / 4023] Darwin Kernel
+[3892 / 4024]
+[3893 / 4024] Apple Darwin Kernel
+[3895 / 4024] Apple Darwin Kernel
+[3896 / 4024] Apple Darwin Kernel System
+[3897 / 4024] Kernel
+[3901 / 4028] Kernel
+[3902 / 4028] Kernel
+[3909 / 4030]
+[3912 / 4039] Kernel System
+[3913 / 4039] Kernel
+[3917 / 4039] Kernel System
+[3921 / 4039] Kernel Thread
+[3923 / 4043] Synchronizer
+[3925 / 4043] Kernel Event
+[3926 / 4043] Kernel Thread
+[3928 / 4043] Kernel System
+[3929 / 4043] Kernel Event
+[3930 / 4043] Kernel Event
+[3930 / 4043] Synchronizer
+[3944 / 4043] Synchronizer-product
+[3945 / 4044]
+[3946 / 4045]
+[3949 / 4053] Kernel Completion
+[3950 / 4053] Kernel Thread
+[3952 / 4053] Kernel Thread
+[3952 / 4053] Kernel Completion
+[3955 / 4053] Kernel Thread
+[3960 / 4053] Kernel Completion
+[3966 / 4053] Kernel Thread-product
+[3968 / 4053] Kernel Completion-product
+[3968 / 4053] Thread
+[3969 / 4054]
+[3970 / 4055] Kernel-product
+[3972 / 4055] Kernel Event
+[3974 / 4055] Synchronizer
+[3977 / 4059] Thread Lease
+[3978 / 4063] Thread
+[3979 / 4063] Thread Lease
+[3981 / 4063] Thread
+[3981 / 4063] Thread Lease
+[3982 / 4063] Thread Lease
+[3992 / 4063] Thread Lease
+[3993 / 4063] Thread Lease
+[3994 / 4063] Synchronizer
+[3994 / 4063] Thread
+[3994 / 4063]
+[3995 / 4064] Synchronizer
+[3997 / 4064]
+[3999 / 4064] Thread Lease
+[3999 / 4064] Thread
+[4000 / 4064] Thread
+[4001 / 4064] Thread Event
+[4005 / 4068] Thread Event
+[4006 / 4068] Thread Event
+[4012 / 4069] Thread Event
+[4014 / 4069] Subprocess
+[4015 / 4074]
+[4019 / 4074] Subprocess
+[4020 / 4074] Subprocess
+[4027 / 4074] Subprocess Fork Tests-product
+[4031 / 4074] Subprocess
+[4033 / 4074] Subprocess
+[4041 / 4076] SubprocessTests-product
+[4044 / 4077] Diagnose-product
+[4044 / 4077] Subprocess-product
+[4048 / 4096]
+[4050 / 4096]
+[4052 / 4096]
+[4053 / 4096]
+[4056 / 4096] SubprocessTests-product
+[4057 / 4096] Subprocess Fork Tests-product
+[4058 / 4096] Diagnose-product
+[4069 / 4096] SubprocessTests-product
+[4069 / 4096] Subprocess Fork Tests-product
+[4070 / 4096] Subprocess Fork Tests-product
+[4072 / 4096] SubprocessTests-product
+[4073 / 4096] SubprocessTests-product
+[4079 / 4096] Diagnose-product
+[4080 / 4096] Diagnose-product
+[4082 / 4096] Subprocess Fork Tests-product
+[4083 / 4096] AllIncludingTests
+[4085 / 4096] Subprocess Fork Tests-product
+[4088 / 4096]
+[4090 / 4096] SubprocessTests-product
+/Users/runner/work/_temp/w/src/swiftlang-swift-subprocess/Tests/SubprocessTests/DarwinTests.swift:61:21: warning: 'posix_spawn_file_actions_addchdir_np' was deprecated in macOS 26.0: posix_spawn_file_actions_addchdir(3) has replaced posix_spawn_file_actions_addchdir_np(3) [#DeprecatedDeclaration]
+59 |             // Change the working directory
+60 |             intendedWorkingDir.withCString { path in
+61 |                 _ = posix_spawn_file_actions_addchdir_np(&fileAttr, path)
+   |                     `- warning: 'posix_spawn_file_actions_addchdir_np' was deprecated in macOS 26.0: posix_spawn_file_actions_addchdir(3) has replaced posix_spawn_file_actions_addchdir_np(3) [#DeprecatedDeclaration]
+62 |             }
+63 |         }
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[4092 / 4096] SubprocessTests-product
+[4093 / 4096] SubprocessTests-product
+[4094 / 4096] SubprocessTests-product
+Build complete! (293.86 sec)
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite Diagnose started.
+◇ Test cases() started.
+TRACE Instant(_value: 718.847000333 seconds) remove registration 11
+TRACE Instant(_value: 718.849688916 seconds) remove registration 8
+TRACE Instant(_value: 718.849739791 seconds) remove registration 10
+TRACE Instant(_value: 718.850214166 seconds) exit wait begins 45917
+TRACE Instant(_value: 718.850251416 seconds) exit wait begins 45917
+TRACE Instant(_value: 718.852404291 seconds) write waits after 65536 on 12
+TRACE Instant(_value: 718.852495583 seconds) remove registration 3
+TRACE Instant(_value: 718.853365916 seconds) write cancelled
+TRACE Instant(_value: 718.853416791 seconds) remove registration 12
+TRACE Instant(_value: 718.853403416 seconds) remove registration 9
+TRACE Instant(_value: 718.854795791 seconds) exit wait ends 45917
+TRACE Instant(_value: 718.854912166 seconds) exit wait ends 45917
+TRACE Instant(_value: 718.8553732080001 seconds) exit wait begins 45917
+TRACE Instant(_value: 718.855398625 seconds) exit wait ends 45917
+TRACE Instant(_value: 718.855503916 seconds) exit wait begins 45917
+TRACE Instant(_value: 718.8555186660001 seconds) exit wait ends 45917
+DIAG 0 big input, bytes limit 5: 0.107558917 seconds threw The process's output exceeded the limit of 5 bytes.
+TRACE Instant(_value: 718.9388365 seconds) remove registration 11
+TRACE Instant(_value: 718.938883625 seconds) remove registration 8
+TRACE Instant(_value: 718.938893958 seconds) remove registration 10
+TRACE Instant(_value: 718.9390053330001 seconds) exit wait begins 45918
+TRACE Instant(_value: 718.939023875 seconds) exit wait begins 45918
+TRACE Instant(_value: 718.939267041 seconds) write waits after 65536 on 12
+TRACE Instant(_value: 718.943108833 seconds) write waits after 131072 on 12
+TRACE Instant(_value: 718.94324 seconds) write waits after 180224 on 12
+TRACE Instant(_value: 718.943369041 seconds) write waits after 196608 on 12
+TRACE Instant(_value: 718.943540916 seconds) write waits after 262144 on 12
+TRACE Instant(_value: 718.943673708 seconds) remove registration 12
+TRACE Instant(_value: 718.944005708 seconds) remove registration 3
+TRACE Instant(_value: 718.944525 seconds) remove registration 9
+TRACE Instant(_value: 718.9446345409999 seconds) exit wait ends 45918
+TRACE Instant(_value: 718.9447192910001 seconds) exit wait ends 45918
+DIAG 0 big input, no limit: 0.146121292 seconds exited(0) 300000
+TRACE Instant(_value: 719.086882208 seconds) remove registration 11
+TRACE Instant(_value: 719.086974583 seconds) remove registration 8
+TRACE Instant(_value: 719.086993916 seconds) remove registration 10
+TRACE Instant(_value: 719.0872175 seconds) exit wait begins 45919
+TRACE Instant(_value: 719.087239416 seconds) exit wait begins 45919
+TRACE Instant(_value: 719.087979041 seconds) remove registration 12
+TRACE Instant(_value: 719.093882583 seconds) remove registration 3
+TRACE Instant(_value: 719.094601958 seconds) remove registration 9
+TRACE Instant(_value: 719.094731666 seconds) exit wait ends 45919
+TRACE Instant(_value: 719.0947890829999 seconds) exit wait begins 45919
+TRACE Instant(_value: 719.094797625 seconds) exit wait ends 45919
+TRACE Instant(_value: 719.094808125 seconds) exit wait ends 45919
+TRACE Instant(_value: 719.094852791 seconds) exit wait begins 45919
+TRACE Instant(_value: 719.094865791 seconds) exit wait ends 45919
+DIAG 0 small input, bytes limit 5: 0.138340625 seconds threw The process's output exceeded the limit of 5 bytes.
+TRACE Instant(_value: 719.224444791 seconds) remove registration 10
+TRACE Instant(_value: 719.224500458 seconds) remove registration 8
+TRACE Instant(_value: 719.224510166 seconds) remove registration 9
+TRACE Instant(_value: 719.224658083 seconds) exit wait begins 45920
+TRACE Instant(_value: 719.224676291 seconds) exit wait begins 45920
+TRACE Instant(_value: 719.225003041 seconds) write waits after 65536 on 11
+TRACE Instant(_value: 719.225063916 seconds) write waits after 65536 on 11
+TRACE Instant(_value: 719.2307768750001 seconds) write waits after 131072 on 11
+TRACE Instant(_value: 719.2309481249999 seconds) write waits after 163840 on 11
+TRACE Instant(_value: 719.233585416 seconds) remove registration 3
+TRACE Instant(_value: 719.233939291 seconds) write cancelled
+TRACE Instant(_value: 719.233958416 seconds) remove registration 11
+TRACE Instant(_value: 719.234474833 seconds) exit wait ends 45920
+TRACE Instant(_value: 719.2345425829999 seconds) exit wait begins 45920
+TRACE Instant(_value: 719.2345595410001 seconds) exit wait ends 45920
+TRACE Instant(_value: 719.234566 seconds) exit wait ends 45920
+TRACE Instant(_value: 719.234624875 seconds) exit wait begins 45920
+TRACE Instant(_value: 719.234637958 seconds) exit wait ends 45920
+DIAG 0 big input, lines limit 5: 0.102462292 seconds threw The process's output exceeded the limit of 5 bytes.
+TRACE Instant(_value: 719.327524458 seconds) remove registration 11
+TRACE Instant(_value: 719.327575875 seconds) remove registration 8
+TRACE Instant(_value: 719.3275855 seconds) remove registration 10
+TRACE Instant(_value: 719.327681083 seconds) exit wait begins 45921
+TRACE Instant(_value: 719.331230208 seconds) remove registration 3
+TRACE Instant(_value: 719.331515166 seconds) remove registration 9
+TRACE Instant(_value: 719.331588958 seconds) exit wait begins 45921
+TRACE Instant(_value: 719.331838291 seconds) exit wait ends 45921
+TRACE Instant(_value: 719.332001791 seconds) exit wait ends 45921
+TRACE Instant(_value: 719.332068166 seconds) exit wait begins 45921
+TRACE Instant(_value: 719.332084541 seconds) exit wait ends 45921
+DIAG 0 endless output, bytes limit 5: 0.239012541 seconds threw The process's output exceeded the limit of 5 bytes.
+TRACE Instant(_value: 719.565558875 seconds) remove registration 10
+TRACE Instant(_value: 719.565616041 seconds) remove registration 8
+TRACE Instant(_value: 719.5656255829999 seconds) remove registration 9
+TRACE Instant(_value: 719.565718916 seconds) remove registration 3
+TRACE Instant(_value: 719.565778041 seconds) exit wait begins 45922
+TRACE Instant(_value: 719.565818208 seconds) exit wait begins 45922
+TRACE Instant(_value: 719.5668643749999 seconds) exit wait ends 45922
+TRACE Instant(_value: 719.566898833 seconds) exit wait ends 45922
+TRACE Instant(_value: 719.5669958330001 seconds) exit wait begins 45922
+TRACE Instant(_value: 719.567021708 seconds) exit wait ends 45922
+DIAG 0 thrown at once from a sleeping child: 0.243271292 seconds threw CancellationError()
+TRACE Instant(_value: 719.8091452909999 seconds) remove registration 11
+TRACE Instant(_value: 719.809203125 seconds) remove registration 8
+TRACE Instant(_value: 719.809213666 seconds) remove registration 10
+TRACE Instant(_value: 719.809347666 seconds) exit wait begins 45925
+TRACE Instant(_value: 719.809345333 seconds) exit wait begins 45925
+TRACE Instant(_value: 719.8096862499999 seconds) write waits after 65536 on 12
+TRACE Instant(_value: 719.812606583 seconds) write waits after 131072 on 12
+TRACE Instant(_value: 719.812569666 seconds) remove registration 3
+TRACE Instant(_value: 719.812921125 seconds) write cancelled
+TRACE Instant(_value: 719.8129377079999 seconds) remove registration 12
+TRACE Instant(_value: 719.812942916 seconds) remove registration 9
+TRACE Instant(_value: 719.8137365000001 seconds) exit wait ends 45925
+TRACE Instant(_value: 719.813797208 seconds) exit wait ends 45925
+TRACE Instant(_value: 719.8138695 seconds) exit wait begins 45925
+TRACE Instant(_value: 719.813894666 seconds) exit wait ends 45925
+TRACE Instant(_value: 719.8139622079999 seconds) exit wait begins 45925
+TRACE Instant(_value: 719.8139982079999 seconds) exit wait ends 45925
+DIAG 1 big input, bytes limit 5: 0.149203833 seconds threw The process's output exceeded the limit of 5 bytes.
+TRACE Instant(_value: 719.9584155 seconds) remove registration 11
+TRACE Instant(_value: 719.95846475 seconds) remove registration 8
+TRACE Instant(_value: 719.958474416 seconds) remove registration 10
+TRACE Instant(_value: 719.958597458 seconds) exit wait begins 45926
+TRACE Instant(_value: 719.9586150409999 seconds) exit wait begins 45926
+TRACE Instant(_value: 719.958799541 seconds) write waits after 65536 on 12
+TRACE Instant(_value: 719.962293208 seconds) write waits after 131072 on 12
+TRACE Instant(_value: 719.962539791 seconds) write waits after 196608 on 12
+TRACE Instant(_value: 719.962889625 seconds) write waits after 262144 on 12
+TRACE Instant(_value: 719.9630566659999 seconds) remove registration 12
+TRACE Instant(_value: 719.963385208 seconds) remove registration 3
+TRACE Instant(_value: 719.9638202909999 seconds) remove registration 9
+TRACE Instant(_value: 719.963871708 seconds) exit wait ends 45926
+TRACE Instant(_value: 719.963906833 seconds) exit wait ends 45926
+DIAG 1 big input, no limit: 0.237095167 seconds exited(0) 300000
+TRACE Instant(_value: 720.1948510000001 seconds) remove registration 11
+TRACE Instant(_value: 720.194913916 seconds) remove registration 8
+TRACE Instant(_value: 720.1949315410001 seconds) remove registration 10
+TRACE Instant(_value: 720.1950360830001 seconds) exit wait begins 45927
+TRACE Instant(_value: 720.195038833 seconds) exit wait begins 45927
+TRACE Instant(_value: 720.195201416 seconds) remove registration 12
+TRACE Instant(_value: 720.201568833 seconds) remove registration 3
+TRACE Instant(_value: 720.20187375 seconds) remove registration 9
+TRACE Instant(_value: 720.201948333 seconds) exit wait ends 45927
+TRACE Instant(_value: 720.201960291 seconds) exit wait ends 45927
+TRACE Instant(_value: 720.202036875 seconds) exit wait begins 45927
+TRACE Instant(_value: 720.202059875 seconds) exit wait ends 45927
+TRACE Instant(_value: 720.20220125 seconds) exit wait begins 45927
+TRACE Instant(_value: 720.2022341659999 seconds) exit wait ends 45927
+DIAG 1 small input, bytes limit 5: 0.238405375 seconds threw The process's output exceeded the limit of 5 bytes.
+TRACE Instant(_value: 720.433950833 seconds) remove registration 10
+TRACE Instant(_value: 720.433998666 seconds) remove registration 8
+TRACE Instant(_value: 720.43401325 seconds) remove registration 9
+TRACE Instant(_value: 720.434112625 seconds) exit wait begins 45928
+TRACE Instant(_value: 720.4341212910001 seconds) exit wait begins 45928
+TRACE Instant(_value: 720.434322208 seconds) write waits after 65536 on 11
+TRACE Instant(_value: 720.440200708 seconds) write waits after 131072 on 11
+TRACE Instant(_value: 720.4404159579999 seconds) write waits after 163840 on 11
+TRACE Instant(_value: 720.4424574159999 seconds) remove registration 3
+TRACE Instant(_value: 720.442869666 seconds) write cancelled
+TRACE Instant(_value: 720.4428950409999 seconds) remove registration 11
+TRACE Instant(_value: 720.443185083 seconds) exit wait ends 45928
+TRACE Instant(_value: 720.443207583 seconds) exit wait ends 45928
+TRACE Instant(_value: 720.4432956659999 seconds) exit wait begins 45928
+TRACE Instant(_value: 720.443315666 seconds) exit wait ends 45928
+TRACE Instant(_value: 720.443386291 seconds) exit wait begins 45928
+TRACE Instant(_value: 720.443399875 seconds) exit wait ends 45928
+DIAG 1 big input, lines limit 5: 0.171269958 seconds threw The process's output exceeded the limit of 5 bytes.
+TRACE Instant(_value: 720.606512375 seconds) remove registration 11
+TRACE Instant(_value: 720.6065755 seconds) remove registration 8
+TRACE Instant(_value: 720.606587625 seconds) remove registration 10
+TRACE Instant(_value: 720.606692166 seconds) exit wait begins 45929
+TRACE Instant(_value: 720.612793375 seconds) remove registration 3
+TRACE Instant(_value: 720.613023291 seconds) remove registration 9
+TRACE Instant(_value: 720.613101666 seconds) exit wait begins 45929
+TRACE Instant(_value: 720.6133891659999 seconds) exit wait ends 45929
+TRACE Instant(_value: 720.613421583 seconds) exit wait ends 45929
+TRACE Instant(_value: 720.6134803330001 seconds) exit wait begins 45929
+TRACE Instant(_value: 720.613497291 seconds) exit wait ends 45929
+DIAG 1 endless output, bytes limit 5: 0.203794917 seconds threw The process's output exceeded the limit of 5 bytes.
+TRACE Instant(_value: 720.810679333 seconds) remove registration 10
+TRACE Instant(_value: 720.810737791 seconds) remove registration 8
+TRACE Instant(_value: 720.810747833 seconds) remove registration 9
+TRACE Instant(_value: 720.810836541 seconds) remove registration 3
+TRACE Instant(_value: 720.8108762500001 seconds) exit wait begins 45932
+TRACE Instant(_value: 720.8109145410001 seconds) exit wait begins 45932
+TRACE Instant(_value: 720.812320875 seconds) exit wait ends 45932
+TRACE Instant(_value: 720.812429208 seconds) exit wait ends 45932
+TRACE Instant(_value: 720.8125484159999 seconds) exit wait begins 45932
+TRACE Instant(_value: 720.8125695000001 seconds) exit wait ends 45932
+DIAG 1 thrown at once from a sleeping child: 0.1251795 seconds threw CancellationError()
+TRACE Instant(_value: 720.933977458 seconds) remove registration 11
+TRACE Instant(_value: 720.9340455 seconds) remove registration 8
+TRACE Instant(_value: 720.9340626659999 seconds) remove registration 10
+TRACE Instant(_value: 720.934173 seconds) exit wait begins 45936
+TRACE Instant(_value: 720.934191041 seconds) exit wait begins 45936
+TRACE Instant(_value: 720.934439166 seconds) write waits after 65536 on 12
+TRACE Instant(_value: 720.9375405410001 seconds) remove registration 3
+TRACE Instant(_value: 720.937615041 seconds) write waits after 131072 on 12
+TRACE Instant(_value: 720.937894625 seconds) write cancelled
+TRACE Instant(_value: 720.9379307080001 seconds) remove registration 12
+TRACE Instant(_value: 720.938217 seconds) remove registration 9
+TRACE Instant(_value: 720.938846583 seconds) exit wait ends 45936
+TRACE Instant(_value: 720.9389036250001 seconds) exit wait ends 45936
+TRACE Instant(_value: 720.939007666 seconds) exit wait begins 45936
+TRACE Instant(_value: 720.9390357909999 seconds) exit wait ends 45936
+TRACE Instant(_value: 720.9391390000001 seconds) exit wait begins 45936
+TRACE Instant(_value: 720.9391705410001 seconds) exit wait ends 45936
+DIAG 2 big input, bytes limit 5: 0.106259083 seconds threw The process's output exceeded the limit of 5 bytes.
+TRACE Instant(_value: 721.0406104580001 seconds) remove registration 11
+TRACE Instant(_value: 721.040701458 seconds) remove registration 8
+TRACE Instant(_value: 721.0407215 seconds) remove registration 10
+TRACE Instant(_value: 721.040949 seconds) exit wait begins 45937
+TRACE Instant(_value: 721.040975666 seconds) exit wait begins 45937
+TRACE Instant(_value: 721.041279166 seconds) write waits after 65536 on 12
+TRACE Instant(_value: 721.045982416 seconds) write waits after 131072 on 12
+TRACE Instant(_value: 721.0462743329999 seconds) write waits after 196608 on 12
+TRACE Instant(_value: 721.0464114580001 seconds) write waits after 262144 on 12
+TRACE Instant(_value: 721.0465725829999 seconds) remove registration 12
+TRACE Instant(_value: 721.046795916 seconds) remove registration 3
+TRACE Instant(_value: 721.047615541 seconds) remove registration 9
+TRACE Instant(_value: 721.04775925 seconds) exit wait ends 45937
+TRACE Instant(_value: 721.0479329159999 seconds) exit wait ends 45937
+DIAG 2 big input, no limit: 0.1433945 seconds exited(0) 300000
+TRACE Instant(_value: 721.1837770000001 seconds) remove registration 11
+TRACE Instant(_value: 721.18385025 seconds) remove registration 8
+TRACE Instant(_value: 721.1838625830001 seconds) remove registration 10
+TRACE Instant(_value: 721.1840195410001 seconds) exit wait begins 45938
+TRACE Instant(_value: 721.18403075 seconds) exit wait begins 45938
+TRACE Instant(_value: 721.184219208 seconds) remove registration 12
+TRACE Instant(_value: 721.1872150830001 seconds) remove registration 3
+TRACE Instant(_value: 721.1872225 seconds) remove registration 9
+TRACE Instant(_value: 721.1873829580001 seconds) exit wait ends 45938
+TRACE Instant(_value: 721.18742475 seconds) exit wait ends 45938
+TRACE Instant(_value: 721.187448625 seconds) exit wait begins 45938
+TRACE Instant(_value: 721.187460291 seconds) exit wait ends 45938
+TRACE Instant(_value: 721.1875122499999 seconds) exit wait begins 45938
+TRACE Instant(_value: 721.187520458 seconds) exit wait ends 45938
+DIAG 2 small input, bytes limit 5: 0.135974708 seconds threw The process's output exceeded the limit of 5 bytes.
+TRACE Instant(_value: 721.319352625 seconds) remove registration 10
+TRACE Instant(_value: 721.319417583 seconds) remove registration 8
+TRACE Instant(_value: 721.319428791 seconds) remove registration 9
+TRACE Instant(_value: 721.319660583 seconds) exit wait begins 45939
+TRACE Instant(_value: 721.319665291 seconds) exit wait begins 45939
+TRACE Instant(_value: 721.3199874999999 seconds) write waits after 65536 on 11
+TRACE Instant(_value: 721.3226822080001 seconds) write waits after 131072 on 11
+TRACE Instant(_value: 721.322806875 seconds) write waits after 163840 on 11
+TRACE Instant(_value: 721.322880333 seconds) write waits after 163840 on 11
+TRACE Instant(_value: 721.324963916 seconds) remove registration 3
+TRACE Instant(_value: 721.325260125 seconds) write cancelled
+TRACE Instant(_value: 721.325273541 seconds) remove registration 11
+TRACE Instant(_value: 721.3255802079999 seconds) exit wait ends 45939
+TRACE Instant(_value: 721.325618291 seconds) exit wait ends 45939
+TRACE Instant(_value: 721.32563975 seconds) exit wait begins 45939
+TRACE Instant(_value: 721.3256565 seconds) exit wait ends 45939
+TRACE Instant(_value: 721.3257355 seconds) exit wait begins 45939
+TRACE Instant(_value: 721.32574825 seconds) exit wait ends 45939
+DIAG 2 big input, lines limit 5: 0.238996167 seconds threw The process's output exceeded the limit of 5 bytes.
+TRACE Instant(_value: 721.558823791 seconds) remove registration 11
+TRACE Instant(_value: 721.558879916 seconds) remove registration 8
+TRACE Instant(_value: 721.55888725 seconds) remove registration 10
+TRACE Instant(_value: 721.5590190830001 seconds) exit wait begins 45940
+TRACE Instant(_value: 721.564498458 seconds) remove registration 3
+TRACE Instant(_value: 721.56474325 seconds) remove registration 9
+TRACE Instant(_value: 721.5648209999999 seconds) exit wait begins 45940
+TRACE Instant(_value: 721.56568825 seconds) exit wait ends 45940
+TRACE Instant(_value: 721.5656297080001 seconds) exit wait ends 45940
+TRACE Instant(_value: 721.565965333 seconds) exit wait begins 45940
+TRACE Instant(_value: 721.565983083 seconds) exit wait ends 45940
+DIAG 2 endless output, bytes limit 5: 0.155016209 seconds threw The process's output exceeded the limit of 5 bytes.
+TRACE Instant(_value: 721.7134760409999 seconds) remove registration 10
+TRACE Instant(_value: 721.7135209579999 seconds) remove registration 8
+TRACE Instant(_value: 721.713531125 seconds) remove registration 9
+TRACE Instant(_value: 721.713605083 seconds) remove registration 3
+TRACE Instant(_value: 721.713663708 seconds) exit wait begins 45942
+TRACE Instant(_value: 721.713704458 seconds) exit wait begins 45942
+TRACE Instant(_value: 721.7141094579999 seconds) exit wait ends 45942
+TRACE Instant(_value: 721.714166875 seconds) exit wait ends 45942
+TRACE Instant(_value: 721.7144569999999 seconds) exit wait begins 45942
+TRACE Instant(_value: 721.714476375 seconds) exit wait ends 45942
+DIAG 2 thrown at once from a sleeping child: 0.219842458 seconds threw CancellationError()
+✔ Test cases() passed after 3.102 seconds.
+✔ Suite Diagnose passed after 3.102 seconds.
+✔ Test run with 1 test in 1 suite passed after 3.103 seconds.
