@@ -1,0 +1,399 @@
+[4321 / 4749] _NIOFileSystem
+[4322 / 4749] _NIOFileSystemFoundationCompat
+[4323 / 4749] _NIOFileSystemFoundationCompat
+[4328 / 4749] NIOUDPEchoServer-product
+[4333 / 4750]
+[4335 / 4752] NIOUDPEchoClient-product
+[4336 / 4752] NIOUDPEchoClient-product
+[4339 / 4754] NIOUDPEchoClient-product
+[4342 / 4759] NIOTCPEchoServer-product
+[4345 / 4759] NIOTCPEchoServer-product
+[4345 / 4759] NIOCore
+[4353 / 4760] _NIOFileSystemFoundationCompat
+[4354 / 4760] NIOTCPEchoServer-product
+[4356 / 4763] _NIOFileSystemFoundationCompat-product
+[4358 / 4763] NIOTCPEchoClient-product
+[4361 / 4767] NIOEchoServer-product
+[4362 / 4769] NIOMulticastChat-product
+[4363 / 4769] NIOEchoClient-product
+[4363 / 4769] NIOEchoServer-product
+[4366 / 4775] NIOMulticastChat-product
+[4369 / 4777] NIO
+[4373 / 4779] NIOEchoClient-product
+[4381 / 4779] NIOFS
+[4382 / 4779] NIOMulticastChat-product
+[4385 / 4779] NIOFS
+[4390 / 4779] NIOFS
+[4391 / 4779] NIOFSTests-product
+[4393 / 4779]
+[4394 / 4779] NIOEchoClient-product
+[4397 / 4781] NIOChatClient-product
+[4397 / 4781] NIOChatServer-product
+[4398 / 4783] _NIOConcurrency
+[4402 / 4786] NIOFileSystem
+[4406 / 4786] NIOFSTests-product
+[4408 / 4786] NIOFSTests-product
+[4410 / 4786] NIOChatClient-product
+[4414 / 4791] NIOPosix
+[4416 / 4793] NIOFoundationEssentialsCompat
+[4418 / 4797] NIOFoundationCompat
+[4418 / 4798] _NIOConcurrency
+[4420 / 4804] NIOFileSystem
+[4421 / 4804] NIOTLS
+[4433 / 4804] NIOFileSystem
+[4436 / 4804] NIOFoundationCompat
+[4443 / 4808] _NIOConcurrency
+[4444 / 4808] _NIOConcurrency-product
+[4448 / 4811] NIOFoundationCompat
+[4453 / 4811] NIOTLS
+[4454 / 4811] NIOFSFoundationCompat
+[4455 / 4811] NIOFSFoundationCompat
+[4470 / 4811] NIOHTTP1
+[4471 / 4811] NIOTLS
+[4471 / 4811] NIOHTTP1
+[4473 / 4811] NIOTLS
+[4477 / 4811] NIOFSFoundationCompat
+[4478 / 4811] NIOFileSystem
+[4480 / 4811] _NIOFileSystem-product
+[4482 / 4811] NIOFoundationCompat
+[4496 / 4814]
+[4500 / 4823] NIOWebSocket
+[4501 / 4825] NIOHTTP1Server-product
+[4502 / 4825] NIOTestUtils
+[4505 / 4825] NIOWebSocket
+[4506 / 4825] NIOWebSocket
+[4513 / 4825] NIOHTTP1Server-product
+[4514 / 4825] NIOWebSocket
+[4525 / 4825]
+[4543 / 4826] NIOFoundationEssentialsCompat
+[4547 / 4827] NIOHTTP1Client-product
+[4548 / 4829] _NIOFileSystem
+[4550 / 4829] _NIOFileSystem
+[4551 / 4829] NIOEchoClient-product
+[4551 / 4829] NIOConcurrencyHelpersTests-product
+[4555 / 4832] NIOTCPEchoServer-product
+[4556 / 4832] NIOTCPEchoClient-product
+[4556 / 4832] NIOUDPEchoServer-product
+[4559 / 4832] NIOFS
+[4560 / 4832] NIOTCPEchoClient-product
+[4562 / 4832] NIOConcurrencyHelpersTests-product
+[4563 / 4832] NIOChatServer-product
+[4564 / 4832] NIOUDPEchoServer-product
+[4573 / 4832] NIOConcurrencyHelpersTests-product
+[4574 / 4833]
+[4574 / 4833] _NIOFileSystem
+[4575 / 4834] NIOWebSocketServer-product
+[4578 / 4839] NIOWebSocketClient-product
+[4580 / 4839] NIOWebSocketServer-product
+[4582 / 4839] NIOWebSocketClient-product
+[4584 / 4839] NIOWebSocketServer-product
+[4586 / 4839] NIOWebSocketServer-product
+[4591 / 4843] NIOSingletonsTests-product
+[4593 / 4843] NIOConcurrencyHelpersTests-product
+[4600 / 4848] NIOUDPEchoServer-product
+[4604 / 4848] NIOSingletonsTests-product
+[4605 / 4850] NIOUDPEchoServer-product
+[4607 / 4850] NIOPerformanceTester-product
+[4608 / 4850] NIOFileSystemTour-product
+[4608 / 4850] NIOSingletonsTests-product
+[4612 / 4851] NIOFileSystem
+[4615 / 4851]
+[4617 / 4851]
+[4621 / 4851] NIOFoundationEssentialsCompat-product
+[4624 / 4851] _NIOFileSystemFoundationCompat-product
+[4628 / 4851] NIOMulticastChat-product
+[4634 / 4855] NIOPosix-product
+[4637 / 4855] NIO
+[4642 / 4856] NIOFSFoundationCompat
+[4648 / 4857] _NIOFileSystem-product
+[4649 / 4857] _NIOFileSystem-product
+[4650 / 4857] NIOCore-product
+[4650 / 4857] _NIOFileSystem-product
+[4653 / 4858] NIOFSFoundationCompatTests-product
+[4656 / 4866] NIOFSTests-product
+[4658 / 4869] NIOFSFoundationCompatTests-product
+[4659 / 4869] NIOFSTests-product
+[4670 / 4869] NIOFSTests-product
+[4671 / 4869] NIOFSFoundationCompatTests-product
+[4672 / 4869] NIOFSFoundationCompatTests-product
+[4673 / 4869] NIOFSFoundationCompatTests-product
+[4678 / 4869] NIOFSFoundationCompatTests-product
+[4679 / 4869] NIOFSFoundationCompatTests-product
+[4681 / 4869] NIOFSFoundationCompatTests-product
+[4682 / 4869] NIOFSFoundationCompatTests-product
+[4683 / 4869] NIOFSFoundationCompatTests-product
+[4684 / 4869] NIOFSTests-product
+[4686 / 4869] NIOEchoServer-product
+[4689 / 4869] NIOChatClient-product
+[4691 / 4869] NIOEmbedded-product
+[4694 / 4869]
+[4702 / 4869] _NIOConcurrency
+[4703 / 4869] NIOHTTP1
+[4705 / 4869] _NIOConcurrency
+[4711 / 4870] NIOConcurrencyHelpersTests-product
+[4712 / 4870] _NIOConcurrency-product
+[4713 / 4870] _NIOConcurrency-product
+[4715 / 4870] NIOWebSocket
+[4716 / 4870] NIOHTTP1Client-product
+[4717 / 4870] NIOHTTP1Server-product
+[4718 / 4870] NIOEmbeddedTests-product
+[4719 / 4870] NIOHTTP1-product
+[4720 / 4870] NIOHTTP1Client-product
+[4721 / 4870] NIOHTTP1Client-product
+[4723 / 4873] NIOTests-product
+[4731 / 4873] NIOFoundationCompat-product
+[4735 / 4873] NIOWebSocketClient-product
+[4735 / 4873] NIOTests-product
+[4739 / 4875] NIOWebSocketServer-product
+[4741 / 4875] NIOFoundationCompatTests-product
+[4742 / 4875] NIOFSIntegrationTests-product
+[4742 / 4875] NIOWebSocketServer-product
+[4745 / 4875] NIOTLSTests-product
+[4751 / 4875] NIOFileSystemTour-product
+[4756 / 4876] NIOWebSocketTests-product
+[4760 / 4884] NIOTests-product
+[4763 / 4884] NIOFoundationCompatTests-product
+[4773 / 4884] NIOFoundationCompatTests-product
+[4775 / 4888] NIOWebSocketTests-product
+[4777 / 4888] NIOWebSocketTests-product
+[4778 / 4888] NIOWebSocketTests-product
+[4784 / 4888] NIOFoundationCompatTests-product
+[4785 / 4888] NIOFoundationCompatTests-product
+[4785 / 4888] NIOWebSocketTests-product
+[4786 / 4888] NIOFoundationCompatTests-product
+[4789 / 4888] NIOWebSocketTests-product
+[4789 / 4888]
+[4791 / 4888] NIOWebSocketServer-product
+[4794 / 4888]
+[4797 / 4889] NIOWebSocketClient-product
+[4801 / 4893] NIOPosixTests-product
+[4802 / 4893] NIOHTTP1Tests-product
+[4802 / 4897] NIOTestUtilsTests-product
+[4804 / 4901] NIOTestUtilsTests-product
+[4811 / 4910] NIOHTTP1Tests-product
+[4812 / 4910]
+[4813 / 4910] NIOTestUtilsTests-product
+[4815 / 4910] NIOTestUtilsTests-product
+[4820 / 4914] NIOTestUtilsTests-product
+[4821 / 4914] NIOHTTP1Tests-product
+[4823 / 4914] NIOTestUtilsTests-product
+[4824 / 4914] NIOHTTP1Tests-product
+[4836 / 4914] NIOTLSTests-product
+[4837 / 4914] NIOTLSTests-product
+[4837 / 4914] NIOTestUtilsTests-product
+[4842 / 4914] NIOPosixTests-product
+[4842 / 4914] NIOTestUtilsTests-product
+[4845 / 4914] NIOTLSTests-product
+[4847 / 4914] NIOPosixTests-product
+[4852 / 4914] NIOPosixTests-product
+[4854 / 4914] NIOHTTP1Tests-product
+[4855 / 4914] NIOHTTP1Tests-product
+[4856 / 4914] NIOHTTP1Client-product
+[4859 / 4914] NIOFSIntegrationTests-product
+[4862 / 4914] NIOHTTP1Tests-product
+[4865 / 4914] NIOCoreTests-product
+[4866 / 4914] NIOPosixTests-product
+[4866 / 4914]
+[4866 / 4914] NIOPosixTests-product
+[4867 / 4914] NIOWebSocket-product
+[4868 / 4914] NIOWebSocket-product
+[4871 / 4914] NIOFSIntegrationTests-product
+[4872 / 4914]
+[4875 / 4914] NIOTestUtilsTests-product
+[4876 / 4914] NIOFoundationCompatTests-product
+[4879 / 4914]
+[4883 / 4914]
+[4884 / 4914] NIOPerformanceTester-product
+[4887 / 4914] NIOTLSTests-product
+[4891 / 4914] NIOPosixTests-product
+[4895 / 4914] NIOHTTP1Tests-product
+[4898 / 4914]
+[4902 / 4914]
+[4908 / 4914] NIOCoreTests-product
+[4909 / 4914] NIOCoreTests-product
+[4910 / 4914] NIOCoreTests-product
+[4912 / 4914] NIOCoreTests-product
+Build complete! (359.47 sec)
+Test Suite 'Selected tests' started at 2026-12-26 01:12:14.373.
+Test Suite 'NIOWebSocketTests.xctest' started at 2026-12-26 01:12:14.375.
+Test Suite 'NIOWebSocketTests.xctest' passed at 2026-12-26 01:12:14.375.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-26 01:12:14.375.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+Test Suite 'Selected tests' started at 2026-12-26 01:12:14.514.
+Test Suite 'NIOTests.xctest' started at 2026-12-26 01:12:14.515.
+Test Suite 'NIOTests.xctest' passed at 2026-12-26 01:12:14.515.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-26 01:12:14.515.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'Selected tests' started at 2026-12-26 01:12:14.660.
+Test Suite 'NIOTestUtilsTests.xctest' started at 2026-12-26 01:12:14.661.
+Test Suite 'NIOTestUtilsTests.xctest' passed at 2026-12-26 01:12:14.661.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-26 01:12:14.661.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'Selected tests' started at 2026-12-26 01:12:14.796.
+Test Suite 'NIOTLSTests.xctest' started at 2026-12-26 01:12:14.797.
+Test Suite 'NIOTLSTests.xctest' passed at 2026-12-26 01:12:14.797.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-26 01:12:14.797.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+Test Suite 'Selected tests' started at 2026-12-26 01:12:14.927.
+Test Suite 'NIOSingletonsTests.xctest' started at 2026-12-26 01:12:14.929.
+Test Suite 'NIOSingletonsTests.xctest' passed at 2026-12-26 01:12:14.929.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-26 01:12:14.929.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'Selected tests' started at 2026-12-26 01:12:15.045.
+Test Suite 'NIOPosixTests.xctest' started at 2026-12-26 01:12:15.046.
+Test Suite 'NIOPosixTests.xctest' passed at 2026-12-26 01:12:15.046.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-26 01:12:15.046.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'Selected tests' started at 2026-12-26 01:12:15.179.
+Test Suite 'NIOLockMisuseTests.xctest' started at 2026-12-26 01:12:15.180.
+Test Suite 'NIOLockMisuseTests.xctest' passed at 2026-12-26 01:12:15.180.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-26 01:12:15.180.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'Selected tests' started at 2026-12-26 01:12:15.295.
+Test Suite 'NIOHTTP1Tests.xctest' started at 2026-12-26 01:12:15.297.
+Test Suite 'NIOHTTP1Tests.xctest' passed at 2026-12-26 01:12:15.297.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-26 01:12:15.297.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'Selected tests' started at 2026-12-26 01:12:15.408.
+Test Suite 'NIOFoundationCompatTests.xctest' started at 2026-12-26 01:12:15.409.
+Test Suite 'NIOFoundationCompatTests.xctest' passed at 2026-12-26 01:12:15.409.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-26 01:12:15.409.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'Selected tests' started at 2026-12-26 01:12:15.526.
+Test Suite 'NIOFSTests.xctest' started at 2026-12-26 01:12:15.527.
+Test Suite 'NIOFSTests.xctest' passed at 2026-12-26 01:12:15.527.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-26 01:12:15.527.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'Selected tests' started at 2026-12-26 01:12:15.637.
+Test Suite 'NIOFSIntegrationTests.xctest' started at 2026-12-26 01:12:15.638.
+Test Suite 'NIOFSIntegrationTests.xctest' passed at 2026-12-26 01:12:15.638.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-26 01:12:15.638.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'Selected tests' started at 2026-12-26 01:12:15.755.
+Test Suite 'NIOFSFoundationCompatTests.xctest' started at 2026-12-26 01:12:15.756.
+Test Suite 'NIOFSFoundationCompatTests.xctest' passed at 2026-12-26 01:12:15.756.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-26 01:12:15.757.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'Selected tests' started at 2026-12-26 01:12:15.870.
+Test Suite 'NIOEmbeddedTests.xctest' started at 2026-12-26 01:12:15.871.
+Test Suite 'NIOEmbeddedTests.xctest' passed at 2026-12-26 01:12:15.871.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-26 01:12:15.871.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'Selected tests' started at 2026-12-26 01:12:16.008.
+Test Suite 'NIODataStructuresTests.xctest' started at 2026-12-26 01:12:16.010.
+Test Suite 'NIODataStructuresTests.xctest' passed at 2026-12-26 01:12:16.010.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-26 01:12:16.010.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+Test Suite 'Selected tests' started at 2026-12-26 01:12:16.146.
+Test Suite 'NIOCoreTests.xctest' started at 2026-12-26 01:12:16.147.
+Test Suite 'NIOCoreTests.xctest' passed at 2026-12-26 01:12:16.147.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-26 01:12:16.147.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+Test Suite 'Selected tests' started at 2026-12-26 01:12:16.245.
+Test Suite 'NIOConcurrencyHelpersTests.xctest' started at 2026-12-26 01:12:16.246.
+Test Suite 'NIOConcurrencyHelpersTests' started at 2026-12-26 01:12:16.246.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testAddSub]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testAddSub]' passed (0.004 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testAddSubNIOAtomic]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testAddSubNIOAtomic]' passed (0.001 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testAllOperationsBool]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testAllOperationsBool]' passed (0.000 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testAllOperationsBoolNIOAtomic]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testAllOperationsBoolNIOAtomic]' passed (0.000 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testAtomicBoxCompareAndExchangeOntoItself]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testAtomicBoxCompareAndExchangeOntoItself]' passed (0.001 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testAtomicBoxCompareAndExchangeOntoItselfWorks]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testAtomicBoxCompareAndExchangeOntoItselfWorks]' passed (0.002 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testAtomicBoxCompareAndExchangeWorksIfEqual]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testAtomicBoxCompareAndExchangeWorksIfEqual]' passed (0.001 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testAtomicBoxCompareAndExchangeWorksIfNotEqual]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testAtomicBoxCompareAndExchangeWorksIfNotEqual]' passed (0.001 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testAtomicBoxDoesNotTriviallyLeak]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testAtomicBoxDoesNotTriviallyLeak]' passed (0.001 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testAtomicBoxStoreWorks]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testAtomicBoxStoreWorks]' passed (0.000 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testAtomicLoadMassLoadAndStore]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testAtomicLoadMassLoadAndStore]' passed (0.077 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testCompareAndExchangeBool]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testCompareAndExchangeBool]' passed (0.000 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testCompareAndExchangeBoolNIOAtomic]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testCompareAndExchangeBoolNIOAtomic]' passed (0.000 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testCompareAndExchangeInts]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testCompareAndExchangeInts]' passed (0.001 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testCompareAndExchangeIntsNIOAtomic]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testCompareAndExchangeIntsNIOAtomic]' passed (0.001 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testCompareAndExchangeUInts]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testCompareAndExchangeUInts]' passed (0.001 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testCompareAndExchangeUIntsNIOAtomic]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testCompareAndExchangeUIntsNIOAtomic]' passed (0.001 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testConditionLock]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testConditionLock]' passed (0.686 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testConditionLockMutualExclusion]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testConditionLockMutualExclusion]' passed (0.105 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testConditionLockWithDifferentConditions]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testConditionLockWithDifferentConditions]' passed (0.024 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testDeprecatedLockMutualExclusion]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testDeprecatedLockMutualExclusion]' passed (0.106 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testExchange]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testExchange]' passed (0.001 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testExchangeNIOAtomic]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testExchangeNIOAtomic]' passed (0.001 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testLargeContendedAtomicSum]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testLargeContendedAtomicSum]' passed (0.024 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testLargeContendedNIOAtomicSum]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testLargeContendedNIOAtomicSum]' passed (0.015 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testLoadAndCASHammering]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testLoadAndCASHammering]' passed (0.010 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testLoadAndExchangeHammering]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testLoadAndExchangeHammering]' passed (0.070 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testLoadAndStoreHammering]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testLoadAndStoreHammering]' passed (0.064 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testLoadStore]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testLoadStore]' passed (0.000 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testLoadStoreNIOAtomic]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testLoadStoreNIOAtomic]' passed (0.000 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testLockMutualExclusion]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testLockMutualExclusion]' passed (0.109 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testMultipleLoadsRacingWhilstStoresAreGoingOn]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testMultipleLoadsRacingWhilstStoresAreGoingOn]' passed (0.024 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testNIOLockedValueBox]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testNIOLockedValueBox]' passed (0.023 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testNIOLockedValueBoxHandlesThingsWithTransitiveClassesProperly]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testNIOLockedValueBoxHandlesThingsWithTransitiveClassesProperly]' passed (0.023 seconds).
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testWithLockMutualExclusion]' started.
+Test Case '-[NIOConcurrencyHelpersTests.NIOConcurrencyHelpersTests testWithLockMutualExclusion]' passed (0.103 seconds).
+Test Suite 'NIOConcurrencyHelpersTests' passed at 2026-12-26 01:12:17.732.
+	 Executed 35 tests, with 0 failures (0 unexpected) in 1.479 (1.486) seconds
+Test Suite 'NIOConcurrencyHelpersTests.xctest' passed at 2026-12-26 01:12:17.732.
+	 Executed 35 tests, with 0 failures (0 unexpected) in 1.479 (1.486) seconds
+Test Suite 'Selected tests' passed at 2026-12-26 01:12:17.732.
+	 Executed 35 tests, with 0 failures (0 unexpected) in 1.479 (1.487) seconds
+Test Suite 'Selected tests' started at 2026-12-26 01:12:17.844.
+Test Suite 'NIOBase64Tests.xctest' started at 2026-12-26 01:12:17.846.
+Test Suite 'NIOBase64Tests.xctest' passed at 2026-12-26 01:12:17.846.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-26 01:12:17.846.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "NIOLock misuse" started.
+◇ Test "unlocking a lock that nobody holds traps in a debug build" started.
+✔ Test "unlocking a lock that nobody holds traps in a debug build" passed after 0.095 seconds.
+✔ Suite "NIOLock misuse" passed after 0.096 seconds.
+✔ Test run with 1 test in 1 suite passed after 0.096 seconds.

@@ -1,0 +1,10 @@
+===== SUMMARY (pkg rule-forks/apple-swift-nio@e3bcbd73d3933ac48de6b662e1d7636b2740b873 --filter NIOConcurrencyHelpersTests --filter NIOLockMisuseTests, exit 0) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+	 Executed 35 tests, with 0 failures (0 unexpected) in 1.479 (1.486) seconds
+	 Executed 35 tests, with 0 failures (0 unexpected) in 1.479 (1.487) seconds
+rule-forks/apple-swift-nio e3bcbd73
+✔ Test run with 1 test in 1 suite passed after 0.096 seconds.
+----- failed expectations -----
+----- error lines -----
