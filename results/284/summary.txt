@@ -1,0 +1,57 @@
+===== SUMMARY (pkg rule-forks/swiftyjson-swiftyjson@30938a57e5ef8eca025fa521f1af4cf0b24ae898, exit 1) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.003) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.006 (0.008) seconds
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.022 (0.025) seconds
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.352 (0.354) seconds
+	 Executed 14 tests, with 0 failures (0 unexpected) in 0.010 (0.014) seconds
+	 Executed 146 tests, with 0 failures (0 unexpected) in 13.218 (13.268) seconds
+	 Executed 146 tests, with 0 failures (0 unexpected) in 13.218 (13.270) seconds
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.012 (0.016) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+	 Executed 21 tests, with 0 failures (0 unexpected) in 0.008 (0.012) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.025 (0.026) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.004 (0.005) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.004 (0.008) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.006 (0.010) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 12.750 (12.753) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.008 (0.022) seconds
+rule-forks/swiftyjson-swiftyjson 30938a5
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+✘ Test "Foundation leaves a byte-order mark out where the README says" recorded an issue with 2 arguments written → "\\﻿", read → "\" at JSON Reading Tests.swift:101:9: Expectation failed: Self.scalars(try JSONSerialization.jsonObject(with: data)) == read.unicodeScalars.map(\.value)
+✘ Test "Foundation leaves a byte-order mark out where the README says" recorded an issue with 2 arguments written → "\n﻿a", read → "
+✘ Test "Foundation leaves a byte-order mark out where the README says" recorded an issue with 2 arguments written → "\uFEFFa", read → "﻿a" at JSON Reading Tests.swift:101:9: Expectation failed: Self.scalars(try JSONSerialization.jsonObject(with: data)) == read.unicodeScalars.map(\.value)
+✘ Test "Foundation leaves a byte-order mark out where the README says" recorded an issue with 2 arguments written → "\ud83d\ude00﻿a", read → "😀a" at JSON Reading Tests.swift:101:9: Expectation failed: Self.scalars(try JSONSerialization.jsonObject(with: data)) == read.unicodeScalars.map(\.value)
+✘ Test "Foundation leaves a byte-order mark out where the README says" recorded an issue with 2 arguments written → "a\n﻿c", read → "a
+✘ Test "Foundation leaves a byte-order mark out where the README says" with 12 test cases failed after 0.083 seconds with 5 issues.
+✘ Test run with 7 tests in 1 suite failed after 0.084 seconds with 5 issues.
+----- failed expectations -----
+✘ Test "Foundation leaves a byte-order mark out where the README says" recorded an issue with 2 arguments written → "\n﻿a", read → "
+a" at JSON Reading Tests.swift:101:9: Expectation failed: Self.scalars(try JSONSerialization.jsonObject(with: data)) == read.unicodeScalars.map(\.value)
+↳ Self.scalars(try JSONSerialization.jsonObject(with: data)) == read.unicodeScalars.map(\.value) → false
+◇ Test case passing 2 arguments written → "a\n﻿c", read → "a
+c" to "Foundation leaves a byte-order mark out where the README says" started.
+✘ Test "Foundation leaves a byte-order mark out where the README says" recorded an issue with 2 arguments written → "a\n﻿c", read → "a
+c" at JSON Reading Tests.swift:101:9: Expectation failed: Self.scalars(try JSONSerialization.jsonObject(with: data)) == read.unicodeScalars.map(\.value)
+↳ Self.scalars(try JSONSerialization.jsonObject(with: data)) == read.unicodeScalars.map(\.value) → false
+◇ Test case passing 2 arguments written → "a\nb﻿c", read → "a
+b﻿c" to "Foundation leaves a byte-order mark out where the README says" started.
+✘ Test "Foundation leaves a byte-order mark out where the README says" recorded an issue with 2 arguments written → "\\﻿", read → "\" at JSON Reading Tests.swift:101:9: Expectation failed: Self.scalars(try JSONSerialization.jsonObject(with: data)) == read.unicodeScalars.map(\.value)
+↳ Self.scalars(try JSONSerialization.jsonObject(with: data)) == read.unicodeScalars.map(\.value) → false
+◇ Test case passing 2 arguments written → "\ud83d\ude00﻿a", read → "😀a" to "Foundation leaves a byte-order mark out where the README says" started.
+✘ Test "Foundation leaves a byte-order mark out where the README says" recorded an issue with 2 arguments written → "\ud83d\ude00﻿a", read → "😀a" at JSON Reading Tests.swift:101:9: Expectation failed: Self.scalars(try JSONSerialization.jsonObject(with: data)) == read.unicodeScalars.map(\.value)
+↳ Self.scalars(try JSONSerialization.jsonObject(with: data)) == read.unicodeScalars.map(\.value) → false
+✘ Test "Foundation leaves a byte-order mark out where the README says" recorded an issue with 2 arguments written → "\ud83d\ude00﻿a", read → "😀a" at JSON Reading Tests.swift:101:9: Expectation failed: Self.scalars(try JSONSerialization.jsonObject(with: data)) == read.unicodeScalars.map(\.value)
+↳ Self.scalars(try JSONSerialization.jsonObject(with: data)) == read.unicodeScalars.map(\.value) → false
+◇ Test case passing 2 arguments written → "\uFEFFa", read → "﻿a" to "Foundation leaves a byte-order mark out where the README says" started.
+✘ Test "Foundation leaves a byte-order mark out where the README says" recorded an issue with 2 arguments written → "\uFEFFa", read → "﻿a" at JSON Reading Tests.swift:101:9: Expectation failed: Self.scalars(try JSONSerialization.jsonObject(with: data)) == read.unicodeScalars.map(\.value)
+↳ Self.scalars(try JSONSerialization.jsonObject(with: data)) == read.unicodeScalars.map(\.value) → false
+✘ Test "Foundation leaves a byte-order mark out where the README says" recorded an issue with 2 arguments written → "\uFEFFa", read → "﻿a" at JSON Reading Tests.swift:101:9: Expectation failed: Self.scalars(try JSONSerialization.jsonObject(with: data)) == read.unicodeScalars.map(\.value)
+↳ Self.scalars(try JSONSerialization.jsonObject(with: data)) == read.unicodeScalars.map(\.value) → false
+◇ Test case passing 1 argument octets → [255] to "octets that are no UTF-8 fail as in Foundation" started.
+◇ Test case passing 1 argument octets → [192, 128] to "octets that are no UTF-8 fail as in Foundation" started.
+◇ Test case passing 1 argument octets → [237, 160, 128] to "octets that are no UTF-8 fail as in Foundation" started.
+----- error lines -----
