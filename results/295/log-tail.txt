@@ -1,0 +1,399 @@
+[2578 / 3527] Quantizer
+[2581 / 3527] Rounding
+[2582 / 3527] Operation Syntax-product
+[2585 / 3527] Algebra Shape Syntax
+[2588 / 3529] Operation Syntax
+[2594 / 3537] Shear
+[2597 / 3537] Shear
+[2610 / 3537]
+[2611 / 3538] Quantizer
+[2615 / 3539] Ordinal
+[2618 / 3541] Product Syntax
+[2620 / 3550] Space
+[2621 / 3553] Space
+[2622 / 3557] Product Syntax
+[2635 / 3557] Vector-product
+[2637 / 3557] Space
+[2639 / 3557] Space
+[2644 / 3557] Space
+[2648 / 3557] Space
+[2651 / 3557] Collection
+[2656 / 3557] Product Syntax
+[2657 / 3557] Pool
+[2660 / 3557] Collection
+[2661 / 3557] Space
+[2662 / 3558]
+[2664 / 3562] Pool
+[2667 / 3562] Pool
+[2673 / 3563] Pool-product
+[2676 / 3566] Byte
+[2677 / 3570] Division
+[2680 / 3578] Byte
+[2695 / 3581] Division
+[2697 / 3581] Affine
+[2700 / 3581] Coordinate
+[2714 / 3581] Coordinate-product
+[2718 / 3581] Byte-product
+[2723 / 3583] Ratio
+[2725 / 3583] Radix
+[2729 / 3583] CPU
+[2735 / 3591] Stream
+[2737 / 3591] Stream
+[2749 / 3591] Ratio
+[2751 / 3591] Stream-product
+[2754 / 3593] ASCII
+[2758 / 3601] Time
+[2759 / 3601] Time
+[2760 / 3601] Time
+[2772 / 3601] Time-product
+[2774 / 3601] Time-product
+[2777 / 3601] Time
+[2779 / 3603] Radix-product
+[2783 / 3612] Memory
+[2786 / 3612] Terminal
+[2795 / 3612] Memory
+[2801 / 3612] Terminal-product
+[2803 / 3613] Memory-product
+[2806 / 3618] Bit Vector
+[2809 / 3622] String
+[2823 / 3622] String-product
+[2824 / 3622] String-product
+[2826 / 3622] String
+[2827 / 3623] Cursor-product
+[2829 / 3627] Storage
+[2830 / 3627] Storage
+[2833 / 3627] Storage
+[2841 / 3630] Memory Allocation
+[2841 / 3630] Store
+[2846 / 3642] Span
+[2850 / 3642] Finite
+[2867 / 3642] Memory Inline
+[2870 / 3642] Memory Inline
+[2878 / 3642] Memory Small
+[2883 / 3644]
+[2888 / 3653] Memory Small
+[2892 / 3657] Clock Concurrency
+[2906 / 3657] Memory Small
+[2909 / 3657] Clock Concurrency
+[2911 / 3657] Clock Concurrency
+[2922 / 3661] Buffer Ring
+[2925 / 3668] Buffer Slots
+[2926 / 3668] Buffer Storage
+[2944 / 3676] Buffer Storage
+[2945 / 3676] Buffer Storage
+[2946 / 3676] Buffer Storage
+[2951 / 3676] Buffer Linear
+[2964 / 3676] Buffer Slots
+[2966 / 3676] Buffer Sharing
+[2968 / 3676] Algebra Shape Syntax
+[2970 / 3677] Link
+[2971 / 3677] Collection
+[2974 / 3677] Division
+[2978 / 3681] Stack
+[2987 / 3682]
+[2993 / 3682]
+[2999 / 3684] Stack Atomic
+[3001 / 3688] Stack Atomic
+[3003 / 3696] Stack Atomic
+[3006 / 3696] Stack Atomic
+[3013 / 3696] Heap
+[3015 / 3696] Heap
+[3029 / 3696] Heap-product
+[3030 / 3696] Heap-product
+[3033 / 3698] Pool
+[3034 / 3702] Pool
+[3037 / 3706] Fixed
+[3045 / 3706] Hash Table
+[3046 / 3706] Fixed-product
+[3048 / 3706] Buffer Sharing
+[3055 / 3706]
+[3057 / 3708] Heap Bucket
+[3059 / 3709] Pool-product
+[3063 / 3721] Product Macro Plugin
+[3065 / 3721] Heap Bucket
+[3079 / 3721] Queue-product
+[3080 / 3721] Queue-product
+[3083 / 3721] Queue
+[3084 / 3721] Heap Bucket-product
+[3086 / 3722]
+[3091 / 3723] Ratio
+[3094 / 3732]
+[3098 / 3732] Hash Table Indexed
+[3106 / 3732] Executor
+[3112 / 3732] Set
+[3113 / 3732] Set
+[3115 / 3733] Shear
+[3119 / 3733] Affine
+[3123 / 3738] Set
+[3126 / 3742] Set
+[3133 / 3742] Dictionary
+[3141 / 3742] Set Ordered
+[3143 / 3743] Deque
+[3144 / 3743]
+[3148 / 3748] Deque
+[3149 / 3752] Set Ordered
+[3151 / 3752] Deque
+[3153 / 3752] Deque
+[3165 / 3752] Set Ordered-product
+[3166 / 3752] Set Ordered-product
+[3170 / 3753] Memory
+[3173 / 3753] Buffer
+[3176 / 3759] Async Waiter
+[3178 / 3763] Deque Stealing
+[3187 / 3767] Array
+[3199 / 3767] Array
+[3199 / 3767] Deque Stealing-product
+[3200 / 3767] Deque Stealing-product
+[3204 / 3767] Async Channel
+[3206 / 3767] Pool Bounded
+[3209 / 3768]
+[3212 / 3770]
+[3217 / 3782] Async Channel
+[3229 / 3782] Pool Bounded
+[3230 / 3782] Pool Bounded-product
+[3233 / 3782] Async Channel
+[3235 / 3782] Async Channel
+[3240 / 3782] Graph-product
+[3241 / 3782] Graph-product
+[3244 / 3782] Async Channel
+[3249 / 3782] String-product
+[3255 / 3787] Product Macro
+[3262 / 3787] Product Macro
+[3266 / 3788]
+[3269 / 3788] Buffer Linear
+[3275 / 3788] Buffer Sharing
+[3282 / 3792] Stack Atomic
+[3290 / 3792] Machine-product
+[3293 / 3793] Queue
+[3297 / 3793]
+[3301 / 3793] Dictionary
+[3306 / 3793] Machine
+[3310 / 3799] Parser
+[3313 / 3799] Parser
+[3318 / 3799] Parser
+[3319 / 3800]
+[3319 / 3800] Parser
+[3324 / 3804] Parser
+[3326 / 3804] Binary
+[3333 / 3806]
+[3336 / 3814] Coder
+[3338 / 3814] Path
+[3338 / 3814] Coder
+[3350 / 3814] Path-product
+[3351 / 3814] Path-product
+[3354 / 3814] Path
+[3358 / 3816] ISO 9945
+[3360 / 3820] Binary Parser
+[3360 / 3820] ISO 9945
+[3363 / 3827] ISO 9945
+[3364 / 3827] Binary Parser
+[3366 / 3827] Binary Parser
+[3378 / 3827] ISO 9945
+[3379 / 3827] ISO 9945-product
+[3381 / 3827] POSIX
+[3385 / 3829] POSIX
+[3386 / 3833] ISO 9945 Kernel Time
+[3387 / 3837] POSIX
+[3390 / 3837] POSIX
+[3402 / 3837] ISO 9945 Kernel Time
+[3405 / 3837] POSIX-product
+[3411 / 3840] ISO 9945 Kernel Time
+[3413 / 3844] POSIX Loader
+[3421 / 3848] POSIX Loader
+[3430 / 3852] POSIX Kernel Descriptor
+[3434 / 3852] ISO 9945 Kernel Thread
+[3437 / 3852] POSIX Kernel Descriptor
+[3438 / 3852] ISO 9945 Kernel Thread
+[3445 / 3854] POSIX Kernel Thread
+[3447 / 3855]
+[3452 / 3868] ISO 9945 Kernel Terminal
+[3454 / 3868] POSIX Kernel Thread
+[3468 / 3868] ISO 9945 Kernel Terminal-product
+[3469 / 3868] ISO 9945 Kernel Terminal
+[3470 / 3868] POSIX Kernel Terminal
+[3472 / 3868] ISO 9945 Kernel Terminal
+[3475 / 3868] ASCII Grammar
+[3481 / 3869] ASCII Grammar-product
+[3484 / 3882] ISO 9945 Kernel Process
+[3487 / 3886] ISO 9945 Kernel System
+[3494 / 3891] ISO 9945 Kernel Signal
+[3500 / 3899] ISO 9945 Kernel Signal
+[3502 / 3899] ISO 9945 Kernel Memory
+[3503 / 3903] ISO 9945 Kernel Identity
+[3507 / 3903] ISO 9945 Kernel Poll
+[3525 / 3903] ISO 9945 Kernel Clock
+[3527 / 3911] ISO 9945 Kernel File
+[3531 / 3919] ISO 9945 Kernel Environment
+[3550 / 3919] ISO 9945 Kernel System-product
+[3559 / 3919] ISO 9945 Kernel Process
+[3560 / 3919] ISO 9945 Kernel Process
+[3569 / 3919] POSIX Kernel Signal
+[3572 / 3919] ISO 9945 Kernel Signal
+[3573 / 3919] POSIX Kernel Process
+[3574 / 3919] POSIX Kernel Process
+[3576 / 3919] ISO 9945 Kernel Memory
+[3579 / 3919] ISO 9945 Kernel Process
+[3581 / 3919] ISO 9945 Kernel Memory-product
+[3584 / 3919] ISO 9945 Kernel Identity-product
+[3587 / 3919] ISO 9945 Kernel Identity
+[3587 / 3919] POSIX Kernel Identity
+[3589 / 3919] ISO 9945 Kernel Identity
+[3591 / 3919] POSIX Kernel File
+[3594 / 3919] ISO 9945 Kernel Directory-product
+[3596 / 3919] ISO 9945 Kernel Clock
+[3599 / 3919] ISO 9945 Kernel Lock
+[3603 / 3921] Binary
+[3606 / 3921] Binary Parser
+[3611 / 3932] POSIX Kernel Terminal
+[3614 / 3939] POSIX Kernel Terminal
+[3629 / 3939] POSIX Kernel Signal
+[3636 / 3939] POSIX Kernel Signal
+[3639 / 3943] POSIX Kernel System-product
+[3645 / 3943] POSIX Kernel System
+[3659 / 3943] Binary Parser
+[3662 / 3943] POSIX Kernel Signal
+[3665 / 3949] POSIX Kernel Poll
+[3667 / 3953] POSIX Kernel Identity
+[3670 / 3956] POSIX Kernel Memory
+[3677 / 3960] POSIX Kernel Environment
+[3687 / 3972] POSIX Kernel Directory
+[3700 / 3972] POSIX Kernel Poll
+[3715 / 3972] POSIX Kernel Memory
+[3717 / 3972] POSIX Kernel Poll-product
+[3720 / 3972] POSIX Kernel Memory-product
+[3725 / 3972] POSIX Kernel Identity
+[3728 / 3972] POSIX Kernel File
+[3732 / 3972] POSIX Kernel Directory
+[3736 / 3974] POSIX Kernel Environment-product
+[3738 / 3974]
+[3741 / 3974] ISO 9945 Kernel Thread
+[3746 / 3978] ISO 9945 Kernel Poll
+[3753 / 3978] POSIX
+[3756 / 3982] POSIX
+[3765 / 3982] ISO 9945 Kernel Lock
+[3774 / 3982] POSIX Kernel Lock
+[3775 / 3982] POSIX Kernel Lock
+[3776 / 3983]
+[3777 / 3984] POSIX
+[3779 / 3992] POSIX-product
+[3787 / 3992] POSIX Kernel Lock-product
+[3790 / 3992] POSIX Kernel Descriptor
+[3801 / 3992] POSIX Kernel Descriptor
+[3802 / 3992] IETF RFC 768-product
+[3804 / 3992] POSIX Kernel System
+[3811 / 3992] IETF RFC 791
+[3817 / 3993]
+[3818 / 3993] ISO 9945 Kernel Socket Address
+[3822 / 3997] ISO 9945 Kernel Socket Address
+[3823 / 3997] ISO 9945 Kernel Socket Address
+[3826 / 3997] ISO 9945 Kernel Socket Address
+[3829 / 3998] ISO 9945 Kernel Socket Address
+[3831 / 3998] ISO 9945 Kernel Socket
+[3835 / 4002] ISO 9945 Kernel Socket
+[3836 / 4002] ISO 9945 Kernel Socket
+[3842 / 4003]
+[3843 / 4004]
+[3845 / 4008] POSIX Kernel Socket
+[3848 / 4013] POSIX Kernel Socket
+[3855 / 4013] ISO 9945 Kernel Socket
+[3857 / 4013] POSIX Kernel Socket
+[3859 / 4013] POSIX Kernel Socket-product
+[3867 / 4013] Apple Darwin Kernel
+[3867 / 4013] Apple Darwin Kernel-product
+[3868 / 4014]
+[3869 / 4014] Apple Darwin Kernel System
+[3873 / 4018] Apple Darwin Kernel System
+[3874 / 4018] Apple Darwin Kernel System
+[3881 / 4019] Darwin Kernel
+[3884 / 4023] Darwin Kernel
+[3886 / 4023] Darwin Kernel
+[3893 / 4024] Kernel
+[3897 / 4028] Kernel
+[3899 / 4028] Kernel
+[3907 / 4030]
+[3912 / 4039] Kernel System
+[3914 / 4039] Synchronizer
+[3916 / 4043] Synchronizer
+[3919 / 4043] Kernel System
+[3928 / 4043] Kernel System
+[3932 / 4043] Synchronizer-product
+[3936 / 4043] Kernel Event
+[3943 / 4045] Apple Darwin Kernel
+[3946 / 4053] Kernel Completion
+[3947 / 4053] Kernel Thread
+[3954 / 4053] Kernel Thread
+[3963 / 4053] Kernel Completion
+[3965 / 4053] Kernel Thread
+[3965 / 4053] Kernel Completion
+[3971 / 4055] Kernel
+[3974 / 4055] Synchronizer
+[3976 / 4055] Thread Lease
+[3979 / 4059] Thread Lease
+[3980 / 4063] Thread
+[3981 / 4063] Thread Lease
+[3983 / 4063] Thread
+[3983 / 4063] Thread Lease
+[3984 / 4063] Thread Lease
+[3995 / 4063] Thread Lease
+[3996 / 4063]
+[3996 / 4063] Thread
+[3997 / 4064] Thread Lease
+[3999 / 4064] Thread Lease
+[3999 / 4064] Thread
+[4001 / 4064] Thread
+[4005 / 4068] Thread Event
+[4006 / 4068] Thread Event
+[4012 / 4069]
+[4012 / 4069] Thread Event
+[4014 / 4069] Subprocess
+[4019 / 4074] Subprocess
+[4020 / 4074] Subprocess
+[4031 / 4074] Subprocess
+[4040 / 4076] SubprocessTests-product
+[4041 / 4076] SubprocessTests-product
+[4044 / 4077] Diagnose-product
+[4049 / 4096]
+[4052 / 4096]
+[4057 / 4096] SubprocessTests-product
+[4058 / 4096] Subprocess Fork Tests-product
+[4071 / 4096] SubprocessTests-product
+[4072 / 4096] Subprocess Fork Tests-product
+[4075 / 4096] SubprocessTests-product
+[4079 / 4096] Diagnose-product
+[4080 / 4096] AllIncludingTests
+[4083 / 4096] AllIncludingTests
+[4085 / 4096]
+[4088 / 4096] Diagnose-product
+[4090 / 4096] SubprocessTests-product
+/Users/runner/work/_temp/w/src/swiftlang-swift-subprocess/Tests/SubprocessTests/DarwinTests.swift:61:21: warning: 'posix_spawn_file_actions_addchdir_np' was deprecated in macOS 26.0: posix_spawn_file_actions_addchdir(3) has replaced posix_spawn_file_actions_addchdir_np(3) [#DeprecatedDeclaration]
+59 |             // Change the working directory
+60 |             intendedWorkingDir.withCString { path in
+61 |                 _ = posix_spawn_file_actions_addchdir_np(&fileAttr, path)
+   |                     `- warning: 'posix_spawn_file_actions_addchdir_np' was deprecated in macOS 26.0: posix_spawn_file_actions_addchdir(3) has replaced posix_spawn_file_actions_addchdir_np(3) [#DeprecatedDeclaration]
+62 |             }
+63 |         }
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[4092 / 4096] SubprocessTests-product
+[4094 / 4096] SubprocessTests-product
+Build complete! (212.74 sec)
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite Diagnose started.
+➜ Test exits() skipped: "answered by run 294"
+◇ Test hangs() started.
+HANGS record 2
+HANGS build exit 1
+input: input 0 without any cause, dialogue: the original gives exited(0) 32 [239, 191, 189, 10, 239, 191, 189, 239, 191, 189, 12, 239, 191, 189, 12, 108, 105, 110, 101, 108, 105, 110, 101, 239, 191, 189, 13, 10, 226, 128, 168, 12]; the fork refuses Failed to monitor the process's exit status with un
+rule codes fork input: rule-forks/swiftlang-swift-subprocess@6e8b37da28bb beside https://github.com/swiftlang/swift-subprocess 1.0.3: inputs 0 to 0 of seed 1, 4 operations, 1 inputs differ, 0 accepted causes, 1 gaps, 0 listed without an input, in 558 s to build and 20 s to run
+/var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/tmp.etiJFECHJJ/rule-forks-swiftlang-swift-subprocess/fork/.build/out/Products/Release/Same
+/var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/tmp.etiJFECHJJ/rule-forks-swiftlang-swift-subprocess/original/.build/out/Products/Release/Same
+HANGS fork: 0 up to input 150 of 150 in 28 s
+== all hangs
+HANGS record 2
+HANGS build exit 1
+HANGS fork: 0 up to input 150 of 150 in 28 s
+✔ Test hangs() passed after 612.099 seconds.
+✔ Suite Diagnose passed after 612.100 seconds.
+✔ Test run with 2 tests in 1 suite passed after 612.100 seconds.
