@@ -1,0 +1,399 @@
+[3160 / 3747] Array
+[3166 / 3749] Dictionary
+[3167 / 3749] Array
+[3170 / 3757] Dictionary
+[3171 / 3757] Set Ordered
+[3172 / 3757] Set Ordered
+[3176 / 3757] Set Ordered
+[3185 / 3757] Set Ordered-product
+[3186 / 3757] Set Ordered-product
+[3188 / 3757] Set Ordered
+[3189 / 3758] Async Waiter
+[3192 / 3759] Affine-product
+[3195 / 3767] Time
+[3198 / 3767] Time
+[3199 / 3767] Deque Stealing
+[3206 / 3767] Async Waiter
+[3211 / 3767] Deque Stealing-product
+[3214 / 3767] Deque Stealing
+[3215 / 3767] Terminal-product
+[3218 / 3769]
+[3221 / 3777] Graph
+[3222 / 3777] Pool Bounded
+[3234 / 3777] Pool Bounded-product
+[3235 / 3777] Pool Bounded-product
+[3236 / 3777] Pool Bounded-product
+[3237 / 3777] Product Macro Plugin
+[3239 / 3777] Machine
+[3241 / 3778]
+[3243 / 3779]
+[3246 / 3783] Product Macro
+[3249 / 3787] Product Macro
+[3251 / 3787] Machine
+[3261 / 3787] Machine
+[3265 / 3787] Machine
+[3271 / 3788] Product Macro
+[3272 / 3789] Clock
+[3273 / 3793] Clock-product
+[3277 / 3799] Parser
+[3278 / 3799] Async Channel
+[3290 / 3799] Parser-product
+[3292 / 3799] Parser-product
+[3293 / 3799] Parser-product
+[3295 / 3799] Binary
+[3296 / 3799] Async Channel-product
+[3299 / 3799] Async Channel
+[3305 / 3800] Buffer Sharing
+[3308 / 3800] Queue
+[3312 / 3800]
+[3316 / 3800]
+[3320 / 3804] Binary
+[3321 / 3804]
+[3327 / 3805]
+[3329 / 3809] Path
+[3330 / 3809] Path
+[3332 / 3809] Path
+[3340 / 3811] Binary Parser
+[3341 / 3815] Coder
+[3342 / 3815] Coder
+[3343 / 3819] Coder
+[3347 / 3819] Coder
+[3352 / 3819] Coder
+[3356 / 3819] Binary Parser
+[3362 / 3819] Coder
+[3364 / 3820] Pool Bounded
+[3367 / 3827] Pool Bounded
+[3369 / 3827] ISO 9945
+[3371 / 3827] ISO 9945
+[3372 / 3827] ISO 9945
+[3377 / 3827] ISO 9945
+[3378 / 3827] ISO 9945-product
+[3381 / 3828]
+[3383 / 3832] POSIX
+[3391 / 3832] POSIX
+[3392 / 3832] POSIX
+[3397 / 3838] ISO 9945 Kernel Terminal
+[3399 / 3846] ISO 9945 Kernel Thread
+[3401 / 3856] ISO 9945 Kernel Signal
+[3403 / 3856] ISO 9945 Kernel Thread
+[3414 / 3856] ISO 9945 Kernel System
+[3418 / 3864] ISO 9945 Kernel Terminal
+[3422 / 3864] ISO 9945 Kernel System
+[3433 / 3864] ISO 9945 Kernel Terminal
+[3435 / 3864] ISO 9945 Kernel Time
+[3436 / 3864] ISO 9945 Kernel Terminal
+[3444 / 3864] ASCII Grammar
+[3445 / 3864] ASCII Grammar
+[3453 / 3864] ISO 9945 Kernel Thread
+[3454 / 3864] ISO 9945 Kernel Terminal-product
+[3457 / 3864] ISO 9945 Kernel Terminal
+[3459 / 3864] ISO 9945 Kernel System-product
+[3461 / 3864] ISO 9945 Kernel Signal-product
+[3462 / 3864] ISO 9945 Kernel Signal-product
+[3465 / 3864] ISO 9945 Kernel Signal
+[3466 / 3864] ASCII Grammar-product
+[3469 / 3873] ISO 9945 Kernel Memory
+[3471 / 3882] ISO 9945 Kernel Identity
+[3474 / 3886] ISO 9945 Kernel Poll
+[3487 / 3890] ISO 9945 Kernel Environment
+[3488 / 3890] ISO 9945 Kernel Identity
+[3490 / 3894] ISO 9945 Kernel Identity
+[3497 / 3898] ISO 9945 Kernel Clock
+[3498 / 3898] ISO 9945 Kernel Environment
+[3500 / 3902] ISO 9945 Kernel Environment
+[3520 / 3906] ISO 9945 Kernel Poll
+[3523 / 3906] ISO 9945 Kernel Clock
+[3530 / 3910] ISO 9945 Kernel Process
+[3531 / 3910] ISO 9945 Kernel Process
+[3543 / 3910] ISO 9945 Kernel Process
+[3544 / 3910] ISO 9945 Kernel Process-product
+[3549 / 3910] ISO 9945 Kernel Memory
+[3550 / 3910] ISO 9945 Kernel Poll
+[3552 / 3910] ISO 9945 Kernel Identity
+[3554 / 3910] ISO 9945 Kernel Memory
+[3557 / 3910] POSIX Kernel Identity
+[3561 / 3910] ISO 9945 Kernel File
+[3561 / 3910] POSIX Kernel Identity
+[3564 / 3910] POSIX Kernel File
+[3567 / 3910] ISO 9945 Kernel Environment
+[3568 / 3910] ISO 9945 Kernel Lock
+[3570 / 3910] ISO 9945 Kernel Clock-product
+[3572 / 3910] ISO 9945 Kernel Directory
+[3574 / 3910] ASCII Grammar-product
+[3575 / 3910]
+[3579 / 3916] POSIX Loader
+[3583 / 3920] POSIX Loader
+[3588 / 3920] POSIX Loader-product
+[3589 / 3920] POSIX Loader-product
+[3597 / 3920] POSIX Kernel Terminal
+[3599 / 3920] Apple Darwin Kernel Event
+[3602 / 3923] POSIX Kernel System
+[3605 / 3927] POSIX Kernel Terminal
+[3606 / 3930] POSIX Kernel Thread
+[3607 / 3933] POSIX Kernel Thread
+[3612 / 3933] POSIX Kernel Terminal
+[3625 / 3933] POSIX Kernel System
+[3626 / 3933] POSIX Kernel System
+[3634 / 3934] POSIX Kernel Thread-product
+[3636 / 3935] POSIX Kernel Terminal-product
+[3637 / 3943] POSIX Kernel Directory
+[3640 / 3951] POSIX Kernel Process
+[3642 / 3954] POSIX Kernel Signal
+[3651 / 3958] POSIX Kernel Process
+[3670 / 3958] POSIX Kernel Directory
+[3671 / 3962] POSIX Kernel Identity
+[3674 / 3974] POSIX Kernel Directory
+[3678 / 3974] POSIX Kernel Identity
+[3701 / 3974] POSIX Kernel Signal
+[3702 / 3974] POSIX Kernel Signal-product
+[3704 / 3978] POSIX Kernel Signal-product
+[3706 / 3982] POSIX Kernel Signal-product
+[3715 / 3982] ISO 9945 Kernel Lock
+[3718 / 3982] POSIX Kernel Process
+[3722 / 3982] IETF RFC 791
+[3726 / 3982] POSIX Kernel Memory
+[3729 / 3982] IETF RFC 791
+[3735 / 3982] POSIX Kernel Memory-product
+[3737 / 3982] POSIX Kernel Identity
+[3740 / 3982] POSIX Kernel File
+[3745 / 3982] ISO 9945 Kernel Lock
+[3747 / 3982] POSIX Kernel Directory-product
+[3750 / 3982] ISO 9945 Kernel Lock
+[3751 / 3982] ISO 9945 Kernel Lock
+[3752 / 3982] IETF RFC 791-product
+[3752 / 3982] IETF RFC 791
+[3754 / 3983] Machine
+[3757 / 3984] Parser
+[3760 / 3984] Coder
+[3762 / 3984] ASCII Grammar
+[3765 / 3984] ISO 9945 Kernel Thread
+[3766 / 3984] ISO 9945 Kernel Thread
+[3768 / 3984] ISO 9945 Kernel Signal
+[3769 / 3988] POSIX Kernel Lock
+[3772 / 3992] ISO 9945 Kernel Signal
+[3782 / 3992] IETF RFC 768
+[3786 / 3992] IETF RFC 768
+[3787 / 3992] IETF RFC 768
+[3794 / 3992]
+[3802 / 3992] POSIX Loader-product
+[3807 / 3993]
+[3810 / 3993] POSIX Kernel File
+[3813 / 3993] ISO 9945 Kernel Lock
+[3816 / 3993] POSIX Kernel Lock
+[3821 / 3997] ISO 9945 Kernel Socket Address
+[3822 / 3997] ISO 9945 Kernel Socket Address
+[3822 / 3997] IETF RFC 768
+[3829 / 3998]
+[3829 / 3998] ISO 9945 Kernel Socket
+[3832 / 4002] ISO 9945 Kernel Socket
+[3834 / 4002] ISO 9945 Kernel Socket
+[3835 / 4002] ISO 9945 Kernel Socket Address
+[3842 / 4003] ISO 9945 Kernel Socket Address
+[3843 / 4004]
+[3845 / 4004]
+[3845 / 4004] POSIX Kernel Socket
+[3848 / 4008] POSIX Kernel Socket
+[3850 / 4013] POSIX Kernel Socket
+[3851 / 4013] POSIX Kernel Socket
+[3859 / 4013] POSIX Kernel Socket-product
+[3867 / 4013] Apple Darwin Kernel-product
+[3868 / 4013] POSIX Kernel Socket
+[3868 / 4013]
+[3869 / 4014]
+[3871 / 4018] Apple Darwin Kernel System
+[3874 / 4018] Apple Darwin Kernel System
+[3879 / 4018]
+[3881 / 4019] Darwin Kernel
+[3884 / 4023] Darwin Kernel
+[3886 / 4023] Darwin Kernel
+[3895 / 4024] Apple Darwin Kernel
+[3897 / 4024] Darwin Kernel
+[3897 / 4024] Kernel
+[3901 / 4028] Kernel
+[3910 / 4031] Kernel Event
+[3913 / 4039] Synchronizer
+[3914 / 4039] Kernel System
+[3928 / 4039] Kernel
+[3929 / 4039] Kernel
+[3932 / 4043] Kernel System
+[3933 / 4043] Kernel System
+[3934 / 4043] Kernel Thread
+[3938 / 4043] Kernel Event
+[3939 / 4043] Kernel Event
+[3947 / 4044] Synchronizer
+[3948 / 4045]
+[3951 / 4053] Kernel Completion
+[3952 / 4053] Kernel Thread
+[3956 / 4053] Kernel Thread
+[3960 / 4053] Kernel Event
+[3962 / 4053] Kernel Event
+[3965 / 4053] Kernel Completion
+[3971 / 4053] Kernel Completion-product
+[3971 / 4053] Kernel Completion
+[3974 / 4055]
+[3976 / 4055] Thread Lease
+[3980 / 4063] Thread
+[3983 / 4063] Thread
+[3984 / 4063] Thread Lease
+[3995 / 4063] Thread Lease
+[3996 / 4063] Thread Event
+[3999 / 4064]
+[3999 / 4064] Thread
+[4001 / 4064] Thread Event
+[4005 / 4068] Thread Event
+[4006 / 4068] Thread Event
+[4012 / 4069]
+[4014 / 4069] Thread Event
+[4014 / 4069] Subprocess
+[4019 / 4074] Subprocess
+[4020 / 4074] Subprocess
+[4031 / 4074] Subprocess
+[4033 / 4074]
+[4041 / 4076] SubprocessTests-product
+[4043 / 4077] Subprocess-product
+[4047 / 4093]
+[4052 / 4096]
+[4056 / 4096] Subprocess Fork Tests-product
+[4057 / 4096] SubprocessTests-product
+[4058 / 4096] Subprocess Fork Tests-product
+[4060 / 4096] SubprocessTests-product
+[4061 / 4096] Subprocess Fork Tests-product
+[4067 / 4096] Diagnose-product
+[4071 / 4096] Diagnose-product
+[4072 / 4096] Subprocess Fork Tests-product
+[4075 / 4096] SubprocessTests-product
+[4080 / 4096] Diagnose-product
+[4080 / 4096] AllIncludingTests
+[4082 / 4096] Diagnose-product
+[4083 / 4096] AllIncludingTests
+[4085 / 4096]
+[4088 / 4096] Diagnose-product
+[4090 / 4096] SubprocessTests-product
+/Users/runner/work/_temp/w/src/swiftlang-swift-subprocess/Tests/SubprocessTests/DarwinTests.swift:61:21: warning: 'posix_spawn_file_actions_addchdir_np' was deprecated in macOS 26.0: posix_spawn_file_actions_addchdir(3) has replaced posix_spawn_file_actions_addchdir_np(3) [#DeprecatedDeclaration]
+59 |             // Change the working directory
+60 |             intendedWorkingDir.withCString { path in
+61 |                 _ = posix_spawn_file_actions_addchdir_np(&fileAttr, path)
+   |                     `- warning: 'posix_spawn_file_actions_addchdir_np' was deprecated in macOS 26.0: posix_spawn_file_actions_addchdir(3) has replaced posix_spawn_file_actions_addchdir_np(3) [#DeprecatedDeclaration]
+62 |             }
+63 |         }
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[4092 / 4096] SubprocessTests-product
+[4094 / 4096] SubprocessTests-product
+Build complete! (249.29 sec)
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite Diagnose started.
+➜ Test exits() skipped: "answered by run 294"
+◇ Test hangs() started.
+== min
+-- -Onone
+MIN closure 1: ok
+MIN plain 1: ok
+MIN closure 2: ok
+MIN plain 2: ok
+MIN closure 3: ok
+MIN plain 3: ok
+-- -O
+MIN closure 1: ok
+MIN plain 1: ok
+MIN closure 2: ok
+MIN plain 2: ok
+MIN closure 3: ok
+MIN plain 3: ok
+-- -O -enforce-exclusivity=unchecked
+MIN closure 1: ok
+MIN plain 1: ok
+MIN closure 2: ok
+MIN plain 2: ok
+MIN closure 3: ok
+MIN plain 3: ok
+-- -O -swift-version 6 -strict-memory-safety
+MIN closure 1: ok
+MIN plain 1: ok
+MIN closure 2: ok
+MIN plain 2: ok
+MIN closure 3: ok
+MIN plain 3: ok
+== base build exit 0 in 619 s
+LEVEL buffer 1: ok
+LEVEL table 1: ok
+LEVEL dictionary 1: ok
+LEVEL again 1: ok
+LEVEL buffer 2: ok
+LEVEL table 2: closed early [2]
+LEVEL dictionary 2: closed early [2]
+LEVEL again 2: closed early [2]
+REAL register open true, arm ok open true, deregister open false
+REAL register open true, arm ok open true, deregister open false
+REAL bad 0 of 10
+== span build exit 0 in 35 s
+LEVEL buffer 1: ok
+LEVEL table 1: ok
+LEVEL dictionary 1: ok
+LEVEL again 1: ok
+LEVEL buffer 2: ok
+LEVEL table 2: ok
+LEVEL dictionary 2: ok
+LEVEL again 2: ok
+REAL register open true, arm ok open true, deregister open false
+REAL register open true, arm ok open true, deregister open false
+REAL bad 0 of 10
+== FOUND
+== min
+-- -Onone
+MIN closure 1: ok
+MIN plain 1: ok
+MIN closure 2: ok
+MIN plain 2: ok
+MIN closure 3: ok
+MIN plain 3: ok
+-- -O
+MIN closure 1: ok
+MIN plain 1: ok
+MIN closure 2: ok
+MIN plain 2: ok
+MIN closure 3: ok
+MIN plain 3: ok
+-- -O -enforce-exclusivity=unchecked
+MIN closure 1: ok
+MIN plain 1: ok
+MIN closure 2: ok
+MIN plain 2: ok
+MIN closure 3: ok
+MIN plain 3: ok
+-- -O -swift-version 6 -strict-memory-safety
+MIN closure 1: ok
+MIN plain 1: ok
+MIN closure 2: ok
+MIN plain 2: ok
+MIN closure 3: ok
+MIN plain 3: ok
+== base build exit 0 in 619 s
+LEVEL buffer 1: ok
+LEVEL table 1: ok
+LEVEL dictionary 1: ok
+LEVEL again 1: ok
+LEVEL buffer 2: ok
+LEVEL table 2: closed early [2]
+LEVEL dictionary 2: closed early [2]
+LEVEL again 2: closed early [2]
+REAL register open true, arm ok open true, deregister open false
+REAL register open true, arm ok open true, deregister open false
+REAL bad 0 of 10
+== span build exit 0 in 35 s
+LEVEL buffer 1: ok
+LEVEL table 1: ok
+LEVEL dictionary 1: ok
+LEVEL again 1: ok
+LEVEL buffer 2: ok
+LEVEL table 2: ok
+LEVEL dictionary 2: ok
+LEVEL again 2: ok
+REAL register open true, arm ok open true, deregister open false
+REAL register open true, arm ok open true, deregister open false
+REAL bad 0 of 10
+✔ Test hangs() passed after 667.661 seconds.
+✔ Suite Diagnose passed after 667.662 seconds.
+✔ Test run with 2 tests in 1 suite passed after 667.662 seconds.
