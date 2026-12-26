@@ -1,0 +1,5 @@
+===== SUMMARY (pkg rule-forks/swiftlang-swift-subprocess@job-6211 --filter Diagnose, exit 0) =====
+rule-forks/swiftlang-swift-subprocess 3af5260
+✔ Test run with 2 tests in 1 suite passed after 1055.085 seconds.
+----- failed expectations -----
+----- error lines -----

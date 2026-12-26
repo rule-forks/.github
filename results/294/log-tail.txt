@@ -1,0 +1,399 @@
+TRACE Instant(_value: 671.819932333 seconds) remove registration 3
+TRACE Instant(_value: 671.820240291 seconds) exit wait ends 46235
+TRACE Instant(_value: 671.820363666 seconds) exit wait ends 46235
+TRACE Instant(_value: 671.821841041 seconds) remove registration 11
+TRACE Instant(_value: 671.821874666 seconds) remove registration 8
+TRACE Instant(_value: 671.821921541 seconds) remove registration 9
+TRACE Instant(_value: 671.822040416 seconds) exit wait begins 46236
+TRACE Instant(_value: 671.822066541 seconds) exit wait begins 46236
+TRACE Instant(_value: 671.822222625 seconds) remove registration 12
+TRACE Instant(_value: 671.822335916 seconds) read waits on 3
+TRACE Instant(_value: 671.824696208 seconds) remove registration 3
+TRACE Instant(_value: 671.825069333 seconds) exit wait ends 46236
+TRACE Instant(_value: 671.825266083 seconds) exit wait ends 46236
+TRACE Instant(_value: 671.826407125 seconds) remove registration 11
+TRACE Instant(_value: 671.826426791 seconds) remove registration 8
+TRACE Instant(_value: 671.8264350000001 seconds) remove registration 9
+TRACE Instant(_value: 671.826507666 seconds) exit wait begins 46237
+TRACE Instant(_value: 671.826510125 seconds) exit wait begins 46237
+TRACE Instant(_value: 671.826629 seconds) remove registration 12
+TRACE Instant(_value: 671.8266585 seconds) read waits on 3
+TRACE Instant(_value: 671.829052208 seconds) remove registration 3
+TRACE Instant(_value: 671.8294188750001 seconds) exit wait ends 46237
+TRACE Instant(_value: 671.829358166 seconds) exit wait ends 46237
+TRACE Instant(_value: 671.8315008750001 seconds) remove registration 11
+TRACE Instant(_value: 671.831546208 seconds) remove registration 8
+TRACE Instant(_value: 671.831556 seconds) remove registration 9
+TRACE Instant(_value: 671.831646583 seconds) exit wait begins 46239
+TRACE Instant(_value: 671.831645041 seconds) exit wait begins 46239
+TRACE Instant(_value: 671.831838583 seconds) remove registration 12
+TRACE Instant(_value: 671.831877791 seconds) read waits on 3
+TRACE Instant(_value: 671.8348351249999 seconds) remove registration 3
+TRACE Instant(_value: 671.8348882500001 seconds) exit wait ends 46239
+TRACE Instant(_value: 671.834900791 seconds) exit wait ends 46239
+TRACE Instant(_value: 671.8361025410001 seconds) remove registration 11
+TRACE Instant(_value: 671.8361304580001 seconds) remove registration 8
+TRACE Instant(_value: 671.836137083 seconds) remove registration 9
+TRACE Instant(_value: 671.836223833 seconds) exit wait begins 46241
+TRACE Instant(_value: 671.836233916 seconds) exit wait begins 46241
+TRACE Instant(_value: 671.836356958 seconds) remove registration 12
+TRACE Instant(_value: 671.836393833 seconds) read waits on 3
+TRACE Instant(_value: 671.8392233330001 seconds) remove registration 3
+TRACE Instant(_value: 671.839279958 seconds) exit wait ends 46241
+TRACE Instant(_value: 671.8393112910001 seconds) exit wait ends 46241
+TRACE Instant(_value: 671.840421041 seconds) remove registration 11
+TRACE Instant(_value: 671.840503708 seconds) remove registration 8
+TRACE Instant(_value: 671.8405222079999 seconds) remove registration 9
+TRACE Instant(_value: 671.840617125 seconds) exit wait begins 46242
+TRACE Instant(_value: 671.8406176249999 seconds) exit wait begins 46242
+TRACE Instant(_value: 671.840746458 seconds) remove registration 12
+TRACE Instant(_value: 671.840784791 seconds) read waits on 3
+TRACE Instant(_value: 671.843009375 seconds) remove registration 3
+TRACE Instant(_value: 671.843232458 seconds) exit wait ends 46242
+TRACE Instant(_value: 671.843267625 seconds) exit wait ends 46242
+TRACE Instant(_value: 671.844173583 seconds) remove registration 11
+TRACE Instant(_value: 671.84419075 seconds) remove registration 8
+TRACE Instant(_value: 671.844198583 seconds) remove registration 9
+TRACE Instant(_value: 671.8442784160001 seconds) exit wait begins 46243
+TRACE Instant(_value: 671.844294583 seconds) exit wait begins 46243
+TRACE Instant(_value: 671.8444292500001 seconds) remove registration 12
+TRACE Instant(_value: 671.844554083 seconds) read waits on 3
+TRACE Instant(_value: 671.8466069579999 seconds) remove registration 3
+TRACE Instant(_value: 671.8472240829999 seconds) exit wait ends 46243
+TRACE Instant(_value: 671.84735925 seconds) exit wait ends 46243
+TRACE Instant(_value: 671.84839125 seconds) remove registration 11
+TRACE Instant(_value: 671.848480291 seconds) remove registration 8
+TRACE Instant(_value: 671.8484916660001 seconds) remove registration 9
+TRACE Instant(_value: 671.84858675 seconds) exit wait begins 46244
+TRACE Instant(_value: 671.848582291 seconds) exit wait begins 46244
+TRACE Instant(_value: 671.848728958 seconds) remove registration 12
+TRACE Instant(_value: 671.848814625 seconds) read waits on 3
+TRACE Instant(_value: 671.851081333 seconds) remove registration 3
+TRACE Instant(_value: 671.851665125 seconds) exit wait ends 46244
+TRACE Instant(_value: 671.851777166 seconds) exit wait ends 46244
+TRACE Instant(_value: 671.852908166 seconds) remove registration 11
+TRACE Instant(_value: 671.852934666 seconds) remove registration 8
+TRACE Instant(_value: 671.852942833 seconds) remove registration 9
+TRACE Instant(_value: 671.853021958 seconds) exit wait begins 46245
+TRACE Instant(_value: 671.853022333 seconds) exit wait begins 46245
+TRACE Instant(_value: 671.853147541 seconds) remove registration 12
+TRACE Instant(_value: 671.8531879999999 seconds) read waits on 3
+TRACE Instant(_value: 671.85734475 seconds) remove registration 3
+TRACE Instant(_value: 671.857914958 seconds) exit wait ends 46245
+TRACE Instant(_value: 671.857990291 seconds) exit wait ends 46245
+TRACE Instant(_value: 671.8591874580001 seconds) remove registration 11
+TRACE Instant(_value: 671.8592645409999 seconds) remove registration 8
+TRACE Instant(_value: 671.859331708 seconds) remove registration 9
+TRACE Instant(_value: 671.859485541 seconds) exit wait begins 46246
+TRACE Instant(_value: 671.8595387910001 seconds) exit wait begins 46246
+TRACE Instant(_value: 671.8598161250001 seconds) remove registration 12
+TRACE Instant(_value: 671.859867291 seconds) read waits on 3
+TRACE Instant(_value: 671.862327916 seconds) remove registration 3
+TRACE Instant(_value: 671.8624361660001 seconds) exit wait ends 46246
+TRACE Instant(_value: 671.862526083 seconds) exit wait ends 46246
+TRACE Instant(_value: 671.8635757080001 seconds) remove registration 11
+TRACE Instant(_value: 671.8635975 seconds) remove registration 8
+TRACE Instant(_value: 671.8636057079999 seconds) remove registration 9
+TRACE Instant(_value: 671.863706 seconds) exit wait begins 46247
+TRACE Instant(_value: 671.863715833 seconds) exit wait begins 46247
+TRACE Instant(_value: 671.864029166 seconds) remove registration 12
+TRACE Instant(_value: 671.864106458 seconds) read waits on 3
+TRACE Instant(_value: 671.8664842080001 seconds) remove registration 3
+TRACE Instant(_value: 671.866531833 seconds) exit wait ends 46247
+TRACE Instant(_value: 671.8665828750001 seconds) exit wait ends 46247
+✔ Test exits() passed after 16.465 seconds.
+◇ Test hangs() started.
+HANGS probe nested: missed 0, child ended by then 0, inner queue held it 0, ESRCH 1754
+HANGS probe nested twice: missed 0, child ended by then 0, inner queue held it 0, ESRCH 3468
+HANGS probe nested killed: missed 0, child ended by then 0, inner queue held it 0, ESRCH 1677
+HANGS probe direct: missed 0, child ended by then 0, inner queue held it 0, ESRCH 1797
+HANGS build exit 1
+input: input 0 without any cause, dialogue: the original gives exited(0) 32 [239, 191, 189, 10, 239, 191, 189, 239, 191, 189, 12, 239, 191, 189, 12, 108, 105, 110, 101, 108, 105, 110, 101, 239, 191, 189, 13, 10, 226, 128, 168, 12]; the fork refuses Failed to monitor the process's exit status with un
+rule codes fork input: rule-forks/swiftlang-swift-subprocess@3af5260f5433 beside https://github.com/swiftlang/swift-subprocess 1.0.3: inputs 0 to 0 of seed 1, 4 operations, 1 inputs differ, 0 accepted causes, 1 gaps, 0 listed without an input, in 605 s to build and 40 s to run
+/var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/tmp.BiuGhokkLL/rule-forks-swiftlang-swift-subprocess/fork/.build/out/Products/Release/Same
+/var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/tmp.BiuGhokkLL/rule-forks-swiftlang-swift-subprocess/original/.build/out/Products/Release/Same
+HANGS fork hang input 0 operation dialogue bytes 212 separator: nil, limit: Optional(8), wide: false, code: 210, signal: nil)	
+0	input	Talk(pieces: [[226, 10], [226, 226, 128, 12, 226, 12], [108, 105, 110, 101, 108, 1
+-- trace
+TRACE Instant(_value: 1415.741020916 seconds) remove registration 3
+TRACE Instant(_value: 1415.74105375 seconds) read cancelled 5
+TRACE Instant(_value: 1415.7411815409998 seconds) remove registration 5
+TRACE Instant(_value: 1415.743769375 seconds) exit wait begins 14016
+TRACE Instant(_value: 1415.7438482910002 seconds) exit wait ends 14016
+TRACE Instant(_value: 1415.7446326250001 seconds) remove registration 6
+TRACE Instant(_value: 1415.744666083 seconds) remove registration 4
+TRACE Instant(_value: 1415.7446774999999 seconds) remove registration 5
+TRACE Instant(_value: 1415.744751375 seconds) exit wait begins 14017
+TRACE Instant(_value: 1415.744839166 seconds) remove registration 3
+TRACE Instant(_value: 1415.744859458 seconds) remove registration 7
+TRACE Instant(_value: 1415.744904166 seconds) exit wait begins 14017
+TRACE Instant(_value: 1415.744979708 seconds) exit wait failed 14017 right(Platform error (posix(9)))
+TRACE Instant(_value: 1415.7450198329998 seconds) exit wait ends 14017
+-- ps
+14017 14011 Z<   <defunct>
+-- lsof
+Same    14011 runner    8u  KQUEUE                                     count=0, state=0xa
+-- sample
+Call graph:
+    655 Thread_226761   DispatchQueue_1: com.apple.main-thread  (serial)
+    + 655 start  (in dyld) + 6688  [0x19d4bfe80]
+    +   655 main  (in Same) + 92  [0x1040fd34c]  main.swift:23
+    +     655 specialized Same.run(_:)  (in Same) + 4404  [0x1040fe848]  Rule.Same.swift:75
+    +       655 specialized Same.answer(_:skipping:seed:showing:kept:)  (in Same) + 1364  [0x1040ff290]  Rule.Same.swift:104
+    +         655 specialized thunk for @escaping @callee_guaranteed (@guaranteed Talk) -> (@owned String, @error @owned Error)  (in Same) + 28  [0x1040fd604]
+    +           655 specialized thunk for @escaping @callee_guaranteed (@guaranteed Talk) -> (@owned String, @error @owned Error)  (in Same) + 168  [0x1040fd6b4]
+    +             655 specialized waited<A>(_:)  (in Same) + 404  [0x10410072c]  Rule.Same.swift:150
+    +               655 _dispatch_semaphore_wait_slow  (in libdispatch.dylib) + 132  [0x19d6d6b28]
+    +                 655 _dispatch_sema4_wait  (in libdispatch.dylib) + 28  [0x19d6d649c]
+    +                   655 semaphore_wait_trap  (in libsystem_kernel.dylib) + 8  [0x19d850b9c]
+    655 Thread_226765
+    + 655 start_wqthread  (in libsystem_pthread.dylib) + 8  [0x19d890ce0]
+    +   655 _pthread_wqthread  (in libsystem_pthread.dylib) + 368  [0x19d891fe8]
+    +     655 __workq_kernreturn  (in libsystem_kernel.dylib) + 8  [0x19d8529ec]
+    655 Thread_226766: polling
+    + 655 thread_start  (in libsystem_pthread.dylib) + 8  [0x19d890cec]
+    +   655 _pthread_start  (in libsystem_pthread.dylib) + 136  [0x19d895d00]
+    +     655 @objc closure #1 in static ISO.`9945`.Kernel.Thread.create(_:_:)  (in Same) + 32  [0x104400548]  /<compiler-generated>:31
+    +       655 partial apply for thunk for @escaping @callee_guaranteed @Sendable () -> ()  (in Same) + 20  [0x10440051c]  /<compiler-generated>:0
+    +         655 partial apply for closure #1 in POSIX.Kernel.Thread.Spawn.callAsFunction(_:_:)  (in Same) + 40  [0x104471910]
+    +           655 specialized closure #1 in POSIX.Kernel.Thread.Spawn.callAsFunction<A>(_:_:_:)  (in Same) + 64  [0x104478e38]
+    +             655 closure #1 in Thread.Executor.Polling.init(source:maxEventsPerPoll:override:thread:tick:)  (in Same) + 20  [0x10447f078]  Thread.Executor.Polling.sw
+    +               655 Thread.Executor.Polling.Loop.run()  (in Same) + 944  [0x10447dff4]  Thread.Executor.Polling.Loop.swift:130
+    +                 655 POSIX.Kernel.Event.Source.poll(deadline:into:)  (in Same) + 12  [0x10442c4bc]  POSIX.Kernel.Event.Source.swift:63
+    +                   655 POSIX.Kernel.Event.Driver._poll(_:_:)  (in Same) + 48  [0x104427330]  POSIX.Kernel.Event.Driver.swift:190
+    +                     655 partial apply for closure #5 in static POSIX.Kernel.Event.Source.kqueue(maximum:)  (in Same) + 16  [0x10442e540]  /<compiler-generated>:0
+    +                       655 closure #5 in static POSIX.Kernel.Event.Source.kqueue(maximum:)  (in Same) + 324  [0x10442dfc0]  POSIX.Kernel.Event.Source.swift:303
+    +                         655 Apple.Darwin.Kernel.Event.Queue.poll(into:timeout:)  (in Same) + 36  [0x104424200]  Apple.Darwin.Kernel.Event.Queue.swift:30
+    +                           655 specialized static Apple.Darwin.Kernel.Event.Queue.poll(_:into:timeout:)  (in Same) + 660  [0x104424d58]  Apple.Darwin.Kernel.Event.Qu
+    +                             655 closure #1 in static Apple.Darwin.Kernel.Event.Queue.poll(_:into:timeout:)  (in Same) + 208  [0x1044243a8]  Apple.Darwin.Kernel.Even
+    +                               655 kevent  (in libsystem_kernel.dylib) + 8  [0x19d856fcc]
+    655 Thread_226768
+    + 655 thread_start  (in libsystem_pthread.dylib) + 8  [0x19d890cec]
+    +   655 _pthread_start  (in libsystem_pthread.dylib) + 136  [0x19d895d00]
+    +     655 @objc proc #1 (_:) in pthread_create(_:)  (in Same) + 88  [0x1041486d0]  /<compiler-generated>:336
+    +       655 closure #1 in closure #1 in variable initialization expression of _setupWorkerThread  (in Same) + 64  [0x104148358]  Thread.swift:211
+    +         655 WorkQueue.dequeue()  (in Same) + 84  [0x104148038]  Thread.swift:151
+    +           655 _pthread_cond_wait  (in libsystem_pthread.dylib) + 980  [0x19d8961d0]
+    +             655 __psynch_cvwait  (in libsystem_kernel.dylib) + 8  [0x19d85450c]
+    655 Thread_226770
+    + 655 start_wqthread  (in libsystem_pthread.dylib) + 8  [0x19d890ce0]
+    +   655 _pthread_wqthread  (in libsystem_pthread.dylib) + 368  [0x19d891fe8]
+    +     655 __workq_kernreturn  (in libsystem_kernel.dylib) + 8  [0x19d8529ec]
+HANGS fork hang input 25 operation dialogue bytes 1420264 separator: nil, limit: nil, wide: false, code: 134, signal: nil)	
+25	input	Talk(pieces: [[13, 10, 11, 195, 169, 10, 194, 133], [13, 10, 11, 226, 128, 168, 1
+-- trace
+TRACE Instant(_value: 1426.9225455409999 seconds) read waits on 3
+TRACE Instant(_value: 1426.9230822910001 seconds) read cancelled 3
+TRACE Instant(_value: 1426.923124291 seconds) remove registration 3
+TRACE Instant(_value: 1426.925424541 seconds) exit wait begins 14692
+TRACE Instant(_value: 1426.925482833 seconds) exit wait ends 14692
+TRACE Instant(_value: 1426.926253291 seconds) remove registration 6
+TRACE Instant(_value: 1426.926279125 seconds) remove registration 4
+TRACE Instant(_value: 1426.926290125 seconds) remove registration 5
+TRACE Instant(_value: 1426.9263601250002 seconds) exit wait begins 14693
+TRACE Instant(_value: 1426.9264330409999 seconds) remove registration 3
+TRACE Instant(_value: 1426.926458708 seconds) remove registration 7
+TRACE Instant(_value: 1426.9265189579999 seconds) exit wait begins 14693
+TRACE Instant(_value: 1426.926627583 seconds) exit wait failed 14693 right(Platform error (posix(9)))
+TRACE Instant(_value: 1426.926675291 seconds) exit wait ends 14693
+-- ps
+14693 14559 Z<   <defunct>
+-- lsof
+Same    14559 runner    8u  KQUEUE                                     count=0, state=0xa
+-- sample
+Call graph:
+    552 Thread_227853   DispatchQueue_1: com.apple.main-thread  (serial)
+    + 552 start  (in dyld) + 6688  [0x19d4bfe80]
+    +   552 main  (in Same) + 92  [0x1005e934c]  main.swift:23
+    +     552 specialized Same.run(_:)  (in Same) + 4404  [0x1005ea848]  Rule.Same.swift:75
+    +       552 specialized Same.answer(_:skipping:seed:showing:kept:)  (in Same) + 1364  [0x1005eb290]  Rule.Same.swift:104
+    +         552 specialized thunk for @escaping @callee_guaranteed (@guaranteed Talk) -> (@owned String, @error @owned Error)  (in Same) + 28  [0x1005e9604]
+    +           552 specialized thunk for @escaping @callee_guaranteed (@guaranteed Talk) -> (@owned String, @error @owned Error)  (in Same) + 168  [0x1005e96b4]
+    +             552 specialized waited<A>(_:)  (in Same) + 404  [0x1005ec72c]  Rule.Same.swift:150
+    +               552 _dispatch_semaphore_wait_slow  (in libdispatch.dylib) + 132  [0x19d6d6b28]
+    +                 552 _dispatch_sema4_wait  (in libdispatch.dylib) + 28  [0x19d6d649c]
+    +                   552 semaphore_wait_trap  (in libsystem_kernel.dylib) + 8  [0x19d850b9c]
+    552 Thread_227863
+    + 552 start_wqthread  (in libsystem_pthread.dylib) + 8  [0x19d890ce0]
+    +   552 _pthread_wqthread  (in libsystem_pthread.dylib) + 368  [0x19d891fe8]
+    +     552 __workq_kernreturn  (in libsystem_kernel.dylib) + 8  [0x19d8529ec]
+    552 Thread_227864: polling
+    + 552 thread_start  (in libsystem_pthread.dylib) + 8  [0x19d890cec]
+    +   552 _pthread_start  (in libsystem_pthread.dylib) + 136  [0x19d895d00]
+    +     552 @objc closure #1 in static ISO.`9945`.Kernel.Thread.create(_:_:)  (in Same) + 32  [0x1008ec548]  /<compiler-generated>:31
+    +       552 partial apply for thunk for @escaping @callee_guaranteed @Sendable () -> ()  (in Same) + 20  [0x1008ec51c]  /<compiler-generated>:0
+    +         552 partial apply for closure #1 in POSIX.Kernel.Thread.Spawn.callAsFunction(_:_:)  (in Same) + 40  [0x10095d910]
+    +           552 specialized closure #1 in POSIX.Kernel.Thread.Spawn.callAsFunction<A>(_:_:_:)  (in Same) + 64  [0x100964e38]
+    +             552 closure #1 in Thread.Executor.Polling.init(source:maxEventsPerPoll:override:thread:tick:)  (in Same) + 20  [0x10096b078]  Thread.Executor.Polling.sw
+    +               552 Thread.Executor.Polling.Loop.run()  (in Same) + 944  [0x100969ff4]  Thread.Executor.Polling.Loop.swift:130
+    +                 552 POSIX.Kernel.Event.Source.poll(deadline:into:)  (in Same) + 12  [0x1009184bc]  POSIX.Kernel.Event.Source.swift:63
+    +                   552 POSIX.Kernel.Event.Driver._poll(_:_:)  (in Same) + 48  [0x100913330]  POSIX.Kernel.Event.Driver.swift:190
+    +                     552 partial apply for closure #5 in static POSIX.Kernel.Event.Source.kqueue(maximum:)  (in Same) + 16  [0x10091a540]  /<compiler-generated>:0
+    +                       552 closure #5 in static POSIX.Kernel.Event.Source.kqueue(maximum:)  (in Same) + 324  [0x100919fc0]  POSIX.Kernel.Event.Source.swift:303
+    +                         552 Apple.Darwin.Kernel.Event.Queue.poll(into:timeout:)  (in Same) + 36  [0x100910200]  Apple.Darwin.Kernel.Event.Queue.swift:30
+    +                           552 specialized static Apple.Darwin.Kernel.Event.Queue.poll(_:into:timeout:)  (in Same) + 660  [0x100910d58]  Apple.Darwin.Kernel.Event.Qu
+    +                             552 closure #1 in static Apple.Darwin.Kernel.Event.Queue.poll(_:into:timeout:)  (in Same) + 208  [0x1009103a8]  Apple.Darwin.Kernel.Even
+    +                               552 kevent  (in libsystem_kernel.dylib) + 8  [0x19d856fcc]
+    552 Thread_227865
+    + 552 thread_start  (in libsystem_pthread.dylib) + 8  [0x19d890cec]
+    +   552 _pthread_start  (in libsystem_pthread.dylib) + 136  [0x19d895d00]
+    +     552 @objc proc #1 (_:) in pthread_create(_:)  (in Same) + 88  [0x1006346d0]  /<compiler-generated>:336
+    +       552 closure #1 in closure #1 in variable initialization expression of _setupWorkerThread  (in Same) + 64  [0x100634358]  Thread.swift:211
+    +         552 WorkQueue.dequeue()  (in Same) + 84  [0x100634038]  Thread.swift:151
+    +           552 _pthread_cond_wait  (in libsystem_pthread.dylib) + 980  [0x19d8961d0]
+    +             552 __psynch_cvwait  (in libsystem_kernel.dylib) + 8  [0x19d85450c]
+    552 Thread_227868
+    + 552 start_wqthread  (in libsystem_pthread.dylib) + 8  [0x19d890ce0]
+    +   552 _pthread_wqthread  (in libsystem_pthread.dylib) + 368  [0x19d891fe8]
+    +     552 __workq_kernreturn  (in libsystem_kernel.dylib) + 8  [0x19d8529ec]
+HANGS fork hang input 28 operation dialogue bytes 121 separator: nil, limit: Optional(64), wide: false, code: 65, signal: nil)	
+28	input	Talk(pieces: [[12], [97, 10, 0, 12]], separator: nil, limit: Optional(64), wide: 
+-- trace
+TRACE Instant(_value: 1436.46702275 seconds) read cancelled 5
+TRACE Instant(_value: 1436.467030375 seconds) remove registration 3
+TRACE Instant(_value: 1436.467038375 seconds) remove registration 5
+TRACE Instant(_value: 1436.4695947080002 seconds) exit wait begins 14977
+TRACE Instant(_value: 1436.4696749999998 seconds) exit wait ends 14977
+TRACE Instant(_value: 1436.470357458 seconds) remove registration 6
+TRACE Instant(_value: 1436.470384666 seconds) remove registration 4
+TRACE Instant(_value: 1436.47039675 seconds) remove registration 5
+TRACE Instant(_value: 1436.470456708 seconds) exit wait begins 14978
+TRACE Instant(_value: 1436.470764458 seconds) remove registration 3
+TRACE Instant(_value: 1436.4707836250002 seconds) remove registration 7
+TRACE Instant(_value: 1436.470829458 seconds) exit wait begins 14978
+TRACE Instant(_value: 1436.4708911250002 seconds) exit wait failed 14978 right(Platform error (posix(9)))
+TRACE Instant(_value: 1436.4709213330002 seconds) exit wait ends 14978
+-- ps
+14978 14908 Z<   <defunct>
+-- lsof
+Same    14908 runner    8u  KQUEUE                                     count=0, state=0xa
+-- sample
+Call graph:
+    539 Thread_228488   DispatchQueue_1: com.apple.main-thread  (serial)
+    + 539 start  (in dyld) + 6688  [0x19d4bfe80]
+    +   539 main  (in Same) + 92  [0x10015134c]  main.swift:23
+    +     539 specialized Same.run(_:)  (in Same) + 4404  [0x100152848]  Rule.Same.swift:75
+    +       539 specialized Same.answer(_:skipping:seed:showing:kept:)  (in Same) + 1364  [0x100153290]  Rule.Same.swift:104
+    +         539 specialized thunk for @escaping @callee_guaranteed (@guaranteed Talk) -> (@owned String, @error @owned Error)  (in Same) + 28  [0x100151604]
+    +           539 specialized thunk for @escaping @callee_guaranteed (@guaranteed Talk) -> (@owned String, @error @owned Error)  (in Same) + 168  [0x1001516b4]
+    +             539 specialized waited<A>(_:)  (in Same) + 404  [0x10015472c]  Rule.Same.swift:150
+    +               539 _dispatch_semaphore_wait_slow  (in libdispatch.dylib) + 132  [0x19d6d6b28]
+    +                 539 _dispatch_sema4_wait  (in libdispatch.dylib) + 28  [0x19d6d649c]
+    +                   539 semaphore_wait_trap  (in libsystem_kernel.dylib) + 8  [0x19d850b9c]
+    539 Thread_228574
+    + 539 start_wqthread  (in libsystem_pthread.dylib) + 8  [0x19d890ce0]
+    +   539 _pthread_wqthread  (in libsystem_pthread.dylib) + 368  [0x19d891fe8]
+    +     539 __workq_kernreturn  (in libsystem_kernel.dylib) + 8  [0x19d8529ec]
+    539 Thread_228576: polling
+    + 539 thread_start  (in libsystem_pthread.dylib) + 8  [0x19d890cec]
+    +   539 _pthread_start  (in libsystem_pthread.dylib) + 136  [0x19d895d00]
+    +     539 @objc closure #1 in static ISO.`9945`.Kernel.Thread.create(_:_:)  (in Same) + 32  [0x100454548]  /<compiler-generated>:31
+    +       539 partial apply for thunk for @escaping @callee_guaranteed @Sendable () -> ()  (in Same) + 20  [0x10045451c]  /<compiler-generated>:0
+    +         539 partial apply for closure #1 in POSIX.Kernel.Thread.Spawn.callAsFunction(_:_:)  (in Same) + 40  [0x1004c5910]
+    +           539 specialized closure #1 in POSIX.Kernel.Thread.Spawn.callAsFunction<A>(_:_:_:)  (in Same) + 64  [0x1004cce38]
+    +             539 closure #1 in Thread.Executor.Polling.init(source:maxEventsPerPoll:override:thread:tick:)  (in Same) + 20  [0x1004d3078]  Thread.Executor.Polling.sw
+    +               539 Thread.Executor.Polling.Loop.run()  (in Same) + 944  [0x1004d1ff4]  Thread.Executor.Polling.Loop.swift:130
+    +                 539 POSIX.Kernel.Event.Source.poll(deadline:into:)  (in Same) + 12  [0x1004804bc]  POSIX.Kernel.Event.Source.swift:63
+    +                   539 POSIX.Kernel.Event.Driver._poll(_:_:)  (in Same) + 48  [0x10047b330]  POSIX.Kernel.Event.Driver.swift:190
+    +                     539 partial apply for closure #5 in static POSIX.Kernel.Event.Source.kqueue(maximum:)  (in Same) + 16  [0x100482540]  /<compiler-generated>:0
+    +                       539 closure #5 in static POSIX.Kernel.Event.Source.kqueue(maximum:)  (in Same) + 324  [0x100481fc0]  POSIX.Kernel.Event.Source.swift:303
+    +                         539 Apple.Darwin.Kernel.Event.Queue.poll(into:timeout:)  (in Same) + 36  [0x100478200]  Apple.Darwin.Kernel.Event.Queue.swift:30
+    +                           539 specialized static Apple.Darwin.Kernel.Event.Queue.poll(_:into:timeout:)  (in Same) + 660  [0x100478d58]  Apple.Darwin.Kernel.Event.Qu
+    +                             539 closure #1 in static Apple.Darwin.Kernel.Event.Queue.poll(_:into:timeout:)  (in Same) + 208  [0x1004783a8]  Apple.Darwin.Kernel.Even
+    +                               539 kevent  (in libsystem_kernel.dylib) + 8  [0x19d856fcc]
+    539 Thread_228578
+    + 539 thread_start  (in libsystem_pthread.dylib) + 8  [0x19d890cec]
+    +   539 _pthread_start  (in libsystem_pthread.dylib) + 136  [0x19d895d00]
+    +     539 @objc proc #1 (_:) in pthread_create(_:)  (in Same) + 88  [0x10019c6d0]  /<compiler-generated>:336
+    +       539 closure #1 in closure #1 in variable initialization expression of _setupWorkerThread  (in Same) + 64  [0x10019c358]  Thread.swift:211
+    +         539 WorkQueue.dequeue()  (in Same) + 84  [0x10019c038]  Thread.swift:151
+    +           539 _pthread_cond_wait  (in libsystem_pthread.dylib) + 980  [0x19d8961d0]
+    +             539 __psynch_cvwait  (in libsystem_kernel.dylib) + 8  [0x19d85450c]
+    539 Thread_228580
+    + 539 start_wqthread  (in libsystem_pthread.dylib) + 8  [0x19d890ce0]
+    +   539 _pthread_wqthread  (in libsystem_pthread.dylib) + 368  [0x19d891fe8]
+    +     539 __workq_kernreturn  (in libsystem_kernel.dylib) + 8  [0x19d8529ec]
+HANGS fork hang input 36 operation dialogue bytes 299 separator: Optional(["-", "-"]), limit: Optional(5), wide: false, code: 174, signal: nil)	
+HANGS fork hang input 42 operation dialogue bytes 373 separator: Optional(["\\u{00E9}"]), limit: Optional(131072), wide: false, code: 20, signal: nil)	
+HANGS fork hang input 84 operation dialogue bytes 510 separator: Optional([]), limit: Optional(2), wide: false, code: 195, signal: nil)	
+HANGS fork hang input 86 operation dialogue bytes 177 separator: nil, limit: Optional(2), wide: false, code: 206, signal: Optional(1))	
+HANGS fork hang input 87 operation dialogue bytes 181 separator: Optional(["a", "\\n"]), limit: nil, wide: false, code: 36, signal: Optional(1))	
+HANGS fork hang input 102 operation dialogue bytes 382 separator: nil, limit: nil, wide: false, code: 31, signal: Optional(1))	
+HANGS fork hang input 106 operation dialogue bytes 300318 separator: nil, limit: Optional(2), wide: false, code: 45, signal: nil)	
+HANGS fork hang input 109 operation dialogue bytes 126 separator: nil, limit: nil, wide: true, code: 113, signal: Optional(15))	
+HANGS fork hang input 111 operation dialogue bytes 214 separator: Optional(["-"]), limit: Optional(8), wide: false, code: 134, signal: nil)	
+HANGS fork hang input 112 operation lines bytes 258 separator: Optional(["a", "\\n"]), limit: Optional(3), wide: false, code: 183, signal: nil)	
+HANGS fork hang input 115 operation dialogue bytes 297 separator: nil, limit: Optional(16), wide: false, code: 65, signal: nil)	
+HANGS fork hang input 117 operation dialogue bytes 491 separator: Optional(["-", "-"]), limit: nil, wide: false, code: 5, signal: Optional(15))	
+HANGS fork hang input 126 operation dialogue bytes 243 separator: nil, limit: Optional(64), wide: false, code: 180, signal: nil)	
+HANGS fork hang input 135 operation dialogue bytes 560386 separator: Optional(["-"]), limit: Optional(2), wide: false, code: 87, signal: nil)	
+HANGS fork hang input 140 operation dialogue bytes 287 separator: nil, limit: Optional(16), wide: false, code: 87, signal: nil)	
+HANGS fork hang input 141 operation dialogue bytes 900452 separator: Optional(["a", "\\n"]), limit: Optional(2), wide: true, code: 227, signal: nil)	
+HANGS fork hang input 145 operation dialogue bytes 308 separator: Optional(["-", "-"]), limit: nil, wide: false, code: 109, signal: nil)	
+HANGS fork hang input 155 operation dialogue bytes 185 separator: nil, limit: Optional(16), wide: false, code: 119, signal: nil)	
+HANGS fork hang input 165 operation dialogue bytes 339 separator: Optional(["\\u{00E9}"]), limit: Optional(1), wide: false, code: 83, signal: nil)	
+HANGS fork hang input 172 operation dialogue bytes 640431 separator: Optional(["\\u{00E9}"]), limit: nil, wide: false, code: 204, signal: Optional(2))	
+HANGS fork hang input 176 operation dialogue bytes 356 separator: nil, limit: nil, wide: false, code: 225, signal: nil)	
+HANGS fork hang input 177 operation dialogue bytes 520 separator: nil, limit: nil, wide: false, code: 124, signal: nil)	
+HANGS fork hang input 179 operation dialogue bytes 780221 separator: Optional(["\\n"]), limit: Optional(8), wide: false, code: 203, signal: Optional(1))	
+HANGS fork hang input 183 operation dialogue bytes 580345 separator: Optional(["\\n"]), limit: Optional(5), wide: false, code: 41, signal: nil)	
+HANGS fork hang input 186 operation dialogue bytes 1080277 separator: Optional(["a", "\\n"]), limit: nil, wide: false, code: 2, signal: nil)	
+HANGS fork hang input 188 operation dialogue bytes 400197 separator: Optional([]), limit: Optional(64), wide: false, code: 162, signal: nil)	
+HANGS fork hang input 189 operation dialogue bytes 146 separator: nil, limit: Optional(8), wide: false, code: 172, signal: nil)	
+HANGS fork hang input 194 operation dialogue bytes 175 separator: nil, limit: Optional(2), wide: false, code: 189, signal: nil)	
+HANGS fork hang input 195 operation dialogue bytes 361 separator: Optional(["-", "-"]), limit: Optional(131072), wide: false, code: 95, signal: Optional(1))	
+HANGS fork hang input 197 operation dialogue bytes 520523 separator: nil, limit: Optional(16), wide: false, code: 237, signal: nil)	
+HANGS fork hang input 292 operation dialogue bytes 326 separator: nil, limit: Optional(16), wide: false, code: 245, signal: nil)	
+HANGS fork hang input 294 operation dialogue bytes 700399 separator: Optional(["-", "-"]), limit: Optional(8), wide: false, code: 30, signal: nil)	
+HANGS fork: 35 up to input 300 of 300 in 277 s
+HANGS original: 0 up to input 300 of 300 in 16 s
+== all hangs
+HANGS probe nested: missed 0, child ended by then 0, inner queue held it 0, ESRCH 1754
+HANGS probe nested twice: missed 0, child ended by then 0, inner queue held it 0, ESRCH 3468
+HANGS probe nested killed: missed 0, child ended by then 0, inner queue held it 0, ESRCH 1677
+HANGS probe direct: missed 0, child ended by then 0, inner queue held it 0, ESRCH 1797
+HANGS build exit 1
+HANGS fork hang input 0 operation dialogue bytes 212 separator: nil, limit: Optional(8), wide: false, code: 210, signal: nil)	
+HANGS fork hang input 25 operation dialogue bytes 1420264 separator: nil, limit: nil, wide: false, code: 134, signal: nil)	
+HANGS fork hang input 28 operation dialogue bytes 121 separator: nil, limit: Optional(64), wide: false, code: 65, signal: nil)	
+HANGS fork hang input 36 operation dialogue bytes 299 separator: Optional(["-", "-"]), limit: Optional(5), wide: false, code: 174, signal: nil)	
+HANGS fork hang input 42 operation dialogue bytes 373 separator: Optional(["\\u{00E9}"]), limit: Optional(131072), wide: false, code: 20, signal: nil)	
+HANGS fork hang input 84 operation dialogue bytes 510 separator: Optional([]), limit: Optional(2), wide: false, code: 195, signal: nil)	
+HANGS fork hang input 86 operation dialogue bytes 177 separator: nil, limit: Optional(2), wide: false, code: 206, signal: Optional(1))	
+HANGS fork hang input 87 operation dialogue bytes 181 separator: Optional(["a", "\\n"]), limit: nil, wide: false, code: 36, signal: Optional(1))	
+HANGS fork hang input 102 operation dialogue bytes 382 separator: nil, limit: nil, wide: false, code: 31, signal: Optional(1))	
+HANGS fork hang input 106 operation dialogue bytes 300318 separator: nil, limit: Optional(2), wide: false, code: 45, signal: nil)	
+HANGS fork hang input 109 operation dialogue bytes 126 separator: nil, limit: nil, wide: true, code: 113, signal: Optional(15))	
+HANGS fork hang input 111 operation dialogue bytes 214 separator: Optional(["-"]), limit: Optional(8), wide: false, code: 134, signal: nil)	
+HANGS fork hang input 112 operation lines bytes 258 separator: Optional(["a", "\\n"]), limit: Optional(3), wide: false, code: 183, signal: nil)	
+HANGS fork hang input 115 operation dialogue bytes 297 separator: nil, limit: Optional(16), wide: false, code: 65, signal: nil)	
+HANGS fork hang input 117 operation dialogue bytes 491 separator: Optional(["-", "-"]), limit: nil, wide: false, code: 5, signal: Optional(15))	
+HANGS fork hang input 126 operation dialogue bytes 243 separator: nil, limit: Optional(64), wide: false, code: 180, signal: nil)	
+HANGS fork hang input 135 operation dialogue bytes 560386 separator: Optional(["-"]), limit: Optional(2), wide: false, code: 87, signal: nil)	
+HANGS fork hang input 140 operation dialogue bytes 287 separator: nil, limit: Optional(16), wide: false, code: 87, signal: nil)	
+HANGS fork hang input 141 operation dialogue bytes 900452 separator: Optional(["a", "\\n"]), limit: Optional(2), wide: true, code: 227, signal: nil)	
+HANGS fork hang input 145 operation dialogue bytes 308 separator: Optional(["-", "-"]), limit: nil, wide: false, code: 109, signal: nil)	
+HANGS fork hang input 155 operation dialogue bytes 185 separator: nil, limit: Optional(16), wide: false, code: 119, signal: nil)	
+HANGS fork hang input 165 operation dialogue bytes 339 separator: Optional(["\\u{00E9}"]), limit: Optional(1), wide: false, code: 83, signal: nil)	
+HANGS fork hang input 172 operation dialogue bytes 640431 separator: Optional(["\\u{00E9}"]), limit: nil, wide: false, code: 204, signal: Optional(2))	
+HANGS fork hang input 176 operation dialogue bytes 356 separator: nil, limit: nil, wide: false, code: 225, signal: nil)	
+HANGS fork hang input 177 operation dialogue bytes 520 separator: nil, limit: nil, wide: false, code: 124, signal: nil)	
+HANGS fork hang input 179 operation dialogue bytes 780221 separator: Optional(["\\n"]), limit: Optional(8), wide: false, code: 203, signal: Optional(1))	
+HANGS fork hang input 183 operation dialogue bytes 580345 separator: Optional(["\\n"]), limit: Optional(5), wide: false, code: 41, signal: nil)	
+HANGS fork hang input 186 operation dialogue bytes 1080277 separator: Optional(["a", "\\n"]), limit: nil, wide: false, code: 2, signal: nil)	
+HANGS fork hang input 188 operation dialogue bytes 400197 separator: Optional([]), limit: Optional(64), wide: false, code: 162, signal: nil)	
+HANGS fork hang input 189 operation dialogue bytes 146 separator: nil, limit: Optional(8), wide: false, code: 172, signal: nil)	
+HANGS fork hang input 194 operation dialogue bytes 175 separator: nil, limit: Optional(2), wide: false, code: 189, signal: nil)	
+HANGS fork hang input 195 operation dialogue bytes 361 separator: Optional(["-", "-"]), limit: Optional(131072), wide: false, code: 95, signal: Optional(1))	
+HANGS fork hang input 197 operation dialogue bytes 520523 separator: nil, limit: Optional(16), wide: false, code: 237, signal: nil)	
+HANGS fork hang input 292 operation dialogue bytes 326 separator: nil, limit: Optional(16), wide: false, code: 245, signal: nil)	
+HANGS fork hang input 294 operation dialogue bytes 700399 separator: Optional(["-", "-"]), limit: Optional(8), wide: false, code: 30, signal: nil)	
+HANGS fork: 35 up to input 300 of 300 in 277 s
+HANGS original: 0 up to input 300 of 300 in 16 s
+HANGS swift child without input or output: 0
+HANGS swift large input, all read: 0
+HANGS swift large input, cut off: 0
+HANGS swift small input: 0
+✔ Test hangs() passed after 1038.618 seconds.
+✔ Suite Diagnose passed after 1055.085 seconds.
+✔ Test run with 2 tests in 1 suite passed after 1055.085 seconds.
