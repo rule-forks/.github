@@ -1,0 +1,5 @@
+===== SUMMARY (pkg rule-forks/pointfreeco-swift-sharing@job-8882 --filter "Files Tests", exit 64) =====
+rule-forks/pointfreeco-swift-sharing e22d03a
+----- failed expectations -----
+----- error lines -----
+error: Unexpected argument 'Tests"'
