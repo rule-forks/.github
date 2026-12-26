@@ -1,0 +1,5 @@
+===== SUMMARY (pkg rule-forks/nicklockwood-euclid@0df2c816946e2fd1795a3c03eabc4a01cf1a0689 --package-path user, exit 0) =====
+rule-forks/nicklockwood-euclid 0df2c81
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+----- failed expectations -----
+----- error lines -----
