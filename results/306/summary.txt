@@ -1,0 +1,25 @@
+===== SUMMARY (pkg rule-forks/pointfreeco-swift-dependencies@c178bc3ae479386f3979c8cbefefb6ad59ab4335, exit 0) =====
+	 Executed 15 tests, with 0 failures (0 unexpected) in 0.288 (0.291) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 2.599 (2.600) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 3.511 (3.512) seconds
+	 Executed 30 tests, with 0 failures (0 unexpected) in 0.250 (0.256) seconds
+	 Executed 32 tests, with 0 failures (0 unexpected) in 0.523 (0.530) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.007 (0.008) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 1.676 (1.677) seconds
+	 Executed 43 tests, with 0 failures (0 unexpected) in 1.433 (1.440) seconds
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.004 (0.005) seconds
+	 Executed 81 tests, with 0 failures (0 unexpected) in 3.663 (3.681) seconds
+	 Executed 81 tests, with 0 failures (0 unexpected) in 3.663 (3.682) seconds
+	 Executed 81 tests, with 0 failures (0 unexpected) in 6.659 (6.673) seconds
+	 Executed 81 tests, with 0 failures (0 unexpected) in 6.659 (6.675) seconds
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.019 (0.021) seconds
+rule-forks/pointfreeco-swift-dependencies c178bc3
+━ Test run with 47 tests in 15 suites passed after 0.712 seconds with 13 known issues.
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+----- failed expectations -----
+----- error lines -----
+━ Test failure() recorded a known issue at FireAndForget.swift:60:42: Caught error: Failure()
