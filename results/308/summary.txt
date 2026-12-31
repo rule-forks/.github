@@ -1,0 +1,7 @@
+===== SUMMARY (fork-surface rule-forks/swift-nio-transport-services@job-8458, exit 2) =====
+lint --fix on rule-forks/swift-nio-transport-services@job-8458: exit 1, 15 files changed in a copy
+rule codes fork surface exit 2
+rule-forks/swift-nio-transport-services 7ab14d3
+----- failed expectations -----
+----- error lines -----
+rule codes fork surface: /Users/runner/work/_temp/w/src/swift-nio-transport-services: not compared: the compiler wrote no symbol graphs of the fork (/Users/runner/work/_temp/w/src/swift-nio-transport-services/Sources/NIOTransportServices/NIOTSEventLoopGroup.swift:51:17: error: stored property 'index
