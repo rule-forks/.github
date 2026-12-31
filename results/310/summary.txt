@@ -1,0 +1,6 @@
+===== SUMMARY (fork-surface rule-forks/swift-nio-transport-services@job-8458, exit 0) =====
+lint --fix on rule-forks/swift-nio-transport-services@job-8458: exit 1, 15 files changed in a copy
+rule codes fork surface exit 0
+rule-forks/swift-nio-transport-services 43d5b93
+----- failed expectations -----
+----- error lines -----
