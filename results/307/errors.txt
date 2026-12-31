@@ -1,0 +1,1 @@
+swift-nio-transport-services/Sources/NIOTransportServices/NIOTSEventLoopGroup.swift:51:17: error: stored property 'index' of 'Sendable'-conforming class 'NIOTSEventLoopGroup' has non-Sendable type 'ManagedAtomic<Int>'

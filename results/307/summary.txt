@@ -1,0 +1,9 @@
+===== SUMMARY (pkg rule-forks/swift-nio-transport-services@job-8458, exit 1) =====
+rule-forks/swift-nio-transport-services 7ab14d3
+----- failed expectations -----
+----- error lines -----
+    |                 `- error: stored property 'index' of 'Sendable'-conforming class 'NIOTSEventLoopGroup' has non-Sendable type 'ManagedAtomic<Int>'
+/Users/runner/work/_temp/w/src/swift-nio-transport-services/Sources/NIOTransportServices/NIOTSEventLoopGroup.swift:51:17: error: stored property 'index' of 'Sendable'-conforming class 'NIOTSEventLoopGroup' has non-Sendable type 'ManagedAtomic<Int>'
+error: Build failed
+error: SwiftCompile normal arm64 failed with a nonzero exit code. Command line:     cd /Users/runner/work/_temp/w/src
+error: fatalError
