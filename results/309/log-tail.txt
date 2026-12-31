@@ -1,0 +1,399 @@
+[4288 / 4387] NIOCore
+[4290 / 4387]
+[4293 / 4387] NIOFoundationEssentialsCompat
+[4296 / 4395] NIOFoundationEssentialsCompat
+[4302 / 4395]
+[4303 / 4395] NIOFoundationEssentialsCompat
+[4305 / 4395] NIOPosix
+[4306 / 4395] NIOFoundationEssentialsCompat
+[4307 / 4395] NIOPosix
+[4308 / 4395] NIOPosix
+[4309 / 4395] NIOFoundationEssentialsCompat
+[4315 / 4395]
+[4316 / 4396]
+[4316 / 4396] NIO
+[4318 / 4398] NIO
+[4319 / 4398] NIO
+[4328 / 4401] NIOFoundationCompat
+[4329 / 4405] NIOTLS
+[4330 / 4409] NIOHTTP1
+[4333 / 4413] NIOTLS
+[4340 / 4413] NIOFoundationCompat
+[4351 / 4413] NIOTLS-product
+[4353 / 4413] NIOHTTP1
+[4354 / 4413] NIOTLS-product
+[4357 / 4413] NIOFoundationCompat
+[4357 / 4413] NIOHTTP1
+[4358 / 4413] NIOFoundationCompat
+[4359 / 4413] NIOHTTP1-product
+[4361 / 4414]
+[4363 / 4414]
+[4366 / 4414] NIO-product
+[4366 / 4414] NIOTransportServices
+[4368 / 4420] NIOHTTP1
+[4374 / 4420] NIOTransportServices
+[4375 / 4420] NIOTransportServices
+/Users/runner/work/_temp/w/src/swift-nio-transport-services/Sources/NIOTransportServices/StateManagedNWConnectionChannel.swift:533:17: warning: 'sec_protocol_metadata_get_negotiated_protocol' was deprecated in macOS 15.5: renamed to 'sec_protocol_metadata_copy_negotiated_protocol(_:)' [#DeprecatedDeclaration]
+531 |             // to confirm it's still alive while we copy the data out.
+532 |             let negotiatedProtocol = withExtendedLifetime(securityMetadata) {
+533 |                 sec_protocol_metadata_get_negotiated_protocol(metadata.securityProtocolMetadata).map {
+    |                 |- warning: 'sec_protocol_metadata_get_negotiated_protocol' was deprecated in macOS 15.5: renamed to 'sec_protocol_metadata_copy_negotiated_protocol(_:)' [#DeprecatedDeclaration]
+    |                 `- note: use 'sec_protocol_metadata_copy_negotiated_protocol(_:)' instead
+534 |                     String(cString: $0)
+535 |                 }
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[4382 / 4420] NIOTSEchoClient-product
+[4388 / 4420] NIOTSHTTPClient-product
+[4392 / 4423] NIOTSEchoClient-product
+[4393 / 4423]
+[4397 / 4429] NIOTSHTTPClient-product
+[4400 / 4429] NIOTSHTTPServer-product
+[4401 / 4429] NIOTSEchoClient-product
+[4406 / 4429] NIOTransportServicesTests-product
+[4406 / 4429] NIOTransportServices-product
+[4408 / 4429] NIOTSHTTPClient-product
+[4412 / 4430] NIOTransportServicesTests-product
+[4414 / 4430]
+[4415 / 4430]
+[4418 / 4430] NIOTSEchoClient-product
+[4419 / 4430] NIOTransportServicesTests-product
+[4423 / 4465]
+[4426 / 4465]
+[4428 / 4465]
+[4430 / 4465]
+[4434 / 4465]
+[4435 / 4465]
+[4439 / 4465]
+[4440 / 4465]
+[4443 / 4465]
+[4444 / 4465]
+[4446 / 4465]
+[4447 / 4465]
+[4449 / 4465]
+[4450 / 4465]
+[4454 / 4465] NIOTransportServicesTests-product
+[4455 / 4465] NIOTransportServicesTests-product
+[4461 / 4465] NIOTransportServicesTests-product
+[4463 / 4465] NIOTransportServicesTests-product
+Build complete! (333.82 sec)
+Test Suite 'All tests' started at 2026-12-31 14:51:09.430.
+Test Suite 'NIOTransportServicesTests.xctest' started at 2026-12-31 14:51:09.432.
+Test Suite 'AsyncChannelBootstrapTests' started at 2026-12-31 14:51:09.432.
+Test Case '-[NIOTransportServicesTests.AsyncChannelBootstrapTests testAsyncChannelNestedProtocolNegotiation]' started.
+Test Case '-[NIOTransportServicesTests.AsyncChannelBootstrapTests testAsyncChannelNestedProtocolNegotiation]' passed (0.043 seconds).
+Test Case '-[NIOTransportServicesTests.AsyncChannelBootstrapTests testAsyncChannelProtocolNegotiation_whenFails]' started.
+Test Case '-[NIOTransportServicesTests.AsyncChannelBootstrapTests testAsyncChannelProtocolNegotiation_whenFails]' passed (0.005 seconds).
+Test Case '-[NIOTransportServicesTests.AsyncChannelBootstrapTests testAsyncChannelProtocolNegotiation]' started.
+Test Case '-[NIOTransportServicesTests.AsyncChannelBootstrapTests testAsyncChannelProtocolNegotiation]' passed (0.007 seconds).
+Test Case '-[NIOTransportServicesTests.AsyncChannelBootstrapTests testServerClientBootstrap_withAsyncChannel_andHostPort]' started.
+Test Case '-[NIOTransportServicesTests.AsyncChannelBootstrapTests testServerClientBootstrap_withAsyncChannel_andHostPort]' passed (0.004 seconds).
+Test Suite 'AsyncChannelBootstrapTests' passed at 2026-12-31 14:51:09.492.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.059 (0.060) seconds
+Test Suite 'NIOFilterEmptyWritesHandlerTests' started at 2026-12-31 14:51:09.492.
+Test Case '-[NIOTransportServicesTests.NIOFilterEmptyWritesHandlerTests testCloseOnConnect]' started.
+Test Case '-[NIOTransportServicesTests.NIOFilterEmptyWritesHandlerTests testCloseOnConnect]' passed (0.003 seconds).
+Test Case '-[NIOTransportServicesTests.NIOFilterEmptyWritesHandlerTests testEmptyWriteAndFlushThenEmptyWriteAndFlush]' started.
+Test Case '-[NIOTransportServicesTests.NIOFilterEmptyWritesHandlerTests testEmptyWriteAndFlushThenEmptyWriteAndFlush]' passed (0.001 seconds).
+Test Case '-[NIOTransportServicesTests.NIOFilterEmptyWritesHandlerTests testEmptyWritePromise]' started.
+Test Case '-[NIOTransportServicesTests.NIOFilterEmptyWritesHandlerTests testEmptyWritePromise]' passed (0.001 seconds).
+Test Case '-[NIOTransportServicesTests.NIOFilterEmptyWritesHandlerTests testEmptyWritesNoWriteThrough]' started.
+Test Case '-[NIOTransportServicesTests.NIOFilterEmptyWritesHandlerTests testEmptyWritesNoWriteThrough]' passed (0.000 seconds).
+Test Case '-[NIOTransportServicesTests.NIOFilterEmptyWritesHandlerTests testEmptyWriteThenSomeWriteThenEmptyWritePromiseCascade]' started.
+Test Case '-[NIOTransportServicesTests.NIOFilterEmptyWritesHandlerTests testEmptyWriteThenSomeWriteThenEmptyWritePromiseCascade]' passed (0.001 seconds).
+Test Case '-[NIOTransportServicesTests.NIOFilterEmptyWritesHandlerTests testEmptyWriteTwicePromiseCascade]' started.
+Test Case '-[NIOTransportServicesTests.NIOFilterEmptyWritesHandlerTests testEmptyWriteTwicePromiseCascade]' passed (0.000 seconds).
+Test Case '-[NIOTransportServicesTests.NIOFilterEmptyWritesHandlerTests testSomeWriteAndFlushThenSomeWriteAndFlush]' started.
+Test Case '-[NIOTransportServicesTests.NIOFilterEmptyWritesHandlerTests testSomeWriteAndFlushThenSomeWriteAndFlush]' passed (0.000 seconds).
+Test Case '-[NIOTransportServicesTests.NIOFilterEmptyWritesHandlerTests testSomeWriteThenEmptyWritePromiseCascade]' started.
+Test Case '-[NIOTransportServicesTests.NIOFilterEmptyWritesHandlerTests testSomeWriteThenEmptyWritePromiseCascade]' passed (0.000 seconds).
+Test Case '-[NIOTransportServicesTests.NIOFilterEmptyWritesHandlerTests testSomeWriteWithNilPromiseThenEmptyWriteWithNilPromiseThenSomeWrite]' started.
+Test Case '-[NIOTransportServicesTests.NIOFilterEmptyWritesHandlerTests testSomeWriteWithNilPromiseThenEmptyWriteWithNilPromiseThenSomeWrite]' passed (0.000 seconds).
+Test Suite 'NIOFilterEmptyWritesHandlerTests' passed at 2026-12-31 14:51:09.501.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.007 (0.008) seconds
+Test Suite 'NIOSingletonsTests' started at 2026-12-31 14:51:09.501.
+Test Case '-[NIOTransportServicesTests.NIOSingletonsTests testNIOSingletonsTransportServicesEventLoopGroupWorks]' started.
+Test Case '-[NIOTransportServicesTests.NIOSingletonsTests testNIOSingletonsTransportServicesEventLoopGroupWorks]' passed (0.001 seconds).
+Test Case '-[NIOTransportServicesTests.NIOSingletonsTests testNIOTSEventLoopGroupSingletonWorks]' started.
+Test Case '-[NIOTransportServicesTests.NIOSingletonsTests testNIOTSEventLoopGroupSingletonWorks]' passed (0.000 seconds).
+Test Case '-[NIOTransportServicesTests.NIOSingletonsTests testSingletonGroupCannotBeShutDown]' started.
+Test Case '-[NIOTransportServicesTests.NIOSingletonsTests testSingletonGroupCannotBeShutDown]' passed (0.001 seconds).
+Test Case '-[NIOTransportServicesTests.NIOSingletonsTests testSingletonLoopThatArePartOfGroupCannotBeShutDown]' started.
+Test Case '-[NIOTransportServicesTests.NIOSingletonsTests testSingletonLoopThatArePartOfGroupCannotBeShutDown]' passed (0.001 seconds).
+Test Suite 'NIOSingletonsTests' passed at 2026-12-31 14:51:09.505.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
+Test Suite 'NIOTSBootstrapTests' started at 2026-12-31 14:51:09.505.
+Test Case '-[NIOTransportServicesTests.NIOTSBootstrapTests testBootstrapsErrorGracefullyOnOutOfBandPorts]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSBootstrapTests testBootstrapsErrorGracefullyOnOutOfBandPorts]' passed (0.002 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSBootstrapTests testBootstrapsMultipath]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSBootstrapTests testBootstrapsMultipath]' passed (0.028 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSBootstrapTests testBootstrapsTolerateFuturesFromDifferentEventLoopsReturnedInInitializers]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSBootstrapTests testBootstrapsTolerateFuturesFromDifferentEventLoopsReturnedInInitializers]' passed (0.015 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSBootstrapTests testEndpointReuseShortcutOption]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSBootstrapTests testEndpointReuseShortcutOption]' passed (0.007 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSBootstrapTests testNIOTSConnectionBootstrapRejectsNotWorkingELGsCorrectly]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSBootstrapTests testNIOTSConnectionBootstrapRejectsNotWorkingELGsCorrectly]' passed (0.001 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSBootstrapTests testNIOTSConnectionBootstrapValidatesWorkingELGsCorrectly]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSBootstrapTests testNIOTSConnectionBootstrapValidatesWorkingELGsCorrectly]' passed (0.001 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSBootstrapTests testNIOTSListenerBootstrapRejectsNotWorkingELGsCorrectly]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSBootstrapTests testNIOTSListenerBootstrapRejectsNotWorkingELGsCorrectly]' passed (0.001 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSBootstrapTests testNIOTSListenerBootstrapValidatesWorkingELGsCorrectly]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSBootstrapTests testNIOTSListenerBootstrapValidatesWorkingELGsCorrectly]' passed (0.001 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSBootstrapTests testNWParametersConfigurator]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSBootstrapTests testNWParametersConfigurator]' passed (0.008 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSBootstrapTests testShorthandOptionsAreEquivalent]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSBootstrapTests testShorthandOptionsAreEquivalent]' passed (0.554 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSBootstrapTests testUniveralBootstrapWorks]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSBootstrapTests testUniveralBootstrapWorks]' passed (0.024 seconds).
+Test Suite 'NIOTSBootstrapTests' passed at 2026-12-31 14:51:10.150.
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.642 (0.645) seconds
+Test Suite 'NIOTSChannelMetadataTests' started at 2026-12-31 14:51:10.150.
+Test Case '-[NIOTransportServicesTests.NIOTSChannelMetadataTests testThrowsIfCalledOnANonInitializedChannel]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSChannelMetadataTests testThrowsIfCalledOnANonInitializedChannel]' passed (0.002 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSChannelMetadataTests testThrowsIfCalledOnWrongChannel]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSChannelMetadataTests testThrowsIfCalledOnWrongChannel]' passed (0.007 seconds).
+Test Suite 'NIOTSChannelMetadataTests' passed at 2026-12-31 14:51:10.160.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.009 (0.010) seconds
+Test Suite 'NIOTSChannelOptionsTests' started at 2026-12-31 14:51:10.160.
+Test Case '-[NIOTransportServicesTests.NIOTSChannelOptionsTests testCurrentPath]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSChannelOptionsTests testCurrentPath]' passed (0.004 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSChannelOptionsTests testDataTransferReport]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSChannelOptionsTests testDataTransferReport]' passed (0.006 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSChannelOptionsTests testEstablishmentReport]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSChannelOptionsTests testEstablishmentReport]' passed (0.003 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSChannelOptionsTests testMaximumReceiveLength]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSChannelOptionsTests testMaximumReceiveLength]' passed (0.004 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSChannelOptionsTests testMetadata]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSChannelOptionsTests testMetadata]' passed (0.004 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSChannelOptionsTests testMinimumIncompleteReceiveLength]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSChannelOptionsTests testMinimumIncompleteReceiveLength]' passed (0.003 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSChannelOptionsTests testMultipathOptions]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSChannelOptionsTests testMultipathOptions]' passed (0.007 seconds).
+Test Suite 'NIOTSChannelOptionsTests' passed at 2026-12-31 14:51:10.194.
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.032 (0.034) seconds
+Test Suite 'NIOTSConnectionChannelTests' started at 2026-12-31 14:51:10.194.
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testAutoReadTraversesThePipeline]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testAutoReadTraversesThePipeline]' passed (0.006 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testCanExtractTheConnection]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testCanExtractTheConnection]' passed (0.005 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testCanObserveValueOfDisableWaiting]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testCanObserveValueOfDisableWaiting]' passed (0.006 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testCanObserveValueOfEnablePeerToPeer]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testCanObserveValueOfEnablePeerToPeer]' passed (0.004 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testCanSafelyInvokeActiveFromMultipleThreads]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testCanSafelyInvokeActiveFromMultipleThreads]' passed (0.004 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testConnectingChannelsOnShutdownEventLoopsFails]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testConnectingChannelsOnShutdownEventLoopsFails]' passed (0.001 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testConnectingInvolvesWaiting]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testConnectingInvolvesWaiting]' passed (0.025 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testConnectingToEmptyStringErrors]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testConnectingToEmptyStringErrors]' passed (0.002 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testConnectingToEndpointSkipsPipeline]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testConnectingToEndpointSkipsPipeline]' passed (0.007 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testConnectingToHostPortSkipsPipeline]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testConnectingToHostPortSkipsPipeline]' passed (0.005 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testConnectingToSocketAddressTraversesPipeline]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testConnectingToSocketAddressTraversesPipeline]' passed (0.003 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testEarlyExitCanBeSetInWaitingState]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testEarlyExitCanBeSetInWaitingState]' passed (0.002 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testEarlyExitForWaitingChannel]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testEarlyExitForWaitingChannel]' passed (0.001 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testErrorIsForwardedFromFailedConnectionState]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testErrorIsForwardedFromFailedConnectionState]' passed (0.003 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testErrorsInChannelSetupAreFine]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testErrorsInChannelSetupAreFine]' passed (0.003 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testLoadingAddressesInMultipleQueues]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testLoadingAddressesInMultipleQueues]' passed (0.006 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testSettingGettingReuseaddr]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testSettingGettingReuseaddr]' passed (0.006 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testSettingGettingReuseport]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testSettingGettingReuseport]' passed (0.013 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testSettingTCPOptionsWholesale]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testSettingTCPOptionsWholesale]' passed (0.007 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testSettingWaitForConnectivityDoesntCloseImmediately]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testSettingWaitForConnectivityDoesntCloseImmediately]' passed (0.586 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testSyncOptionsAreSupported]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testSyncOptionsAreSupported]' passed (0.004 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testWatermarkSettingGetting]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testWatermarkSettingGetting]' passed (0.004 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testWritabilityChangesAfterChangingWatermarks]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testWritabilityChangesAfterChangingWatermarks]' passed (0.003 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testWritabilityChangesAfterExceedingWatermarks]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testWritabilityChangesAfterExceedingWatermarks]' passed (0.003 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testZeroLengthWritesHaveSatisfiedPromises]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSConnectionChannelTests testZeroLengthWritesHaveSatisfiedPromises]' passed (0.006 seconds).
+Test Suite 'NIOTSConnectionChannelTests' passed at 2026-12-31 14:51:10.916.
+	 Executed 25 tests, with 0 failures (0 unexpected) in 0.715 (0.722) seconds
+Test Suite 'NIOTSDatagramBootstrapTests' started at 2026-12-31 14:51:10.916.
+Test Case '-[NIOTransportServicesTests.NIOTSDatagramBootstrapTests testBasicChannelCommunication]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSDatagramBootstrapTests testBasicChannelCommunication]' passed (0.004 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSDatagramBootstrapTests testCanExtractTheConnection]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSDatagramBootstrapTests testCanExtractTheConnection]' passed (0.002 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSDatagramBootstrapTests testCanExtractTheListener]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSDatagramBootstrapTests testCanExtractTheListener]' passed (0.003 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSDatagramBootstrapTests testConnectedUDPEchoesTwoDatagrams]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSDatagramBootstrapTests testConnectedUDPEchoesTwoDatagrams]' passed (0.005 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSDatagramBootstrapTests testNWParametersConfigurator]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSDatagramBootstrapTests testNWParametersConfigurator]' passed (0.003 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSDatagramBootstrapTests testSyncOptionsAreSupported]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSDatagramBootstrapTests testSyncOptionsAreSupported]' passed (0.004 seconds).
+Test Suite 'NIOTSDatagramBootstrapTests' passed at 2026-12-31 14:51:10.938.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.021 (0.022) seconds
+Test Suite 'NIOTSEndToEndTests' started at 2026-12-31 14:51:10.938.
+Test Case '-[NIOTransportServicesTests.NIOTSEndToEndTests testAgreeOnRemoteLocalAddresses]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSEndToEndTests testAgreeOnRemoteLocalAddresses]' passed (0.004 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSEndToEndTests testBasicConnectionTeardown]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSEndToEndTests testBasicConnectionTeardown]' passed (0.010 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSEndToEndTests testBasicConnectionTimeout]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSEndToEndTests testBasicConnectionTimeout]' passed (0.070 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSEndToEndTests testBasicUnixSockets]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSEndToEndTests testBasicUnixSockets]' passed (0.006 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSEndToEndTests testCloseFromClientSide]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSEndToEndTests testCloseFromClientSide]' passed (0.010 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSEndToEndTests testDisabledHalfClosureCausesFullClosure]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSEndToEndTests testDisabledHalfClosureCausesFullClosure]' passed (0.006 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSEndToEndTests testFancyEndpointSupport]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSEndToEndTests testFancyEndpointSupport]' passed (0.978 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSEndToEndTests testHalfClosingInboundSideIsRejected]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSEndToEndTests testHalfClosingInboundSideIsRejected]' passed (0.004 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSEndToEndTests testHalfClosingTwiceFailsTheSecondTime]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSEndToEndTests testHalfClosingTwiceFailsTheSecondTime]' passed (0.006 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSEndToEndTests testHalfClosureSupported]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSEndToEndTests testHalfClosureSupported]' passed (0.005 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSEndToEndTests testMultipleConnectionsOneListener]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSEndToEndTests testMultipleConnectionsOneListener]' passed (0.013 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSEndToEndTests testNWExistingListener]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSEndToEndTests testNWExistingListener]' passed (0.008 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSEndToEndTests testSimpleListener]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSEndToEndTests testSimpleListener]' passed (0.004 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSEndToEndTests testViabilityUpdate]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSEndToEndTests testViabilityUpdate]' passed (0.006 seconds).
+Test Suite 'NIOTSEndToEndTests' passed at 2026-12-31 14:51:12.077.
+	 Executed 14 tests, with 0 failures (0 unexpected) in 1.132 (1.138) seconds
+Test Suite 'NIOTSEventLoopTest' started at 2026-12-31 14:51:12.077.
+Test Case '-[NIOTransportServicesTests.NIOTSEventLoopTest testCancellingDelayedTask]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSEventLoopTest testCancellingDelayedTask]' passed (0.070 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSEventLoopTest testDelayedTask]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSEventLoopTest testDelayedTask]' passed (0.206 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSEventLoopTest testGroupCanBeShutDown]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSEventLoopTest testGroupCanBeShutDown]' passed (0.004 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSEventLoopTest testIndividualLoopsCannotBeShutDownWhenPartOfGroup]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSEventLoopTest testIndividualLoopsCannotBeShutDownWhenPartOfGroup]' passed (0.001 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSEventLoopTest testIsInEventLoopWorks]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSEventLoopTest testIsInEventLoopWorks]' passed (0.001 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSEventLoopTest testLoopsAreNotInEachOther]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSEventLoopTest testLoopsAreNotInEachOther]' passed (0.001 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSEventLoopTest testWeDontHoldELOrELGReferencesImmeditelyFollowingAConnect]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSEventLoopTest testWeDontHoldELOrELGReferencesImmeditelyFollowingAConnect]' passed (0.180 seconds).
+Test Suite 'NIOTSEventLoopTest' passed at 2026-12-31 14:51:12.541.
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.462 (0.464) seconds
+Test Suite 'NIOTSListenerChannelTests' started at 2026-12-31 14:51:12.541.
+Test Case '-[NIOTransportServicesTests.NIOTSListenerChannelTests testBindingChannelsOnShutdownEventLoopsFails]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSListenerChannelTests testBindingChannelsOnShutdownEventLoopsFails]' passed (0.001 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSListenerChannelTests testBindingToSocketAddressTraversesPipeline]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSListenerChannelTests testBindingToSocketAddressTraversesPipeline]' passed (0.002 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSListenerChannelTests testBindTimeout]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSListenerChannelTests testBindTimeout]' passed (0.003 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSListenerChannelTests testCanExtractTheListener]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSListenerChannelTests testCanExtractTheListener]' passed (0.003 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSListenerChannelTests testCanObserveValueOfEnablePeerToPeer]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSListenerChannelTests testCanObserveValueOfEnablePeerToPeer]' passed (0.002 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSListenerChannelTests testCanSafelyInvokeChannelsAcrossThreads]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSListenerChannelTests testCanSafelyInvokeChannelsAcrossThreads]' passed (0.004 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSListenerChannelTests testChannelEmitsChannels]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSListenerChannelTests testChannelEmitsChannels]' passed (0.003 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSListenerChannelTests testConnectingToEndpointSkipsPipeline]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSListenerChannelTests testConnectingToEndpointSkipsPipeline]' passed (0.001 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSListenerChannelTests testConnectingToHostPortTraversesPipeline]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSListenerChannelTests testConnectingToHostPortTraversesPipeline]' passed (0.002 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSListenerChannelTests testErrorsInChannelSetupAreFine]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSListenerChannelTests testErrorsInChannelSetupAreFine]' passed (0.001 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSListenerChannelTests testLoadingAddressesInMultipleQueues]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSListenerChannelTests testLoadingAddressesInMultipleQueues]' passed (0.002 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSListenerChannelTests testSettingGettingReuseaddr]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSListenerChannelTests testSettingGettingReuseaddr]' passed (0.002 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSListenerChannelTests testSettingGettingReuseport]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSListenerChannelTests testSettingGettingReuseport]' passed (0.001 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSListenerChannelTests testSyncOptionsAreSupported]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSListenerChannelTests testSyncOptionsAreSupported]' passed (0.001 seconds).
+Test Suite 'NIOTSListenerChannelTests' passed at 2026-12-31 14:51:12.571.
+	 Executed 14 tests, with 0 failures (0 unexpected) in 0.027 (0.030) seconds
+Test Suite 'NIOTSSocketOptionTests' started at 2026-12-31 14:51:12.571.
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionTests testReadingAndSettingAckStretching]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionTests testReadingAndSettingAckStretching]' passed (0.000 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionTests testReadingAndSettingConnectDropTime]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionTests testReadingAndSettingConnectDropTime]' passed (0.000 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionTests testReadingAndSettingConnectTimeout]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionTests testReadingAndSettingConnectTimeout]' passed (0.000 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionTests testReadingAndSettingFinDrop]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionTests testReadingAndSettingFinDrop]' passed (0.000 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionTests testReadingAndSettingKeepalive]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionTests testReadingAndSettingKeepalive]' passed (0.000 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionTests testReadingAndSettingKeepaliveCount]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionTests testReadingAndSettingKeepaliveCount]' passed (0.000 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionTests testReadingAndSettingKeepaliveIdle]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionTests testReadingAndSettingKeepaliveIdle]' passed (0.000 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionTests testReadingAndSettingKeepaliveInterval]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionTests testReadingAndSettingKeepaliveInterval]' passed (0.001 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionTests testReadingAndSettingMaxSeg]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionTests testReadingAndSettingMaxSeg]' passed (0.001 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionTests testReadingAndSettingNoDelay]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionTests testReadingAndSettingNoDelay]' passed (0.001 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionTests testReadingAndSettingNoOpt]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionTests testReadingAndSettingNoOpt]' passed (0.001 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionTests testReadingAndSettingNoPush]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionTests testReadingAndSettingNoPush]' passed (0.001 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionTests testReadingNonexistentSocketOption]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionTests testReadingNonexistentSocketOption]' passed (0.001 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionTests testWritingNonexistentSocketOption]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionTests testWritingNonexistentSocketOption]' passed (0.001 seconds).
+Test Suite 'NIOTSSocketOptionTests' passed at 2026-12-31 14:51:12.581.
+	 Executed 14 tests, with 0 failures (0 unexpected) in 0.006 (0.010) seconds
+Test Suite 'NIOTSSocketOptionsOnChannelTests' started at 2026-12-31 14:51:12.581.
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionsOnChannelTests testCONNECTIONTIMEOUT]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionsOnChannelTests testCONNECTIONTIMEOUT]' passed (0.003 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionsOnChannelTests testKEEPALIVE]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionsOnChannelTests testKEEPALIVE]' passed (0.003 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionsOnChannelTests testKEEPCNT]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionsOnChannelTests testKEEPCNT]' passed (0.004 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionsOnChannelTests testKEEPINTVL]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionsOnChannelTests testKEEPINTVL]' passed (0.003 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionsOnChannelTests testMAXSEG]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionsOnChannelTests testMAXSEG]' passed (0.002 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionsOnChannelTests testMultipleSocketOptions]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionsOnChannelTests testMultipleSocketOptions]' passed (0.002 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionsOnChannelTests testNODELAY]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionsOnChannelTests testNODELAY]' passed (0.002 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionsOnChannelTests testNOOPT]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionsOnChannelTests testNOOPT]' passed (0.002 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionsOnChannelTests testNOPUSH]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionsOnChannelTests testNOPUSH]' passed (0.003 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionsOnChannelTests testRXT_CONNDROPTIME]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionsOnChannelTests testRXT_CONNDROPTIME]' passed (0.003 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionsOnChannelTests testRXT_FINDROP]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionsOnChannelTests testRXT_FINDROP]' passed (0.003 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionsOnChannelTests testSENDMOREACKS]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionsOnChannelTests testSENDMOREACKS]' passed (0.002 seconds).
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionsOnChannelTests testSO_KEEPALIVE]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSSocketOptionsOnChannelTests testSO_KEEPALIVE]' passed (0.003 seconds).
+Test Suite 'NIOTSSocketOptionsOnChannelTests' passed at 2026-12-31 14:51:12.620.
+	 Executed 13 tests, with 0 failures (0 unexpected) in 0.036 (0.039) seconds
+Test Suite 'NIOTSUDPMultiDatagramsPOSIXServerTests' started at 2026-12-31 14:51:12.620.
+Test Case '-[NIOTransportServicesTests.NIOTSUDPMultiDatagramsPOSIXServerTests testNIOTSClient_POSIXServer_MultipleDatagrams]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSUDPMultiDatagramsPOSIXServerTests testNIOTSClient_POSIXServer_MultipleDatagrams]' passed (0.014 seconds).
+Test Suite 'NIOTSUDPMultiDatagramsPOSIXServerTests' passed at 2026-12-31 14:51:12.634.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.014 (0.014) seconds
+Test Suite 'NIOTSWorkaroundTests' started at 2026-12-31 14:51:12.634.
+Test Case '-[NIOTransportServicesTests.NIOTSWorkaroundTests testWorkaround5695]' started.
+Test Case '-[NIOTransportServicesTests.NIOTSWorkaroundTests testWorkaround5695]' passed (0.001 seconds).
+Test Suite 'NIOTSWorkaroundTests' passed at 2026-12-31 14:51:12.635.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'NIOTransportServicesTests.xctest' passed at 2026-12-31 14:51:12.635.
+	 Executed 132 tests, with 0 failures (0 unexpected) in 3.164 (3.203) seconds
+Test Suite 'All tests' passed at 2026-12-31 14:51:12.636.
+	 Executed 132 tests, with 0 failures (0 unexpected) in 3.164 (3.205) seconds
+Connect timeout (10 ms)
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.

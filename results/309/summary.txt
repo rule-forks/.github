@@ -1,0 +1,20 @@
+===== SUMMARY (pkg rule-forks/swift-nio-transport-services@job-8458, exit 0) =====
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.642 (0.645) seconds
+	 Executed 13 tests, with 0 failures (0 unexpected) in 0.036 (0.039) seconds
+	 Executed 132 tests, with 0 failures (0 unexpected) in 3.164 (3.203) seconds
+	 Executed 132 tests, with 0 failures (0 unexpected) in 3.164 (3.205) seconds
+	 Executed 14 tests, with 0 failures (0 unexpected) in 0.006 (0.010) seconds
+	 Executed 14 tests, with 0 failures (0 unexpected) in 0.027 (0.030) seconds
+	 Executed 14 tests, with 0 failures (0 unexpected) in 1.132 (1.138) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.009 (0.010) seconds
+	 Executed 25 tests, with 0 failures (0 unexpected) in 0.715 (0.722) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.059 (0.060) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.021 (0.022) seconds
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.032 (0.034) seconds
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.462 (0.464) seconds
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.007 (0.008) seconds
+rule-forks/swift-nio-transport-services 43d5b93
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+----- failed expectations -----
+----- error lines -----
