@@ -1,0 +1,399 @@
+◇ Test case passing 1 argument rawValue → "" to missingPartFailsDecoding(rawValue:) started.
+◇ Test case passing 1 argument rawValue → ":" to missingPartFailsDecoding(rawValue:) started.
+◇ Test case passing 1 argument rawValue → "namespace/:" to missingPartFailsDecoding(rawValue:) started.
+◇ Test case passing 1 argument rawValue → "/" to missingPartFailsDecoding(rawValue:) started.
+◇ Test case passing 1 argument rawValue → ":tag" to missingPartFailsDecoding(rawValue:) started.
+◇ Test case passing 1 argument rawValue → "/model" to missingPartFailsDecoding(rawValue:) started.
+◇ Test case passing 1 argument rawValue → "namespace/" to missingPartFailsDecoding(rawValue:) started.
+◇ Test case passing 1 argument rawValue → "host//model" to missingPartFailsDecoding(rawValue:) started.
+◇ Test case passing 1 argument rawValue → "/namespace/model" to missingPartFailsDecoding(rawValue:) started.
+◇ Test case passing 1 argument name → "llama3.2" to "An empty tag is the same as no tag" started.
+◇ Test case passing 1 argument name → "namespace/llama3.2" to "An empty tag is the same as no tag" started.
+◇ Test case passing 1 argument rawValue → "" to missingPartFailsInitialization(rawValue:) started.
+◇ Test case passing 1 argument rawValue → ":" to missingPartFailsInitialization(rawValue:) started.
+◇ Test case passing 1 argument rawValue → "namespace/:" to missingPartFailsInitialization(rawValue:) started.
+◇ Test case passing 1 argument rawValue → "/" to missingPartFailsInitialization(rawValue:) started.
+◇ Test case passing 1 argument rawValue → ":tag" to missingPartFailsInitialization(rawValue:) started.
+◇ Test case passing 1 argument rawValue → "/model" to missingPartFailsInitialization(rawValue:) started.
+◇ Test case passing 1 argument rawValue → "namespace/" to missingPartFailsInitialization(rawValue:) started.
+◇ Test case passing 1 argument rawValue → "host//model" to missingPartFailsInitialization(rawValue:) started.
+◇ Test case passing 1 argument rawValue → "/namespace/model" to missingPartFailsInitialization(rawValue:) started.
+✔ Test toolSchemas() passed after 0.091 seconds.
+✔ Test "Keywords that the server supports in a complete schema" passed after 0.092 seconds.
+✔ Test verifyToolSchema() passed after 0.092 seconds.
+✔ Test testBackwardsCompatibilityWithRequiredField() passed after 0.095 seconds.
+✔ Test "Null value conversions" passed after 0.099 seconds.
+✔ Test "Values in standard collections keep the order of their objects" passed after 0.099 seconds.
+✔ Test testBackwardsCompatibilityWithFullSchema() passed after 0.099 seconds.
+✔ Test "Data from a data URL" passed after 0.099 seconds.
+✔ Test "Array value conversions" passed after 0.099 seconds.
+✔ Test "Object value conversions" passed after 0.099 seconds.
+✔ Test "Text that looks like a data URL does not change" with 4 test cases passed after 0.099 seconds.
+✔ Test rejectsNumberThatIsTooLarge() passed after 0.099 seconds.
+✔ Test "Numbers that lose digits, as the documentation of `Value.double` describes" with 5 test cases passed after 0.100 seconds.
+✔ Test testColorConversion() passed after 0.100 seconds.
+✔ Test intAsDouble() passed after 0.100 seconds.
+✔ Test textThatLooksLikeAnotherType(text:) with 6 test cases passed after 0.100 seconds.
+◇ Test "Bool conversion from strings" started.
+◇ Test "Bool conversion from numbers" started.
+✔ Test modelOrderIgnoresCase() passed after 0.279 seconds.
+◇ Test case passing 3 arguments pattern → Llama3.2:Latest, value → llama3.2:latest, matches → true to patternIgnoresCaseAndMatchesHost(pattern:value:matches:) started.
+◇ Test case passing 3 arguments pattern → llama3.2, value → hf.co/user/Llama3.2:1b, matches → true to patternIgnoresCaseAndMatchesHost(pattern:value:matches:) started.
+◇ Test case passing 3 arguments pattern → USER/llama3.2, value → hf.co/user/llama3.2:1b, matches → true to patternIgnoresCaseAndMatchesHost(pattern:value:matches:) started.
+◇ Test case passing 3 arguments pattern → hf.co/user/llama3.2, value → HF.co/user/llama3.2:1b, matches → true to patternIgnoresCaseAndMatchesHost(pattern:value:matches:) started.
+◇ Test case passing 3 arguments pattern → hf.co/user/llama3.2, value → user/llama3.2:1b, matches → false to patternIgnoresCaseAndMatchesHost(pattern:value:matches:) started.
+◇ Test case passing 3 arguments pattern → other/llama3.2, value → hf.co/user/llama3.2, matches → false to patternIgnoresCaseAndMatchesHost(pattern:value:matches:) started.
+◇ Test case passing 3 arguments pattern → llama3.2:1b, value → llama3.2, matches → false to patternIgnoresCaseAndMatchesHost(pattern:value:matches:) started.
+◇ Test case passing 5 arguments rawValue → "hf.co/user/model:tag", host → "hf.co", namespace → "user", model → "model", tag → "tag" to hostIsSeparateFromNamespace(rawValue:host:namespace:model:tag:) started.
+◇ Test case passing 5 arguments rawValue → "hf.co/user/model", host → "hf.co", namespace → "user", model → "model", tag → nil to hostIsSeparateFromNamespace(rawValue:host:namespace:model:tag:) started.
+◇ Test case passing 5 arguments rawValue → "registry.example.com:5000/ns/model:tag", host → "registry.example.com:5000", namespace → "ns", model → "model", tag → "tag" to hostIsSeparateFromNamespace(rawValue:host:namespace:model:tag:) started.
+◇ Test case passing 5 arguments rawValue → "https://reg.example.com/ns/model:tag", host → "https://reg.example.com", namespace → "ns", model → "model", tag → "tag" to hostIsSeparateFromNamespace(rawValue:host:namespace:model:tag:) started.
+✔ Test testKeepAliveNegativeDurations() passed after 0.284 seconds.
+✔ Test testKeepAliveZeroDurations() passed after 0.284 seconds.
+✔ Test "Equal durations in different units" passed after 0.284 seconds.
+✔ Test testKeepAliveValueConversion() passed after 0.284 seconds.
+✔ Test "Durations that Go cannot store" with 5 test cases passed after 0.284 seconds.
+✔ Test testKeepAliveSorting() passed after 0.284 seconds.
+✔ Test testKeepAliveComparison() passed after 0.284 seconds.
+✔ Test testKeepAliveEquality() passed after 0.284 seconds.
+✔ Test testKeepAliveDescription() passed after 0.284 seconds.
+✔ Test testKeepAliveConvenienceInitializers() passed after 0.284 seconds.
+✔ Test "`Duration.components` stops the program for these durations" passed after 0.284 seconds.
+✔ Test keepAliveOrder() passed after 0.284 seconds.
+✔ Test testLargeDurations() passed after 0.284 seconds.
+✔ Test formatsDuration(keepAlive:text:) with 9 test cases passed after 0.284 seconds.
+✔ Test testKeepAliveHashable() passed after 0.285 seconds.
+✔ Test decodesResponseWithoutMetrics() passed after 0.287 seconds.
+✔ Test embed() passed after 0.287 seconds.
+✔ Test decodesResponseWithMetrics() passed after 0.288 seconds.
+✔ Test showAndVersion() passed after 0.288 seconds.
+✔ Test testDecodeInvalidDate() passed after 0.288 seconds.
+✔ Test nullDatesAndDurations() passed after 0.287 seconds.
+✔ Test testDecodingISO8601WithFractionalSeconds() passed after 0.288 seconds.
+✔ Test testDecodingISO8601WithoutFractionalSeconds() passed after 0.288 seconds.
+✔ Test chat() passed after 0.288 seconds.
+✔ Test embeddingsKeepTheirOrder() passed after 0.288 seconds.
+✔ Test constants() passed after 0.288 seconds.
+✔ Test answersEncodeEachField() passed after 0.288 seconds.
+✔ Test generate() passed after 0.288 seconds.
+✔ Test logprobs() passed after 0.288 seconds.
+✔ Test metrics() passed after 0.288 seconds.
+✔ Test initializersStoreEachParameter() passed after 0.288 seconds.
+✔ Test lists() passed after 0.288 seconds.
+✔ Test listsAndShow() passed after 0.288 seconds.
+✔ Test messageFactories() passed after 0.288 seconds.
+✔ Test "The documented response, which has no Modelfile and no template" passed after 0.288 seconds.
+✔ Test webResponses() passed after 0.288 seconds.
+✔ Test questionsAndContent() passed after 0.288 seconds.
+✔ Test generateResponse() passed after 0.288 seconds.
+✔ Test listResponse() passed after 0.288 seconds.
+✔ Test "The last days of months" with 6 test cases passed after 0.288 seconds.
+✔ Test chatResponse() passed after 0.288 seconds.
+✔ Test decodesOtherFormats() passed after 0.288 seconds.
+✔ Test "Text for the last moment of the last year" passed after 0.288 seconds.
+✔ Test decodesResponses() passed after 0.288 seconds.
+✔ Test systemOneResponse() passed after 0.288 seconds.
+✔ Test writesFirstAndLastYear() passed after 0.288 seconds.
+✔ Test "A date that is not RFC 3339 uses the strategy of the decoder" passed after 0.288 seconds.
+✔ Test encodesLongestDuration() passed after 0.288 seconds.
+✔ Test formatsDoNotDependOnStrategy() passed after 0.288 seconds.
+✔ Test otherTimestamps(text:) with 3 test cases passed after 0.288 seconds.
+✔ Test rejectsText(text:) with 27 test cases passed after 0.288 seconds.
+✔ Test "Timestamps that Go writes" with 9 test cases passed after 0.288 seconds.
+✔ Test "RFC 3339 has no text for these dates" with 6 test cases passed after 0.288 seconds.
+✔ Test writesFewestDigits() passed after 0.292 seconds.
+✔ Test acceptedModelIDsKeepTheirRepresentation(rawValue:) with 6 test cases passed after 0.914 seconds.
+✔ Test contextLengthIsNilWhenMissing() passed after 0.914 seconds.
+✔ Test capabilitiesAreNilWhenMissing() passed after 0.914 seconds.
+✔ Test "JSON that version 1.9.3 encoded" passed after 0.914 seconds.
+✔ Test decodesContextLengthFromPs() passed after 0.914 seconds.
+✔ Test decodesCapabilitiesFromTags() passed after 0.914 seconds.
+✔ Test decodesDatesAndIdentifiers() passed after 0.914 seconds.
+✔ Test "A date near 2001 can have more precision than nanoseconds" with 2 test cases passed after 0.920 seconds.
+✔ Test missingPartFailsDecoding(rawValue:) with 9 test cases passed after 1.029 seconds.
+✔ Test "An empty tag is the same as no tag" with 2 test cases passed after 1.029 seconds.
+✔ Test missingPartFailsInitialization(rawValue:) with 9 test cases passed after 1.029 seconds.
+✔ Test testParseDataURLBase64Encoded() passed after 1.029 seconds.
+✔ Test testParseOtherURL() passed after 1.029 seconds.
+✔ Test testParseDataURLImageGifBase64() passed after 1.029 seconds.
+✔ Test testParseDataURLPlainText() passed after 1.029 seconds.
+✔ Test testDataURLEncodedDefaultMimeType() passed after 1.028 seconds.
+✔ Test testParseDataURLWithCharset() passed after 1.028 seconds.
+✔ Test testDataURLEncoded() passed after 1.028 seconds.
+✔ Test testParseDataURLInvalid() passed after 1.028 seconds.
+✔ Test testParseDataURLWithMimeType() passed after 1.028 seconds.
+✔ Test generateResponseDecodesPromptEvalCachedCount() passed after 1.028 seconds.
+✔ Test chatResponseDecodesPromptEvalCachedCount() passed after 1.028 seconds.
+✔ Test promptEvalCachedCountIsNilWhenMissing() passed after 1.028 seconds.
+✔ Test progress() passed after 1.028 seconds.
+✔ Test showResponse() passed after 1.027 seconds.
+✔ Test "Int conversion in strict mode" passed after 1.020 seconds.
+✔ Test "Int conversion in non-strict mode" passed after 1.020 seconds.
+✔ Test "String conversion in non-strict mode" passed after 1.020 seconds.
+✔ Test "String conversion in strict mode" passed after 1.020 seconds.
+✔ Test "Double conversion in non-strict mode" passed after 1.018 seconds.
+✔ Test "Double conversion in strict mode" passed after 1.018 seconds.
+✔ Test "Bool conversion in strict mode" passed after 1.421 seconds.
+✔ Test testCapabilityCollection() passed after 1.421 seconds.
+✔ Test testModelIDInitialization() passed after 1.421 seconds.
+✔ Test testCapabilityComparison() passed after 1.421 seconds.
+✔ Test testModelIDPatternMatching() passed after 1.421 seconds.
+✔ Test testModelIDHashable() passed after 1.421 seconds.
+✔ Test testCapabilityCoding() passed after 1.421 seconds.
+✔ Test testModelIDComparison() passed after 1.421 seconds.
+✔ Test testCustomCapability() passed after 1.421 seconds.
+✔ Test patternIgnoresCaseAndMatchesHost(pattern:value:matches:) with 7 test cases passed after 1.421 seconds.
+✔ Test testModelIDStringLiteral() passed after 1.421 seconds.
+✔ Test testCaseInsensitiveModelIDHashing() passed after 1.421 seconds.
+✔ Test testModelIDDescription() passed after 1.422 seconds.
+✔ Test testModelIDEquality() passed after 1.421 seconds.
+✔ Test testModelIDEdgeCases() passed after 1.421 seconds.
+✔ Test testModelIDCodable() passed after 1.421 seconds.
+✔ Test testModelIDRawValue() passed after 1.421 seconds.
+✔ Test testModelIDHashingPreservesRepresentationAndDistinctIDs() passed after 1.421 seconds.
+✔ Test hostIsSeparateFromNamespace(rawValue:host:namespace:model:tag:) with 4 test cases passed after 1.422 seconds.
+✔ Test testModelIDStringInterpolation() passed after 1.422 seconds.
+✔ Test testCapabilityInitialization() passed after 1.422 seconds.
+✔ Test agreesWithFoundation() passed after 1.455 seconds.
+✔ Test keepsEveryDate() passed after 1.493 seconds.
+✔ Suite ToolTests passed after 1.509 seconds.
+✔ Test "Bool conversion from strings" passed after 1.306 seconds.
+✔ Test "Bool conversion from numbers" passed after 1.306 seconds.
+✔ Suite KeepAliveTests passed after 1.556 seconds.
+✔ Suite EmbedResponseTests passed after 1.556 seconds.
+✔ Suite ResponseCodingTests passed after 1.556 seconds.
+✔ Suite ISO8601WithFractionalSecondsTests passed after 1.556 seconds.
+✔ Suite ResponseContentTests passed after 1.556 seconds.
+✔ Suite ResponseFieldTests passed after 1.556 seconds.
+✔ Suite ModelIDInvalidTests passed after 1.591 seconds.
+✔ Suite ListModelsResponseTests passed after 1.591 seconds.
+✔ Suite DataExtensionsTests passed after 1.598 seconds.
+✔ Suite ResponseUsageTests passed after 1.598 seconds.
+✔ Suite "Int value conversions" passed after 1.598 seconds.
+✔ Suite "String value conversions" passed after 1.599 seconds.
+✔ Suite "Double value conversions" passed after 1.600 seconds.
+✔ Suite CapabilityTests passed after 1.623 seconds.
+✔ Suite IDTests passed after 1.623 seconds.
+✔ Suite DateAndDurationTests passed after 1.624 seconds.
+✔ Test literals() passed after 1.633 seconds.
+✔ Test descriptions() passed after 1.633 seconds.
+✔ Test thinkingOfModel() passed after 1.634 seconds.
+✔ Test "An input requires text, an image, or audio" passed after 1.633 seconds.
+✔ Test keepsOrderOfKeys() passed after 1.633 seconds.
+✔ Test rejectsNumbersOutsideJSON(number:) with 3 test cases passed after 1.633 seconds.
+✔ Test escapesStrings() passed after 1.633 seconds.
+✔ Test keepsEveryNumber() passed after 1.633 seconds.
+✔ Test writesValue(value:text:) with 17 test cases passed after 1.633 seconds.
+✔ Test waitsForSlowServer() passed after 1.634 seconds.
+✔ Test "Addresses that a request with a body follows" with 11 test cases passed after 1.634 seconds.
+✔ Test contentEncoding() passed after 1.633 seconds.
+✔ Test noulQuestionEncoding() passed after 1.633 seconds.
+✔ Test noulAndScoreResponseDecoding() passed after 1.633 seconds.
+✔ Test "`JSONEncoder` and `JSONDecoder` do not keep the order of the criteria" passed after 1.633 seconds.
+✔ Test questionProperties() passed after 1.633 seconds.
+✔ Test noulQuestionWithCriteriaEncoding() passed after 1.633 seconds.
+✔ Test choiceQuestionEncoding() passed after 1.633 seconds.
+✔ Test "An answer with a new type does not prevent the use of the other answers" passed after 1.634 seconds.
+✔ Test answerProperties() passed after 1.634 seconds.
+✔ Test choiceResponseDecoding() passed after 1.634 seconds.
+✔ Test scoreQuestionEncoding() passed after 1.634 seconds.
+✔ Test requestValueEncoding() passed after 1.634 seconds.
+✔ Test questionsRoundTrip() passed after 1.634 seconds.
+✔ Test ignoresInvalidText(json:) with 11 test cases passed after 1.661 seconds.
+✔ Test "An object that a program decodes has its keys in alphabetical order" passed after 1.663 seconds.
+✔ Test "The levels below the limit do not change the order of other objects" passed after 1.663 seconds.
+✔ Test "A proxy can add a byte order mark before the text" passed after 1.663 seconds.
+✔ Test "The order and the values come from the same object if a key is repeated" with 6 test cases passed after 1.663 seconds.
+✔ Test keepsOrder(json:) with 5 test cases passed after 1.663 seconds.
+✔ Test acceptsRepeatedKeys() passed after 1.700 seconds.
+✔ Test readsWhitespaceAndEscapes() passed after 1.700 seconds.
+✔ Test "Random objects keep their order" passed after 1.703 seconds.
+✔ Test "The length of a key" with 8 test cases passed after 1.704 seconds.
+✔ Suite "Bool conversion in non-strict mode" passed after 1.704 seconds.
+✔ Test "The names of headers and cookies that have a key as their value" with 29 test cases passed after 1.704 seconds.
+✔ Test "Headers that describe a request, and values that are not a key" with 20 test cases passed after 1.704 seconds.
+✔ Test "An initializer keeps the order of a literal, which a dictionary does not have" passed after 1.704 seconds.
+✔ Test "Characters that have a meaning in a regular expression" passed after 1.704 seconds.
+✔ Test changesValues() passed after 1.704 seconds.
+✔ Test "The hash of an equal object does not depend on how a program created it" passed after 1.704 seconds.
+✔ Test description() passed after 1.704 seconds.
+✔ Test keepsKeysWithoutValue() passed after 1.704 seconds.
+✔ Test transformsValues() passed after 1.705 seconds.
+✔ Test keepsOrderOfLiteral() passed after 1.704 seconds.
+✔ Test equalityDependsOnOrder() passed after 1.704 seconds.
+✔ Test sortsKeysOfDictionary() passed after 1.705 seconds.
+✔ Test keepsLastValueOfRepeatedKey() passed after 1.704 seconds.
+✔ Test "The address of a redirect can contain a password or a key" passed after 1.704 seconds.
+✔ Test keepsOrderOfSequence() passed after 1.704 seconds.
+✔ Test "A key can be the start of another key, or have separators and escape sequences" passed after 1.704 seconds.
+✔ Test decodesToolCallID() passed after 1.704 seconds.
+✔ Test omitsToolFieldsWhenNotSet() passed after 1.704 seconds.
+✔ Test encodesToolResultWithNameAndCallID() passed after 1.704 seconds.
+✔ Suite ModelTests passed after 1.710 seconds.
+✔ Test encodesAssistantToolCallID() passed after 1.704 seconds.
+✔ Test toolResultWithImage() passed after 1.704 seconds.
+✔ Test "Roles that have no constant" with 3 test cases passed after 1.704 seconds.
+✔ Test toolCallsWithoutContent() passed after 1.704 seconds.
+✔ Test "Names in text do not show the type" passed after 1.705 seconds.
+✔ Test decodesToolCallWithoutID() passed after 1.705 seconds.
+✔ Test requestHasEachProperty() passed after 1.705 seconds.
+✔ Test defaultSessionHasNoCache() passed after 1.704 seconds.
+✔ Test "A stream from a program, such as a test" passed after 1.724 seconds.
+✔ Test "The function that a loop calls if the app requires a new system rejects a second reader" passed after 1.731 seconds.
+✔ Test systemOne() passed after 1.740 seconds.
+✔ Test rejectsInvalidUserAgent() passed after 1.740 seconds.
+✔ Test sendsRequestsToRoot(path:) with 2 test cases passed after 1.740 seconds.
+✔ Test keepsPathOfHost(path:) with 3 test cases passed after 1.739 seconds.
+✔ Test sendsUserAgent() passed after 1.759 seconds.
+✔ Test sendsHeaders() passed after 1.759 seconds.
+✔ Test "Ollama v0.35.0 answers without a body" passed after 1.759 seconds.
+✔ Test searchWithoutMatches() passed after 1.759 seconds.
+✔ Test deleteThrowsErrorFromServer() passed after 1.758 seconds.
+✔ Test fetch() passed after 1.759 seconds.
+✔ Test copyReturnsWarning() passed after 1.759 seconds.
+✔ Test deleteAcceptsEmptyBody() passed after 1.759 seconds.
+✔ Test configuration() passed after 1.759 seconds.
+✔ Test "Errors with text that is not JSON" passed after 1.759 seconds.
+✔ Test responseKeepsOrder() passed after 1.760 seconds.
+✔ Test otherToolKeepsItsOrder() passed after 1.760 seconds.
+✔ Test fileIsNotUploadedAgain() passed after 1.760 seconds.
+✔ Test systemOneForwardsParameters() passed after 1.761 seconds.
+✔ Test describesStatusOfEmptyBody() passed after 1.764 seconds.
+✔ Test describesStatusOfEmptyMessage() passed after 1.764 seconds.
+✔ Suite "Bool value conversions" passed after 1.768 seconds.
+✔ Test reportsEmptyResponse() passed after 1.763 seconds.
+✔ Test keepsHeadersOfResponse() passed after 1.764 seconds.
+✔ Test keepsDecodingError() passed after 1.764 seconds.
+✔ Test sendsTextUnchanged() passed after 1.763 seconds.
+✔ Test "The name of a header or a cookie, or the form of its value, shows a key" with 26 test cases passed after 1.763 seconds.
+✔ Test reportsMessageFromErrorObject() passed after 1.763 seconds.
+✔ Test toolCallArguments() passed after 1.762 seconds.
+✔ Test reportsSignInURL() passed after 1.764 seconds.
+✔ Test systemOne() passed after 1.762 seconds.
+✔ Test "A gateway can send the address of its sign-in page with an error" passed after 1.770 seconds.
+✔ Test reportsMessageFromServer() passed after 1.770 seconds.
+✔ Test exists(hasBlob:) with 2 test cases passed after 1.767 seconds.
+✔ Test reportsPlainText() passed after 1.770 seconds.
+✔ Test "An error of the session is not a cancellation of the task" passed after 1.770 seconds.
+✔ Test toolParameters() passed after 1.768 seconds.
+✔ Test existsThrowsOtherErrors() passed after 1.767 seconds.
+✔ Test doesNotWrapTransportErrors() passed after 1.781 seconds.
+✔ Test doesNotUploadAgain() passed after 1.779 seconds.
+✔ Suite ValueJSONTests passed after 1.795 seconds.
+✔ Test rejectsInvalidHeader(value:) with 7 test cases passed after 1.793 seconds.
+✔ Test "Requests with think" with 5 test cases passed after 1.794 seconds.
+✔ Test keepsSessionOfCaller() passed after 1.807 seconds.
+✔ Test show() passed after 1.808 seconds.
+✔ Test "The client does not load the complete file into memory" passed after 1.847 seconds.
+✔ Test "An app cannot use a value with too many levels" with 2 test cases passed after 1.853 seconds.
+✔ Test search() passed after 1.853 seconds.
+✔ Test embedForwardsParametersAndKeepsMedia() passed after 1.854 seconds.
+✔ Test "A task that is already cancelled does not read the file of an upload" passed after 1.854 seconds.
+✔ Suite ValueTests passed after 1.859 seconds.
+✔ Suite OrderedObjectTests passed after 1.860 seconds.
+✔ Test "A stream from a cancelled task has no objects for another task" passed after 1.853 seconds.
+✔ Test errorCodes() passed after 1.855 seconds.
+✔ Test "The server receives a key without the spaces around it" with 5 test cases passed after 1.855 seconds.
+✔ Test throwsErrorOfUpload() passed after 1.852 seconds.
+✔ Test "An error keeps ordinary text that is also in a header" passed after 1.855 seconds.
+✔ Test uploadsData() passed after 1.854 seconds.
+✔ Test "Each request tells the URL cache to store nothing" passed after 1.864 seconds.
+✔ Test decodesOutsideTheMainActor() passed after 1.864 seconds.
+✔ Suite SystemOneTests passed after 1.868 seconds.
+✔ Suite ChatMessageTests passed after 1.881 seconds.
+✔ Test "A stream reports an error in the request" passed after 1.880 seconds.
+✔ Suite ThinkTests passed after 1.882 seconds.
+✔ Test pullThrowsErrorInStream() passed after 1.882 seconds.
+✔ Suite WebSearchTests passed after 1.887 seconds.
+✔ Test embed() passed after 1.885 seconds.
+◇ Test skipsCacheOfSession(redirect:operation:) started.
+✔ Test errorsHaveTheirResponse() passed after 1.883 seconds.
+✔ Test omitsOptionalFieldsWhenNil() passed after 1.881 seconds.
+✔ Test "A stream reports text that is not JSON, such as the error page of a proxy" passed after 1.882 seconds.
+✔ Test sendsModelAndOptions() passed after 1.881 seconds.
+✔ Test "A stream from a program behaves as a stream from a server" passed after 1.879 seconds.
+✔ Test pullThrowsWhenStreamIsIncomplete() passed after 1.886 seconds.
+✔ Test createIsIncompleteAfterSuccessOfPull() passed after 1.886 seconds.
+✔ Test pushSendsModel() passed after 1.888 seconds.
+✔ Test pullWaitsForSuccess() passed after 1.888 seconds.
+✔ Test pullReportsProgress() passed after 1.888 seconds.
+✔ Test chatWithParameters() passed after 1.889 seconds.
+✔ Test uploadsFile() passed after 1.883 seconds.
+◇ Test case passing 2 arguments redirect → nil, operation → .get to skipsCacheOfSession(redirect:operation:) started.
+✔ Test "A key in a response that the client cannot decode" passed after 1.887 seconds.
+✔ Test throwsErrorFromServer() passed after 1.886 seconds.
+✔ Test "The function that a loop calls if the app requires a new system" passed after 1.884 seconds.
+✔ Test "A stream has one reader, also if its buffer contains objects" with 6 test cases passed after 1.887 seconds.
+✔ Test "Text that contains an error object is not an error" passed after 1.887 seconds.
+✔ Test cancelledPullThrows() passed after 1.892 seconds.
+✔ Test "A cancelled loop does not read the objects in the buffer" passed after 1.886 seconds.
+✔ Test mainActorReadsStream() passed after 1.888 seconds.
+✔ Test "A response with too many levels" with 2 test cases passed after 1.894 seconds.
+✔ Test "A slow loop receives each object of a long stream" passed after 1.897 seconds.
+✔ Test generate() passed after 1.905 seconds.
+✔ Test chat() passed after 1.905 seconds.
+✔ Test cancelledRequestThrowsCancellationError(index:) with 9 test cases passed after 1.901 seconds.
+✔ Test generateWithParameters() passed after 1.905 seconds.
+✔ Test rejectsOtherStatus(status:) with 3 test cases passed after 1.903 seconds.
+✔ Test "An error does not repeat a key of the client" with 9 test cases passed after 1.902 seconds.
+✔ Suite CreateModelTests passed after 1.907 seconds.
+✔ Suite ModelOperationTests passed after 1.913 seconds.
+✔ Test endOfIterationClosesTheConnection(end:) with 4 test cases passed after 1.903 seconds.
+✔ Test "The server can report an error after it sent the status 200" with 7 test cases passed after 1.908 seconds.
+✔ Suite BlobTests passed after 1.913 seconds.
+✔ Test "A request with too many levels" with 2 test cases passed after 1.909 seconds.
+✔ Test cancelledTaskThrows(cancellation:) with 3 test cases passed after 1.906 seconds.
+✔ Test "Responses that are not errors" with 7 test cases passed after 1.909 seconds.
+✔ Test "The arguments of a tool call keep their order from a response to the next request" passed after 1.908 seconds.
+✔ Test transportFailureIsNotTreatedAsEOF(mode:) with 2 test cases passed after 1.907 seconds.
+✔ Suite JSONKeyOrderTests passed after 1.917 seconds.
+✔ Test "The connections of a client close after its release" passed after 1.910 seconds.
+✔ Test invalidJSONIsReported(mode:) with 2 test cases passed after 1.910 seconds.
+✔ Suite RequestOrderTests passed after 1.919 seconds.
+✔ Test reportsProviderErrorAfterPartialResponse(mode:) with 4 test cases passed after 1.915 seconds.
+✔ Test "A connection that closes in the middle of a line" with 2 test cases passed after 1.915 seconds.
+✔ Test preservesCompleteResponses(mode:) with 5 test cases passed after 1.915 seconds.
+✔ Test create() passed after 1.923 seconds.
+✔ Test streamWithoutLastObjectIsReported(mode:) with 2 test cases passed after 1.916 seconds.
+✔ Test HTTPErrorRemainsAResponseError() passed after 1.916 seconds.
+✔ Suite RequestTests passed after 1.926 seconds.
+✔ Test "Headers of a stream, of a request without a response object, and of an upload" passed after 1.991 seconds.
+✔ Test defaultParameters() passed after 1.990 seconds.
+✔ Suite ClientConfigurationTests passed after 1.997 seconds.
+✔ Test "Only one of many tasks reads a stream" passed after 1.991 seconds.
+✔ Test "A task that is already cancelled sends no request" with 9 test cases passed after 2.052 seconds.
+✔ Suite ErrorTests passed after 2.057 seconds.
+✔ Test "The body of an error can continue without an end" passed after 2.098 seconds.
+✔ Test readsLongLines() passed after 2.132 seconds.
+✔ Suite StreamingResponseTests passed after 2.141 seconds.
+✔ Test insecureIsForwarded() passed after 2.142 seconds.
+✔ Test "A stream continues after the release of its client" passed after 2.179 seconds.
+✔ Suite ReleasedClientTests passed after 2.185 seconds.
+✔ Test "The delegate of the caller's session can refuse a redirect" with 6 test cases passed after 2.226 seconds.
+✔ Test methodAndPathOfEachEndpoint() passed after 2.252 seconds.
+✔ Suite EndpointTests passed after 2.256 seconds.
+✔ Test "A key does not come back for a second address of another origin" passed after 2.296 seconds.
+✔ Test "The same origin receives the complete request" with 12 test cases passed after 2.379 seconds.
+◇ Test case passing 2 arguments redirect → nil, operation → .post to skipsCacheOfSession(redirect:operation:) started.
+✔ Test "The rules for a second redirect apply to the first address" with 3 test cases passed after 2.425 seconds.
+✔ Test "The delegate of the caller's session can change a redirected request" passed after 2.426 seconds.
+✔ Test "Another origin does not receive a key or a body" with 30 test cases passed after 2.592 seconds.
+◇ Test case passing 2 arguments redirect → nil, operation → .stream to skipsCacheOfSession(redirect:operation:) started.
+◇ Test case passing 2 arguments redirect → 301, operation → .get to skipsCacheOfSession(redirect:operation:) started.
+✔ Test "Each request has the directive no-store, and the session does not store the response" with 20 test cases passed after 3.026 seconds.
+✔ Test "A redirect can change the base path of a proxy" with 12 test cases passed after 3.124 seconds.
+◇ Test case passing 2 arguments redirect → 301, operation → .post to skipsCacheOfSession(redirect:operation:) started.
+✔ Test "The status 200 of a different endpoint is not a sign of success" with 25 test cases passed after 3.174 seconds.
+✔ Suite RedirectTests passed after 3.177 seconds.
+◇ Test case passing 2 arguments redirect → 301, operation → .stream to skipsCacheOfSession(redirect:operation:) started.
+◇ Test case passing 2 arguments redirect → 307, operation → .get to skipsCacheOfSession(redirect:operation:) started.
+◇ Test case passing 2 arguments redirect → 307, operation → .post to skipsCacheOfSession(redirect:operation:) started.
+◇ Test case passing 2 arguments redirect → 307, operation → .stream to skipsCacheOfSession(redirect:operation:) started.
+◇ Test case passing 2 arguments redirect → 308, operation → .get to skipsCacheOfSession(redirect:operation:) started.
+◇ Test case passing 2 arguments redirect → 308, operation → .post to skipsCacheOfSession(redirect:operation:) started.
+◇ Test case passing 2 arguments redirect → 308, operation → .stream to skipsCacheOfSession(redirect:operation:) started.
+✔ Test skipsCacheOfSession(redirect:operation:) with 12 test cases passed after 1.993 seconds.
+◇ Test "The client does not update an entry that another request stored" started.
+✔ Test "The client does not update an entry that another request stored" passed after 0.135 seconds.
+✔ Suite URLCacheTests passed after 4.017 seconds.
+✔ Test run with 330 tests in 41 suites passed after 4.018 seconds.
