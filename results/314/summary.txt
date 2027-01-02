@@ -1,0 +1,40 @@
+===== SUMMARY (pkg apple/swift-nio-extras@1.35.6 --filter TimedCertificateReloaderTests --repeat 20, exit 1) =====
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.003) seconds
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.004) seconds
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.007) seconds
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.139) seconds
+	 Executed 24 tests, with 1 failure (0 unexpected) in 1.414 (1.422) seconds
+	 Executed 24 tests, with 1 failure (0 unexpected) in 1.414 (1.423) seconds
+	 Executed 24 tests, with 2 failures (0 unexpected) in 1.042 (1.047) seconds
+	 Executed 24 tests, with 2 failures (0 unexpected) in 1.042 (1.049) seconds
+	 Executed 24 tests, with 2 failures (0 unexpected) in 1.124 (1.131) seconds
+	 Executed 24 tests, with 2 failures (0 unexpected) in 1.124 (1.135) seconds
+	 Executed 24 tests, with 2 failures (0 unexpected) in 1.175 (1.180) seconds
+	 Executed 24 tests, with 2 failures (0 unexpected) in 1.175 (1.182) seconds
+	 Executed 24 tests, with 2 failures (0 unexpected) in 1.187 (1.194) seconds
+	 Executed 24 tests, with 2 failures (0 unexpected) in 1.187 (1.195) seconds
+	 Executed 24 tests, with 2 failures (0 unexpected) in 1.203 (1.208) seconds
+	 Executed 24 tests, with 2 failures (0 unexpected) in 1.203 (1.210) seconds
+	 Executed 24 tests, with 2 failures (0 unexpected) in 1.259 (1.264) seconds
+	 Executed 24 tests, with 2 failures (0 unexpected) in 1.259 (1.265) seconds
+	 Executed 24 tests, with 2 failures (0 unexpected) in 1.259 (1.266) seconds
+	 Executed 24 tests, with 2 failures (0 unexpected) in 1.336 (1.341) seconds
+	 Executed 24 tests, with 2 failures (0 unexpected) in 1.336 (1.343) seconds
+	 Executed 24 tests, with 2 failures (0 unexpected) in 1.340 (1.345) seconds
+	 Executed 24 tests, with 2 failures (0 unexpected) in 1.340 (1.348) seconds
+	 Executed 24 tests, with 4 failures (0 unexpected) in 1.196 (1.202) seconds
+	 Executed 24 tests, with 4 failures (0 unexpected) in 1.196 (1.203) seconds
+	 Executed 24 tests, with 4 failures (0 unexpected) in 1.202 (1.208) seconds
+	 Executed 24 tests, with 4 failures (0 unexpected) in 1.202 (1.210) seconds
+----- failed expectations -----
+----- error lines -----
+/Users/runner/work/_temp/w/src/swift-nio-extras/Tests/NIOCertificateReloadingTests/TimedCertificateReloaderTests.swift:330: error: -[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfully_FromMemory] : XCTAssertGreaterThanOrEqual failed: ("1") is less than ("2")
+/Users/runner/work/_temp/w/src/swift-nio-extras/Tests/NIOCertificateReloadingTests/TimedCertificateReloaderTests.swift:395: error: -[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfully_FromFile] : XCTAssertEqual failed: ("nil") is not equal to ("Optional([NIOSSL.NIOSSLC
+/Users/runner/work/_temp/w/src/swift-nio-extras/Tests/NIOCertificateReloadingTests/TimedCertificateReloaderTests.swift:399: error: -[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfully_FromFile] : XCTAssertEqual failed: ("nil") is not equal to ("Optional(NIOSSL.NIOSSLPr
+/Users/runner/work/_temp/w/src/swift-nio-extras/Tests/NIOCertificateReloadingTests/TimedCertificateReloaderTests.swift:444: error: -[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromMemory] : XCTAssertEqual failed: ("nil") is not equal to ("Option
+/Users/runner/work/_temp/w/src/swift-nio-extras/Tests/NIOCertificateReloadingTests/TimedCertificateReloaderTests.swift:450: error: -[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromMemory] : XCTAssertEqual failed: ("nil") is not equal to ("Option
+/Users/runner/work/_temp/w/src/swift-nio-extras/Tests/NIOCertificateReloadingTests/TimedCertificateReloaderTests.swift:489: error: -[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromFile] : XCTAssertEqual failed: ("nil") is not equal to ("Optional
+/Users/runner/work/_temp/w/src/swift-nio-extras/Tests/NIOCertificateReloadingTests/TimedCertificateReloaderTests.swift:495: error: -[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromFile] : XCTAssertEqual failed: ("nil") is not equal to ("Optional

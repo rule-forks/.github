@@ -1,0 +1,399 @@
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testEmptyCertificateChain]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testEmptyCertificateChain]' passed (0.001 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyIsInUnexpectedFormat_FromFile]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyIsInUnexpectedFormat_FromFile]' passed (0.002 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyIsInUnexpectedFormat_FromMemory]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyIsInUnexpectedFormat_FromMemory]' passed (0.002 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyNotFoundAtReload]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyNotFoundAtReload]' passed (0.113 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyPathDoesNotExist]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyPathDoesNotExist]' passed (0.000 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyPathDoesNotExist_ValidatingSource]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyPathDoesNotExist_ValidatingSource]' passed (0.001 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testNonSelfSignedCert]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testNonSelfSignedCert]' passed (0.006 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfully_FromFile]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfully_FromFile]' passed (0.117 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfully_FromMemory]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfully_FromMemory]' passed (0.242 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromFile]' started.
+/Users/runner/work/_temp/w/src/swift-nio-extras/Tests/NIOCertificateReloadingTests/TimedCertificateReloaderTests.swift:489: error: -[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromFile] : XCTAssertEqual failed: ("nil") is not equal to ("Optional([NIOSSL.NIOSSLCertificateSource.certificate(<NIOSSLCertificate;serial_number=cd249a101cac9dae40cba3a5ae71e0276925dd0;common_name=Swift Certificate Test>), NIOSSL.NIOSSLCertificateSource.certificate(<NIOSSLCertificate;serial_number=2129ef5d1929bd8378ee4de293342ccd4387b;common_name=Swift Certificate Test>)])")
+/Users/runner/work/_temp/w/src/swift-nio-extras/Tests/NIOCertificateReloadingTests/TimedCertificateReloaderTests.swift:495: error: -[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromFile] : XCTAssertEqual failed: ("nil") is not equal to ("Optional(NIOSSL.NIOSSLPrivateKeySource.privateKey(NIOSSL.NIOSSLPrivateKey))")
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromFile]' failed (0.210 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromMemory]' started.
+/Users/runner/work/_temp/w/src/swift-nio-extras/Tests/NIOCertificateReloadingTests/TimedCertificateReloaderTests.swift:444: error: -[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromMemory] : XCTAssertEqual failed: ("nil") is not equal to ("Optional([NIOSSL.NIOSSLCertificateSource.certificate(<NIOSSLCertificate;serial_number=cd249a101cac9dae40cba3a5ae71e0276925dd0;common_name=Swift Certificate Test>), NIOSSL.NIOSSLCertificateSource.certificate(<NIOSSLCertificate;serial_number=2129ef5d1929bd8378ee4de293342ccd4387b;common_name=Swift Certificate Test>)])")
+/Users/runner/work/_temp/w/src/swift-nio-extras/Tests/NIOCertificateReloadingTests/TimedCertificateReloaderTests.swift:450: error: -[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromMemory] : XCTAssertEqual failed: ("nil") is not equal to ("Optional(NIOSSL.NIOSSLPrivateKeySource.privateKey(NIOSSL.NIOSSLPrivateKey))")
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromMemory]' failed (0.158 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testTimedCertificateReloaderErrorDescription]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testTimedCertificateReloaderErrorDescription]' passed (0.001 seconds).
+Test Suite 'TimedCertificateReloaderTests' failed at 2027-01-02 17:19:04.178.
+	 Executed 24 tests, with 4 failures (0 unexpected) in 1.196 (1.202) seconds
+Test Suite 'NIOCertificateReloadingTests.xctest' failed at 2027-01-02 17:19:04.179.
+	 Executed 24 tests, with 4 failures (0 unexpected) in 1.196 (1.202) seconds
+Test Suite 'Selected tests' failed at 2027-01-02 17:19:04.179.
+	 Executed 24 tests, with 4 failures (0 unexpected) in 1.196 (1.203) seconds
+Test Suite 'Selected tests' started at 2027-01-02 17:19:04.359.
+Test Suite 'NIOCertificateHelpersTests.xctest' started at 2027-01-02 17:19:04.361.
+Test Suite 'NIOCertificateHelpersTests.xctest' passed at 2027-01-02 17:19:04.361.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2027-01-02 17:19:04.361.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+Note: Some test targets reported failures:
+  - NIOCertificateReloadingTests (XCTest)
+repeat: run 18 of 20, exit 1
+Test Suite 'Selected tests' started at 2027-01-02 17:19:09.318.
+Test Suite 'NIOSOCKSTests.xctest' started at 2027-01-02 17:19:09.320.
+Test Suite 'NIOSOCKSTests.xctest' passed at 2027-01-02 17:19:09.320.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2027-01-02 17:19:09.320.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.003) seconds
+Test Suite 'Selected tests' started at 2027-01-02 17:19:09.495.
+Test Suite 'NIOResumableUploadTests.xctest' started at 2027-01-02 17:19:09.496.
+Test Suite 'NIOResumableUploadTests.xctest' passed at 2027-01-02 17:19:09.497.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2027-01-02 17:19:09.497.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'Selected tests' started at 2027-01-02 17:19:09.686.
+Test Suite 'NIONFS3Tests.xctest' started at 2027-01-02 17:19:09.689.
+Test Suite 'NIONFS3Tests.xctest' passed at 2027-01-02 17:19:09.689.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2027-01-02 17:19:09.689.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.003) seconds
+Test Suite 'Selected tests' started at 2027-01-02 17:19:09.859.
+Test Suite 'NIOHTTPTypesHTTP2Tests.xctest' started at 2027-01-02 17:19:09.860.
+Test Suite 'NIOHTTPTypesHTTP2Tests.xctest' passed at 2027-01-02 17:19:09.861.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2027-01-02 17:19:09.861.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+Test Suite 'Selected tests' started at 2027-01-02 17:19:10.050.
+Test Suite 'NIOHTTPTypesHTTP1Tests.xctest' started at 2027-01-02 17:19:10.053.
+Test Suite 'NIOHTTPTypesHTTP1Tests.xctest' passed at 2027-01-02 17:19:10.053.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2027-01-02 17:19:10.053.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.003) seconds
+Test Suite 'Selected tests' started at 2027-01-02 17:19:10.231.
+Test Suite 'NIOHTTPResponsivenessTests.xctest' started at 2027-01-02 17:19:10.233.
+Test Suite 'NIOHTTPResponsivenessTests.xctest' passed at 2027-01-02 17:19:10.234.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2027-01-02 17:19:10.234.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.003) seconds
+Test Suite 'Selected tests' started at 2027-01-02 17:19:10.431.
+Test Suite 'NIOHTTPCompressionTests.xctest' started at 2027-01-02 17:19:10.432.
+Test Suite 'NIOHTTPCompressionTests.xctest' passed at 2027-01-02 17:19:10.432.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2027-01-02 17:19:10.432.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+Test Suite 'Selected tests' started at 2027-01-02 17:19:10.628.
+Test Suite 'NIOExtrasTests.xctest' started at 2027-01-02 17:19:10.630.
+Test Suite 'NIOExtrasTests.xctest' passed at 2027-01-02 17:19:10.630.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2027-01-02 17:19:10.630.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.003) seconds
+Test Suite 'Selected tests' started at 2027-01-02 17:19:10.769.
+Test Suite 'NIOCertificateReloadingTests.xctest' started at 2027-01-02 17:19:10.770.
+Test Suite 'TimedCertificateReloaderTests' started at 2027-01-02 17:19:10.770.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateAndKeyDoNotMatch]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateAndKeyDoNotMatch]' passed (0.013 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateAndKeyDoNotMatchOnReload]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateAndKeyDoNotMatchOnReload]' passed (0.183 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateIsInUnexpectedFormat_FromFile]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateIsInUnexpectedFormat_FromFile]' passed (0.003 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateIsInUnexpectedFormat_FromMemory]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateIsInUnexpectedFormat_FromMemory]' passed (0.001 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateNotFoundAtReload]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateNotFoundAtReload]' passed (0.109 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificatePathDoesNotExist]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificatePathDoesNotExist]' passed (0.001 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificatePathDoesNotExist_ValidatingSource]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificatePathDoesNotExist_ValidatingSource]' passed (0.001 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateReloaderErrorDescription]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateReloaderErrorDescription]' passed (0.000 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCreateServerConfigWithMTLS]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCreateServerConfigWithMTLS]' passed (0.007 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCreateValidating]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCreateValidating]' passed (0.007 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCreateValidatingConfig]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCreateValidatingConfig]' passed (0.004 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCreateValidatingConfigInvalid]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCreateValidatingConfigInvalid]' passed (0.000 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testEmptyCertificateChain]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testEmptyCertificateChain]' passed (0.001 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyIsInUnexpectedFormat_FromFile]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyIsInUnexpectedFormat_FromFile]' passed (0.002 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyIsInUnexpectedFormat_FromMemory]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyIsInUnexpectedFormat_FromMemory]' passed (0.001 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyNotFoundAtReload]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyNotFoundAtReload]' passed (0.112 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyPathDoesNotExist]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyPathDoesNotExist]' passed (0.001 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyPathDoesNotExist_ValidatingSource]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyPathDoesNotExist_ValidatingSource]' passed (0.001 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testNonSelfSignedCert]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testNonSelfSignedCert]' passed (0.006 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfully_FromFile]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfully_FromFile]' passed (0.107 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfully_FromMemory]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfully_FromMemory]' passed (0.207 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromFile]' started.
+/Users/runner/work/_temp/w/src/swift-nio-extras/Tests/NIOCertificateReloadingTests/TimedCertificateReloaderTests.swift:489: error: -[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromFile] : XCTAssertEqual failed: ("nil") is not equal to ("Optional([NIOSSL.NIOSSLCertificateSource.certificate(<NIOSSLCertificate;serial_number=2a7c81cc903aed2ea1cef238a69b3c5fd925ff;common_name=Swift Certificate Test>), NIOSSL.NIOSSLCertificateSource.certificate(<NIOSSLCertificate;serial_number=89ace8a9ba8c753c7fc7d3ee807615e997de83ee;common_name=Swift Certificate Test>)])")
+/Users/runner/work/_temp/w/src/swift-nio-extras/Tests/NIOCertificateReloadingTests/TimedCertificateReloaderTests.swift:495: error: -[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromFile] : XCTAssertEqual failed: ("nil") is not equal to ("Optional(NIOSSL.NIOSSLPrivateKeySource.privateKey(NIOSSL.NIOSSLPrivateKey))")
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromFile]' failed (0.280 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromMemory]' started.
+/Users/runner/work/_temp/w/src/swift-nio-extras/Tests/NIOCertificateReloadingTests/TimedCertificateReloaderTests.swift:444: error: -[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromMemory] : XCTAssertEqual failed: ("nil") is not equal to ("Optional([NIOSSL.NIOSSLCertificateSource.certificate(<NIOSSLCertificate;serial_number=2a7c81cc903aed2ea1cef238a69b3c5fd925ff;common_name=Swift Certificate Test>), NIOSSL.NIOSSLCertificateSource.certificate(<NIOSSLCertificate;serial_number=89ace8a9ba8c753c7fc7d3ee807615e997de83ee;common_name=Swift Certificate Test>)])")
+/Users/runner/work/_temp/w/src/swift-nio-extras/Tests/NIOCertificateReloadingTests/TimedCertificateReloaderTests.swift:450: error: -[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromMemory] : XCTAssertEqual failed: ("nil") is not equal to ("Optional(NIOSSL.NIOSSLPrivateKeySource.privateKey(NIOSSL.NIOSSLPrivateKey))")
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromMemory]' failed (0.155 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testTimedCertificateReloaderErrorDescription]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testTimedCertificateReloaderErrorDescription]' passed (0.001 seconds).
+Test Suite 'TimedCertificateReloaderTests' failed at 2027-01-02 17:19:11.978.
+	 Executed 24 tests, with 4 failures (0 unexpected) in 1.202 (1.208) seconds
+Test Suite 'NIOCertificateReloadingTests.xctest' failed at 2027-01-02 17:19:11.979.
+	 Executed 24 tests, with 4 failures (0 unexpected) in 1.202 (1.208) seconds
+Test Suite 'Selected tests' failed at 2027-01-02 17:19:11.979.
+	 Executed 24 tests, with 4 failures (0 unexpected) in 1.202 (1.210) seconds
+Test Suite 'Selected tests' started at 2027-01-02 17:19:12.173.
+Test Suite 'NIOCertificateHelpersTests.xctest' started at 2027-01-02 17:19:12.174.
+Test Suite 'NIOCertificateHelpersTests.xctest' passed at 2027-01-02 17:19:12.174.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2027-01-02 17:19:12.174.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+Note: Some test targets reported failures:
+  - NIOCertificateReloadingTests (XCTest)
+repeat: run 19 of 20, exit 1
+Test Suite 'Selected tests' started at 2027-01-02 17:19:17.334.
+Test Suite 'NIOSOCKSTests.xctest' started at 2027-01-02 17:19:17.337.
+Test Suite 'NIOSOCKSTests.xctest' passed at 2027-01-02 17:19:17.337.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2027-01-02 17:19:17.337.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.003) seconds
+Test Suite 'Selected tests' started at 2027-01-02 17:19:17.536.
+Test Suite 'NIOResumableUploadTests.xctest' started at 2027-01-02 17:19:17.537.
+Test Suite 'NIOResumableUploadTests.xctest' passed at 2027-01-02 17:19:17.537.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2027-01-02 17:19:17.537.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'Selected tests' started at 2027-01-02 17:19:17.725.
+Test Suite 'NIONFS3Tests.xctest' started at 2027-01-02 17:19:17.727.
+Test Suite 'NIONFS3Tests.xctest' passed at 2027-01-02 17:19:17.727.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2027-01-02 17:19:17.728.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+Test Suite 'Selected tests' started at 2027-01-02 17:19:17.924.
+Test Suite 'NIOHTTPTypesHTTP2Tests.xctest' started at 2027-01-02 17:19:17.925.
+Test Suite 'NIOHTTPTypesHTTP2Tests.xctest' passed at 2027-01-02 17:19:17.925.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2027-01-02 17:19:17.926.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+Test Suite 'Selected tests' started at 2027-01-02 17:19:18.103.
+Test Suite 'NIOHTTPTypesHTTP1Tests.xctest' started at 2027-01-02 17:19:18.105.
+Test Suite 'NIOHTTPTypesHTTP1Tests.xctest' passed at 2027-01-02 17:19:18.105.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2027-01-02 17:19:18.105.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+Test Suite 'Selected tests' started at 2027-01-02 17:19:18.307.
+Test Suite 'NIOHTTPResponsivenessTests.xctest' started at 2027-01-02 17:19:18.311.
+Test Suite 'NIOHTTPResponsivenessTests.xctest' passed at 2027-01-02 17:19:18.311.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2027-01-02 17:19:18.311.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.004) seconds
+Test Suite 'Selected tests' started at 2027-01-02 17:19:18.493.
+Test Suite 'NIOHTTPCompressionTests.xctest' started at 2027-01-02 17:19:18.495.
+Test Suite 'NIOHTTPCompressionTests.xctest' passed at 2027-01-02 17:19:18.495.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2027-01-02 17:19:18.495.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+Test Suite 'Selected tests' started at 2027-01-02 17:19:18.707.
+Test Suite 'NIOExtrasTests.xctest' started at 2027-01-02 17:19:18.709.
+Test Suite 'NIOExtrasTests.xctest' passed at 2027-01-02 17:19:18.709.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2027-01-02 17:19:18.709.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+Test Suite 'Selected tests' started at 2027-01-02 17:19:18.886.
+Test Suite 'NIOCertificateReloadingTests.xctest' started at 2027-01-02 17:19:18.889.
+Test Suite 'TimedCertificateReloaderTests' started at 2027-01-02 17:19:18.889.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateAndKeyDoNotMatch]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateAndKeyDoNotMatch]' passed (0.011 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateAndKeyDoNotMatchOnReload]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateAndKeyDoNotMatchOnReload]' passed (0.136 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateIsInUnexpectedFormat_FromFile]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateIsInUnexpectedFormat_FromFile]' passed (0.006 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateIsInUnexpectedFormat_FromMemory]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateIsInUnexpectedFormat_FromMemory]' passed (0.003 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateNotFoundAtReload]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateNotFoundAtReload]' passed (0.158 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificatePathDoesNotExist]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificatePathDoesNotExist]' passed (0.003 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificatePathDoesNotExist_ValidatingSource]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificatePathDoesNotExist_ValidatingSource]' passed (0.001 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateReloaderErrorDescription]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateReloaderErrorDescription]' passed (0.001 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCreateServerConfigWithMTLS]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCreateServerConfigWithMTLS]' passed (0.013 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCreateValidating]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCreateValidating]' passed (0.004 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCreateValidatingConfig]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCreateValidatingConfig]' passed (0.004 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCreateValidatingConfigInvalid]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCreateValidatingConfigInvalid]' passed (0.001 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testEmptyCertificateChain]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testEmptyCertificateChain]' passed (0.002 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyIsInUnexpectedFormat_FromFile]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyIsInUnexpectedFormat_FromFile]' passed (0.002 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyIsInUnexpectedFormat_FromMemory]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyIsInUnexpectedFormat_FromMemory]' passed (0.001 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyNotFoundAtReload]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyNotFoundAtReload]' passed (0.210 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyPathDoesNotExist]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyPathDoesNotExist]' passed (0.001 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyPathDoesNotExist_ValidatingSource]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyPathDoesNotExist_ValidatingSource]' passed (0.002 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testNonSelfSignedCert]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testNonSelfSignedCert]' passed (0.005 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfully_FromFile]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfully_FromFile]' passed (0.117 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfully_FromMemory]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfully_FromMemory]' passed (0.219 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromFile]' started.
+/Users/runner/work/_temp/w/src/swift-nio-extras/Tests/NIOCertificateReloadingTests/TimedCertificateReloaderTests.swift:489: error: -[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromFile] : XCTAssertEqual failed: ("nil") is not equal to ("Optional([NIOSSL.NIOSSLCertificateSource.certificate(<NIOSSLCertificate;serial_number=9a59df94b5b2fcfaf8a1e72848fc22e356f4;common_name=Swift Certificate Test>), NIOSSL.NIOSSLCertificateSource.certificate(<NIOSSLCertificate;serial_number=aa10728847c6801de1c9a87ede9264c1c23e1b51;common_name=Swift Certificate Test>)])")
+/Users/runner/work/_temp/w/src/swift-nio-extras/Tests/NIOCertificateReloadingTests/TimedCertificateReloaderTests.swift:495: error: -[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromFile] : XCTAssertEqual failed: ("nil") is not equal to ("Optional(NIOSSL.NIOSSLPrivateKeySource.privateKey(NIOSSL.NIOSSLPrivateKey))")
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromFile]' failed (0.226 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromMemory]' started.
+/Users/runner/work/_temp/w/src/swift-nio-extras/Tests/NIOCertificateReloadingTests/TimedCertificateReloaderTests.swift:444: error: -[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromMemory] : XCTAssertEqual failed: ("nil") is not equal to ("Optional([NIOSSL.NIOSSLCertificateSource.certificate(<NIOSSLCertificate;serial_number=9a59df94b5b2fcfaf8a1e72848fc22e356f4;common_name=Swift Certificate Test>), NIOSSL.NIOSSLCertificateSource.certificate(<NIOSSLCertificate;serial_number=aa10728847c6801de1c9a87ede9264c1c23e1b51;common_name=Swift Certificate Test>)])")
+/Users/runner/work/_temp/w/src/swift-nio-extras/Tests/NIOCertificateReloadingTests/TimedCertificateReloaderTests.swift:450: error: -[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromMemory] : XCTAssertEqual failed: ("nil") is not equal to ("Optional(NIOSSL.NIOSSLPrivateKeySource.privateKey(NIOSSL.NIOSSLPrivateKey))")
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromMemory]' failed (0.160 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testTimedCertificateReloaderErrorDescription]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testTimedCertificateReloaderErrorDescription]' passed (0.000 seconds).
+Test Suite 'TimedCertificateReloaderTests' failed at 2027-01-02 17:19:20.185.
+	 Executed 24 tests, with 4 failures (0 unexpected) in 1.285 (1.296) seconds
+Test Suite 'NIOCertificateReloadingTests.xctest' failed at 2027-01-02 17:19:20.185.
+	 Executed 24 tests, with 4 failures (0 unexpected) in 1.285 (1.296) seconds
+Test Suite 'Selected tests' failed at 2027-01-02 17:19:20.185.
+	 Executed 24 tests, with 4 failures (0 unexpected) in 1.285 (1.299) seconds
+Test Suite 'Selected tests' started at 2027-01-02 17:19:20.379.
+Test Suite 'NIOCertificateHelpersTests.xctest' started at 2027-01-02 17:19:20.381.
+Test Suite 'NIOCertificateHelpersTests.xctest' passed at 2027-01-02 17:19:20.381.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2027-01-02 17:19:20.381.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+Note: Some test targets reported failures:
+  - NIOCertificateReloadingTests (XCTest)
+repeat: run 20 of 20, exit 1
+Test Suite 'Selected tests' started at 2027-01-02 17:19:26.237.
+Test Suite 'NIOSOCKSTests.xctest' started at 2027-01-02 17:19:26.239.
+Test Suite 'NIOSOCKSTests.xctest' passed at 2027-01-02 17:19:26.239.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2027-01-02 17:19:26.239.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.003) seconds
+Test Suite 'Selected tests' started at 2027-01-02 17:19:26.430.
+Test Suite 'NIOResumableUploadTests.xctest' started at 2027-01-02 17:19:26.433.
+Test Suite 'NIOResumableUploadTests.xctest' passed at 2027-01-02 17:19:26.433.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2027-01-02 17:19:26.433.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.003) seconds
+Test Suite 'Selected tests' started at 2027-01-02 17:19:26.622.
+Test Suite 'NIONFS3Tests.xctest' started at 2027-01-02 17:19:26.623.
+Test Suite 'NIONFS3Tests.xctest' passed at 2027-01-02 17:19:26.623.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2027-01-02 17:19:26.623.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+Test Suite 'Selected tests' started at 2027-01-02 17:19:26.815.
+Test Suite 'NIOHTTPTypesHTTP2Tests.xctest' started at 2027-01-02 17:19:26.816.
+Test Suite 'NIOHTTPTypesHTTP2Tests.xctest' passed at 2027-01-02 17:19:26.816.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2027-01-02 17:19:26.816.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+Test Suite 'Selected tests' started at 2027-01-02 17:19:27.017.
+Test Suite 'NIOHTTPTypesHTTP1Tests.xctest' started at 2027-01-02 17:19:27.020.
+Test Suite 'NIOHTTPTypesHTTP1Tests.xctest' passed at 2027-01-02 17:19:27.021.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2027-01-02 17:19:27.021.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.003) seconds
+Test Suite 'Selected tests' started at 2027-01-02 17:19:27.208.
+Test Suite 'NIOHTTPResponsivenessTests.xctest' started at 2027-01-02 17:19:27.209.
+Test Suite 'NIOHTTPResponsivenessTests.xctest' passed at 2027-01-02 17:19:27.210.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2027-01-02 17:19:27.210.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'Selected tests' started at 2027-01-02 17:19:27.403.
+Test Suite 'NIOHTTPCompressionTests.xctest' started at 2027-01-02 17:19:27.406.
+Test Suite 'NIOHTTPCompressionTests.xctest' passed at 2027-01-02 17:19:27.406.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2027-01-02 17:19:27.406.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+Test Suite 'Selected tests' started at 2027-01-02 17:19:27.580.
+Test Suite 'NIOExtrasTests.xctest' started at 2027-01-02 17:19:27.581.
+Test Suite 'NIOExtrasTests.xctest' passed at 2027-01-02 17:19:27.581.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2027-01-02 17:19:27.581.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'Selected tests' started at 2027-01-02 17:19:27.835.
+Test Suite 'NIOCertificateReloadingTests.xctest' started at 2027-01-02 17:19:27.837.
+Test Suite 'TimedCertificateReloaderTests' started at 2027-01-02 17:19:27.837.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateAndKeyDoNotMatch]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateAndKeyDoNotMatch]' passed (0.010 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateAndKeyDoNotMatchOnReload]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateAndKeyDoNotMatchOnReload]' passed (0.134 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateIsInUnexpectedFormat_FromFile]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateIsInUnexpectedFormat_FromFile]' passed (0.003 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateIsInUnexpectedFormat_FromMemory]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateIsInUnexpectedFormat_FromMemory]' passed (0.001 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateNotFoundAtReload]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateNotFoundAtReload]' passed (0.116 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificatePathDoesNotExist]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificatePathDoesNotExist]' passed (0.001 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificatePathDoesNotExist_ValidatingSource]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificatePathDoesNotExist_ValidatingSource]' passed (0.001 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateReloaderErrorDescription]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCertificateReloaderErrorDescription]' passed (0.000 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCreateServerConfigWithMTLS]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCreateServerConfigWithMTLS]' passed (0.011 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCreateValidating]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCreateValidating]' passed (0.004 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCreateValidatingConfig]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCreateValidatingConfig]' passed (0.004 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCreateValidatingConfigInvalid]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testCreateValidatingConfigInvalid]' passed (0.001 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testEmptyCertificateChain]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testEmptyCertificateChain]' passed (0.001 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyIsInUnexpectedFormat_FromFile]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyIsInUnexpectedFormat_FromFile]' passed (0.003 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyIsInUnexpectedFormat_FromMemory]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyIsInUnexpectedFormat_FromMemory]' passed (0.001 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyNotFoundAtReload]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyNotFoundAtReload]' passed (0.113 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyPathDoesNotExist]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyPathDoesNotExist]' passed (0.001 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyPathDoesNotExist_ValidatingSource]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testKeyPathDoesNotExist_ValidatingSource]' passed (0.001 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testNonSelfSignedCert]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testNonSelfSignedCert]' passed (0.008 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfully_FromFile]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfully_FromFile]' passed (0.108 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfully_FromMemory]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfully_FromMemory]' passed (0.308 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromFile]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromFile]' passed (0.149 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromMemory]' started.
+/Users/runner/work/_temp/w/src/swift-nio-extras/Tests/NIOCertificateReloadingTests/TimedCertificateReloaderTests.swift:444: error: -[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromMemory] : XCTAssertEqual failed: ("nil") is not equal to ("Optional([NIOSSL.NIOSSLCertificateSource.certificate(<NIOSSLCertificate;serial_number=c178f1a452b9f994a104f59234a3e45875af1;common_name=Swift Certificate Test>), NIOSSL.NIOSSLCertificateSource.certificate(<NIOSSLCertificate;serial_number=de9c29b12450d7a4a24fc212acfa4f1c6d6426c;common_name=Swift Certificate Test>)])")
+/Users/runner/work/_temp/w/src/swift-nio-extras/Tests/NIOCertificateReloadingTests/TimedCertificateReloaderTests.swift:450: error: -[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromMemory] : XCTAssertEqual failed: ("nil") is not equal to ("Optional(NIOSSL.NIOSSLPrivateKeySource.privateKey(NIOSSL.NIOSSLPrivateKey))")
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromMemory]' failed (0.209 seconds).
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testTimedCertificateReloaderErrorDescription]' started.
+Test Case '-[NIOCertificateReloadingTests.TimedCertificateReloaderTests testTimedCertificateReloaderErrorDescription]' passed (0.000 seconds).
+Test Suite 'TimedCertificateReloaderTests' failed at 2027-01-02 17:19:29.031.
+	 Executed 24 tests, with 2 failures (0 unexpected) in 1.187 (1.194) seconds
+Test Suite 'NIOCertificateReloadingTests.xctest' failed at 2027-01-02 17:19:29.031.
+	 Executed 24 tests, with 2 failures (0 unexpected) in 1.187 (1.194) seconds
+Test Suite 'Selected tests' failed at 2027-01-02 17:19:29.031.
+	 Executed 24 tests, with 2 failures (0 unexpected) in 1.187 (1.195) seconds
+Test Suite 'Selected tests' started at 2027-01-02 17:19:29.250.
+Test Suite 'NIOCertificateHelpersTests.xctest' started at 2027-01-02 17:19:29.253.
+Test Suite 'NIOCertificateHelpersTests.xctest' passed at 2027-01-02 17:19:29.253.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2027-01-02 17:19:29.253.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.003) seconds
+Note: Some test targets reported failures:
+  - NIOCertificateReloadingTests (XCTest)
+repeat: 17 of 20 runs failed
+repeat: failed in 11 of 20 runs: -[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromFile]
+repeat: failed in 10 of 20 runs: -[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfullyCertificateChain_FromMemory]
+repeat: failed in 7 of 20 runs: -[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfully_FromFile]
+repeat: failed in 1 of 20 runs: -[NIOCertificateReloadingTests.TimedCertificateReloaderTests testReloadSuccessfully_FromMemory]
